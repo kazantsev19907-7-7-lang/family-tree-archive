@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#183c33">
+  <title>Казанцевы · Семейный архив</title>
+  <meta name="description" content="Личный семейный архив: родословное древо, картотека и источники.">
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css"><script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="mast"><div class="wrap mast-in">
+    <a class="brand" href="#tree" aria-label="Семейный архив, к древу"><span class="brandmark" aria-hidden="true"><img src="./mark.svg" width="36" height="36" alt=""></span><span>Семейная книга</span></a>
+    <button id="quick-search" class="find-button" type="button" aria-label="Найти человека в картотеке"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.4" cy="10.4" r="6.4"/><path d="m15.1 15.1 4.7 4.7"/></svg><span>Найти человека</span></button>
+  </div></header>
+  <div class="cover"><div class="wrap cover-in">
+      <div class="cover-copy"><div class="eyebrow cover-kicker">Личный семейный архив</div><h1>Казанцевы</h1><p>Поколения, семейные истории и подлинные документы</p></div>
+      <img class="cover-tree" src="./oak.svg" width="535" height="208" alt="">
+  </div></div>
+  <nav class="tabs-wrap" aria-label="Разделы семейного архива"><div class="wrap tabs"><a href="#tree" data-tab="tree" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 9v5M5 18v-4h14v4"/><rect x="9" y="3" width="6" height="6" rx="1"/><rect x="2.5" y="17" width="5" height="4" rx=".8"/><rect x="16.5" y="17" width="5" height="4" rx=".8"/></svg>Древо</a><a href="#people" data-tab="people"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="5" y="3" width="15" height="18" rx="2"/><path d="M3 7h3m-3 5h3m-3 5h3m3-1c.9-3.1 5.2-3.1 6.1 0"/><circle cx="12" cy="9" r="2.2"/></svg>Картотека</a><a href="#sources" data-tab="sources"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5.5c2.8-1 5.9-.5 9 2 3.1-2.5 6.2-3 9-2v13c-2.8-1-5.9-.5-9 2-3.1-2.5-6.2-3-9-2zM12 7.5v13"/></svg>Источники</a></div></nav>
+  <main class="wrap main" id="main" tabindex="-1">
+    <div id="app"><p class="loading" role="status">Открываем семейный архив…</p></div>
+    <noscript><p>Для интерактивного древа включите JavaScript. <a href="./family-data.json">Открыть текстовые данные архива (JSON)</a>.</p></noscript>
+  </main>
+  <footer class="foot"><div class="wrap foot-in"><span>Казанцевы <span class="foot-dot">·</span> Родословная книга</span><span id="archive-date"></span></div></footer>
+  <dialog id="person-dialog" aria-labelledby="dialog-name"><div class="dialog-wrap" id="dialog-content"></div></dialog>
+  <dialog id="document-preview" aria-labelledby="preview-title">
+    <div class="preview-bar">
+      <h2 id="preview-title">Документ</h2>
+      <div class="preview-actions">
+        <button class="preview-btn" type="button" data-preview-zoom="fit" aria-pressed="true">Вписать</button>
+        <button class="preview-btn" type="button" data-preview-zoom="actual" aria-pressed="false">100%</button>
+        <button class="preview-close" type="button" data-preview-close aria-label="Закрыть документ">×</button>
+      </div>
+    </div>
+    <div class="preview-viewport" id="preview-viewport"><img id="preview-image" alt=""></div>
+    <div class="preview-foot"><span id="preview-hint">Оригинал документа · 100% для чтения</span><a id="preview-download" class="preview-download" download hidden>Сохранить скан</a></div>
+  </dialog>
+</body></html>
