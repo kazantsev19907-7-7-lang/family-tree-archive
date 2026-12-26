@@ -257,3 +257,5 @@ body{background:linear-gradient(180deg,#f7f1e7 0,#f2ecdf 100%);color:var(--ink)}
 
 /* Compact view preserves the primary identity and exposes archive versions through its profile. */
 .map-card.ped-card.ped-projected-representative{border:2px solid #6a9290;border-top:4px solid #3d7785;background:#f6faf8}.map-card.ped-card.ped-projected-representative>.ped-card-patronymic{color:#2e7078;font-weight:800}.ped-edge.projected-identity-edge{stroke:#3d7785;stroke-width:2.5;stroke-dasharray:6 5;stroke-linecap:round}.ped-legend .legend-identity{border-top:2px dashed #3d7785}
+
+.map-card.ped-card.ped-working-identity>.ped-card-patronymic{color:#856328;font-weight:800}.map-card.ped-card.ped-working-identity{border-top:3px solid #aa8747}
