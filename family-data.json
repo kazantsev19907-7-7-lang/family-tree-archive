@@ -4001,7 +4001,8 @@
         "karluk-iustina-birth-1844",
         "belyaev-familio-ilya",
         "belyaev-familio-vassa",
-        "belyaev-familio-fekla"
+        "belyaev-familio-fekla",
+        "karluk-ilya-brother-georgiy-1849"
       ],
       "branch": "paternal",
       "status": "documented",
@@ -4021,6 +4022,14 @@
             "belyaev-familio-ilya",
             "belyaev-familio-vassa",
             "belyaev-familio-fekla"
+          ]
+        },
+        {
+          "label": "Общий отец с Георгием Петровичем",
+          "value": "Метрики Ильи1843 и Георгия1849 называют одного Петра Александрова Беляева из Карлука. Васса Иванова названа матерью Георгия; в строке Ильи мать не названа. Вероятно братья по отцу, не утверждать общего материнства. Отношение к Евдокии1933 по-прежнему рабочая версия.",
+          "evidence": [
+            "karluk-ilya-belyaev-birth-1843",
+            "karluk-ilya-brother-georgiy-1849"
           ]
         }
       ],
@@ -17816,7 +17825,11 @@
         "parfentyev-evgeniya-birth-1919-baptism-1920",
         "parfentyev-nikolai-household222-1903",
         "latysheva-elena-mikhail-ivanov-birth-1914",
-        "parfenov-prokopiy-marriage-1919-witnesses"
+        "parfenov-prokopiy-marriage-1919-witnesses",
+        "kuda-parfenov-egor-ivanov-iuliania-birth-1911",
+        "kuda-parfenov-egor-ivanov-dimitry-birth-1912",
+        "kuda-parfenov-egor-ivanov-anna-birth-1920",
+        "kuda-parfenov-egor-ivanov-alexey-birth-1922"
       ],
       "facts": [
         {
@@ -17932,6 +17945,16 @@
             "parfenova-maria-parfentyev-marriage-1919",
             "parfentyev-evgeniya-birth-1919-baptism-1920",
             "parfenov-anna-kirillova-d175-1903"
+          ]
+        },
+        {
+          "label": "Отдельная документальная семья Егора Ивановича",
+          "value": "В Куде Егор Иванов Парфёнов и Иустиния Афанасьева (Устинья) документированы как родители Иулиании1911, Димитрия1912, Анны1920, Алексея1922 (пятый сын). В1922 им 37 и39 лет. Создана отдельно, отцовство Михаила1927 и Анисии не доказано.",
+          "evidence": [
+            "kuda-parfenov-egor-ivanov-iuliania-birth-1911",
+            "kuda-parfenov-egor-ivanov-dimitry-birth-1912",
+            "kuda-parfenov-egor-ivanov-anna-birth-1920",
+            "kuda-parfenov-egor-ivanov-alexey-birth-1922"
           ]
         }
       ]
@@ -19718,7 +19741,8 @@
         "karluk-ilya-brother-georgiy-1849",
         "karluk-ilya-belyaev-birth-1843",
         "karluk-geo-household818-1903",
-        "karluk-iustina-birth-1844"
+        "karluk-iustina-birth-1844",
+        "karluk-afanasia-birth-1883-candidate"
       ],
       "facts": [
         {
@@ -19726,6 +19750,14 @@
           "value": "Пётр Александрович Беляев и Васса Ивановна записаны супругами и родителями Иустины в сентябре 1844. Материнство Вассы в отношении Ильи 1843 не установлено.",
           "evidence": [
             "karluk-iustina-birth-1844"
+          ]
+        },
+        {
+          "label": "Дочь Афанасия",
+          "value": "В метрической записи №94 (год по каталогу1883, заголовок ещё требует чтения) названы родителями Афанасии. Исповедная роспись1903 двор818 также подтверждает её как дочь.",
+          "evidence": [
+            "karluk-afanasia-birth-1883-candidate",
+            "karluk-geo-household818-1903"
           ]
         }
       ],
@@ -19782,7 +19814,8 @@
       "bio": "Супруга Георгия Петровича, двор818, 54 года.",
       "evidence": [
         "karluk-geo-household818-1903",
-        "belyaev-praskovya-1896-1897-checked"
+        "belyaev-praskovya-1896-1897-checked",
+        "karluk-afanasia-birth-1883-candidate"
       ],
       "archiveCandidateGroup": "karluk_belyaev",
       "facts": [
@@ -19791,6 +19824,14 @@
           "value": "В мартовских записях Усть-Кудинской церкви 1896 нет Параскевы; 1897 сохранилась фрагментами. Брак Прасковьи Егоровны в 1922 не доказывает тождество с одной из близняшек.",
           "evidence": [
             "belyaev-praskovya-1896-1897-checked"
+          ]
+        },
+        {
+          "label": "Дочь Афанасия",
+          "value": "В метрической записи №94 (год по каталогу1883, заголовок ещё требует чтения) названы родителями Афанасии. Исповедная роспись1903 двор818 также подтверждает её как дочь.",
+          "evidence": [
+            "karluk-afanasia-birth-1883-candidate",
+            "karluk-geo-household818-1903"
           ]
         }
       ]
@@ -19841,11 +19882,35 @@
       "role": "Карлук · двор818, 1903",
       "status": "documented",
       "birth": "ок. 1893",
-      "bio": "Сын Георгия и Параскевы, 10 лет.",
+      "bio": "Сын Георгия и Параскевы, 10 лет. Архивное сопоставление с мужем Евдокии Петровны Арсентьевой (1915) сильно по ФИО и месту; возраст1922 имеет расхождение.",
       "evidence": [
-        "karluk-geo-household818-1903"
+        "karluk-geo-household818-1903",
+        "karluk-mikhail-arsentyeva-marriage-1915",
+        "karluk-mikhail-evdokia-adrian-birth-1918",
+        "karluk-mikhail-evdokia-ioann-birth-1919",
+        "karluk-mikhail-evdokia-mikhail-birth-1922"
       ],
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "facts": [
+        {
+          "label": "Брак и дети в Карлуке",
+          "value": "7.02.1915 ст.ст. брак с Евдокией Петровой Арсентьевой. Адриан1918 и Иоанн1919 документированы как дети пары; в записи1922 отец Михаил Егоров и мать Евдокия Петрова, оба26 лет. Егор/Георгий — варианты одного имени; совпадение обоих супругов и места сильно подтверждает семью, но возраст1922 расходится с Михаилом10 лет в1903. Восприемники Дядькины и Параскева Георгиева Беляева, без доказательства их родства.",
+          "evidence": [
+            "karluk-mikhail-arsentyeva-marriage-1915",
+            "karluk-mikhail-evdokia-adrian-birth-1918",
+            "karluk-mikhail-evdokia-ioann-birth-1919",
+            "karluk-mikhail-evdokia-mikhail-birth-1922"
+          ]
+        },
+        {
+          "label": "Дети по оригиналам 1918–1919",
+          "value": "Адриан (21/26 августа1918) и Иоанн (18/22 сентября1919) родились у этой пары. Восприемники в1918 Стефан Петров Дядкин, в1919 Андрей Петров Дядкин и Параскева Георгиева Беляева; родство не указано. Даты приведены как в книгах, отдельные карточки не созданы.",
+          "evidence": [
+            "karluk-mikhail-evdokia-adrian-birth-1918",
+            "karluk-mikhail-evdokia-ioann-birth-1919"
+          ]
+        }
+      ]
     },
     {
       "id": "karluk-geo-afanasia",
@@ -19854,11 +19919,41 @@
       "role": "Карлук · двор818, 1903",
       "status": "documented",
       "birth": "ок. 1883",
-      "bio": "Дочь Георгия и Параскевы, 20 лет.",
+      "bio": "Дочь Георгия и Параскевы, 20 лет. Жена Тимофея Иннокентиевича Дядькина по браку 1903, в 1922 отмечен 12-й ребёнок.",
       "evidence": [
-        "karluk-geo-household818-1903"
+        "karluk-geo-household818-1903",
+        "karluk-afanasia-birth-1883-candidate",
+        "karluk-afanasia-dyatkin-marriage-1903",
+        "karluk-dyatkin-matfiy-birth-1904",
+        "karluk-dyatkin-ivan-birth-1922",
+        "karluk-ilya-belyaev-birth-1843",
+        "karluk-ilya-brother-georgiy-1849"
       ],
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "facts": [
+        {
+          "label": "Рождение и крещение по метрике",
+          "value": "7 октября родилась, 18 октября крещена ст.ст., родители Георгий Петров и Параскева Васильева. Год предположительно1883, заголовок ещё требует проверки. Возраст20 в ИР1903 согласуется.",
+          "evidence": [
+            "karluk-afanasia-birth-1883-candidate",
+            "karluk-geo-household818-1903"
+          ]
+        },
+        {
+          "label": "Брак и документальные дети",
+          "value": "2.11.1903 ст.ст. венчалась с Тимофеем Иннокентиевичем Дядькиным. Подтверждены Матфий1904 и Иван1922, в записи Ивана указан 12-й ребёнок, остальные дети не установлены. Это объясняет историческое пересечение фамилий Дядькины и Беляевы в Карлуке, но не доказывает родство с Евдокией1933. Афанасия и Наталия вероятно двоюродные сёстры через общего деда Петра Александровича; семейная идентификация Евдокии по-прежнему рабочая гипотеза.",
+          "evidence": [
+            "karluk-afanasia-dyatkin-marriage-1903",
+            "karluk-dyatkin-matfiy-birth-1904",
+            "karluk-dyatkin-ivan-birth-1922",
+            "karluk-ilya-belyaev-birth-1843",
+            "karluk-ilya-brother-georgiy-1849"
+          ]
+        }
+      ],
+      "aliases": [
+        "Афанасия Георгиевна Дядькина (Беляева)"
+      ]
     },
     {
       "id": "karluk-geo-uliana",
@@ -22097,6 +22192,197 @@
           ]
         }
       ]
+    },
+    {
+      "id": "karluk-dyatkin-timofey-innokentiev-1903",
+      "name": "Тимофей Иннокентиевич Дядькин",
+      "role": "Карлук · архивная семья",
+      "bio": "Супруг Афанасии Георгиевны Беляевой по браку1903; отец Матфия1904 и Ивана1922. Другие дети не установлены.",
+      "branch": "paternal",
+      "status": "documented",
+      "confidence": "high",
+      "evidence": [
+        "karluk-afanasia-dyatkin-marriage-1903",
+        "karluk-dyatkin-matfiy-birth-1904",
+        "karluk-dyatkin-ivan-birth-1922"
+      ],
+      "archiveCandidateGroup": "karluk_belyaev",
+      "aliases": [
+        "Тимофей Иннокентиев Дятькин"
+      ]
+    },
+    {
+      "id": "karluk-dyatkin-matfiy-1904",
+      "name": "Матфий Тимофеевич Дядькин",
+      "role": "Карлук · архивная запись",
+      "bio": "Сын Тимофея Иннокентиевича и Афанасии Георгиевны по метрике1904.",
+      "branch": "paternal",
+      "status": "documented",
+      "confidence": "high",
+      "evidence": [
+        "karluk-dyatkin-matfiy-birth-1904"
+      ],
+      "birth": "20.08.1904",
+      "dateNote": "7 августа ст.ст. = 20 августа н.ст.",
+      "archiveCandidateGroup": "karluk_belyaev",
+      "aliases": [
+        "Матвей Тимофеевич Дядькин"
+      ]
+    },
+    {
+      "id": "karluk-dyatkin-ivan-1922",
+      "name": "Иван Тимофеевич Дядькин",
+      "role": "Карлук · архивная запись",
+      "bio": "Сын Тимофея Иннокентиевича и Афанасии Георгиевны. В гражданском акте1922 назван 12-м ребёнком.",
+      "branch": "paternal",
+      "status": "documented",
+      "confidence": "high",
+      "evidence": [
+        "karluk-dyatkin-ivan-birth-1922"
+      ],
+      "birth": "28.02.1922",
+      "archiveCandidateGroup": "karluk_belyaev"
+    },
+    {
+      "id": "karluk-arsentyeva-evdokia-petrovna-1915",
+      "name": "Евдокия Петровна Беляева (Арсентьева)",
+      "role": "Карлук · архивная семья",
+      "bio": "Супруга Михаила Георгиева Беляева в браке1915, родители Адриана1918, Иоанна1919 и Михаила1922 по сопоставленным актам. В1922 указано26 лет; это отдельная старшая Евдокия, не Евдокия Петровна1933.",
+      "branch": "paternal",
+      "status": "documented",
+      "confidence": "high",
+      "evidence": [
+        "karluk-mikhail-arsentyeva-marriage-1915",
+        "karluk-mikhail-evdokia-adrian-birth-1918",
+        "karluk-mikhail-evdokia-ioann-birth-1919",
+        "karluk-mikhail-evdokia-mikhail-birth-1922"
+      ],
+      "birth": "ок. 1896",
+      "dateNote": "Возраст26 в акте1922, не точная дата рождения.",
+      "archiveCandidateGroup": "karluk_belyaev",
+      "facts": [
+        {
+          "label": "Дети по оригиналам 1918–1919",
+          "value": "Адриан (21/26 августа1918) и Иоанн (18/22 сентября1919) родились у этой пары. Восприемники в1918 Стефан Петров Дядкин, в1919 Андрей Петров Дядкин и Параскева Георгиева Беляева; родство не указано. Даты приведены как в книгах, отдельные карточки не созданы.",
+          "evidence": [
+            "karluk-mikhail-evdokia-adrian-birth-1918",
+            "karluk-mikhail-evdokia-ioann-birth-1919"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "karluk-belyaev-mikhail-mikhailovich-1922",
+      "name": "Михаил Михайлович Беляев",
+      "role": "Карлук · архивная запись",
+      "bio": "Сын Михаила Егорова и Евдокии Петровой Беляевых, оба26 лет в акте1922. Точный день рождения не установлен.",
+      "branch": "paternal",
+      "status": "documented",
+      "confidence": "high",
+      "evidence": [
+        "karluk-mikhail-evdokia-mikhail-birth-1922"
+      ],
+      "birth": "1922",
+      "archiveCandidateGroup": "karluk_belyaev"
+    },
+    {
+      "id": "kuda-parfenov-egor-ivanovich-1922",
+      "name": "Егор Иванович Парфёнов",
+      "role": "Куда · отдельная архивная семья",
+      "bio": "Супруг Иустинии (Устиньи) Афанасьевны, в1922 37 лет. Документально установлены четыре ребёнка 1911–1922; Алексей назван пятым сыном. Не отождествлён с предполагаемым отцом Михаила1927.",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "evidence": [
+        "kuda-parfenov-egor-ivanov-iuliania-birth-1911",
+        "kuda-parfenov-egor-ivanov-dimitry-birth-1912",
+        "kuda-parfenov-egor-ivanov-anna-birth-1920",
+        "kuda-parfenov-egor-ivanov-alexey-birth-1922"
+      ],
+      "birth": "ок. 1885",
+      "dateNote": "Возраст37 в акте1922.",
+      "researchGroup": "kuda_parfenov_ivanov_family"
+    },
+    {
+      "id": "kuda-parfenova-iustiniya-afanasievna-1922",
+      "name": "Иустиния Афанасьевна Парфёнова",
+      "role": "Куда · отдельная архивная семья",
+      "bio": "Супруга Егора Ивановича, в 1922 записана Устиньей и ей39 лет. Девичья фамилия и связь с Михаилом1927 не установлены.",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "evidence": [
+        "kuda-parfenov-egor-ivanov-iuliania-birth-1911",
+        "kuda-parfenov-egor-ivanov-dimitry-birth-1912",
+        "kuda-parfenov-egor-ivanov-anna-birth-1920",
+        "kuda-parfenov-egor-ivanov-alexey-birth-1922"
+      ],
+      "birth": "ок. 1883",
+      "dateNote": "Возраст39 в акте1922.",
+      "researchGroup": "kuda_parfenov_ivanov_family",
+      "aliases": [
+        "Устинья Афанасьевна Парфёнова"
+      ]
+    },
+    {
+      "id": "kuda-parfenov-iuliania-1911",
+      "name": "Иулиания Егоровна Парфёнова",
+      "role": "Куда · архивная запись",
+      "bio": "Ребёнок Егора Ивановича и Иустинии Афанасьевны, отдельная документальная семья, принадлежность к семье Михаила1927 не доказана.",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "evidence": [
+        "kuda-parfenov-egor-ivanov-iuliania-birth-1911"
+      ],
+      "birth": "14.09.1911",
+      "dateNote": "1 сентября ст.ст. = 14 сентября н.ст.; крещение8 сентября ст.ст.",
+      "researchGroup": "kuda_parfenov_ivanov_family"
+    },
+    {
+      "id": "kuda-parfenov-dimitry-1912",
+      "name": "Димитрий Егорович Парфёнов",
+      "role": "Куда · архивная запись",
+      "bio": "Ребёнок Егора Ивановича и Иустинии Афанасьевны, отдельная документальная семья, принадлежность к семье Михаила1927 не доказана.",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "evidence": [
+        "kuda-parfenov-egor-ivanov-dimitry-birth-1912"
+      ],
+      "birth": "08.11.1912",
+      "dateNote": "26 октября ст.ст. = 8 ноября н.ст.; крещение4 ноября ст.ст.",
+      "researchGroup": "kuda_parfenov_ivanov_family"
+    },
+    {
+      "id": "kuda-parfenov-anna-1920",
+      "name": "Анна Егоровна Парфёнова",
+      "role": "Куда · архивная запись",
+      "bio": "Ребёнок Егора Ивановича и Иустинии Афанасьевны, отдельная документальная семья, принадлежность к семье Михаила1927 не доказана.",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "evidence": [
+        "kuda-parfenov-egor-ivanov-anna-birth-1920"
+      ],
+      "birth": "30.08.1920",
+      "dateNote": "Дата по книге; календарный стиль не установлен; крещение8 сентября.",
+      "researchGroup": "kuda_parfenov_ivanov_family"
+    },
+    {
+      "id": "kuda-parfenov-alexey-1922",
+      "name": "Алексей Егорович Парфёнов",
+      "role": "Куда · архивная запись",
+      "bio": "Ребёнок Егора Ивановича и Иустинии Афанасьевны, отдельная документальная семья, принадлежность к семье Михаила1927 не доказана.",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "evidence": [
+        "kuda-parfenov-egor-ivanov-alexey-birth-1922"
+      ],
+      "birth": "18.08.1922",
+      "dateNote": "Рождение18 августа, регистрация26 августа; пятый сын.",
+      "researchGroup": "kuda_parfenov_ivanov_family"
     }
   ],
   "relationships": [
@@ -30078,7 +30364,8 @@
       "status": "confirmed",
       "confidence": "high",
       "evidence": [
-        "karluk-geo-household818-1903"
+        "karluk-geo-household818-1903",
+        "karluk-afanasia-birth-1883-candidate"
       ]
     },
     {
@@ -30088,7 +30375,8 @@
       "status": "confirmed",
       "confidence": "high",
       "evidence": [
-        "karluk-geo-household818-1903"
+        "karluk-geo-household818-1903",
+        "karluk-afanasia-birth-1883-candidate"
       ]
     },
     {
@@ -31726,6 +32014,202 @@
         "litvinov-vakhromey-migration-transcript"
       ],
       "label": "Вероятное тождество Андрея 1758 и умершего1822, не доказано первичными записями1758/1782."
+    },
+    {
+      "from": "karluk-geo-afanasia",
+      "to": "karluk-dyatkin-timofey-innokentiev-1903",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "karluk-afanasia-dyatkin-marriage-1903"
+      ]
+    },
+    {
+      "from": "karluk-geo-afanasia",
+      "to": "karluk-dyatkin-matfiy-1904",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "karluk-dyatkin-matfiy-birth-1904"
+      ]
+    },
+    {
+      "from": "karluk-dyatkin-timofey-innokentiev-1903",
+      "to": "karluk-dyatkin-matfiy-1904",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "karluk-dyatkin-matfiy-birth-1904"
+      ]
+    },
+    {
+      "from": "karluk-geo-afanasia",
+      "to": "karluk-dyatkin-ivan-1922",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "karluk-dyatkin-ivan-birth-1922"
+      ]
+    },
+    {
+      "from": "karluk-dyatkin-timofey-innokentiev-1903",
+      "to": "karluk-dyatkin-ivan-1922",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "karluk-dyatkin-ivan-birth-1922"
+      ]
+    },
+    {
+      "from": "karluk-geo-mikhail",
+      "to": "karluk-arsentyeva-evdokia-petrovna-1915",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "karluk-mikhail-arsentyeva-marriage-1915"
+      ]
+    },
+    {
+      "from": "karluk-geo-mikhail",
+      "to": "karluk-belyaev-mikhail-mikhailovich-1922",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "karluk-mikhail-evdokia-mikhail-birth-1922",
+        "karluk-mikhail-arsentyeva-marriage-1915",
+        "karluk-mikhail-evdokia-adrian-birth-1918",
+        "karluk-mikhail-evdokia-ioann-birth-1919"
+      ]
+    },
+    {
+      "from": "karluk-arsentyeva-evdokia-petrovna-1915",
+      "to": "karluk-belyaev-mikhail-mikhailovich-1922",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "karluk-mikhail-evdokia-mikhail-birth-1922",
+        "karluk-mikhail-arsentyeva-marriage-1915",
+        "karluk-mikhail-evdokia-adrian-birth-1918",
+        "karluk-mikhail-evdokia-ioann-birth-1919"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-egor-ivanovich-1922",
+      "to": "kuda-parfenova-iustiniya-afanasievna-1922",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-egor-ivanov-iuliania-birth-1911",
+        "kuda-parfenov-egor-ivanov-dimitry-birth-1912",
+        "kuda-parfenov-egor-ivanov-anna-birth-1920",
+        "kuda-parfenov-egor-ivanov-alexey-birth-1922"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-egor-ivanovich-1922",
+      "to": "kuda-parfenov-iuliania-1911",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-egor-ivanov-iuliania-birth-1911"
+      ]
+    },
+    {
+      "from": "kuda-parfenova-iustiniya-afanasievna-1922",
+      "to": "kuda-parfenov-iuliania-1911",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-egor-ivanov-iuliania-birth-1911"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-egor-ivanovich-1922",
+      "to": "kuda-parfenov-dimitry-1912",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-egor-ivanov-dimitry-birth-1912"
+      ]
+    },
+    {
+      "from": "kuda-parfenova-iustiniya-afanasievna-1922",
+      "to": "kuda-parfenov-dimitry-1912",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-egor-ivanov-dimitry-birth-1912"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-egor-ivanovich-1922",
+      "to": "kuda-parfenov-anna-1920",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-egor-ivanov-anna-birth-1920"
+      ]
+    },
+    {
+      "from": "kuda-parfenova-iustiniya-afanasievna-1922",
+      "to": "kuda-parfenov-anna-1920",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-egor-ivanov-anna-birth-1920"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-egor-ivanovich-1922",
+      "to": "kuda-parfenov-alexey-1922",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-egor-ivanov-alexey-birth-1922"
+      ]
+    },
+    {
+      "from": "kuda-parfenova-iustiniya-afanasievna-1922",
+      "to": "kuda-parfenov-alexey-1922",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-egor-ivanov-alexey-birth-1922"
+      ]
     }
   ],
   "evidence": [
@@ -35935,6 +36419,90 @@
       "title": "Опубликованная роспись Поповых: брак Василия Зотеевича и Дарьи Афанасьевны 07.02.1851",
       "url": "https://forum.vgd.ru/post/2512/78166/p2803090.htm",
       "note": "Вторичная архивная выписка в росписи Поповых, оригинал и архивный шифр самой записи не проверены. Поручителями невесты названы Степан Михайлов Ударцев из Безбожной и Павел Андреев Литвинов из Лушниковой. Это свидетельство исторического общения семей, а не кровного родства; в текущих карточках точное тождество обоих поручителей не установлено. Брак не соединяет ветви Литвиновых и Латышевых."
+    },
+    {
+      "id": "karluk-afanasia-birth-1883-candidate",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1879, скан486, №94 — рождение Афанасии",
+      "url": "https://ya.ru/archive/catalog/8a759c07-59db-4445-9ec0-fcdf55522434/486",
+      "note": "Карлук, записаны родители Георгий Петров Беляев и Параскева Васильева. Родилась 7 октября, крещена 18 октября ст.ст. Год по каталогу 1883 и возраст20 в ИР1903, но заголовок года прочитан неуверенно; точная датировка пока не установлена."
+    },
+    {
+      "id": "karluk-afanasia-dyatkin-marriage-1903",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1900, скан233, №38 — брак Афанасии Беляевой",
+      "url": "https://ya.ru/archive/catalog/506fab05-c81a-4945-a9b4-5964d8c0fa13/233",
+      "note": "2 ноября 1903 ст.ст. = 15 ноября н.ст., Тимофей Иннокентиев Дядькин и Афанасия Георгиева Беляева. Фамилии, отчество и география согласуются с исповедной росписью Карлука1903 двор818. Связь с Евдокией1933 не доказана."
+    },
+    {
+      "id": "karluk-dyatkin-matfiy-birth-1904",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1891, скан64 — рождение Матфия Тимофеевича",
+      "url": "https://ya.ru/archive/catalog/f5035494-b09c-49d7-88dc-f1bf1d46aa09/64",
+      "note": "Карлук, 7 августа 1904 ст.ст. = 20 августа н.ст., родители Тимофей Иннокентиев Дядькин и Афанасия Георгиева."
+    },
+    {
+      "id": "karluk-dyatkin-ivan-birth-1922",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1829, сканы55 и98 — рождение Ивана Дядькина",
+      "url": "https://ya.ru/archive/catalog/e489aefb-cc0b-4bf5-8e6c-22fdb4c8f0b4/55",
+      "note": "28.02.1922, Иван, родители Тимофей Иннокентиев Дядькин и Афанасия Георгиева; 12-й ребёнок. Второй экземпляр: https://ya.ru/archive/catalog/e489aefb-cc0b-4bf5-8e6c-22fdb4c8f0b4/98. Имена остальных детей неизвестны."
+    },
+    {
+      "id": "karluk-mikhail-arsentyeva-marriage-1915",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1894, скан263 — брак Михаила Георгиева Беляева",
+      "url": "https://ya.ru/archive/catalog/48824fd7-ea60-43f7-9976-bfccaa1cc14c/263",
+      "note": "7 февраля 1915 ст.ст. = 20 февраля н.ст. Михаил Георгиев Беляев и Евдокия Петрова Арсентьева. Это не Евдокия Петровна1933. Совпадение имени, отчества и Карлука подтверждает сильную архивную идентификацию с Михаилом двор818; позднее возраст в 1922 несколько расходится."
+    },
+    {
+      "id": "karluk-mikhail-evdokia-adrian-birth-1918",
+      "kind": "archive",
+      "title": "ГАИО, скан71 — рождение Адриана Беляева, 1918",
+      "url": "https://ya.ru/archive/catalog/b6a4050e-dd16-4075-9ebf-8019ebf3dd17/71",
+      "note": "21.08.1918 рождение, 26.08 крещение по книге. Родители Михаил Георгиев Беляев и Евдокия Петрова, крёстный Стефан Петров Дядкин. Без доказательства родства восприемника."
+    },
+    {
+      "id": "karluk-mikhail-evdokia-ioann-birth-1919",
+      "kind": "archive",
+      "title": "ГАИО, скан372 — рождение Иоанна Беляева, 1919",
+      "url": "https://ya.ru/archive/catalog/bb70be1e-3553-4a66-8e5f-f2c85e2c3a3f/372",
+      "note": "18.09.1919 рождение, 22.09 крещение по книге. Родители Михаил Георгиев Беляев и Евдокия Петрова, крёстные Андрей Петров Дядкин и Параскева Георгиева Беляева. Без доказательства родства восприемников."
+    },
+    {
+      "id": "karluk-mikhail-evdokia-mikhail-birth-1922",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1829, скан90, №275 — рождение Михаила Беляева",
+      "url": "https://ya.ru/archive/catalog/e489aefb-cc0b-4bf5-8e6c-22fdb4c8f0b4/90",
+      "note": "1922, родители хлебопашцы Михаил Егоров Беляев и Евдокия Петрова Беляева, оба26 лет. Первая дата читается 17/IV, вторая строка 7 с дробью неразборчива; точный день рождения/регистрации и порядковый номер ребёнка не установлены. Егор/Георгий варианты имени отца, супруги совпадают с 1915/1918/1919, но возраст отца расходится с ИР1903."
+    },
+    {
+      "id": "kuda-parfenov-egor-ivanov-iuliania-birth-1911",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1906, скан255 — рождение Иулиании Парфёновой",
+      "url": "https://ya.ru/archive/catalog/bcbab804-e9a1-48bb-98d0-6ebc96985790/255",
+      "note": "Куда, 01.09.1911 родилась, 08.09 крещена по ст.ст. Родители Егор Иванов Парфёнов и Иустиния Афанасьева."
+    },
+    {
+      "id": "kuda-parfenov-egor-ivanov-dimitry-birth-1912",
+      "kind": "archive",
+      "title": "ГАИО, скан218, №118 — рождение Димитрия Парфёнова",
+      "url": "https://ya.ru/archive/catalog/42439c87-3a12-402f-ae58-d3de5fc6c110/218",
+      "note": "Куда, 26.10.1912 родился, 04.11 крещён по ст.ст. Родители Егор Иванов Парфёнов и Иустиния Афанасьева."
+    },
+    {
+      "id": "kuda-parfenov-egor-ivanov-anna-birth-1920",
+      "kind": "archive",
+      "title": "ГАИО, скан158, №56 — рождение Анны Парфёновой",
+      "url": "https://ya.ru/archive/catalog/20e32e6f-6467-4d02-81f9-d9433b358a97/158",
+      "note": "Куда, 30.08.1920 родилась, 08.09 крещена по книге; календарный стиль не установлен. Родители Егор Иванов Парфёнов и Иустиния Афанасьева."
+    },
+    {
+      "id": "kuda-parfenov-egor-ivanov-alexey-birth-1922",
+      "kind": "archive",
+      "title": "ГАИО, скан477, №160 — рождение Алексея Парфёнова",
+      "url": "https://ya.ru/archive/catalog/bb70be1e-3553-4a66-8e5f-f2c85e2c3a3f/477",
+      "note": "18.08.1922 рождение, 26.08 регистрация. Отец Егор Иванович Парфёнов37, мать Устинья Афанасьевна39; пятый сын. Другие сыновья не установлены."
     }
   ]
 }
