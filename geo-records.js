@@ -51,6 +51,8 @@ const basis=[
  ["kuda-parfenov-boris-pavlovich-1903 kuda-parfenova-evdokia-ivanovna-1903 kuda-house24-georgiy kuda-house24-vasiliy kuda-house24-nikolay kuda-house24-maria","kuda","archive","Исповедная роспись 1903 года: члены семьи Бориса и Евдокии, двор 24.","kuda-parfenov-boris-pavlov-house24-1903","24"],
  // Explicit personal household assignments from the cited 1867 register. The archive numbers are not street addresses.
  ["lush1867-156-18 lush1867-156-19 lush1867-156-20 lush1867-156-21 lush1867-156-22 lush1867-156-23 lush1867-156-24 lush1867-156-25 lush1867-156-26 lush1867-156-27 lush1867-156-28 lush1867-156-29","lush","archive","Исповедная роспись 1867 года, двор 118; жильцы названы в архивной карточке.","lushnikovo-original-1867-156","118"],
+ ["lush1867-158-1 lush1867-158-2 lush1867-158-3 lush1867-158-4 lush1867-158-5","lush","archive","Исповедная роспись 1867 года, двор 130, хозяйство Ивана Харламова Литвинова.","lushnikovo-original-1867-158","130"],
+ ["lush1867-158-6 lush1867-158-7 lush1867-158-8 lush1867-158-9 lush1867-158-10 lush1867-158-11 lush1867-158-12 lush1867-158-13","lush","archive","Исповедная роспись 1867 года, двор 131, хозяйство Павла Григорьева Литвинова.","lushnikovo-original-1867-158","131"],
  ["lush1867-158-28 lush1867-158-29 lush1867-158-30 lush1867-158-31","lush","archive","Исповедная роспись 1867 года, двор 132; повторно проверенная семья Акилины.","lushnikovo-1867-akilina-verified-crop","132"],
  ["lush1867-159-18 lush1867-159-21","lush","archive","Исповедная роспись 1867 года, двор 139.","lushnikovo-original-1867-159","139"],
  ["lush1867-159-24","lush","archive","Исповедная роспись 1867 года, двор 140.","lushnikovo-original-1867-159","140"],
