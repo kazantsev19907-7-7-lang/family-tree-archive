@@ -22711,7 +22711,8 @@
       "confidence": "high",
       "bio": "49 лет в росписи1903, двор245, жена Наталия Михаилова, шестеро детей; отец Иустины по сильному сопоставлению росписи и брака1906.",
       "evidence": [
-        "kuda-khlyzov-house245-1903"
+        "kuda-khlyzov-house245-1903",
+        "khlyzov-afanasiy-petition-1904-1905-catalog"
       ],
       "researchGroup": "historical_Куда",
       "birth": "ок. 1854",
@@ -22848,7 +22849,8 @@
       "confidence": "high",
       "bio": "46 лет в росписи1903, двор173, жена Татьяна Алексеева, четверо детей.",
       "evidence": [
-        "kuda-parfenov-house173-1903"
+        "kuda-parfenov-house173-1903",
+        "kuda-parfenov-ivan-tatiana-ekaterina-birth-1883"
       ],
       "researchGroup": "historical_Куда",
       "birth": "ок. 1857"
@@ -22862,7 +22864,8 @@
       "confidence": "high",
       "bio": "Жена Ивана Михайлова,46 лет в1903. Девичья фамилия неизвестна.",
       "evidence": [
-        "kuda-parfenov-house173-1903"
+        "kuda-parfenov-house173-1903",
+        "kuda-parfenov-ivan-tatiana-ekaterina-birth-1883"
       ],
       "researchGroup": "historical_Куда",
       "birth": "ок. 1857"
@@ -23017,7 +23020,8 @@
         "khomutovo-latyshev-prokopiy-birth-1902",
         "khomutovo-latyshev-nikolay-birth-1905",
         "khomutovo-latyshev-agrippina-birth-1903-other",
-        "khomutovo-latyshev-house497-evfimiya-birth-1908"
+        "khomutovo-latyshev-house497-evfimiya-birth-1908",
+        "khomutovo-volost-217-conscription-family-1892-1904"
       ],
       "facts": [
         {
@@ -23298,7 +23302,8 @@
         "kuda-stefan-matrona-parfentyev-marriage-1915",
         "kuda-stefan-nikolay-parfentyev-birth-1915",
         "kuda-stefan-alekseev-feodosia-marriage-1904",
-        "kuda-feodosia-parfentyeva-death-1914"
+        "kuda-feodosia-parfentyeva-death-1914",
+        "kuda-stepan-vera-dmitrieva-house207-candidate"
       ],
       "aliases": [
         "Степан Алексеевич Парфёнов"
@@ -23507,7 +23512,8 @@
         "kuda-ivan-stepanovich-parfentyev-birth-1921",
         "kuda-parfentyev-natalia-birth-1916",
         "kuda-stepan-borisov-kozankova-marriage-1910",
-        "kuda-vasiliy-stepanovich-parfentyev-birth-1913"
+        "kuda-vasiliy-stepanovich-parfentyev-birth-1913",
+        "kuda-parfenov-boris-pavlov-house24-1903"
       ],
       "birth": "ок. 1889",
       "facts": [
@@ -23519,6 +23525,14 @@
             "kuda-vasiliy-stepanovich-parfentyev-birth-1913",
             "kuda-parfentyev-natalia-birth-1916",
             "kuda-ivan-stepanovich-parfentyev-birth-1921"
+          ]
+        },
+        {
+          "label": "Семья в исповедной росписи 1903",
+          "value": "В Куде в дворе24 Стефан15 сын Бориса Павлова Парфенова45 и Евдокии Ивановой36. Имя, отчество и возраст согласуются с женихом Стефаном Борисовичем Парфентьевым21 при браке1910. Тождество сильное, не основано на отдельной записи рождения.",
+          "evidence": [
+            "kuda-parfenov-boris-pavlov-house24-1903",
+            "kuda-stepan-borisov-kozankova-marriage-1910"
           ]
         }
       ],
@@ -23635,8 +23649,108 @@
       "bio": "Из Карлука, 21 год при первом браке в 1904 со Стефаном Алексеевичем Парфентьевым. В 1914 умерла в Куде в возрасте31.",
       "evidence": [
         "kuda-stefan-alekseev-feodosia-marriage-1904",
-        "kuda-feodosia-parfentyeva-death-1914"
+        "kuda-feodosia-parfentyeva-death-1914",
+        "karluk-dyadkin-feodosia-1903-candidate"
       ]
+    },
+    {
+      "id": "kuda-parfenova-ekaterina-ivanovna-1883",
+      "name": "Екатерина Ивановна Парфёнова",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Дочь Ивана Михайловича Парфёнова и Татьяны Алексеевны по метрике Куды1883; сестра детей из двора173, если одноимённая пара совпадает (совпадение полного набора имён, времени и места сильное).",
+      "evidence": [
+        "kuda-parfenov-ivan-tatiana-ekaterina-birth-1883"
+      ],
+      "birth": "03.12.1883",
+      "dateNote": "21.11.1883 ст.ст. = 03.12 н.ст."
+    },
+    {
+      "id": "kuda-parfenov-boris-pavlovich-1903",
+      "name": "Борис Павлович Парфёнов",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Домохозяин Куды, 45 лет в ИР1903, супруг Евдокии Ивановны. Отец Стефана, Георгия, Василия, Николая и Марии. Сопоставление Стефана с женихом1910 очень вероятно.",
+      "evidence": [
+        "kuda-parfenov-boris-pavlov-house24-1903"
+      ],
+      "birth": "ок. 1858"
+    },
+    {
+      "id": "kuda-parfenova-evdokia-ivanovna-1903",
+      "name": "Евдокия Ивановна Парфёнова",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Жена Бориса Павлова, 36 лет в 1903, мать указанных в доме детей; девичья фамилия неизвестна.",
+      "evidence": [
+        "kuda-parfenov-boris-pavlov-house24-1903"
+      ],
+      "birth": "ок. 1867"
+    },
+    {
+      "id": "kuda-house24-georgiy",
+      "name": "Георгий Борисович Парфёнов",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Ребёнок Бориса Павлова и Евдокии Ивановой, указан в исповедной росписи Куды 1903 двор24.",
+      "evidence": [
+        "kuda-parfenov-boris-pavlov-house24-1903"
+      ],
+      "birth": "ок. 1890"
+    },
+    {
+      "id": "kuda-house24-vasiliy",
+      "name": "Василий Борисович Парфёнов",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Ребёнок Бориса Павлова и Евдокии Ивановой, указан в исповедной росписи Куды 1903 двор24.",
+      "evidence": [
+        "kuda-parfenov-boris-pavlov-house24-1903"
+      ],
+      "birth": "ок. 1896"
+    },
+    {
+      "id": "kuda-house24-nikolay",
+      "name": "Николай Борисович Парфёнов",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Ребёнок Бориса Павлова и Евдокии Ивановой, указан в исповедной росписи Куды 1903 двор24.",
+      "evidence": [
+        "kuda-parfenov-boris-pavlov-house24-1903"
+      ],
+      "birth": "ок. 1901"
+    },
+    {
+      "id": "kuda-house24-maria",
+      "name": "Мария Борисовна Парфёнова",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Ребёнок Бориса Павлова и Евдокии Ивановой, указан в исповедной росписи Куды 1903 двор24.",
+      "evidence": [
+        "kuda-parfenov-boris-pavlov-house24-1903"
+      ],
+      "birth": "ок. 1893"
     }
   ],
   "relationships": [
@@ -34418,6 +34532,153 @@
         "kuda-stefan-alekseev-feodosia-marriage-1904",
         "kuda-feodosia-parfentyeva-death-1914"
       ]
+    },
+    {
+      "from": "kuda-parfenov-house173-ivan",
+      "to": "kuda-parfenova-ekaterina-ivanovna-1883",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-ivan-tatiana-ekaterina-birth-1883",
+        "kuda-parfenov-house173-1903"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-house173-tatiana-alexeevna",
+      "to": "kuda-parfenova-ekaterina-ivanovna-1883",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-ivan-tatiana-ekaterina-birth-1883",
+        "kuda-parfenov-house173-1903"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-boris-pavlovich-1903",
+      "to": "kuda-parfenova-evdokia-ivanovna-1903",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-boris-pavlov-house24-1903"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-boris-pavlovich-1903",
+      "to": "kuda-house24-georgiy",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-boris-pavlov-house24-1903"
+      ]
+    },
+    {
+      "from": "kuda-parfenova-evdokia-ivanovna-1903",
+      "to": "kuda-house24-georgiy",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-boris-pavlov-house24-1903"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-boris-pavlovich-1903",
+      "to": "kuda-house24-vasiliy",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-boris-pavlov-house24-1903"
+      ]
+    },
+    {
+      "from": "kuda-parfenova-evdokia-ivanovna-1903",
+      "to": "kuda-house24-vasiliy",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-boris-pavlov-house24-1903"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-boris-pavlovich-1903",
+      "to": "kuda-house24-nikolay",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-boris-pavlov-house24-1903"
+      ]
+    },
+    {
+      "from": "kuda-parfenova-evdokia-ivanovna-1903",
+      "to": "kuda-house24-nikolay",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-boris-pavlov-house24-1903"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-boris-pavlovich-1903",
+      "to": "kuda-house24-maria",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-boris-pavlov-house24-1903"
+      ]
+    },
+    {
+      "from": "kuda-parfenova-evdokia-ivanovna-1903",
+      "to": "kuda-house24-maria",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-boris-pavlov-house24-1903"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-boris-pavlovich-1903",
+      "to": "kuda-stepan-parfentyev-maria-1921",
+      "type": "parent",
+      "status": "hypothesis",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-boris-pavlov-house24-1903",
+        "kuda-stepan-borisov-kozankova-marriage-1910"
+      ]
+    },
+    {
+      "from": "kuda-parfenova-evdokia-ivanovna-1903",
+      "to": "kuda-stepan-parfentyev-maria-1921",
+      "type": "parent",
+      "status": "hypothesis",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-boris-pavlov-house24-1903",
+        "kuda-stepan-borisov-kozankova-marriage-1910"
+      ]
     }
   ],
   "evidence": [
@@ -37734,7 +37995,7 @@
       "kind": "archive",
       "title": "ГАИО 50/1/7842 · исповедная роспись 1902 (опись)",
       "url": "https://ya.ru/archive/catalog/4b6dc8a4-7b17-4ebb-9055-7bcb684b30b3",
-      "note": "Каталог дела 1902; сканы пока не загружены и не проверены. Дополнительная возможность проверки семейного состава."
+      "note": "Каталог дела 1902; сканы пока не загружены и не проверены. Дополнительная возможность проверки семейного состава. Официальная карточка ГАИО 50/1/7842 https://ais.гаио.рф/archive1/unit/10000478173: открытых изображений нет. Другая ИР Куды 1907: 50/ОЦ/2868 (старый шифр 50/1/8540); обе полезны при дальнейшем доступе."
     },
     {
       "id": "dranish-udartsev-1917-family-index",
@@ -39032,7 +39293,7 @@
       "kind": "archive",
       "title": "ГАИО 50/3/342 ск217 · Кузьма Парфентьев и дочь Ульяния, 1818",
       "url": "https://ya.ru/archive/catalog/6d73bacf-6302-452f-9505-0889bbe4bfb2/217",
-      "note": "В записи о рождении Петра 19.06.1818 ст.ст., крещении 20.06, прямо названы Кузьма Парфентьев и его дочь девица Ульяния. Формулу о матери и восприемниках требуется сверить до установления отношения Петра к Ульянии; не добавлять автоматическое родительство."
+      "note": "В записи о рождении Петра 19.06.1818 ст.ст., крещении 20.06, центральная графа называет незаконнорожденного младенца, не указывает биологических родителей. В графе восприемников Кузма Парфентьев и его дочь девица Ульяния, названная «материю» в смысле крестной матери; это подтверждается аналогичной формулой соседней записи. Кузма и Ульяния — восприемники, не дед и мать Петра."
     },
     {
       "id": "kuda-kozma-parfentyev-evdokia-birth-1781",
@@ -39082,6 +39343,48 @@
       "title": "ГАИО 50/9/1896 ск187 жен.№14 · смерть Феодосии, 1914",
       "url": "https://ya.ru/archive/catalog/f054ef48-70f5-4547-aa7b-1bee339d0d30/187",
       "note": "Куда, 03.02.1914 ст.ст. = 16.02 н.ст., погребена 05.02 ОС. Феодосия Андреева, жена крестьянина Стефана Алексеева Парфентьева,31. Год1914 указан в заголовке листа, несмотря на краткое описание дела 1915. Смерть предшествует второму браку Стефана в 1915."
+    },
+    {
+      "id": "kuda-parfenov-ivan-tatiana-ekaterina-birth-1883",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1879 ск490 жен.№105 · Екатерина Парфёнова, 1883",
+      "url": "https://ya.ru/archive/catalog/8a759c07-59db-4445-9ec0-fcdf55522434/490",
+      "note": "Куда, 21.11.1883 ст.ст. = 03.12 н.ст., крещение 24.11 ОС. Родители крестьянин Кудинского села Иван Михайлов Парфёнов и законная жена Татиана Алексеевна. В росписи 1903 Екатерина не перечислена; её дальнейшая судьба не установлена."
+    },
+    {
+      "id": "kuda-parfenov-boris-pavlov-house24-1903",
+      "kind": "archive",
+      "title": "ГАИО 50/1/7954 ск6, двор №24 · Борис Павлов Парфёнов и семья, 1903",
+      "url": "https://ya.ru/archive/catalog/56e853c8-148d-4743-b8a5-2f8f44698874/6",
+      "note": "Куда, ИР1903 двор24: Борис Павлов Парфенов45, жена Евдокия Иванова36; дети Стефан15, Георгий13, Василий7, Николай2, Мария10. Стефан 1903 согласуется по имени, отчеству, месту и возрасту (21 при браке 1910) со Стефаном Борисовичем Парфентьевым. В росписи фамилия Парфенов, в последующих метрических актах Парфентьев; точное тождество сына пока оценивается по совокупности документов."
+    },
+    {
+      "id": "khlyzov-afanasiy-petition-1904-1905-catalog",
+      "kind": "archive",
+      "title": "ГАИО 217/1/56 · Афанасий Семёнович Хлызов, прошение 1904–1905 (опись)",
+      "url": "https://гаио.рф/resources/funds/Ф.%20217/фонд%20217%20опись%201.pdf",
+      "note": "В описи Хомутовского волостного правления названо прошение крестьянина Куды Афанасия Семёновича Хлызова о праве пользования телятником, 21.11.1904–09.01.1905. Имя и место совпадают с Афанасием из двора245 1903, но текст дела не просмотрен; тождество не устанавливается только по описи."
+    },
+    {
+      "id": "khomutovo-volost-217-conscription-family-1892-1904",
+      "kind": "archive",
+      "title": "ГАИО 217/1/15 и /60 · Хомутовская волость (опись)",
+      "url": "https://гаио.рф/resources/funds/Ф.%20217/фонд%20217%20опись%201.pdf",
+      "note": "Дело15 — исполнение воинской повинности населения Хомутовской волости за1892 (для кандидата Иван Латышев около1872); дело60 — изменения состава семейств крестьян и ссыльнопоселенцев,1904. Именные документы не просмотрены. Архивный маршрут, не доказательство."
+    },
+    {
+      "id": "karluk-dyadkin-feodosia-1903-candidate",
+      "kind": "research",
+      "title": "ГАИО 50/1/7954 ск120 двор834 · Феодосия Дядькина, 1903",
+      "url": "https://ya.ru/archive/catalog/56e853c8-148d-4743-b8a5-2f8f44698874/120",
+      "note": "Карлук, Андрей Иванов Дядькин61, супруга Екатерина Михайлова52, дети Иван20, Георгий14, Василий11, Феодосия21, Варвара15. Имя, отчество, возраст и местность Феодосии совпадают с невестой Феодосией Андреевой Дерябиной21 в 1904, но фамилии отличаются. ИР ск114–121 не выявили отдельного двора Дерябиных. Не считать одной женщиной и не приписывать Дерябиной родителей Дядькиных без второго доказательства."
+    },
+    {
+      "id": "kuda-stepan-vera-dmitrieva-house207-candidate",
+      "kind": "research",
+      "title": "ГАИО 50/1/7954 ск31 двор207 · вдова Вера Дмитриева и сын Стефан",
+      "url": "https://ya.ru/archive/catalog/56e853c8-148d-4743-b8a5-2f8f44698874/31",
+      "note": "Подлинник: вдова Вера Дмитриева Парфенова55, дети Стефан19, Евдокия16, Мария14, Анна11; невестка вдова Ольга Иванова31. Евфимия Данилова на другом развороте. Стефан19 в 1903 может быть кандидатом, но жених Стефан Алексеев18 в1904, отец в дворе не указан. Не объединять и не назначать родителей."
     }
   ]
 }
