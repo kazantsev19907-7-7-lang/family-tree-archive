@@ -77,9 +77,9 @@ function mount(container,ctx){
  '<div class="geo-filters"><label class="geo-search"><span>Поиск</span><input id="geo-q" type="search" autocomplete="off" placeholder="Имя, деревня или номер двора" value="'+E(si.q)+'"></label>'+
  '<label><span>Линия родства</span><select id="geo-line">'+options({paternal:"По отцу",maternal:"По матери",unknown:"Линия не установлена",self:"Поколение Кирилла"},si.line,"Все линии")+'</select></label>'+
  '<label><span>Кого показать</span><select id="geo-type">'+options(scope,si.type,"Все записи")+'</select></label><button type="button" class="geo-clear" data-geo-clear>Сбросить</button></div>'+
- '<div class="geo-summary" aria-live="polite"></div><div class="geo-layout"><div class="geo-visual"><div class="geo-mapbox"><div id="geo-canvas" aria-label="Географическая карта семейного архива"></div><button type="button" class="geo-fit" data-geo-fit aria-label="Показать все отфильтрованные места">Все точки</button><div class="geo-yard-warning" hidden role="status">Схема дворов и семей · размещение условное, не адреса</div></div>'+
+ '<div class="geo-summary" aria-live="polite"></div><div class="geo-layout"><div class="geo-visual"><div class="geo-mapbox"><div id="geo-canvas" aria-label="Географическая карта семейного архива"></div><button type="button" class="geo-fit" data-geo-fit aria-label="Показать все отфильтрованные места">Все точки</button><div class="geo-yard-warning" hidden role="status">Условные точки вдоль застройки · сторона села и адрес двора не установлены</div></div>'+
  '<div class="geo-map-foot"><span><i class="geo-key"></i> Запись или рассказ</span><span><i class="geo-key guess"></i> Предположение</span><span class="geo-yard-key" hidden><i></i> Архивный двор (схема)</span><span class="geo-family-key" hidden><i></i> Семейная группа (схема)</span><label><input id="geo-tile" type="checkbox" '+(si.street?'checked':'')+'> Уличная карта</label></div><p class="geo-notice" role="status"></p></div>'+
- '<aside class="geo-side" aria-label="Места и люди"></aside></div><details class="geo-method"><summary>Как читать карту</summary><p>Точка указывает центр населённого пункта, а не место дома. Номер двора в росписи обозначает историческое хозяйство: мы не приравниваем его к современному адресу. В режиме «Дворы и семьи» номерные хозяйства и группы людей с установленными семейными связями разделены условно вокруг центра села. Группа без номера двора означает родственные записи в одном населённом пункте, а не совместное проживание. Положение, направление и расстояния между этими точками не установлены; они не обозначают улицы или дома. Точные адреса ныне живущих не показываются.</p><p>Родство и место оцениваются отдельно: документ может точно называть деревню человека, чья связь с семьёй ещё не доказана. Записи без проверенных координат остаются в списке. Имена и запросы обрабатываются на этой странице.</p></details></section>';
+ '<aside class="geo-side" aria-label="Места и люди"></aside></div><details class="geo-method"><summary>Как читать карту</summary><p>Точка населённого пункта указывает его общий центр. Условные карточки семей распределены вдоль застройки как схема; историческая сторона села для каждого двора и фактический адрес не установлены. Номер двора в росписи обозначает историческое хозяйство: мы не приравниваем его к современному адресу. В режиме «Дворы и семьи» номерные хозяйства и группы людей с установленными семейными связями разделены условно вокруг центра села. Группа без номера двора означает родственные записи в одном населённом пункте, а не совместное проживание. Положение, направление и расстояния между этими точками не установлены; они не обозначают улицы или дома. Точные адреса ныне живущих не показываются.</p><p>Родство и место оцениваются отдельно: документ может точно называть деревню человека, чья связь с семьёй ещё не доказана. Записи без проверенных координат остаются в списке. Имена и запросы обрабатываются на этой странице.</p></details></section>';
  if(window.L){
   leaf=L.map($("#geo-canvas"),{minZoom:3,maxZoom:18,zoomControl:true,scrollWheelZoom:false,attributionControl:true,preferCanvas:true});
   leaf.attributionControl.setPrefix(false);leaf.zoomControl.zoomInButton?.setAttribute("aria-label","Приблизить");
@@ -145,8 +145,8 @@ function fit(){if(!leaf)return;const pts=[...selected.keys()].map(k=>places[k]).
 function drawPins(){
  if(!root)return;const warning=$(".geo-yard-warning"),key=$(".geo-yard-key");warning.hidden=!si.yards;key.hidden=!si.yards;$(".geo-family-key").hidden=!si.yards;
  if(!leaf||!pins)return;pins.clearLayers();const groups=[];
- const spread=si.yards&&leaf.getZoom()>=14;
- if(si.yards)warning.textContent=spread?"Схема дворов и семей · размещение условное, не адреса":"Выберите село, чтобы раскрыть дворы и семейные группы (не адреса)";
+ const spread=si.yards&&leaf.getZoom()>=15;
+ if(si.yards)warning.textContent=spread?"Условные точки вдоль застройки · сторона села и адрес двора не установлены":"Выберите село, чтобы раскрыть дворы и семейные группы (не адреса)";
  for(const [id,rr] of selected){
   const g=places[id];if(!known(g))continue;if(spread&&activeSlots(id).length){drawYards(id,activeSlots(id));continue;}const xy=leaf.latLngToLayerPoint(latLng(g));let bin=groups.find(b=>Math.hypot(b.x-xy.x,b.y-xy.y)<42);
   if(!bin){bin={x:xy.x,y:xy.y,ids:[]};groups.push(bin);}bin.ids.push(id);
@@ -160,29 +160,37 @@ function drawPins(){
   marker.on("click",()=>{if(many){leaf.fitBounds(gs.map(latLng),{padding:[50,50],maxZoom:15,animate:false});}else selectPlace(ids[0],si.yards,false);});
  }
 }
-// Display-only pixel arrangement, not geocoding. Use all known slots even when filtering
-// so a yard never appears to jump to a new location because its neighbour was hidden.
-function drawYards(id,houses){const g=places[id],center=L.latLng(...latLng(g)),origin=leaf.latLngToLayerPoint(center),layout=allSlots(id);
+// Schematic blocks are stable geographic display positions, NOT inferred home locations.
+// Kuda follows the inhabited west/north/south bands visible on the street map, not a radial ring.
+// Other settlements use staggered elongated lanes; without a historical parcel plan the exact
+// street, side of settlement and historical position of each household remain unknown.
+const schematicBands={
+ kuda:[[-137,-175],[-48,-175],[43,-150],[-180,-108],[-90,-108],[-4,-90],[-176,-33],[-88,-33],[86,-35],[-177,48],[-87,52],[8,81],[97,128]],
+ karluk:[[-135,-108],[-48,-87],[39,-65],[126,-43],[-140,-28],[-50,-7],[39,13],[127,36],[-140,54],[-50,76],[40,96],[128,118]],
+ khom:[[-155,-122],[-65,-122],[26,-122],[116,-122],[-155,-54],[-65,-54],[115,-54],[-156,35],[-65,35],[25,81],[116,81],[-65,148],[25,148]]
+};
+function drawYards(id,houses){const g=places[id],center=L.latLng(...latLng(g)),layout=allSlots(id);
  const grouped=new Set(houses.flatMap(h=>h.records.map(r=>r.person))),unknown=(selected.get(id)||[]).filter(r=>!grouped.has(r.person));
- // Fixed pixel rings make the schematic readable and deterministic across zoom/filter
- // changes. They intentionally do not correspond to distances or directions on the ground.
- const slotPoint=slot=>{let ring=0,remain=slot;for(;;){const radius=108+ring*84,n=Math.max(6,Math.floor(2*Math.PI*radius/88));if(remain<n){const a=-Math.PI/2+((remain+(.5*(ring%2)))*2*Math.PI/n);return origin.add(L.point(radius*Math.cos(a),radius*Math.sin(a)));}remain-=n;ring++;}};
-
+ const baseZoom=15,origin=leaf.project(center,baseZoom),preset=schematicBands[id]||[];
+ const slotPoint=slot=>{let d=preset[slot];if(!d){const n=slot-preset.length,col=n%3,row=Math.floor(n/3),x=(col-1)*88+(row%2?34:-12),y=-(Math.floor(Math.max(0,layout.length-preset.length-1)/3)/2)*66+row*66;d=[x,y+(preset.length?200:0)];if(Math.abs(d[0])<40&&Math.abs(d[1])<40)d[1]+=60;}return leaf.unproject(origin.add(L.point(...d)),baseZoom);};
  // Documented historical landmark, independent from family residences. Only used as a village orientation point.
+ if(id==="kuda"){
+  const temple=L.marker([52.44325,104.40013],{icon:L.divIcon({className:"geo-landmark-root",iconSize:[32,32],iconAnchor:[16,16],html:'<span class="geo-landmark">✛</span>'}),title:"Троицкая церковь · исторический ориентир",alt:"Троицкая церковь · не дом семьи"}).addTo(pins);
+  temple.getElement()?.setAttribute("aria-label","Троицкая церковь, исторический ориентир, не дом семьи");temple.bindPopup('<strong>Троицкая церковь</strong><p>Каменная церковь 1815–1834 годов на улице Ленина. Ориентир исторического ядра, а не место жительства конкретной семьи.</p>'+ext('https://sobory.ru/article/?object=20325','История и координаты'));
+ }
  if(id==="lush"){
   const temple=L.marker([54.012288,83.509379],{icon:L.divIcon({className:"geo-landmark-root",iconSize:[32,32],iconAnchor:[16,16],html:'<span class="geo-landmark">✛</span>'}),title:"Никольская церковь · исторический ориентир",alt:"Никольская церковь · не дом семьи"}).addTo(pins);
   temple.getElement()?.setAttribute("aria-label","Никольская церковь, исторический ориентир, не дом семьи");temple.bindPopup('<strong>Никольская церковь</strong><p>Исторический ориентир Лушникова (около 1900 года). Это не дом семьи и не доказательство проживания рядом.</p>'+ext('https://sobory.ru/article/?object=65061','Источник местоположения'));
  }
  const centerMark=L.marker(center,{icon:L.divIcon({className:"geo-marker-root",iconSize:[38,38],iconAnchor:[19,19],html:'<span class="geo-marker multi '+(si.place===id&&!si.yard?'active':'')+'">'+(unknown.length||'•')+'</span>'}),title:g.name,alt:g.name+': населённый пункт и записи без номера двора',riseOnHover:true}).addTo(pins);
  centerMark.getElement()?.setAttribute("aria-label",g.name+' · населённый пункт');centerMark.bindTooltip(E(g.name)+" · центр населённого пункта; "+unknown.length+" отдельных записей без номера двора и семейной группы",{direction:"top"});centerMark.on("click",()=>selectPlace(id,false,true));
- for(const h of houses){const slot=Math.max(0,layout.findIndex(a=>a.key===h.key)),at=leaf.layerPointToLatLng(slotPoint(slot));
-  L.polyline([center,at],{color:h.family?"#60796b":"#9b6828",weight:h.family?1:1.75,opacity:h.family?.45:.85,dashArray:"4 6",interactive:false}).addTo(pins);
-  const label=h.family?g.name+" · семейная группа "+h.number+" · условно, не адрес":g.name+" · двор №"+h.no+" · "+h.year+" · условная точка",active=si.place===id&&si.yard===h.key,marker=L.marker(at,{icon:L.divIcon({className:"geo-yard-root",iconSize:[76,48],iconAnchor:[38,24],html:'<span class="geo-yard-marker '+(h.family?'geo-family-marker ':'')+(active?'active':'')+'"><b>'+E(h.family?"Сем. "+h.number:"№ "+h.no)+'</b><small>'+E(h.family?groupPeople(h.records).length+" чел.":h.year)+'</small></span>'}),title:label,alt:label,riseOnHover:true}).addTo(pins);
+ for(const h of houses){const slot=Math.max(0,layout.findIndex(a=>a.key===h.key)),at=slotPoint(slot);
+  const label=h.family?g.name+" · семейная группа "+h.number+" · условно, район не установлен":g.name+" · двор №"+h.no+" · "+h.year+" · положение условное, не адрес",active=si.place===id&&si.yard===h.key,marker=L.marker(at,{icon:L.divIcon({className:"geo-yard-root",iconSize:[76,48],iconAnchor:[38,24],html:'<span class="geo-yard-marker '+(h.family?'geo-family-marker ':'')+(active?'active':'')+'"><b>'+E(h.family?"Сем. "+h.number:"№ "+h.no)+'</b><small>'+E(h.family?groupPeople(h.records).length+" чел.":h.year)+'</small></span>'}),title:label,alt:label,riseOnHover:true}).addTo(pins);
   marker.getElement()?.setAttribute("aria-label",label);const caption=h.family?familyTitle(h):yardCaption(h);marker.bindTooltip(E(label)+(caption?'<br>'+E(caption):''),{direction:"top",offset:[0,-23],className:"geo-yard-tooltip"});marker.on("click",()=>{si.place=id;selectYard(h.key,true);});
  }
 }
 function showPanel(focus){if(focus&&window.matchMedia("(max-width:760px)").matches){$(".geo-view").classList.add("geo-panel-open");$("[data-geo-list]").setAttribute("aria-expanded","true");}drawPins();panel();if(focus){const h=$(".geo-side h3");h?.focus({preventScroll:true});if(!$(".geo-full")&&window.matchMedia("(max-width:760px)").matches)h?.scrollIntoView({block:"start"});}}
-function selectYard(key,focus){if(!activeSlots(si.place).some(h=>h.key===key))return;si.yard=key;si.page=40;if(!si.yards){si.yards=true;$("[data-geo-yards]").setAttribute("aria-pressed","true");$("[data-geo-yards]").textContent="Дворы и семьи";}const g=places[si.place];if(leaf&&known(g)&&leaf.getZoom()<14)leaf.setView(latLng(g),15,{animate:false});showPanel(focus);}
+function selectYard(key,focus){if(!activeSlots(si.place).some(h=>h.key===key))return;si.yard=key;si.page=40;if(!si.yards){si.yards=true;$("[data-geo-yards]").setAttribute("aria-pressed","true");$("[data-geo-yards]").textContent="Дворы и семьи";}const g=places[si.place];if(leaf&&known(g)&&leaf.getZoom()<15)leaf.setView(latLng(g),15,{animate:false});showPanel(focus);}
 function selectPlace(id,pan,focus){if(!selected.has(id))return;si.place=id;si.yard=null;si.page=40;const g=places[id];if(pan&&leaf&&known(g)){leaf.setView(latLng(g),Math.max(leaf.getZoom(),si.yards&&activeSlots(id).length?15:11),{animate:false});}showPanel(focus);}
 function panel(){
  const aside=$(".geo-side"),sort=(a,b)=>a.localeCompare(b,"ru",{numeric:true});
