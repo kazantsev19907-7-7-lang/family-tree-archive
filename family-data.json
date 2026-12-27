@@ -17667,7 +17667,8 @@
         "latyshev-egor-birth-1883",
         "latyshev-evdokia-1921-second-copy",
         "khomutovo-latyshev-house497-1903",
-        "khomutovo-latyshev-prokopiy-birth-1902"
+        "khomutovo-latyshev-prokopiy-birth-1902",
+        "khomutovo-latyshev-agrippina-birth-1903-other"
       ],
       "facts": [
         {
@@ -17719,6 +17720,13 @@
           "evidence": [
             "khomutovo-latyshev-house497-1903",
             "khomutovo-latyshev-prokopiy-birth-1902"
+          ]
+        },
+        {
+          "label": "Ещё один Иван Александрович в Хомутово",
+          "value": "В июне1903 найден Иоанн Александров Латышев с законной женой Иустиной Матвеевой, не Васса. Поэтому отчество и география недостаточны для установления брата Егора.",
+          "evidence": [
+            "khomutovo-latyshev-agrippina-birth-1903-other"
           ]
         }
       ],
@@ -18329,7 +18337,9 @@
         "latyshev-alexander-death-1907",
         "latyshev-egor-birth-1883",
         "khomutovo-latyshev-house497-1903",
-        "khomutovo-latyshev-prokopiy-birth-1902"
+        "khomutovo-latyshev-prokopiy-birth-1902",
+        "khomutovo-latyshev-agrippina-birth-1903-other",
+        "latyshev-alexandra-daughter-death-1887"
       ],
       "death": "11.02.1907",
       "dateNote": "Рождение 17.11.1850 ст. ст. = 29.11.1850 н. ст.; смерть 29.01.1907 ст. ст. = 11.02.1907 н. ст.",
@@ -18349,6 +18359,20 @@
           "evidence": [
             "khomutovo-latyshev-house497-1903",
             "khomutovo-latyshev-prokopiy-birth-1902"
+          ]
+        },
+        {
+          "label": "Ещё один Иван Александрович в Хомутово",
+          "value": "В июне1903 найден Иоанн Александров Латышев с законной женой Иустиной Матвеевой, не Васса. Поэтому отчество и география недостаточны для установления брата Егора.",
+          "evidence": [
+            "khomutovo-latyshev-agrippina-birth-1903-other"
+          ]
+        },
+        {
+          "label": "Возможная дочь Александра, умершая в 1887",
+          "value": "В акте смерти названа дочь Александра Сергиева Латышева из Хомутово, младенец Александра. Мать и точный возраст не установлены; не приписывать автоматически Екатерине Семёновне.",
+          "evidence": [
+            "latyshev-alexandra-daughter-death-1887"
           ]
         }
       ]
@@ -22422,7 +22446,8 @@
         "kuda-parfenov-egor-iustina-marriage-1906",
         "kuda-parfenov-egor-ivanov-witness-1907-36",
         "kuda-parfenov-egor-ivanov-witness-1907-42",
-        "kuda-parfenov-house173-1903"
+        "kuda-parfenov-house173-1903",
+        "kuda-parfentyev-georgiy-serafima-marriage-1912"
       ],
       "birth": "ок. 1885",
       "dateNote": "Возраст19 в браке15.01.1906 ст.ст. (~1886–1887), 37 в акте1922 (~1884–1885). Точная дата рождения не установлена.",
@@ -22452,6 +22477,14 @@
           "evidence": [
             "kuda-parfenov-house173-1903",
             "kuda-parfenov-egor-iustina-marriage-1906"
+          ]
+        },
+        {
+          "label": "Тёзка Георгий Иванович, венчание 1912",
+          "value": "В другом акте Куды 15.10.1912 Георгий Иванов Парфентьев25 вступает впервые в брак с Серафимой21; через 11 дней в акте рождения Дмитрия указаны Георгий Иванов Парфёнов и Иустиния Афанасьева. Вероятно в Куде жили два почти ровесника. Нельзя считать, что муж Иустины автоматически отец Михаила1927.",
+          "evidence": [
+            "kuda-parfentyev-georgiy-serafima-marriage-1912",
+            "kuda-parfenov-egor-ivanov-dimitry-birth-1912"
           ]
         }
       ]
@@ -22880,8 +22913,17 @@
         "khomutovo-latyshev-house497-1903",
         "khomutovo-latyshev-stefan-birth-1901",
         "khomutovo-latyshev-prokopiy-birth-1902",
-        "khomutovo-latyshev-agrippina-death-1903",
-        "khomutovo-latyshev-nikolay-birth-1905"
+        "khomutovo-latyshev-nikolay-birth-1905",
+        "khomutovo-latyshev-agrippina-birth-1903-other"
+      ],
+      "facts": [
+        {
+          "label": "Два Ивана Александровича",
+          "value": "В метрике1903 ск169 отмечен Иоанн Александров Латышев с законной женой Иустиной Матвеевой, что позволяет различать эту семью и Ивана с Вассой из двора497. Принадлежность младенца Агриппины к двору497 не установлена; связь снята.",
+          "evidence": [
+            "khomutovo-latyshev-agrippina-birth-1903-other"
+          ]
+        }
       ]
     },
     {
@@ -22949,20 +22991,21 @@
       "dateNote": "Рождение 29.07 ст.ст. = 11.08 н.ст.; смерть 25.08 ст.ст. = 07.09 н.ст."
     },
     {
-      "id": "khomutovo-latyshev-house497-agrippina",
-      "name": "Агриппина Ивановна Латышева",
+      "id": "khomutovo-latyshev-ioann-iustina-agrippina-1903",
+      "name": "Агрипина Ивановна Латышева",
       "role": "Хомутово · отдельная архивная семья",
       "branch": "unknown",
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_Хомутово",
-      "birth": "июнь 1903",
-      "bio": "В записи о смерти названа дочерью Ивана Александрова, возраст 2 недели. Мать неизвестна; точная дата рождения не установлена.",
+      "birth": "26.06.1903",
+      "bio": "Дочь Иоанна Александрова и Иустины Матвеевой. Вероятно, умерла 23 июня ст.ст. того же года; предполагаемая смерть основана на совпадении имени, имени отца, места и близком возрасте, не доказана окончательно.",
       "evidence": [
+        "khomutovo-latyshev-agrippina-birth-1903-other",
         "khomutovo-latyshev-agrippina-death-1903"
       ],
-      "death": "06.07.1903",
-      "dateNote": "Смерть 23.06.1903 ст.ст. = 06.07 н.ст."
+      "dateNote": "Рождение 13.06.1903 ст.ст. = 26.06 н.ст.; возможная смерть 23.06 ст.ст. = 06.07 н.ст.",
+      "death": "06.07.1903?"
     },
     {
       "id": "khomutovo-latyshev-house497-nikolay",
@@ -22979,6 +23022,32 @@
         "khomutovo-latyshev-house497-1903"
       ],
       "dateNote": "09.05.1905 ст.ст. = 22.05 н.ст."
+    },
+    {
+      "id": "khomutovo-latyshev-ioann-iustina-1903",
+      "name": "Иоанн Александрович Латышев",
+      "role": "Хомутово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Хомутово",
+      "bio": "Крестьянин Хомутово, супруг Иустины Матвеевой. В 1903 назван отцом Агрипины. Не объединён с Иваном из двора497; родители не установлены.",
+      "evidence": [
+        "khomutovo-latyshev-agrippina-birth-1903-other"
+      ]
+    },
+    {
+      "id": "khomutovo-latysheva-iustina-matveevna-1903",
+      "name": "Иустина Матвеевна Латышева",
+      "role": "Хомутово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Хомутово",
+      "bio": "Законная жена Иоанна Александрова; мать Агрипины по метрике 1903. Девичья фамилия неизвестна.",
+      "evidence": [
+        "khomutovo-latyshev-agrippina-birth-1903-other"
+      ]
     }
   ],
   "relationships": [
@@ -33299,15 +33368,37 @@
       "from": "khomutovo-latyshev-house497-vassa"
     },
     {
-      "to": "khomutovo-latyshev-house497-agrippina",
+      "from": "khomutovo-latyshev-ioann-iustina-1903",
+      "to": "khomutovo-latysheva-iustina-matveevna-1903",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "khomutovo-latyshev-agrippina-birth-1903-other"
+      ]
+    },
+    {
+      "from": "khomutovo-latyshev-ioann-iustina-1903",
+      "to": "khomutovo-latyshev-ioann-iustina-agrippina-1903",
       "type": "parent",
       "status": "confirmed",
       "confidence": "high",
       "origin": "archive_record",
       "evidence": [
-        "khomutovo-latyshev-agrippina-death-1903"
-      ],
-      "from": "khomutovo-latyshev-house497-ivan"
+        "khomutovo-latyshev-agrippina-birth-1903-other"
+      ]
+    },
+    {
+      "from": "khomutovo-latysheva-iustina-matveevna-1903",
+      "to": "khomutovo-latyshev-ioann-iustina-agrippina-1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "khomutovo-latyshev-agrippina-birth-1903-other"
+      ]
     }
   ],
   "evidence": [
@@ -37754,7 +37845,7 @@
       "kind": "archive",
       "title": "ГАИО 50/9/1900, ск.266, жен. №50 — смерть Агриппины, 1903",
       "url": "https://ya.ru/archive/catalog/506fab05-c81a-4945-a9b4-5964d8c0fa13/266",
-      "note": "Агриппина, дочь Ивана Александрова Латышева, 2 недели, умерла 23.06.1903 ст.ст.; погребена 24.06. Мать не названа, не устанавливать её по этому акту."
+      "note": "Агриппина, дочь Ивана Александрова Латышева, 2 недели, умерла 23.06.1903 ст.ст.; погребена 24.06. Мать не названа, не устанавливать её по этому акту. После обнаружения акта рождения от 13.06.1903 (ск.169) вероятнее дочь Иоанна Александрова и Иустины Матвеевой, не Ивана из двора497; связь с двором497 снята. Тождество младенцев требует проверки."
     },
     {
       "id": "khomutovo-latyshev-nikolay-birth-1905",
@@ -37762,6 +37853,27 @@
       "title": "ГАИО 50/9/1901, ск.227, муж. №43 — рождение Николая, 1905",
       "url": "https://ya.ru/archive/catalog/f62631ac-e487-4473-b53f-3aab4e2fa928/227",
       "note": "Николай родился 09.05.1905 ст.ст., крещён 15.05; родители Иван Александров Латышев и Василиса Васильева. Согласуется с семьёй Ивана и Вассы из двора497."
+    },
+    {
+      "id": "khomutovo-latyshev-agrippina-birth-1903-other",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1900, ск.169, жен. №54 — Агрипина, 1903",
+      "url": "https://ya.ru/archive/catalog/506fab05-c81a-4945-a9b4-5964d8c0fa13/169",
+      "note": "Хомутово, 13.06.1903 ст.ст., крещена 15.06. Родители Иоанн Александров Латышев и законная жена Иустина Матвеева. Восприемники Николай Романов Латышев и Стефанида Романова Латышева. Иоанн с Иустиной — отдельная от семьи Ивана и Вассы запись. Вероятно, это младенец Агриппина, умершая 23.06, но тождество не устанавливается только по имени отца."
+    },
+    {
+      "id": "kuda-parfentyev-georgiy-serafima-marriage-1912",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1893 ск251 №34 — одноимённый Георгий Парфентьев, брак 1912",
+      "url": "https://ya.ru/archive/catalog/42439c87-3a12-402f-ae58-d3de5fc6c110/251",
+      "note": "15.10.1912 ст.ст. Кудинский крестьянин Георгий Иванов Парфентьев25, первый брак; девица Серафима21, воспитанница крестьянки Марии Данчиковой из Куды. В том же деле ск218 26.10.1912 ст.ст. у Георгия Иванова Парфёнова и законной Иустинии Афанасьевой родился Дмитрий. Совпадение имени и возраста при одновременных записях о разных супругах — сильная причина не объединять этих Георгиев без дополнительных документов."
+    },
+    {
+      "id": "latyshev-alexandra-daughter-death-1887",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1818 ск105 жен. №87 — смерть Александры, 1887",
+      "url": "https://ya.ru/archive/catalog/4f67c360-37e4-430a-a8bd-d96b167e36fe/105",
+      "note": "13.09.1887 ст.ст. умерла младенец Александра, дочь крестьянина Хомутовской деревни Александра Сергиева Латышева; погребена 14.09. Возраст по OCR неуверенный, мать не названа. Одноимённость, место и время согласуются с Александром Сергеевичем из двора496; тождество отца ещё проверить."
     }
   ]
 }
