@@ -7,6 +7,7 @@ const places=Object.fromEntries([
  ["khom","Хомутово",I+" · Иркутский район",52.4742,104.3732,"https://geotree.ru/oktmo?title=село+Хомутово+%2825612434101%29","Хомутова"],
  ["urik","Урик",I+" · Иркутский район",52.4580,104.2468,"https://mapcarta.com/16373934","Урика"],
  ["khogot","Хогот",I+" · Баяндаевский район",53.2389,105.8619,"https://irk.2rus.org/khogot/karta/","Хогота"],
+ ["ung","Унгура",I+" · исторический улус южнее Хогота",null,null,"https://geoportal.rgo.ru/record/9664","Унгурский улус"],
  ["shith","Шитхулун",I+" · Баяндаевский район",53.3206,105.9417,"https://ru.wikipedia.org/wiki/Шитхулун","Шутхалун|Шудхулун|Шетхулун"],
  ["khand","Хандагай",I+" · Баяндаевский район",53.1650,105.8528,"https://irk.2rus.org/khandagay/karta/yandex/",""],
  ["oyok","Оёк",I+" · Иркутский район",52.5872,104.4575,"https://foto-planeta.com/np/6182/oyok.html","Оёка"],
@@ -30,17 +31,19 @@ const basis=[
  ["vgd-57 vgd-58","karluk","family","По семейному свидетельству, родом из Карлука и жили здесь. Акт рождения не найден.","family-karluk-ilya-evdokia-origin-20261226"],
  ["aleksandr-udartsev","talm","family","Место жительства семьи Александра по воспоминаниям; не переносится на Григория.","family-udartsev-talmenka"],
  ["vgd-18","kuda","family","По семейным сведениям, Мария жила в деревне Куда.","kuda-family-recollection"],
- ["anatoliy irina","khom","family","Семейное сообщение о проживании. Только населённый пункт, не адрес.","family-account"],
+ ["anatoliy irina","khom","family","По семейному сообщению, связаны с улицей Ленина в Хомутово. Улица указана по семейному свидетельству, без геопривязки жилища.","family-khomutovo-street-level-20261227","","улица Ленина"],
+ ["galina","khom","family","Семейное сообщение о проживании в Хомутово. Показан только населённый пункт, без частного адреса.","family-account"],
  ["vgd-37 iosif-galina-spouse anna-bambaeva-daughter mikhail-galina-son","khogot","family","Семейное сообщение о проживании семьи Галины в Хоготе. Улица не указывается.","family-galina-bambaeva-descendants"],
  ["mikhail-nikonov-adoptive valentina-nikonova-adoptive","shith","guess","Мама Кирилла назвала Шитхулун или Хандагай в районе Хогота. Это альтернативы, не два доказанных места жительства.","family-nikonov-geography-age-20261227"],
  ["mikhail-nikonov-adoptive valentina-nikonova-adoptive","khand","guess","Альтернатива Шитхулуну по семейному воспоминанию. Архивной записи о проживании здесь нет.","family-nikonov-geography-age-20261227"],
+ ["pyotr-tykheev-family-hypothesis","ung","historical","Назван уроженцем Унгуры в местном историческом очерке. На карте 1914 года улус расположен южнее Хогота; точная современная геопривязка не установлена.","tykheev-pyotr-khogot-biography"],
  ["hist-eftifey hist-vakhromey-eftifeevich","abat","archive","Указали происхождение из Абацкой слободы на допросах 1733 года; место показано по современному селу.","litvinov-eftifey-vakhromey-1733"],
  ["hist-vakhromey-eftifeevich","elu","archive","Елунина указана в росписи 1758 года; современная точка не установлена.","litvinov-elunino-confession-1758"],
  ["karluk-ilya-petrov-belyaev","karluk","archive","Исповедная роспись 1903 года.","karluk-belyaev-confession-1903","819"],
  ["karluk-georgiy-petrov-1849","karluk","archive","Исповедная роспись 1903 года.","karluk-geo-household818-1903","818"],
- ["kuda-khlyzov-afanasiy-1903","kuda","archive","Исповедная роспись 1903 года.","kuda-khlyzov-house245-1903","245"],
+ ["kuda-khlyzov-afanasiy-1903 kuda-khlyzov-nataliya-mikhailovna-1903 kuda-khlyzov-adrian-1903 kuda-khlyzov-ilya-1903 kuda-khlyzov-maria-1903 kuda-khlyzov-anna-1903 kuda-khlyzov-nataliya-afanasievna-1903","kuda","archive","Исповедная роспись 1903 года: члены семьи Хлызовых, двор 245.","kuda-khlyzov-house245-1903","245"],
  ["kuda-parfenov-house173-ivan kuda-parfenov-house173-tatiana-alexeevna kuda-parfenov-house173-dimitry kuda-parfenov-house173-ioann kuda-parfenov-house173-tatiana kuda-parfenov-house173-matrona kuda-parfenov-house173-dimitry-child kuda-parfenov-house173-iustina-child","kuda","archive","Исповедная роспись 1903 года.","kuda-parfenov-house173-1903","173"],
- ["kuda-parfenov-boris-pavlovich-1903","kuda","archive","Исповедная роспись 1903 года.","kuda-parfenov-boris-pavlov-house24-1903","24"],
+ ["kuda-parfenov-boris-pavlovich-1903 kuda-parfenova-evdokia-ivanovna-1903 kuda-house24-georgiy kuda-house24-vasiliy kuda-house24-nikolay kuda-house24-maria","kuda","archive","Исповедная роспись 1903 года: члены семьи Бориса и Евдокии, двор 24.","kuda-parfenov-boris-pavlov-house24-1903","24"],
  // Explicit personal household assignments from the cited 1867 register. The archive numbers are not street addresses.
  ["lush1867-156-18 lush1867-156-19 lush1867-156-20 lush1867-156-21 lush1867-156-22 lush1867-156-23 lush1867-156-24 lush1867-156-25 lush1867-156-26 lush1867-156-27 lush1867-156-28 lush1867-156-29","lush","archive","Исповедная роспись 1867 года, двор 118; жильцы названы в архивной карточке.","lushnikovo-original-1867-156","118"],
  ["lush1867-158-28 lush1867-158-29 lush1867-158-30 lush1867-158-31","lush","archive","Исповедная роспись 1867 года, двор 132; повторно проверенная семья Акилины.","lushnikovo-1867-akilina-verified-crop","132"],
@@ -51,12 +54,12 @@ const basis=[
 ];
 function build(D,confirmed,candidates){
  const people=new Map(D.persons.map(p=>[p.id,p])),sources=new Map(D.evidence.map(e=>[e.id,e])),rows=new Map();
- function add(p,place,kind,note,source="",house=""){
+ function add(p,place,kind,note,source="",house="",street=""){
   if(!p||!places[place])return;const key=p.id+"|"+place;if(rows.has(key))return;
   const section=kind==="guess"?"candidate":(confirmed.has(p.id)||["vgd-57","vgd-58","vgd-18","irina","anatoliy"].includes(p.id))?"main":p.researchGroup||p.archiveCandidateGroup||p.branch==="unknown"?"archive":candidates.has(p.id)?"candidate":"archive";
-  rows.set(key,{person:p.id,place,kind,note,source:sources.has(source)?source:"",house,section,line:p.branch||"unknown",accuracy:house?"historical_household_unlocated":places[place].lat==null?"unlocated":"settlement"});
+  rows.set(key,{person:p.id,place,kind,note,source:sources.has(source)?source:"",house,street,section,line:p.branch||"unknown",accuracy:house?"historical_household_unlocated":places[place].lat==null?"unlocated":"settlement"});
  }
- for(const [ids,place,kind,note,ref,house] of basis)for(const id of ids.split(" "))add(people.get(id),place,kind,note,ref,house||"");
+ for(const [ids,place,kind,note,ref,house,street] of basis)for(const id of ids.split(" "))add(people.get(id),place,kind,note,ref,house||"",street||"");
  const all=Object.values(places), fromText=t=>{const words=" "+normalize(t)+" ";return all.find(a=>[a.name,...a.aliases].some(b=>words.includes(" "+normalize(b)+" ")));};
  for(const p of D.persons){
   for(const f of p.facts||[]){

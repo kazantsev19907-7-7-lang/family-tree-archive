@@ -19,3 +19,6 @@
 
 .geo-landmark-root{border:0;background:none}.geo-landmark{display:grid;place-items:center;position:absolute;inset:2px;background:#fff9e9;border:2px solid #6c7354;border-radius:4px;color:#656c49;font:bold 20px/1 var(--serif);box-shadow:0 1px 5px #272a2350}.geo-view .leaflet-popup-content p{margin:5px 0}
 .geo-view .leaflet-tooltip.geo-yard-tooltip{width:max-content;max-width:min(235px,70vw);line-height:1.28}
+
+/* A labelled family group is distinct from a genuinely numbered archive household. */
+.geo-map-foot .geo-family-key[hidden]{display:none}.geo-family-key i{width:12px;height:12px;background:#eef5ee;border:2px dashed #60796b;border-radius:4px}.geo-yard-marker.geo-family-marker{color:#314d3d;background:#eef5ee;border-color:#60796b}.geo-family-marker small{color:#4d6957}.geo-yard-marker.geo-family-marker.active,.geo-yard-root:focus-visible .geo-family-marker{background:#d9ecda;box-shadow:0 0 0 3px #60796b}.geo-yard-root:hover .geo-family-marker{background:#dcebdd}.geo-family-item>b{color:#476555}.geo-family-detail{background:#edf5ee}.geo-family-detail strong{color:#314d3d}
