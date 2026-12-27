@@ -120,12 +120,19 @@
       }
     }
     // A couple can raise children in two generations (e.g. mother and granddaughter).
-    // Keep biological generations, and put otherwise unattached adoptive parents above their oldest-generation adopted child.
+    // Keep biological generations, and put separate adoptive families above their oldest-generation adopted child.
     const adoptionParents=new Map();
     for(const r of eligible){if(r.origin!=="family_adoption"||r.type!=="step_parent"||!connected.has(r.from)||!connected.has(r.to))continue;
       if(!adoptionParents.has(r.from))adoptionParents.set(r.from,[]);adoptionParents.get(r.from).push(r.to);}
-    for(const [id,children] of adoptionParents){if(id===start||children.length<2||(adj.get(id)||[]).some(r=>!['family_adoption','family_care'].includes(r.origin)&&r.type==='parent'))continue;
-      const target=1+Math.max(...children.map(c=>connected.get(c)));if(target>connected.get(id))connected.set(id,target);}
+    for(const [id,children] of adoptionParents){if(id===start||children.length<2)continue;
+      const target=1+Math.max(...children.map(c=>connected.get(c))),delta=target-connected.get(id);if(delta<=0)continue;
+      // Shift the separate adoptive family component together, preserving its biological
+      // generations too (parents and siblings of an adoptive parent). Never shift a component
+      // already attached by another kind of relationship to the root or to these same children.
+      const component=new Set([id]),pend=[id];for(let i=0;i<pend.length;i++)for(const r of adj.get(pend[i])||[]){if(['family_adoption','family_care'].includes(r.origin))continue;const other=r.from===pend[i]?r.to:r.from;if(!connected.has(other)||component.has(other))continue;component.add(other);pend.push(other);}
+      if(component.has(start)||children.some(c=>component.has(c)))continue;
+      for(const member of component)connected.set(member,connected.get(member)+delta);
+    }
     const result={nodes:queue.map(id=>people.get(id)),edges:eligible.filter(r=>connected.has(r.from)&&connected.has(r.to)),depth:connected,start};if(!allowed)graphMemo.set(key,result);return result;
   }
   function identityAliasMap(edges=rels,workingOnly=false){
@@ -222,7 +229,7 @@
     for(let ri=0;ri<rows.length;ri++){
       const ps=rows[ri],ids=ps.map(p=>p.id),u=makeUnion(ids);
       for(const e of same.filter(e=>e.a===ri&&e.type==="spouse"))u.join(e.from,e.to);
-      for(const b of buses.filter(b=>b.row===ri&&b.type==="parent"))for(let k=1;k<b.parents.length;k++)u.join(b.parents[0],b.parents[k]);
+      for(const b of buses.filter(b=>b.row===ri&&(b.type==="parent"||b.type==="step_parent"&&b.edges.every(e=>e.status==="confirmed"&&e.origin==="family_adoption"))))for(let k=1;k<b.parents.length;k++)u.join(b.parents[0],b.parents[k]);
       const comps=new Map();for(const id of ids){const k=u.find(id);if(!comps.has(k))comps.set(k,[]);comps.get(k).push(id);}
       const units=[...comps.values()].map(ids=>{ids.sort((a,b)=>lanes.get(a)-lanes.get(b)||Number(a!==D.rootId)-Number(b!==D.rootId)||order(byID.get(a),byID.get(b)));const lane=detached?0:ids.some(id=>coreIDs.has(id))?3:Math.round(avg(ids.map(id=>lanes.get(id)))),unit={id:allUnits.length,ids,lane,row:ri};allUnits.push(unit);ids.forEach(id=>unitByID.set(id,unit));return unit;});
       const ug=makeUnion(units.map(u=>u.id));
@@ -329,7 +336,15 @@
       if(Math.abs(ind.get(e.from)-ind.get(e.to))===1&&["spouse","sibling"].includes(e.type)){e.direct=true;continue;}
       const key="s"+e.i;addRef(topRefs,e.from,key,cx(e.to));addRef(topRefs,e.to,key,cx(e.from));
     }}
-    for(const e of otherVertical){const upper=e.a<e.b?e.from:e.to,lower=upper===e.from?e.to:e.from,key="v"+e.i;addRef(bottomRefs,upper,key,cx(lower));addRef(topRefs,lower,key,cx(upper));}
+    // Multi-generation upbringing/adoption uses a local connector for each child and type.
+    // Same pair can raise mother and granddaughter; the shared connector does not imply blood kinship.
+    const localFamilies=new Map(),localEdgeKeys=new Map();
+    for(const e of otherVertical){
+      if(e.a>=e.b||e.b-e.a<2||e.status!=="confirmed"||!["family_adoption","family_care"].includes(e.origin))continue;
+      const k=e.origin+"|"+e.to+"|"+e.a+"|"+e.b;if(!localFamilies.has(k))localFamilies.set(k,{key:"local"+e.i,edges:[],a:e.a,b:e.b,child:e.to});const family=localFamilies.get(k);family.edges.push(e);localEdgeKeys.set(e.i,family.key);
+    }
+    for(const f of localFamilies.values()){f.parents=[...new Set(f.edges.map(e=>e.from))];for(const id of f.parents)addRef(bottomRefs,id,f.key,cx(f.child));addRef(topRefs,f.child,f.key,avg(f.parents.map(cx)));}
+    for(const e of otherVertical){if(localEdgeKeys.has(e.i))continue;const upper=e.a<e.b?e.from:e.to,lower=upper===e.from?e.to:e.from,key="v"+e.i;addRef(bottomRefs,upper,key,cx(lower));addRef(topRefs,lower,key,cx(upper));}
     for(const [side,table] of [["t",topRefs],["b",bottomRefs]])for(const [id,refs] of table){
       refs.sort((a,b)=>a.aim-b.aim||a.key.localeCompare(b.key));const spacing=refs.length>1?Math.min(48,(nw-44)/(refs.length-1)):0;
       refs.forEach((r,i)=>portByKey.set(side+"|"+id+"|"+r.key,Math.round(cx(id)+(i-(refs.length-1)/2)*spacing)));
@@ -377,7 +392,18 @@
       }
     }
     for(const e of same){const a=coords.get(e.from),b=coords.get(e.to),key="s"+e.i,ax=port("t",e.from,key),bx=port("t",e.to,key),l=a.x<=b.x?a:b,r=l===a?b:a;let d,qx,qy;if(e.direct){qx=(l.x+nw+r.x)/2;qy=l.y+nh/2;d=`M${l.x+nw} ${qy} H${r.x}`;}else{const ty=rowY[e.a]-24-e.track*28;d=`M${ax} ${a.y} V${ty} H${bx} V${b.y}`;qx=(ax+bx)/2;qy=ty;}edgeList.push({...e,d,qx,qy,routeId:key});}
-    for(const [i,e] of otherVertical.entries()){const a=coords.get(e.from),b=coords.get(e.to),u=a.row<b.row?a:b,l=u===a?b:a,upper=u===a?e.from:e.to,lower=u===a?e.to:e.from,key="v"+e.i,x1=port("b",upper,key),x2=port("t",lower,key),y1=u.y+nh,y2=l.y,side=ww-45-i*14;edgeList.push({...e,d:`M${x1} ${y1}V${y1+17}H${side}V${y2-19}H${x2}V${y2}`,qx:side,qy:(y1+y2)/2,routeId:key});}
+    // The local corridor bypasses intermediate cards, not the whole pedigree. Keep distinct
+    // routes for a confirmed adoptive relationship and for upbringing without legal adoption.
+    const usedLocal=[],localGroups=[...localFamilies.values()].sort((a,b)=>a.a-b.a||a.b-b.b||cx(a.child)-cx(b.child));
+    for(const [i,f] of localGroups.entries()){
+      const parents=f.parents.map(id=>coords.get(id)),child=coords.get(f.child),x2=port("t",f.child,f.key),xs=f.parents.map(id=>port("b",id,f.key)),y1=parents[0].y+nh,y2=child.y,aim=avg([...xs,x2]);
+      const blockers=[...coords.values()].filter(c=>c.row>f.a&&c.row<f.b),safe=x=>x>14&&x<ww-14&&blockers.every(c=>x<c.x-11||x>c.x+c.w+11)&&usedLocal.every(u=>u.b<=f.a||u.a>=f.b||Math.abs(x-u.x)>14);
+      const candidates=[Math.round(aim),...blockers.flatMap(c=>[c.x-16,c.x+c.w+16]),...usedLocal.flatMap(u=>[u.x-17,u.x+17])].filter(safe).sort((a,b)=>Math.abs(a-aim)-Math.abs(b-aim));
+      const side=candidates[0]??Math.round(aim);usedLocal.push({a:f.a,b:f.b,x:side});
+      const top=y1+16+(i%3)*12,bottom=y2-18-(i%3)*12;
+      for(const e of f.edges){const x1=port("b",e.from,f.key);edgeList.push({...e,d:`M${x1} ${y1}V${top}H${side}V${bottom}H${x2}V${y2}`,qx:side,qy:(y1+y2)/2,routeId:f.key});}
+    }
+    for(const [i,e] of otherVertical.entries()){if(localEdgeKeys.has(e.i))continue;const a=coords.get(e.from),b=coords.get(e.to),u=a.row<b.row?a:b,l=u===a?b:a,upper=u===a?e.from:e.to,lower=u===a?e.to:e.from,key="v"+e.i,x1=port("b",upper,key),x2=port("t",lower,key),y1=u.y+nh,y2=l.y,side=ww-45-i*14;edgeList.push({...e,d:`M${x1} ${y1}V${y1+17}H${side}V${y2-19}H${x2}V${y2}`,qx:side,qy:(y1+y2)/2,routeId:key});}
 
     // At every independent crossing (including a T-shaped contact), insert a short break in the
     // less certain line. The foreground line is uninterrupted, so no false junction is implied.

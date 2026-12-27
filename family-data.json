@@ -1251,7 +1251,9 @@
         "koplov-sedovo-confession-1913-catalog",
         "bayanday-school-r52-69-inventory",
         "bayanday-vlksm-1526-3-1958",
-        "family-irina-nikonov-kopylov-20261227"
+        "family-irina-nikonov-kopylov-20261227",
+        "family-kopylov-siblings-20261227",
+        "koplov-mikhail-nikolaevich-two-candidates"
       ],
       "role": "Предполагаемый отец Ирины",
       "facts": [
@@ -1399,18 +1401,34 @@
           "evidence": [
             "family-irina-nikonov-kopylov-20261227"
           ]
+        },
+        {
+          "label": "Вероятные брат и сестра по уточнению семьи",
+          "value": "Виктор около 1931–2024 и Мария (годы не названы) — вероятные брат и сестра Валентина Михайловича, после уточнения родителей; прежнее предположение об отсутствии братьев не считать установленным. Документы пока не найдены.",
+          "evidence": [
+            "family-kopylov-siblings-20261227"
+          ]
+        },
+        {
+          "label": "Два архивных кандидата на возможного отца",
+          "value": "Найдены разные Михаилы Николаевичи Копыловы: 1896 Копыловское и 1912 Куреть. Также найдено полное имя Михаила Николаевича в наградных списках 1957 и 1971. Не считаем их одним человеком и не назначаем отцом Валентина до появления семейного документа.",
+          "evidence": [
+            "koplov-mikhail-nikolaevich-two-candidates",
+            "family-kopylov-siblings-20261227"
+          ]
         }
       ]
     },
     {
       "id": "vgd-20",
-      "name": "Людмила Парфёнова",
+      "name": "Людмила Парфёнова (Мартышенко)",
       "aliases": [
-        "Людмила Никонова (предположительно)"
+        "Людмила Мартышенко",
+        "Людмила Никонова (возможная фамилия после воспитания)"
       ],
       "branch": "maternal",
       "status": "family",
-      "bio": "По семейным сведениям родилась ориентировочно в 1940 году. Мать пяти дочерей: Ирина, Галина, Татьяна, Елена и Ольга. Татьяна, Елена и Ольга — дочери Владимира Парфёнова; Ирина и Галина — от других отцов. По уточнению семьи, Людмила тоже была удочерена и воспитана Никоновыми; биологическое происхождение неизвестно.",
+      "bio": "Семья уточнила фамилию Мартышенко, даты приблизительно 17.08.1939–13.12.1983. Мать пяти дочерей: Ирина, Галина, Татьяна, Елена и Ольга. Татьяна, Елена и Ольга — дочери Владимира Ивановича Парфёнова. Семейное предание о воспитании Никоновыми; юридический акт удочерения и биологические родители пока не установлены.",
       "evidence": [
         "vgd",
         "vgd-graph-view",
@@ -1424,10 +1442,11 @@
         "bayanday-history-1941-boundaries",
         "bayanday-komsomol-1526",
         "khogot-full-inventory",
-        "family-ludmila-nikonov-upbringing-20261227"
+        "family-ludmila-nikonov-upbringing-20261227",
+        "family-irina-branch-new-20261227"
       ],
       "role": "Мать Ирины, Татьяны, Галины, Елены и Ольги",
-      "birth": "ок. 1940",
+      "birth": "ок. 17.08.1939",
       "facts": [
         {
           "label": "Архивные источники XX века",
@@ -1442,11 +1461,12 @@
         },
         {
           "label": "Рабочая гипотеза по старому дереву",
-          "value": "Кирилл согласился пока считать старое дерево рабочей основой, с исправлением при документальном расхождении. Ищем Людмилу Константиновну Мартышенко/Мартюшенко, предположительно 17 августа около 1940. Если Хогот, до апреля 1941 — Эхирит-Булагатский аймак. Именная запись не найдена; девичья фамилия и отчество остаются гипотезой.",
+          "value": "Фамилия Мартышенко подтверждена семьёй 27.12.2026; родилась ориентировочно 17.08.1939, умерла около 13.12.1983. Отчество и отцовство Константина пока гипотеза.",
           "evidence": [
             "vgd-graph-view",
             "bayanday-history-1941-boundaries",
-            "bayanday-komsomol-1526"
+            "bayanday-komsomol-1526",
+            "family-irina-branch-new-20261227"
           ]
         },
         {
@@ -1458,12 +1478,21 @@
         },
         {
           "label": "Приёмные родители и возможная прежняя фамилия",
-          "value": "Семья сообщила, что Людмила сама была удочерена Михаилом и Валентиной Никоновыми. Вероятная прежняя фамилия Никонова, но ни доудочерительная фамилия, ни биологические родители пока не установлены. Затем Никоновы воспитали её дочерей Ирину и Галину.",
+          "value": "По семейному сообщению, Никоновы воспитывали Людмилу, затем Ирину и Галину. Фамилия Мартышенко подтверждена; возможна смена фамилии на Никонова. Михаил всего на 10 лет старше Людмилы, юридическое удочерение и его сроки требуют отдельной проверки.",
           "evidence": [
-            "family-ludmila-nikonov-upbringing-20261227"
+            "family-ludmila-nikonov-upbringing-20261227",
+            "family-irina-branch-new-20261227"
+          ]
+        },
+        {
+          "label": "Обновлённые семейные даты",
+          "value": "Примерно 17 августа 1939 — 13 декабря 1983; допустимы небольшие расхождения.",
+          "evidence": [
+            "family-irina-branch-new-20261227"
           ]
         }
-      ]
+      ],
+      "death": "ок. 13.12.1983"
     },
     {
       "id": "kirill",
@@ -1519,7 +1548,8 @@
         "khogot-dmitry-tax-lists-1917",
         "koplov-mts-r19-payroll-inventory",
         "khogot-marriage-1902-04-06-07-ocr",
-        "khogot-1902-04-06-1910-13-births-martyshenko-ocr"
+        "khogot-1902-04-06-1910-13-births-martyshenko-ocr",
+        "family-martyshenko-brother-20261227"
       ],
       "facts": [
         {
@@ -1694,6 +1724,13 @@
           "value": "Новые разделы 1902,1904,1906,1910–13 и Шимки1909 проверены OCR, целевой отец Дмитрий не найден. Возможно, семья приехала позже или жила в соседней местности.",
           "evidence": [
             "khogot-1902-04-06-1910-13-births-martyshenko-ocr"
+          ]
+        },
+        {
+          "label": "Брат по семейным сведениям",
+          "value": "Пётр Дмитриевич Мартышенко. Это усиливает совпадение отчества, но прямое тождество с военным архивным кандидатом требует проверки.",
+          "evidence": [
+            "family-martyshenko-brother-20261227"
           ]
         }
       ],
@@ -2584,7 +2621,8 @@
         "karluk-belyaev-aleksey-gavrilovich-p55",
         "karluk-zags-1926-interview-2025",
         "karluk-urik-vik-r685-1",
-        "karluk-217-homutovo-family-records"
+        "karluk-217-homutovo-family-records",
+        "historical-irkutsk-2versty-1916"
       ],
       "role": "Мать Владимира Ильича",
       "confidence": "low",
@@ -2672,6 +2710,13 @@
           "value": "Найдена точная опись ГАИО217/1/60 и д.7: возможные именные сведения о составе хозяйств в годы после ИР1903; оригиналов по Карлуку ещё нет.",
           "evidence": [
             "karluk-217-homutovo-family-records"
+          ]
+        },
+        {
+          "label": "Историческая карта Карлука",
+          "value": "Геопривязанная двухвёрстка показывает поселение под историческим названием Курлук в 1916, но расположение дворов819/820 на конкретных улицах не установлено.",
+          "evidence": [
+            "historical-irkutsk-2versty-1916"
           ]
         }
       ]
@@ -2955,7 +3000,8 @@
         "urik-belyaev-1886-births-ocr",
         "karluk-217-homutovo-family-records",
         "urik-1917-1918-marriages-belyaev-ocr",
-        "kuda-urik-1906-1914-1916-marriages-belyaev-ocr"
+        "kuda-urik-1906-1914-1916-marriages-belyaev-ocr",
+        "historical-irkutsk-2versty-1916"
       ],
       "role": "Мать Евдокии",
       "confidence": "low",
@@ -3086,6 +3132,13 @@
           "value": "Ещё 159 браков по Уриковским и Кудинским книгам проверены OCR с выборочной визуальной сверкой; не найден акт Петра и Фёклы/Натальи. Требуются другие годы и источники, родственные связи не изменены.",
           "evidence": [
             "kuda-urik-1906-1914-1916-marriages-belyaev-ocr"
+          ]
+        },
+        {
+          "label": "Историческая карта Карлука",
+          "value": "Геопривязанная двухвёрстка показывает поселение под историческим названием Курлук в 1916, но расположение дворов819/820 на конкретных улицах не установлено.",
+          "evidence": [
+            "historical-irkutsk-2versty-1916"
           ]
         }
       ]
@@ -18779,11 +18832,11 @@
     },
     {
       "id": "vladimir-parfenov-tatyana-father",
-      "name": "Владимир Парфёнов",
+      "name": "Владимир Иванович Парфёнов",
       "aliases": [],
       "branch": "maternal",
       "role": "Отец Татьяны, Елены и Ольги",
-      "bio": "Отец Татьяны, Елены и Ольги по семейным сведениям. Ирина и Галина — дочери Людмилы от других отцов. Даты и отчество Владимира неизвестны. Семья Владимира отдельно от семьи Михаила Парфёнова и его жены Марии.",
+      "bio": "Отец Татьяны, Елены и Ольги по семейным сведениям; отчество Иванович и год рождения около 1936 уточнены 27.12.2026. Семья Владимира отдельно от семьи Михаила Парфёнова и его жены Марии.",
       "status": "family",
       "evidence": [
         "family-tatyana-parents",
@@ -18792,7 +18845,8 @@
         "karluk-homehold-r636-2",
         "kuda-municipal-r14",
         "khomutovo-municipal-r11-r87",
-        "khomutovo-kolkhoz-r3419"
+        "khomutovo-kolkhoz-r3419",
+        "family-irina-branch-new-20261227"
       ],
       "facts": [
         {
@@ -18805,8 +18859,16 @@
             "khomutovo-municipal-r11-r87",
             "khomutovo-kolkhoz-r3419"
           ]
+        },
+        {
+          "label": "Семейное уточнение",
+          "value": "Владимир Иванович Парфёнов, около 1936 года рождения.",
+          "evidence": [
+            "family-irina-branch-new-20261227"
+          ]
         }
-      ]
+      ],
+      "birth": "ок. 1936"
     },
     {
       "id": "dranish1859-vasiliy-tarasov",
@@ -19862,7 +19924,7 @@
       ],
       "branch": "maternal",
       "status": "family",
-      "bio": "Приёмный отец Людмилы и Ирины; воспитатель Галины. По сведениям семьи официальное имя Михаил Михайлович, в обиходе Коля (1929–2005). В опубликованном районном списке от 29.04.1957 точный тёзка из Хоготовской МТС указан кузнецом, награждён медалью за освоение целинных земель; соответствие высоковероятно.",
+      "bio": "Воспитывал Людмилу, Ирину и Галину по семейному свидетельству. Юридическое удочерение Людмилы не подтверждено; возрастное различие около 10 лет. По сведениям семьи официальное имя Михаил Михайлович, в обиходе Коля (1929–2005). В опубликованном районном списке от 29.04.1957 точный тёзка из Хоготовской МТС указан кузнецом, награждён медалью за освоение целинных земель; соответствие высоковероятно.",
       "evidence": [
         "family-irina-adoptive-parents",
         "karluk-homehold-r636-1",
@@ -19881,7 +19943,10 @@
         "khogot-nikonov-mikhail-death-1917",
         "family-ludmila-nikonov-upbringing-20261227",
         "family-irina-nikonov-kopylov-20261227",
-        "nikonov-mikhail-mikhailovich-award-1957"
+        "nikonov-mikhail-mikhailovich-award-1957",
+        "nikonov-award-r1933-1957-request",
+        "family-nikonov-photo-20261227",
+        "koplov-mts-r19-payroll-inventory"
       ],
       "facts": [
         {
@@ -19972,21 +20037,45 @@
             "family-irina-nikonov-kopylov-20261227",
             "nikonov-mikhail-mikhailovich-award-1957"
           ]
+        },
+        {
+          "label": "Поиск оригинала награждения",
+          "value": "Точный запрос — решение Иркутского облисполкома №237 от29.04.1957, приложение Баяндаевского района, №157. Фонд Р1933; номер дела и подлинник ещё не получены.",
+          "evidence": [
+            "nikonov-award-r1933-1957-request",
+            "nikonov-mikhail-mikhailovich-award-1957"
+          ]
+        },
+        {
+          "label": "Именные ведомости Хоготовской МТС",
+          "value": "Р19/1-Л д39–85 за 1953–55, включая 1953 д47, 1954 д67–68 и 1955 д85. Точное отделение подтверждено визуально. Ведомости пока не прочитаны.",
+          "evidence": [
+            "koplov-mts-r19-payroll-inventory"
+          ]
         }
       ],
       "birth": "1929",
-      "death": "2005"
+      "death": "2005",
+      "documents": [
+        {
+          "title": "Михаил Михайлович Никонов — семейная фотография",
+          "src": "docs/nikonov-mikhail-family-portrait.png",
+          "caption": "Предоставлена Кириллом 27.12.2026; дата съёмки неизвестна.",
+          "kind": "portrait"
+        }
+      ]
     },
     {
       "id": "valentina-nikonova-adoptive",
-      "name": "Валентина Никонова (Зуева)",
+      "name": "Валентина Александровна Никонова (Зуева)",
       "role": "Приёмная мать Людмилы и Ирины",
       "aliases": [
-        "Валентина Зуева"
+        "Валентина Зуева",
+        "Валентина Александровна Зуева"
       ],
       "branch": "maternal",
       "status": "family",
-      "bio": "Приёмная мать Ирины по семейным сведениям. Девичья фамилия Зуева, подтверждена семейным сообщением.",
+      "bio": "Приёмная мать Ирины, воспитывала Людмилу и Галину по семейным сведениям. Семья назвала год рождения около 1915, отца Александра и мать Варвару Тимофеевну; метрика Манзуры за 1914 год точно совпадает по именам обоих родителей. Высоковероятное отождествление; документ о браке пока не найден.",
       "evidence": [
         "family-irina-adoptive-parents",
         "karluk-homehold-r636-1",
@@ -19997,7 +20086,8 @@
         "manzura-zuev-filipp-birth-1917",
         "khogot-full-inventory",
         "khogot-shitkhulun-khandagay-geography",
-        "family-ludmila-nikonov-upbringing-20261227"
+        "family-ludmila-nikonov-upbringing-20261227",
+        "family-irina-branch-new-20261227"
       ],
       "facts": [
         {
@@ -20017,12 +20107,12 @@
           ]
         },
         {
-          "label": "Отдельная кандидатка Валентина Александровна Зуева",
-          "value": "В метрике Манзуры имеется Валентина Александровна1914, родители Александр Васильевич и Варвара Тимофеевна. У тех же родителей сын Филипп1917. Это не подтверждённая биография приёмной Валентины: нужна связь с Хоготом и документ о браке.",
+          "label": "Высоковероятное отождествление по метрике 1914",
+          "value": "Семья назвала отца Александра, мать Варвару Тимофеевну, около1915 года рождения. Метрика Манзуры №7 совпадает по именам родителей и приблизительной дате. Родители Александр Васильевич и Варвара Тимофеевна, брат Филипп1917; связь с Хоготом подтверждается семейным рассказом, брак ещё не найден.",
           "evidence": [
             "manzura-zueva-valentina-birth-1914-candidate",
             "manzura-zuev-filipp-birth-1917",
-            "family-nikonov-geography-age-20261227"
+            "family-irina-branch-new-20261227"
           ]
         },
         {
@@ -20040,8 +20130,18 @@
           "evidence": [
             "family-ludmila-nikonov-upbringing-20261227"
           ]
+        },
+        {
+          "label": "Семейные сведения и метрика",
+          "value": "Семья: около1915–1992. Метрика: 9 февраля ст.ст. / 22 февраля 1914 н.ст. Отождествление высоковероятно благодаря совпадению обоих родителей.",
+          "evidence": [
+            "family-irina-branch-new-20261227",
+            "manzura-zueva-valentina-birth-1914-candidate"
+          ]
         }
-      ]
+      ],
+      "birth": "22.02.1914",
+      "death": "ок. 1992"
     },
     {
       "id": "kozongov-alexandra-1849",
@@ -20597,7 +20697,8 @@
         "urik-belyaev-1886-births-ocr",
         "karluk-217-homutovo-family-records",
         "urik-1917-1918-marriages-belyaev-ocr",
-        "kuda-urik-1906-1914-1916-marriages-belyaev-ocr"
+        "kuda-urik-1906-1914-1916-marriages-belyaev-ocr",
+        "historical-irkutsk-2versty-1916"
       ],
       "archiveCandidateGroup": "karluk_belyaev",
       "facts": [
@@ -20661,6 +20762,13 @@
           "value": "Ещё 159 браков по Уриковским и Кудинским книгам проверены OCR с выборочной визуальной сверкой; не найден акт Петра и Фёклы/Натальи. Требуются другие годы и источники, родственные связи не изменены.",
           "evidence": [
             "kuda-urik-1906-1914-1916-marriages-belyaev-ocr"
+          ]
+        },
+        {
+          "label": "Историческая карта Карлука",
+          "value": "Геопривязанная двухвёрстка показывает поселение под историческим названием Курлук в 1916, но расположение дворов819/820 на конкретных улицах не установлено.",
+          "evidence": [
+            "historical-irkutsk-2versty-1916"
           ]
         }
       ]
@@ -26125,6 +26233,225 @@
           "caption": "Подлинный скан, без изменений.",
           "kind": "scan"
         }
+      ]
+    },
+    {
+      "id": "kopylov-viktor-family-hypothesis",
+      "name": "Виктор Копылов (предп.)",
+      "role": "Предполагаемый брат Валентина",
+      "branch": "maternal",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "bio": "Имя сообщено семьёй; принадлежность именно к братьям и сёстрам Валентина Михайловича уточнена как вероятная. Фамилия предположительна, отчество и документальная родственная формула не установлены.",
+      "evidence": [
+        "family-kopylov-siblings-20261227"
+      ],
+      "facts": [
+        {
+          "label": "Семейная версия",
+          "value": "Предполагаемый брат Валентина Копылова. Подтверждение архивом ожидается.",
+          "evidence": [
+            "family-kopylov-siblings-20261227"
+          ]
+        }
+      ],
+      "birth": "ок. 1931",
+      "death": "ок. 2024"
+    },
+    {
+      "id": "kopylov-maria-family-hypothesis",
+      "name": "Мария Копылова (предп.)",
+      "role": "Предполагаемая сестра Валентина",
+      "branch": "maternal",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "bio": "Имя сообщено семьёй; принадлежность именно к братьям и сёстрам Валентина Михайловича уточнена как вероятная. Фамилия предположительна, отчество и документальная родственная формула не установлены.",
+      "evidence": [
+        "family-kopylov-siblings-20261227"
+      ],
+      "facts": [
+        {
+          "label": "Семейная версия",
+          "value": "Предполагаемая сестра Валентина Копылова. Подтверждение архивом ожидается.",
+          "evidence": [
+            "family-kopylov-siblings-20261227"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zuev-alexander-vasilievich-manzura",
+      "name": "Александр Васильевич Зуев",
+      "role": "Отец Валентины",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "В метриках Манзуры 1914 и 1917 указан отцом Валентины и Филиппа. Семья независимо назвала Александра, начальника почты в Хоготе; служебные документы пока не найдены.",
+      "evidence": [
+        "manzura-zueva-valentina-birth-1914-candidate",
+        "manzura-zuev-filipp-birth-1917",
+        "family-irina-branch-new-20261227",
+        "zuev-postal-r59-inventory",
+        "zuev-gulyaeva-marriage-1910",
+        "zuev-gulyaeva-marriage-1910-duplicate",
+        "zuev-vasily-birth-1910",
+        "zueva-maria-birth-death-1912"
+      ],
+      "facts": [
+        {
+          "label": "Архив почтовой службы",
+          "value": "Р59/1 д8–9, д11 — анкеты ответственных работников и перечни служащих в 1927–28; именное упоминание Александра ещё не найдено.",
+          "evidence": [
+            "zuev-postal-r59-inventory"
+          ]
+        },
+        {
+          "label": "Метрический брак в Манзуре",
+          "value": "20 января 1910 ст.ст. (2 февраля н.ст.): Александр Васильевич Зуев,21, и Варвара Тимофеевна Гуляева,23; оба первым браком. Дети Василий, Мария, Валентина, Филипп.",
+          "evidence": [
+            "zuev-gulyaeva-marriage-1910",
+            "zuev-gulyaeva-marriage-1910-duplicate",
+            "zuev-vasily-birth-1910",
+            "zueva-maria-birth-death-1912",
+            "manzura-zueva-valentina-birth-1914-candidate",
+            "manzura-zuev-filipp-birth-1917"
+          ]
+        }
+      ],
+      "birth": "ок. 1889"
+    },
+    {
+      "id": "zueva-varvara-timofeevna-manzura",
+      "name": "Варвара Тимофеевна Зуева (Гуляева)",
+      "role": "Мать Валентины",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "Мать Валентины и Филиппа; по брачной метрике Варвара Тимофеевна Гуляева, 23 года в1910. Полное имя после брака и приблизительный год смерти (~1966) подтверждены семьёй.",
+      "evidence": [
+        "manzura-zueva-valentina-birth-1914-candidate",
+        "manzura-zuev-filipp-birth-1917",
+        "family-irina-branch-new-20261227",
+        "zuev-gulyaeva-marriage-1910",
+        "zuev-gulyaeva-marriage-1910-duplicate",
+        "zuev-vasily-birth-1910",
+        "zueva-maria-birth-death-1912",
+        "gulyaeva-varvara-birth-1886"
+      ],
+      "facts": [
+        {
+          "label": "Метрический брак в Манзуре",
+          "value": "20 января 1910 ст.ст. (2 февраля н.ст.): Александр Васильевич Зуев,21, и Варвара Тимофеевна Гуляева,23; оба первым браком. Дети Василий, Мария, Валентина, Филипп.",
+          "evidence": [
+            "zuev-gulyaeva-marriage-1910",
+            "zuev-gulyaeva-marriage-1910-duplicate",
+            "zuev-vasily-birth-1910",
+            "zueva-maria-birth-death-1912",
+            "manzura-zueva-valentina-birth-1914-candidate",
+            "manzura-zuev-filipp-birth-1917"
+          ]
+        },
+        {
+          "label": "Метрическая запись о рождении",
+          "value": "Декабрь 1886, Манзура. Родители Тимофей Иванович Гуляев и Соломония Ивановна; имя, возраст и место совпадают с браком 1910.",
+          "evidence": [
+            "gulyaeva-varvara-birth-1886",
+            "zuev-gulyaeva-marriage-1910"
+          ]
+        }
+      ],
+      "death": "ок. 1966",
+      "birth": "12.1886",
+      "aliases": [
+        "Варвара Тимофеевна Гуляева",
+        "Варвара Тимофеевна Зуева"
+      ]
+    },
+    {
+      "id": "zuev-filipp-alexandrovich-1917",
+      "name": "Филипп Александрович Зуев",
+      "role": "Брат Валентины",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "Родился 10 ноября 1917 по старому стилю в Манзуре; акт №63. Семья вспоминает, что братья Валентины умерли, возможно, в её детстве; судьба Филиппа пока не установлена.",
+      "evidence": [
+        "manzura-zuev-filipp-birth-1917",
+        "manzura-zueva-valentina-birth-1914-candidate",
+        "family-irina-branch-new-20261227"
+      ],
+      "facts": [],
+      "birth": "23.11.1917"
+    },
+    {
+      "id": "zuev-vasily-alexandrovich-1910",
+      "name": "Василий Александрович Зуев",
+      "birth": "06.01.1911",
+      "branch": "maternal",
+      "status": "documented",
+      "role": "Брат Валентины",
+      "bio": "Родился 24 декабря 1910 года по старому стилю в Манзуре. Судьба не установлена.",
+      "evidence": [
+        "zuev-vasily-birth-1910",
+        "zuev-gulyaeva-marriage-1910"
+      ],
+      "facts": []
+    },
+    {
+      "id": "zueva-maria-alexandrovna-1912",
+      "name": "Мария Александровна Зуева",
+      "birth": "03.08.1912",
+      "branch": "maternal",
+      "status": "documented",
+      "role": "Сестра Валентины",
+      "bio": "Родилась 21 июля 1912 по старому стилю; отметка в метрике о смерти 7 августа того же года.",
+      "evidence": [
+        "zueva-maria-birth-death-1912",
+        "zuev-gulyaeva-marriage-1910"
+      ],
+      "facts": [],
+      "death": "20.08.1912"
+    },
+    {
+      "id": "pyotr-dmitrievich-martyshenko-family",
+      "name": "Пётр Дмитриевич Мартышенко",
+      "role": "Брат Константина по семейному свидетельству",
+      "branch": "maternal",
+      "status": "family",
+      "bio": "Назван семьёй братом Константина Мартышенко. Даты и место не установлены.",
+      "evidence": [
+        "family-martyshenko-brother-20261227"
+      ]
+    },
+    {
+      "id": "gulyaev-timofey-ivanovich-manzura",
+      "name": "Тимофей Иванович Гуляев",
+      "role": "Отец Варвары",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "Родитель Варвары Тимофеевны Гуляевой по метрике Манзуры за 1886 год.",
+      "evidence": [
+        "gulyaeva-varvara-birth-1886"
+      ]
+    },
+    {
+      "id": "gulyaeva-solomoniya-ivanovna-manzura",
+      "name": "Соломония Ивановна Гуляева",
+      "role": "Мать Варвары",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "Родитель Варвары Тимофеевны Гуляевой по метрике Манзуры за 1886 год.",
+      "evidence": [
+        "gulyaeva-varvara-birth-1886"
+      ]
+    },
+    {
+      "id": "gulyaev-sergey-timofeevich-1889",
+      "name": "Сергей Тимофеевич Гуляев",
+      "role": "Брат Варвары",
+      "birth": "13.07.1889",
+      "status": "documented",
+      "branch": "maternal",
+      "bio": "Род.1 июля1889 ст.ст., Манзура, крещён2 июля. Родители Тимофей Иванович Гуляев и Соломония Ивановна.",
+      "evidence": [
+        "gulyaev-sergey-birth-1889"
       ]
     }
   ],
@@ -37841,6 +38168,247 @@
       "evidence": [
         "family-ludmila-nikonov-upbringing-20261227"
       ]
+    },
+    {
+      "from": "vgd-19",
+      "to": "kopylov-viktor-family-hypothesis",
+      "type": "sibling",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "origin": "family",
+      "visualDash": true,
+      "label": "Предполагаемая связь, со слов семьи; документально не установлена.",
+      "evidence": [
+        "family-kopylov-siblings-20261227"
+      ]
+    },
+    {
+      "from": "vgd-19",
+      "to": "kopylov-maria-family-hypothesis",
+      "type": "sibling",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "origin": "family",
+      "visualDash": true,
+      "label": "Предполагаемая связь, со слов семьи; документально не установлена.",
+      "evidence": [
+        "family-kopylov-siblings-20261227"
+      ]
+    },
+    {
+      "from": "zuev-alexander-vasilievich-manzura",
+      "to": "zueva-varvara-timofeevna-manzura",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive",
+      "label": "Метрический брак 20.01.1910 ст.ст. (02.02 н.ст.), Манзура.",
+      "evidence": [
+        "manzura-zueva-valentina-birth-1914-candidate",
+        "manzura-zuev-filipp-birth-1917",
+        "zuev-gulyaeva-marriage-1910",
+        "zuev-gulyaeva-marriage-1910-duplicate"
+      ]
+    },
+    {
+      "from": "zuev-alexander-vasilievich-manzura",
+      "to": "valentina-nikonova-adoptive",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive_family",
+      "label": "Родительство по метрике; отождествление Валентины высоковероятно по совпадению обоих родителей.",
+      "evidence": [
+        "manzura-zueva-valentina-birth-1914-candidate",
+        "family-irina-branch-new-20261227"
+      ]
+    },
+    {
+      "from": "zuev-alexander-vasilievich-manzura",
+      "to": "zuev-filipp-alexandrovich-1917",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive",
+      "label": "Родительство по метрическому акту.",
+      "evidence": [
+        "manzura-zuev-filipp-birth-1917"
+      ]
+    },
+    {
+      "from": "zueva-varvara-timofeevna-manzura",
+      "to": "valentina-nikonova-adoptive",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive_family",
+      "label": "Родительство по метрике; отождествление Валентины высоковероятно по совпадению обоих родителей.",
+      "evidence": [
+        "manzura-zueva-valentina-birth-1914-candidate",
+        "family-irina-branch-new-20261227"
+      ]
+    },
+    {
+      "from": "zueva-varvara-timofeevna-manzura",
+      "to": "zuev-filipp-alexandrovich-1917",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive",
+      "label": "Родительство по метрическому акту.",
+      "evidence": [
+        "manzura-zuev-filipp-birth-1917"
+      ]
+    },
+    {
+      "from": "valentina-nikonova-adoptive",
+      "to": "zuev-filipp-alexandrovich-1917",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive_family",
+      "label": "Брат и сестра по совпадению обоих родителей.",
+      "evidence": [
+        "manzura-zueva-valentina-birth-1914-candidate",
+        "manzura-zuev-filipp-birth-1917",
+        "family-irina-branch-new-20261227"
+      ]
+    },
+    {
+      "from": "zuev-alexander-vasilievich-manzura",
+      "to": "zuev-vasily-alexandrovich-1910",
+      "type": "parent",
+      "status": "confirmed",
+      "origin": "archive",
+      "confidence": "high",
+      "visualDash": false,
+      "label": "По метрической записи о рождении.",
+      "evidence": [
+        "zuev-vasily-birth-1910"
+      ]
+    },
+    {
+      "from": "zueva-varvara-timofeevna-manzura",
+      "to": "zuev-vasily-alexandrovich-1910",
+      "type": "parent",
+      "status": "confirmed",
+      "origin": "archive",
+      "confidence": "high",
+      "visualDash": false,
+      "label": "По метрической записи о рождении.",
+      "evidence": [
+        "zuev-vasily-birth-1910"
+      ]
+    },
+    {
+      "from": "zuev-alexander-vasilievich-manzura",
+      "to": "zueva-maria-alexandrovna-1912",
+      "type": "parent",
+      "status": "confirmed",
+      "origin": "archive",
+      "confidence": "high",
+      "visualDash": false,
+      "label": "По метрической записи о рождении.",
+      "evidence": [
+        "zueva-maria-birth-death-1912"
+      ]
+    },
+    {
+      "from": "zueva-varvara-timofeevna-manzura",
+      "to": "zueva-maria-alexandrovna-1912",
+      "type": "parent",
+      "status": "confirmed",
+      "origin": "archive",
+      "confidence": "high",
+      "visualDash": false,
+      "label": "По метрической записи о рождении.",
+      "evidence": [
+        "zueva-maria-birth-death-1912"
+      ]
+    },
+    {
+      "from": "konstantin-martyshenko",
+      "to": "pyotr-dmitrievich-martyshenko-family",
+      "type": "sibling",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "visualDash": true,
+      "origin": "family",
+      "label": "Семья подтвердила братство; тождество Константина с архивным кандидатом не доказано.",
+      "evidence": [
+        "family-martyshenko-brother-20261227"
+      ]
+    },
+    {
+      "from": "gulyaev-timofey-ivanovich-manzura",
+      "to": "zueva-varvara-timofeevna-manzura",
+      "type": "parent",
+      "status": "confirmed",
+      "origin": "archive",
+      "confidence": "high",
+      "visualDash": false,
+      "label": "По метрической записи 1886 года.",
+      "evidence": [
+        "gulyaeva-varvara-birth-1886"
+      ]
+    },
+    {
+      "from": "gulyaeva-solomoniya-ivanovna-manzura",
+      "to": "zueva-varvara-timofeevna-manzura",
+      "type": "parent",
+      "status": "confirmed",
+      "origin": "archive",
+      "confidence": "high",
+      "visualDash": false,
+      "label": "По метрической записи 1886 года.",
+      "evidence": [
+        "gulyaeva-varvara-birth-1886"
+      ]
+    },
+    {
+      "from": "gulyaev-timofey-ivanovich-manzura",
+      "to": "gulyaeva-solomoniya-ivanovna-manzura",
+      "type": "spouse",
+      "status": "confirmed",
+      "origin": "archive",
+      "confidence": "high",
+      "visualDash": false,
+      "label": "По метрической записи 1886 года.",
+      "evidence": [
+        "gulyaeva-varvara-birth-1886"
+      ]
+    },
+    {
+      "from": "gulyaev-timofey-ivanovich-manzura",
+      "to": "gulyaev-sergey-timofeevich-1889",
+      "type": "parent",
+      "status": "confirmed",
+      "origin": "archive",
+      "confidence": "high",
+      "visualDash": false,
+      "label": "По метрической записи 1889 года.",
+      "evidence": [
+        "gulyaev-sergey-birth-1889"
+      ]
+    },
+    {
+      "from": "gulyaeva-solomoniya-ivanovna-manzura",
+      "to": "gulyaev-sergey-timofeevich-1889",
+      "type": "parent",
+      "status": "confirmed",
+      "origin": "archive",
+      "confidence": "high",
+      "visualDash": false,
+      "label": "По метрической записи 1889 года.",
+      "evidence": [
+        "gulyaev-sergey-birth-1889"
+      ]
     }
   ],
   "evidence": [
@@ -40975,7 +41543,7 @@
       "kind": "research",
       "title": "Усть-Ордынский филиал ГАИО Р-19/1-Л · опись лицевых счетов МТС",
       "url": "https://disk.yandex.ru/d/LD_48PSqldm7cQ/Описи%20Усть-Ордынского%20филиала/0018.%20Р-19%20ОАФ%20МТС%20и%20РТС",
-      "note": "Оригинальная опись Р-19/1-Л F_P-19_OP1L.pdf просмотрена. Баяндаевская МТС: д.1 — счета бригадиров1949, д.2 — рабочих1950, д.3–12 — персонал1951, д.13–23 —1952, д.24 — ведомости1953, д.25–33 — персонал1954, д.34–38 —1955. Хоготовская МТС д.39–55 — рабочие1953–54. Оригинальные книги не просмотрены; возможен поиск полного отчества и личных сведений, родство не установлено."
+      "note": "Подлинная опись Р19/1-Л F_P-19_OP1L.pdf визуально подтверждена двумя независимыми проверками: после д38 на PDF стр3 заголовок Хоготовская машинно-тракторная станция. Хоготовская МТС: д39–46 счета рабочих и служащих1953, д47 расчётно-платёжные ведомости1953, д48–66 счета1954, д67–68 ведомости1954, д69–84 счета1955, д85 ведомости1955. Предыдущий раздел Баяндаевской МТС заканчивается д38. Р19/2 д12 план1939, д13–16 годовые бухгалтерские отчёты1952,1953,1954,1956, д17 отчёт производственной деятельности1956. Сами ведомости не прочитаны."
     },
     {
       "id": "tsygankov-ivan-birth-1830-candidate",
@@ -43085,14 +43653,14 @@
       "kind": "archive",
       "title": "ГАИО 50/9/1754 ск8 №7 · Валентина Александровна Зуева, 1914",
       "url": "https://ya.ru/archive/catalog/470bdedc-9a9b-4f16-8678-c5d57e2f8eaf/8",
-      "note": "Визуально: род.09.02.1914 ст.ст.=22.02 н.ст., крещ.15.02; Манзурское село. Отец Александр Васильев Зуев, мать Варвара Тимофеева; восприемники учитель Гавриил Николаев Егунов и Мария Иннокентиева Суханова. Бледная приписка похожа на выдачу свидетельства 07.03.1956, чтение неуверенное, фамилии Никонова в ней нет. Это отдельная кандидатка; если Михаил1912 и Валентина1914 — одна пара, возраст противоречит семейному свидетельству. Не отождествлять с приёмной матерью Ирины."
+      "note": "Род.09.02.1914 ст.ст.=22.02 н.ст., крещ.15.02; Манзурское село. Отец Александр Васильев Зуев, мать Варвара Тимофеева; восприемники учитель Гавриил Николаев Егунов и Мария Иннокентиева Суханова. Бледная приписка похожа на выдачу свидетельства 07.03.1956, чтение неуверенное. 27.12.2026 семья независимо назвала родителей Александра и Варвару Тимофеевну и год около1915. Совпадают оба имени родителей, полное имя матери и приблизительный год; высоковероятная идентификация; брак пока не найден."
     },
     {
       "id": "manzura-zuev-filipp-birth-1917",
       "kind": "archive",
       "title": "ГАИО 50/9/1755 ск131 №63 · Филипп Александрович Зуев, 1917",
       "url": "https://ya.ru/archive/catalog/9159642b-39ce-416f-b5aa-5fddfa4b21a8f/131",
-      "note": "Визуально: род.10.11.1917 ст.ст.=23.11 н.ст., крещ.12.11; родители крестьяне Манзурского села Александр Васильев Зуев и Варвара Тимофеева. Восприемники Иоанн Евстафиев Крапивин и Наталия Иоаннова Гуляева, Манзура. Подтверждает эту архивную пару и второго ребёнка; принадлежность к семье приёмной Валентины не доказана."
+      "note": "Род.10.11.1917 ст.ст.=23.11 н.ст., крещ.12.11; родители крестьяне Манзурского села Александр Васильев Зуев и Варвара Тимофеева. Восприемники Иоанн Евстафиев Крапивин и Наталия Иоаннова Гуляева, Манзура. Подтверждает брата Валентины по двум метрикам; дата смерти не установлена."
     },
     {
       "id": "khogot-shitkhulun-khandagay-geography",
@@ -43133,7 +43701,7 @@
       "id": "family-ludmila-nikonov-upbringing-20261227",
       "kind": "family",
       "title": "Семейное уточнение 27.12.2026 · Людмила и воспитание Ирины и Галины",
-      "note": "По словам матери Кирилла, Михаил и Валентина Никоновы удочерили и вырастили Людмилу, а позднее воспитывали её двух дочерей от разных отцов — Ирину и Галину. Вероятно, фамилия Людмилы до брака была Никонова (уточнить; биологическая фамилия не установлена). Юридические документы об удочерении Людмилы и воспитании Галины не найдены; семейное свидетельство не заменяет акт об усыновлении. Это некровные связи."
+      "note": "Семья сообщила о воспитании Людмилы Никоновыми и позднее Ирины и Галины. Фамилия Людмилы Мартышенко подтверждена последующим семейным уточнением. Юридическое удочерение Людмилы не проверено; Михаил младше Валентины и лишь примерно на10 лет старше Людмилы. Это некровные связи."
     },
     {
       "id": "family-irina-nikonov-kopylov-20261227",
@@ -43147,6 +43715,100 @@
       "title": "Решение Иркутского облисполкома №237 от 29.04.1957 · Никонов Михаил Михайлович",
       "url": "https://elpamayat.ru/1950-е-годы/",
       "note": "В районной исторической публикации воспроизведён перечень 324 работников Баяндаевского района, удостоенных медали «За освоение целинных земель». Решение №237 от29.04.1957: №157 «Никонов Михаил Михайлович, кузнец Хоготовской МТС». Совпадают точное полное имя, район и правдоподобный возраст по свидетельству бабушки (1929). Очень сильное соответствие; независимая публикация не содержит даты рождения или супруги, оригинал решения ещё не просмотрен."
+    },
+    {
+      "id": "family-kopylov-siblings-20261227",
+      "kind": "family",
+      "title": "Семейное уточнение 27.12.2026 · вероятные брат и сестра Валентина Копылова",
+      "note": "Сначала сообщалось, что у Валентина были сёстры, братьев вроде не было. Позднее названы Виктор 1931 и сестра Мария, первоначально по ошибке отнесены к Никоновым; Кирилл уточнил «да, скорее всего» это брат и сестра Валентина Копылова. Виктор умер приблизительно в 2024. Фамилии/отчества родных не подтверждены актами, имя сестры Марии без года. Это рабочая гипотеза семьи, не установленное документальное родство."
+    },
+    {
+      "id": "nikonov-award-r1933-1957-request",
+      "kind": "archive",
+      "title": "ГАИО Р1933 · Иркутский облисполком, решение №237 от29.04.1957",
+      "note": "В публикации именной список 324 награждённых, №157 Михаил Михайлович Никонов, кузнец Хоготовской МТС. Оригинальный архивный ориентир Р1933, оп.7 (особо ценные), подтверждён примерами иных решений 1957 в официальных справках ГАИО, точный номер дела решения №237 ещё не установлен. Р1933 не раскрывается в открытом ЭАИС; не утверждаем чтение оригинала.",
+      "url": "https://elpamayat.ru/1950-е-годы/"
+    },
+    {
+      "id": "koplov-mikhail-nikolaevich-two-candidates",
+      "kind": "research",
+      "title": "Михаилы Николаевичи Копыловы: два разных рождения 1896 и 1912",
+      "note": "Оригиналы: ГАИО50/9/519 ск129 №68 Михаил, 27.10.1896 ОС, Николай Прокопьев Копылов + Мария Авксентиева, Копыловское, Седовская церковь https://ya.ru/archive/catalog/31869913-c0e7-41c3-b8b2-0e7408912433/129. ГАИО50/9/1728 ск136 №45–46 близнецы Павел и Михаил, 27.10.1912 ОС, Николай Ипатиев Копылов + Ирина Васильева, Куреть. Возраст 1896/1912 допускает отцовство Валентина1938, но нет прямого документа. В районном списке 29.04.1957 №238 Михаил Николаевич Копылов Баяндаевская МТС, https://elpamayat.ru/1950-е-годы/; 08.04.1971 в летописи тракторист Михаил Николаевич Копылов колхоза им.Фрунзе Половинка, https://elpamayat.ru/летопись-баяндаевского-района/. Тождество работников и родство с Валентином/вероятными сиблингами не доказано.",
+      "url": "https://ya.ru/archive/catalog/1cbaf616-8869-4891-a330-d9277e049e53/136"
+    },
+    {
+      "id": "historical-irkutsk-2versty-1916",
+      "kind": "research",
+      "title": "Историческая двухвёрстка Иркутского землеустроительного отряда, 1916",
+      "note": "Геопривязанные листы -1.II (Грановщина, Урик, Курлук, Усть-Куда) и 1.II (Хомутово, Куда), съёмки1908–1916 масштаб1:84000. Показывает исторические дороги, заимки, тропы, границы, но не номера конкретных дворов. ИР1903 №819/820 и другие номера являются архивной нумерацией, не адресами домов. ГАИО172/1/232 1903 поземельное устройство Куды Хомутовской волости, оригинал не прочитан.",
+      "url": "https://etomesto.com/map-irkutsk_2versty-1916/"
+    },
+    {
+      "id": "family-irina-branch-new-20261227",
+      "kind": "family",
+      "title": "Семейные уточнения о Мартышенко, Парфёновых и Зуевых · 27.12.2026",
+      "note": "Людмила Мартышенко (позже Парфёнова), ориентировочно 17.08.1939–13.12.1983, Владимир Иванович Парфёнов, около 1936 г.р. Валентина Зуева — приблизительно 1915–1992; отец Александр, начальник почты в Хоготе; мать Зуева Варвара Тимофеевна, умерла примерно в1966. Братья Валентины умерли, возможно, когда она сама была ребёнком. Даты семейные, возможна небольшая погрешность."
+    },
+    {
+      "id": "family-nikonov-photo-20261227",
+      "kind": "family",
+      "title": "Семейная фотография Михаила Михайловича Никонова",
+      "note": "Предоставлена Кириллом 27.12.2026. Дата съёмки неизвестна."
+    },
+    {
+      "id": "zuev-postal-r59-inventory",
+      "kind": "research",
+      "title": "ГАИО Р-59 оп.1 · персонал почтовых отделений, 1926–28",
+      "url": "https://ais.гаио.рф/archive1/inventory/10000049491",
+      "note": "Опись: д6 анкеты/списки рядовых работников1926 (122л), д7 характеристики1926 (121л), д8 анкеты и списки ответственных работников1927 (343л), д9 списки служащих отделений1927 (362л), д10 личный состав1927 (187л), д11 сведения о работниках1928 (63л). Проверена опись, не именные записи. Перспективно для семейного свидетельства о службе Александра Зуева начальником почты."
+    },
+    {
+      "id": "zuev-gulyaeva-marriage-1910",
+      "kind": "archive",
+      "title": "ГАИО 50/9/492 ск64 №10 · брак Зуева и Гуляевой 1910",
+      "url": "https://ya.ru/archive/catalog/d23a804b-5ead-47b8-b987-d67eb75041b4/64",
+      "note": "20.01.1910 ст.ст. =02.02 н.ст. Манзура. Александр Васильев Зуев,21, и Варвара Тимофеева Гуляева,23, оба крестьяне Манзурского, первые браки. Поручители Ефим Филиппов Татаринов, Тимофей Гавриилов Зуев, Василий Григориев и Кирилл Лаврентиев Зуевы."
+    },
+    {
+      "id": "zuev-gulyaeva-marriage-1910-duplicate",
+      "kind": "archive",
+      "title": "ГАИО 50/9/782 ск64 · второй экземпляр брака 1910",
+      "url": "https://ya.ru/archive/catalog/b772d4e8-ed12-401d-98df-153fbabe493f/64",
+      "note": "Второй экземпляр той же записи о браке Александра Васильева Зуева и Варвары Тимофеевой Гуляевой."
+    },
+    {
+      "id": "zuev-vasily-birth-1910",
+      "kind": "archive",
+      "title": "ГАИО 50/9/492 ск56 №100 · Василий Зуев",
+      "url": "https://ya.ru/archive/catalog/d23a804b-5ead-47b8-b987-d67eb75041b4/56",
+      "note": "Родился 24.12.1910 ст.ст. =06.01.1911 н.ст., крещён26.12. Родители Александр Васильев Зуев и Варвара Тимофеева."
+    },
+    {
+      "id": "zueva-maria-birth-death-1912",
+      "kind": "archive",
+      "title": "ГАИО 50/9/797 ск35 №49 · Мария Зуева, 1912",
+      "url": "https://ya.ru/archive/catalog/9dcea2ad-e090-46cb-8be6-315bf68c3d08/35",
+      "note": "Род.21.07.1912 ст.ст. =03.08 н.ст., крещена22.07. Приписка о смерти 07.08 ст.ст.=20.08.1912 н.ст. Родители Александр Васильев Зуев и Варвара Тимофеева."
+    },
+    {
+      "id": "family-martyshenko-brother-20261227",
+      "kind": "family",
+      "title": "Семейное уточнение о Константине Мартышенко · 27.12.2026",
+      "note": "Семья сообщила, что у Константина был брат Пётр Дмитриевич Мартышенко. Это поддерживает отчество Дмитриевич; идентификация Константина 1916 с родственником не доказана."
+    },
+    {
+      "id": "gulyaeva-varvara-birth-1886",
+      "kind": "archive",
+      "title": "ГАИО 50/9/491 ск41 №72 · Варвара Тимофеевна Гуляева, 1886",
+      "url": "https://ya.ru/archive/catalog/afcb3247-9a57-452f-95cb-cd508f657558/41",
+      "note": "Манзура, декабрь 1886, родители Тимофей Иванов Гуляев и законная жена Соломония Иванова. День рождения и крещения требуют дополнительной сверки. Восприемники Иван Тимофеев Гуляев и Наталия Федорова Рыкова. Имя, место, отчество и возраст 23 в январе1910 совпадают с брачным актом."
+    },
+    {
+      "id": "gulyaev-sergey-birth-1889",
+      "kind": "archive",
+      "title": "ГАИО 50/9/491 ск264 №38 · Сергий Тимофеевич Гуляев",
+      "url": "https://ya.ru/archive/catalog/afcb3247-9a57-452f-95cb-cd508f657558/264",
+      "note": "Манзура, р.1 июля 1889 ст.ст., кр.2 июля; родители крестьянин Тимофей Иванов Гуляев и законная жена Соломония Иванова. Те же родители, что у Варвары в1886."
     }
   ]
 }

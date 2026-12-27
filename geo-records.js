@@ -41,6 +41,12 @@ const basis=[
  ["kuda-khlyzov-afanasiy-1903","kuda","archive","Исповедная роспись 1903 года.","kuda-khlyzov-house245-1903","245"],
  ["kuda-parfenov-house173-ivan kuda-parfenov-house173-tatiana-alexeevna kuda-parfenov-house173-dimitry kuda-parfenov-house173-ioann kuda-parfenov-house173-tatiana kuda-parfenov-house173-matrona kuda-parfenov-house173-dimitry-child kuda-parfenov-house173-iustina-child","kuda","archive","Исповедная роспись 1903 года.","kuda-parfenov-house173-1903","173"],
  ["kuda-parfenov-boris-pavlovich-1903","kuda","archive","Исповедная роспись 1903 года.","kuda-parfenov-boris-pavlov-house24-1903","24"],
+ // Explicit personal household assignments from the cited 1867 register. The archive numbers are not street addresses.
+ ["lush1867-156-18 lush1867-156-19 lush1867-156-20 lush1867-156-21 lush1867-156-22 lush1867-156-23 lush1867-156-24 lush1867-156-25 lush1867-156-26 lush1867-156-27 lush1867-156-28 lush1867-156-29","lush","archive","Исповедная роспись 1867 года, двор 118; жильцы названы в архивной карточке.","lushnikovo-original-1867-156","118"],
+ ["lush1867-158-28 lush1867-158-29 lush1867-158-30 lush1867-158-31","lush","archive","Исповедная роспись 1867 года, двор 132; повторно проверенная семья Акилины.","lushnikovo-1867-akilina-verified-crop","132"],
+ ["lush1867-159-18 lush1867-159-21","lush","archive","Исповедная роспись 1867 года, двор 139.","lushnikovo-original-1867-159","139"],
+ ["lush1867-159-24","lush","archive","Исповедная роспись 1867 года, двор 140.","lushnikovo-original-1867-159","140"],
+ ["lush1867-161-8","lush","archive","Исповедная роспись 1867 года, двор 151.","lushnikovo-original-1867-161","151"],
  ["khomutovo-latyshev-house497-ivan khomutovo-latyshev-house497-vassa khomutovo-latyshev-house497-antonida","khom","archive","Исповедная роспись 1903 года.","khomutovo-latyshev-house497-1903","497"]
 ];
 function build(D,confirmed,candidates){
