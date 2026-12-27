@@ -122,14 +122,14 @@
     // A couple can raise children in two generations (e.g. mother and granddaughter).
     // Keep biological generations, and put separate adoptive families above their oldest-generation adopted child.
     const adoptionParents=new Map();
-    for(const r of eligible){if(r.origin!=="family_adoption"||r.type!=="step_parent"||!connected.has(r.from)||!connected.has(r.to))continue;
+    for(const r of eligible){if(!["family_adoption","family_step_parent"].includes(r.origin)||r.type!=="step_parent"||!connected.has(r.from)||!connected.has(r.to))continue;
       if(!adoptionParents.has(r.from))adoptionParents.set(r.from,[]);adoptionParents.get(r.from).push(r.to);}
     for(const [id,children] of adoptionParents){if(id===start||children.length<2)continue;
       const target=1+Math.max(...children.map(c=>connected.get(c))),delta=target-connected.get(id);if(delta<=0)continue;
       // Shift the separate adoptive family component together, preserving its biological
       // generations too (parents and siblings of an adoptive parent). Never shift a component
       // already attached by another kind of relationship to the root or to these same children.
-      const component=new Set([id]),pend=[id];for(let i=0;i<pend.length;i++)for(const r of adj.get(pend[i])||[]){if(['family_adoption','family_care'].includes(r.origin))continue;const other=r.from===pend[i]?r.to:r.from;if(!connected.has(other)||component.has(other))continue;component.add(other);pend.push(other);}
+      const component=new Set([id]),pend=[id];for(let i=0;i<pend.length;i++)for(const r of adj.get(pend[i])||[]){if(['family_adoption','family_step_parent','family_care'].includes(r.origin))continue;const other=r.from===pend[i]?r.to:r.from;if(!connected.has(other)||component.has(other))continue;component.add(other);pend.push(other);}
       if(component.has(start)||children.some(c=>component.has(c)))continue;
       for(const member of component)connected.set(member,connected.get(member)+delta);
     }
@@ -142,6 +142,26 @@
       for(let i=0;i<pending.length;i++)for(const r of adj.get(pending[i])||[]){if(r.type!=="sibling")continue;const other=r.from===pending[i]?r.to:r.from;if(connected.get(other)!==oldRank||cohort.has(other)||other===start)continue;cohort.add(other);pending.push(other);}
       if([...cohort].some(member=>(adj.get(member)||[]).some(r=>{const other=r.from===member?r.to:r.from;if(cohort.has(other)||!connected.has(other))return false;if(r.type==="parent")return connected.get(other)!==target+(r.from===member?-1:1);if(r.type==="spouse")return connected.get(other)!==target;return false;})))continue;
       for(const member of cohort)connected.set(member,target);
+    }
+    // Resolve generation constraints when a new cross-marriage ties the adoptive
+    // and biological households together. Only raise the local relationship component;
+    // abort on the root, adopted children, or a contradictory cycle.
+    for(const [id,children] of adoptionParents){
+      if(id===start||children.length<2)continue;
+      const target=1+Math.max(...children.map(c=>connected.get(c)));if(target<=connected.get(id))continue;
+      const helpers=[...adoptionParents].filter(([other,kids])=>other!==id&&children.some(c=>kids.includes(c))).map(([other])=>other);if(!helpers.length)continue;
+      const wish=new Map(),pending=[];
+      const raise=(member,rank)=>{if(connected.has(member)&&rank>(wish.get(member)??connected.get(member))){wish.set(member,rank);pending.push(member);}};
+      for(const member of [id,...helpers])raise(member,target);
+      let valid=true;
+      for(let i=0;i<pending.length&&valid;i++){
+        const member=pending[i],rank=wish.get(member);if(member===start||children.includes(member)||pending.length>connected.size*2){valid=false;break;}
+        for(const r of adj.get(member)||[]){const other=r.from===member?r.to:r.from;if(!connected.has(other)||!["parent","spouse","sibling"].includes(r.type))continue;
+          const expected=rank+(r.type==="parent"?(r.from===member?-1:1):0),current=wish.get(other)??connected.get(other);
+          if(current<expected)raise(other,expected);
+        }
+      }
+      if(valid)for(const [member,rank] of wish)connected.set(member,rank);
     }
     const result={nodes:queue.map(id=>people.get(id)),edges:eligible.filter(r=>connected.has(r.from)&&connected.has(r.to)),depth:connected,start};if(!allowed)graphMemo.set(key,result);return result;
   }
@@ -171,7 +191,7 @@
     }
     return {...g,nodes,depth,edges:[...edgesByKey.values()],projection:{aliases,recordsById}};
   }
-  const relName=(r,id)=>r.type==="possible_identity"?"Возможное тождество записей":["adoption_record","family_adoption"].includes(r.origin)?(r.to===id?"Приёмный родитель":"Приёмный ребёнок"):r.origin==="family_care"?(r.to===id?"Воспитывали":"Воспитанник"):r.type==="spouse"?"Брак":r.type==="step_parent"?"Линия Казанцевых (не кровная)":r.type==="sibling"?"Брат или сестра":r.type==="family_link"?"Семейная связь":r.type==="parent"?(r.to===id?"Родитель":"Ребёнок"):"Связь";
+  const relName=(r,id)=>r.type==="possible_identity"?"Возможное тождество записей":r.origin==="family_step_parent"?(r.to===id?"Мачеха":"Падчерица"):["adoption_record","family_adoption"].includes(r.origin)?(r.to===id?"Приёмный родитель":"Приёмный ребёнок"):r.origin==="family_care"?(r.to===id?"Воспитывали":"Воспитанник"):r.type==="spouse"?"Брак":r.type==="step_parent"?"Линия Казанцевых (не кровная)":r.type==="sibling"?"Брат или сестра":r.type==="family_link"?"Семейная связь":r.type==="parent"?(r.to===id?"Родитель":"Ребёнок"):"Связь";
   const genName=d=>d===0?"Поколение Кирилла":d===1?"Поколение родителей":d===2?"Поколение дедушек и бабушек":d===3?"Поколение прадедов":d>3?`${d} ${plural(d,"поколение","поколения","поколений")} до Кирилла`:d===-1?"Младшее поколение":`Потомки · ${Math.abs(d)} поколений`;
   const branchOrder=p=>(p.id===D.rootId?-2:p.branch==="paternal"?0:p.branch==="maternal"?1:p.branch==="self"?2:3);
   const order=(a,b)=>branchOrder(a)-branchOrder(b)||Number(!confirmed.has(a.id))-Number(!confirmed.has(b.id))||sorted(a,b);
@@ -190,7 +210,7 @@
     if(archive)return ev.some(e=>e.kind==="archive"&&/исповедн/i.test(e.title||""))?"по исповедной росписи":"по архивной записи";
     return "по имеющимся сведениям";
   }
-  const edgeOrigin=r=>r.origin==="old_tree"?"по старому дереву":r.origin==="patronymic"?"по отчеству":r.origin==="same_patronymic"?"одно отчество":r.origin==="historical_study"?"по исторической росписи":r.origin==="archive_record"?"по архивной записи":r.origin==="archive_candidate"?"архивная версия":["adoption_record","family_adoption","family_care"].includes(r.origin)?adoptionSourceName(r):"";
+  const edgeOrigin=r=>r.origin==="old_tree"?"по старому дереву":r.origin==="patronymic"?"по отчеству":r.origin==="same_patronymic"?"одно отчество":r.origin==="historical_study"?"по исторической росписи":r.origin==="archive_record"?"по архивной записи":r.origin==="archive_candidate"?"архивная версия":["adoption_record","family_adoption","family_step_parent","family_care"].includes(r.origin)?adoptionSourceName(r):"";
   const treeToneNames={all:"Все",paternal:"По отцу",maternal:"По матери",self:"Старковы"};
   const branchTones={paternal:"Линия отца",maternal:"Линия матери",self:"Семья Старковых",unknown:"Другие"};
   const coreIDs=new Set(["kirill","kristina","viktor","svetlana","sergey-uncle","sergey-children","vgd-23","vgd-24"]);
@@ -241,6 +261,9 @@
       const ps=rows[ri],ids=ps.map(p=>p.id),u=makeUnion(ids);
       for(const e of same.filter(e=>e.a===ri&&e.type==="spouse"))u.join(e.from,e.to);
       for(const b of buses.filter(b=>b.row===ri&&(b.type==="parent"||b.type==="step_parent"&&b.edges.every(e=>e.status==="confirmed"&&e.origin==="family_adoption"))))for(let k=1;k<b.parents.length;k++)u.join(b.parents[0],b.parents[k]);
+      // Two people who jointly adopted a child stay adjacent even when that
+      // child is more than one generation below them.
+      const adoptionCohort=new Map();for(const e of vertical.filter(e=>e.a===ri&&e.b>ri&&e.type==="step_parent"&&e.origin==="family_adoption"&&e.status==="confirmed")){if(!adoptionCohort.has(e.to))adoptionCohort.set(e.to,[]);adoptionCohort.get(e.to).push(e.from);}for(const parents of adoptionCohort.values())for(let j=1;j<parents.length;j++)u.join(parents[0],parents[j]);
       const comps=new Map();for(const id of ids){const k=u.find(id);if(!comps.has(k))comps.set(k,[]);comps.get(k).push(id);}
       const units=[...comps.values()].map(ids=>{ids.sort((a,b)=>lanes.get(a)-lanes.get(b)||Number(a!==D.rootId)-Number(b!==D.rootId)||order(byID.get(a),byID.get(b)));const lane=detached?0:ids.some(id=>coreIDs.has(id))?3:Math.round(avg(ids.map(id=>lanes.get(id)))),unit={id:allUnits.length,ids,lane,row:ri};allUnits.push(unit);ids.forEach(id=>unitByID.set(id,unit));return unit;});
       const ug=makeUnion(units.map(u=>u.id));
@@ -337,8 +360,26 @@
           candidates.push({unit:u,child:blood[0],partner:u.ids.find(id=>id!==blood[0])});}
       }
       if(candidates.length!==1)continue;const {unit,child,partner}=candidates[0],ids=idsOf(cluster),left=Math.min(...ids.map(id=>pos.get(id)))-nw/2,center=left+clusterWidth(cluster)/2;
-      const otherChildren=[...new Set(g.edges.filter(e=>unit.ids.includes(e.from)&&["family_adoption","family_care"].includes(e.origin)).map(e=>e.to))];
+      const otherChildren=[...new Set(g.edges.filter(e=>unit.ids.includes(e.from)&&["family_adoption","family_step_parent","family_care"].includes(e.origin)).map(e=>e.to))];
       const right=avg(otherChildren.map(id=>pos.get(id)))>=center;cluster.units=cluster.units.filter(u=>u!==unit);if(right){cluster.units.push(unit);unit.ids=[child,partner];}else{cluster.units.unshift(unit);unit.ids=[partner,child];}assignCluster(cluster,left);
+    }
+    // A chain of adoptive and biological co-parent pairs linked by a cross-marriage
+    // must use adjacent slots. This avoids drawing spouses across unrelated people.
+    for(const unit of allUnits){if(unit.ids.length<3||unit.ids.length>8)continue;
+      const ids=new Set(unit.ids),adj=new Map(unit.ids.map(id=>[id,new Set()])),link=(a,b)=>{if(a!==b&&ids.has(a)&&ids.has(b)){adj.get(a).add(b);adj.get(b).add(a);}};
+      const local=buses.filter(b=>b.row===unit.row&&b.parents.length===2&&b.parents.every(id=>ids.has(id)));
+      const adop=new Map();for(const e of vertical.filter(e=>e.a===unit.row&&e.b>unit.row&&e.type==="step_parent"&&e.origin==="family_adoption"&&e.status==="confirmed"&&ids.has(e.from))){if(!adop.has(e.to))adop.set(e.to,[]);adop.get(e.to).push(e.from);}
+      const pairs=[...adop.values()].filter(p=>p.length===2);if(!pairs.length||!local.some(b=>b.type==="parent"))continue;
+      pairs.forEach(p=>link(...p));
+      for(const e of same.filter(e=>e.a===unit.row&&e.type==="spouse"))link(e.from,e.to);
+      for(const b of local)link(...b.parents);
+      if([...adj.values()].some(s=>s.size>2)||[...adj.values()].filter(s=>s.size===1).length!==2)continue;
+      let id=[...adj].find(([id,s])=>s.size===1)[0],chain=[];
+      while(id&&!chain.includes(id)){chain.push(id);id=[...adj.get(id)].find(other=>!chain.includes(other));}
+      if(chain.length!==unit.ids.length)continue;
+      const slots=unit.ids.map(id=>pos.get(id)).sort((a,b)=>a-b),movement=xs=>xs.reduce((n,id,i)=>n+Math.abs(pos.get(id)-slots[i]),0);
+      if(movement([...chain].reverse())<movement(chain))chain.reverse();
+      unit.ids=chain;chain.forEach((id,i)=>pos.set(id,slots[i]));
     }
     const ordered=rows.map((_,ri)=>laneKeys.flatMap(l=>buckets[ri].get(l).flatMap(idsOf)));
 
@@ -366,7 +407,7 @@
     // Same pair can raise mother and granddaughter; the shared connector does not imply blood kinship.
     const localFamilies=new Map(),localEdgeKeys=new Map();
     for(const e of otherVertical){
-      if(e.suppressed||e.a>=e.b||e.b-e.a<2||e.status!=="confirmed"||!["family_adoption","family_care"].includes(e.origin))continue;
+      if(e.suppressed||e.a>=e.b||e.b-e.a<2||e.status!=="confirmed"||!["family_adoption","family_step_parent","family_care"].includes(e.origin))continue;
       const k=e.origin+"|"+e.to+"|"+e.a+"|"+e.b;if(!localFamilies.has(k))localFamilies.set(k,{key:"local"+e.i,edges:[],a:e.a,b:e.b,child:e.to});const family=localFamilies.get(k);family.edges.push(e);localEdgeKeys.set(e.i,family.key);
     }
     for(const f of localFamilies.values()){f.parents=[...new Set(f.edges.map(e=>e.from))];for(const id of f.parents)addRef(bottomRefs,id,f.key,cx(f.child));addRef(topRefs,f.child,f.key,avg(f.parents.map(cx)));}
@@ -1062,7 +1103,7 @@
    const main=`<section class="profile-overview"><h3>Главное о человеке</h3>${years.length?`<div class="profile-years">${years.map(f=>`<div><span>${esc(f.label)}</span><strong>${esc(f.value)}</strong></div>`).join("")}</div>`:""}<p class="profile-bio">${esc(overviewText)}</p>${life.length?`<dl class="fact-dl profile-life">${factRows(life)}</dl>`:""}${p.dateNote?`<p class="date-help">${esc(p.dateNote)}</p>`:""}</section>`;
    const kinship=rlist.filter(r=>r.type!=="possible_identity"),identities=rlist.filter(r=>r.type==="possible_identity");
    const identityPanel=identities.length?`<section class="identity-panel"><h3>${identities.some(r=>r.workingIdentity)?"Основная версия · исходные записи":"Возможное тождество записей"}</h3><p>${identities.some(r=>r.workingIdentity)?"Две исходные записи показаны одной карточкой, основная версия по 52 дворам ИР1903. Архивная семья документирована, но брак Петра с Наталией и родительство Евдокии не подтверждены прямым актом. Исходные записи доступны ниже.":"Это сравнение двух записей, а не родственная или брачная связь. Обе записи остаются отдельными; в компактном виде они показаны одной карточкой с вопросительным знаком."}</p><ul class="relation-list">${identities.map(r=>{const other=people.get(r.from===id?r.to:r.from);return other?`<li>${personButton(other,`<span class="identity-caption">${r.workingIdentity?"Исходная запись · основная версия":"Возможное тождество · ? Требует проверки"}</span><strong>${esc(other.name)}</strong>${dates(other)?`<small>${esc(dates(other))}</small>`:""}`,"identity-record")}${r.label?`<p class="identity-note">${esc(r.label)}</p>`:""}</li>`:"";}).join("")}</ul></section>`:"";
-   const family=kinship.length?`<section><h3>Семья</h3><ul class="relation-list">${kinship.map(r=>{const rel=people.get(r.to===id?r.from:r.to);if(!rel)return "";const tag=relName(r,id);const origin=r.workingIdentityProjection?" · архивная основа, основная версия":r.origin==="old_tree"?" · по старому дереву":r.origin==="patronymic"?" · по отчеству":r.origin==="same_patronymic"?" · одно отчество":r.origin==="historical_study"?" · по исторической росписи":r.origin==="archive_record"?" · по архивной записи":r.origin==="archive_candidate"?" · архивная версия":["adoption_record","family_adoption","family_care"].includes(r.origin)?" · "+adoptionSourceName(r):"";return `<li>${personButton(rel,`<span class="relation-origin">${esc(tag+origin)}${question(r)?'<b class="relation-question"> · ? Требует проверки</b>':""}</span><strong>${esc(twinRecordLabel(rel)?routeDisplayName(rel):simpleName(rel))}</strong>`,"relation-item "+(dotted(r)?"hypothesis "+confClass(r):""))}</li>`;}).join("")}</ul></section>`:"";
+   const family=kinship.length?`<section><h3>Семья</h3><ul class="relation-list">${kinship.map(r=>{const rel=people.get(r.to===id?r.from:r.to);if(!rel)return "";const tag=relName(r,id);const origin=r.workingIdentityProjection?" · архивная основа, основная версия":r.origin==="old_tree"?" · по старому дереву":r.origin==="patronymic"?" · по отчеству":r.origin==="same_patronymic"?" · одно отчество":r.origin==="historical_study"?" · по исторической росписи":r.origin==="archive_record"?" · по архивной записи":r.origin==="archive_candidate"?" · архивная версия":["adoption_record","family_adoption","family_step_parent","family_care"].includes(r.origin)?" · "+adoptionSourceName(r):"";return `<li>${personButton(rel,`<span class="relation-origin">${esc(tag+origin)}${question(r)?'<b class="relation-question"> · ? Требует проверки</b>':""}</span><strong>${esc(twinRecordLabel(rel)?routeDisplayName(rel):simpleName(rel))}</strong>`,"relation-item "+(dotted(r)?"hypothesis "+confClass(r):""))}</li>`;}).join("")}</ul></section>`:"";
    const archive=research.length?`<details class="profile-details"><summary>Архивные сведения и ход поиска <span>${research.length}</span></summary><dl class="fact-dl">${factRows(research,true)}</dl></details>`:"";
    const sourcePanel=records.length?`<details class="profile-details"><summary>Источники <span>${records.length}</span></summary><ul class="entry-source-list">${records.map(e=>{const u=urlOK(e.url);return `<li class="entry-source">${u?`<a class="source-link" target="_blank" rel="noopener noreferrer" href="${esc(u)}">${esc(e.title)}<span class="sr"> (в новой вкладке)</span></a>`:`<strong>${esc(e.title)}</strong>`}${e.note?`<small>${esc(e.note)}</small>`:""}</li>`;}).join("")}</ul></details>`:"";
    dbody.innerHTML=`<div class="dialog-head${portrait?" has-portrait":""}"><button type="button" class="dialog-close" data-close aria-label="Закрыть карточку">${icons.close}</button><div class="profile-heading"><span class="eyebrow">Семейная книга · личная запись</span><h2 id="dialog-name">${esc(simpleName(p))}</h2>${aliases.length?`<p class="subname">Другие варианты имени: ${esc(aliases.join("; "))}</p>`:""}${roles.length?`<p class="profile-role">${roles.map(esc).join(" · ")}</p>`:""}<div class="profile-index"><span>${docCount} ${hasPortrait?plural(docCount,"материал","материала","материалов"):plural(docCount,"документ","документа","документов")}</span><span>${records.length} ${plural(records.length,"источник","источника","источников")}</span></div></div>${portraitHeader(p,portrait)}</div><div class="dialog-body">${main}<div class="profile-map-actions${nearest?" has-family-action":""}"><button type="button" class="profile-map-link" data-center-person="${esc(p.id)}">Показать человека на древе</button>${nearest?`<button type="button" class="profile-family-link" data-near-family="${esc(p.id)}">${icons.branch}<span>Показать ближайшую семью</span></button>`:""}</div>${routePanel(p)}${identityPanel}${comparisonPanel(p)}${documentGallery(p,docs)}${family}${archive}${sourcePanel}${leadPanel}</div>`;
