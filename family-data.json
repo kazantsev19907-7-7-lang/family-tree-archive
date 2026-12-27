@@ -313,7 +313,8 @@
         "altai-administrative-boundaries-1921-1937",
         "gano-transfer-borovlyanskaya-1921-official",
         "udarcev-talmenka-municipal-newspaper-r9",
-        "lush-households-1904"
+        "lush-households-1904",
+        "udarcev-sergey-wwi-regimental-catalog"
       ],
       "role": "Отец Александра Ударцева",
       "facts": [
@@ -713,7 +714,8 @@
         "lush-households-1955",
         "lush-households-1958",
         "vgd-graph-view",
-        "family-kristina-2024-butarev-20261226"
+        "family-kristina-2024-butarev-20261226",
+        "lushnikovo-gano-1924-correct-volost"
       ],
       "role": "Прабабушка",
       "confidence": "low",
@@ -914,7 +916,8 @@
         "family-tatyana-parents",
         "family-mikhail-anisiya",
         "parfenov-khomutovo-zags-1920-25",
-        "parfenov-egor-praskovya-alexandra-1922"
+        "parfenov-egor-praskovya-alexandra-1922",
+        "kuda-parfenov-conscripts-1907-catalog"
       ],
       "role": "Отец Анатолия",
       "facts": [
@@ -1100,7 +1103,8 @@
         "koplov-konstantin-roman1915",
         "koplov-konstantin-anna1919",
         "bayanday-znamya-lenina-digital-collection",
-        "bayanday-znamya-lenina-digital-index"
+        "bayanday-znamya-lenina-digital-index",
+        "koplov-sedovo-confession-1913-catalog"
       ],
       "role": "Предполагаемый отец Ирины",
       "facts": [
@@ -1333,7 +1337,8 @@
         "bayanday-r64-original-inventory",
         "bayanday-1916-births-full-negative",
         "olzony-1916-births-full-negative",
-        "shimki-1916-births-full-negative"
+        "shimki-1916-births-full-negative",
+        "khogot-dmitry-tax-lists-1917"
       ],
       "facts": [
         {
@@ -1777,7 +1782,8 @@
         "khogot-settler-f179",
         "khogot-1923-local",
         "khogot-household-index-1938",
-        "khogot-full-inventory"
+        "khogot-full-inventory",
+        "khogot-dmitry-tax-lists-1917"
       ],
       "role": "Отец Константина"
     },
@@ -1839,7 +1845,8 @@
         "lush-land-1909",
         "lush-land-fund",
         "family-kristina-2024-butarev-20261226",
-        "lushnikovo-butarev-1917-household-heads"
+        "lushnikovo-butarev-1917-household-heads",
+        "lushnikovo-gano-1924-correct-volost"
       ],
       "role": "Мать Феоктисы",
       "facts": [
@@ -2475,7 +2482,9 @@
         "karluk-kolkhoz-r3382",
         "karluk-urik-marriages-1922-manual-all",
         "karluk-urik-marriages-1920-21-manual",
-        "karluk-confession-1903-full-exclusion"
+        "karluk-confession-1903-full-exclusion",
+        "karluk-belyaev-divorces-1921-checked",
+        "karluk-belyaev-divorce-court-preservation"
       ],
       "role": "Отец Евдокии",
       "confidence": "medium",
@@ -2621,7 +2630,8 @@
         "karluk-finance-r1105",
         "karluk-kolkhoz-r3382",
         "karluk-urik-marriages-1922-manual-all",
-        "karluk-confession-1903-full-exclusion"
+        "karluk-confession-1903-full-exclusion",
+        "karluk-belyaev-divorces-1921-checked"
       ],
       "role": "Мать Евдокии",
       "confidence": "low",
@@ -3457,11 +3467,12 @@
       "branch": "unknown",
       "researchGroup": "historical_lushnikovo",
       "status": "documented",
-      "bio": "Ананий Михайлович Литвинов, 59 лет в исповедной росписи Лушникова 1867, муж Веры Фёдоровны. В документе названы дети Иосиф, Василий и Илья. Историческая роспись также называет его сыном Михаила Маркеловича и отцом Михаила 1829; эти две связи ещё требуют отдельных оригиналов.",
+      "bio": "Ананий Михайлович Литвинов, 59 лет в исповедной росписи Лушникова 1867, муж Веры Фёдоровны. В документе названы дети Иосиф, Василий и Илья. Историческая роспись также называет его сыном Михаила Маркеловича (пока гипотеза). Акт брака 1846 №119 прямо назвал Анания отцом Михаила Ананьевича; эта связь подтверждена оригиналом.",
       "evidence": [
         "historical-litvinov-study",
         "lushnikovo-original-1867-159",
-        "lushnikovo-original-1867-158"
+        "lushnikovo-original-1867-158",
+        "lush-mikhail-ananiy-iuliania-marriage-1846"
       ],
       "facts": [
         {
@@ -3489,6 +3500,13 @@
           "src": "docs/lushnikovo-1867-159a.jpg",
           "sourceUrl": "https://cloud.mail.ru/public/aKEp/TtJYFHLje",
           "caption": "Оригинал 3_0159, записи Литвиновых и Оксеновых.",
+          "kind": "scan"
+        },
+        {
+          "title": "ГАТО 170/9/276 · брак Михаила и Иулиании №119",
+          "src": "docs/lushnikovo-1846-litvinov-541.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+          "caption": "Подлинный акт, в котором прямо назван отец жениха Ананий и отец невесты Филипп Степанов Шемонаев.",
           "kind": "scan"
         }
       ]
@@ -3534,11 +3552,12 @@
       "branch": "unknown",
       "researchGroup": "historical_lushnikovo",
       "status": "listed",
-      "bio": "В исторической росписи указан отцом Параскевы.",
+      "bio": "В исторической росписи указан отцом Параскевы. Брак1846 с Иулианией Филипповной Шемонаевой подтверждён оригиналом, возраст18 (ок.1828); отец Ананий указан прямо.",
       "evidence": [
         "historical-litvinov-study",
         "borovlyanka-1859-tax",
-        "lush-paraskeva-original-1853"
+        "lush-paraskeva-original-1853",
+        "lush-mikhail-ananiy-iuliania-marriage-1846"
       ],
       "facts": [
         {
@@ -3557,8 +3576,16 @@
           "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
           "caption": "ГАТО170/10/78, кадр468, №208, указаны оба родителя.",
           "kind": "scan"
+        },
+        {
+          "title": "ГАТО 170/9/276 · брак Михаила и Иулиании №119",
+          "src": "docs/lushnikovo-1846-litvinov-541.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+          "caption": "Подлинный акт, в котором прямо назван отец жениха Ананий и отец невесты Филипп Степанов Шемонаев.",
+          "kind": "scan"
         }
-      ]
+      ],
+      "dateNote": "Приблизительный год из исторической росписи; по возрасту при браке 1846: ок. 1828."
     },
     {
       "id": "hist-iuliania",
@@ -3567,10 +3594,11 @@
       "branch": "unknown",
       "researchGroup": "historical_lushnikovo",
       "status": "listed",
-      "bio": "В исторической росписи указана матерью Параскевы.",
+      "bio": "В исторической росписи указана матерью Параскевы. В браке1846 указана 19-летней, дочь Филиппа Степановича Шемонаева из Бурановой; прежний 1829 — ориентир, по браку около1827.",
       "evidence": [
         "historical-litvinov-study",
-        "lush-paraskeva-original-1853"
+        "lush-paraskeva-original-1853",
+        "lush-mikhail-ananiy-iuliania-marriage-1846"
       ],
       "facts": [
         {
@@ -3589,8 +3617,16 @@
           "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
           "caption": "ГАТО170/10/78, кадр468, №208, указаны оба родителя.",
           "kind": "scan"
+        },
+        {
+          "title": "ГАТО 170/9/276 · брак Михаила и Иулиании №119",
+          "src": "docs/lushnikovo-1846-litvinov-541.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+          "caption": "Подлинный акт, в котором прямо назван отец жениха Ананий и отец невесты Филипп Степанов Шемонаев.",
+          "kind": "scan"
         }
-      ]
+      ],
+      "dateNote": "Приблизительный год из исторической росписи; по возрасту при браке 1846: ок. 1827."
     },
     {
       "id": "hist-paraskeva",
@@ -10697,7 +10733,8 @@
         "lushnikovo-original-1867-159",
         "lush-oksenov-donations-1833",
         "oksenov-nikifor-1833-reference",
-        "bezmenovo-original-1867-154"
+        "bezmenovo-original-1867-154",
+        "lush-oksenov-nikifor-birth-1846"
       ],
       "facts": [
         {
@@ -10737,6 +10774,13 @@
           "src": "docs/lushnikovo-1867-159b.jpg",
           "sourceUrl": "https://cloud.mail.ru/public/aKEp/TtJYFHLje",
           "caption": "Оригинал 3_0159, записи семей Оксеновых.",
+          "kind": "scan"
+        },
+        {
+          "title": "ГАТО 170/9/276 · рождение Никифора, №35",
+          "src": "docs/lushnikovo-1846-oksenov-429.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+          "caption": "Вырезка оригинала: февраль 1846, родителей и восприемницу прочитали визуально, имя Анисии предположительно.",
           "kind": "scan"
         }
       ]
@@ -12436,7 +12480,9 @@
       "evidence": [
         "lushnikovo-original-1867-161",
         "lush-oksenov-pavel-1816",
-        "lush-oksenov-pavel-tatiana-marriage-1839"
+        "lush-oksenov-pavel-tatiana-marriage-1839",
+        "lush-mikhey-oksenov-marriage-1846-candidate",
+        "dranish-kseniya-ivanovna-birth-1824"
       ],
       "facts": [
         {
@@ -12476,6 +12522,13 @@
           "src": "docs/lushnikovo-1816-772-pavel-oksenov.jpg",
           "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
           "caption": "Фрагмент кадра772, №51–54; Павел Осипов Оксенов №51.",
+          "kind": "scan"
+        },
+        {
+          "title": "ГАТО 170/9/276, кадр514 · брак Михея, №53",
+          "src": "docs/lushnikovo-1846-oksenov-514.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+          "caption": "Михей Осипов Оксенов и Ксения Иванова; поручитель Павел Осипов Оксенов. Возраст жениха расходится с ИР1867.",
           "kind": "scan"
         }
       ],
@@ -12676,11 +12729,13 @@
       "branch": "unknown",
       "researchGroup": "historical_lushnikovo_candidates",
       "role": "Лушниково, 1867 · л. 85",
-      "bio": "Лушниково, 1867, лист85, мужская строка633: Михей, вдовец первого брака, 50 лет, сын Осипа. В женских строках690–692 прямо «Михея дети»: Мария девица20, Евдокия11, Мавра8. Родство дочерей с Михеем документально установлено, мать не названа.",
+      "bio": "Лушниково, 1867, лист85, мужская строка633: Михей, вдовец первого брака, 50 лет, сын Осипа. В женских строках690–692 прямо «Михея дети»: Мария девица20, Евдокия11, Мавра8. Родство дочерей с Михеем документально установлено, мать не названа. В метрике1846 найден Михей Осипов из Лушниковой, женившийся первым браком на Ксении Ивановой Дранишниковой из Буровой/Боровой (чтение неуверенное); поручитель Павел Осипов Оксенов. Возраст жениха19 отличается от ожидаемого29; поэтому это кандидат на тождество, не доказанное материнство Ксении.",
       "status": "documented",
       "confidence": "high",
       "evidence": [
-        "lushnikovo-original-1867-161"
+        "lushnikovo-original-1867-161",
+        "lush-mikhey-oksenov-marriage-1846-candidate",
+        "dranish-kseniya-ivanovna-birth-1824"
       ],
       "facts": [
         {
@@ -12705,6 +12760,13 @@
           "src": "docs/lushnikovo-1867-161b.jpg",
           "sourceUrl": "https://cloud.mail.ru/public/aKEp/TtJYFHLje",
           "caption": "Читаемый фрагмент подлинного скана. Фрагмент семей Оксеновых на листе 85.",
+          "kind": "scan"
+        },
+        {
+          "title": "ГАТО 170/9/276, кадр514 · брак Михея, №53",
+          "src": "docs/lushnikovo-1846-oksenov-514.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+          "caption": "Михей Осипов Оксенов и Ксения Иванова; поручитель Павел Осипов Оксенов. Возраст жениха расходится с ИР1867.",
           "kind": "scan"
         }
       ]
@@ -14991,7 +15053,10 @@
       "evidence": [
         "dranishnikovo-original-1867-471",
         "dranishnikovo-original-1867-472",
-        "dranish-varvara-1859"
+        "dranish-varvara-1859",
+        "dranish-vasiliy-irina-kseniya-birth-1846",
+        "udarcev-leontiy-savelyev-birth-1846-candidate",
+        "udarcev-yakov-tarasov-birth-1846-candidate"
       ],
       "facts": [
         {
@@ -15032,6 +15097,27 @@
           "src": "docs/dranishnikovo-1859-varvara.jpg",
           "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
           "caption": "Первичная метрическая запись №91.",
+          "kind": "scan"
+        },
+        {
+          "title": "ГАТО 170/9/276 · рождение Ксении Ударцовой №18, 1846",
+          "src": "docs/dranishnikovo-1846-kseniya-420.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+          "caption": "Первичный акт: Дранишникова, Василий Тарасов Ударцов и Ирина Савельева — родители Ксении.",
+          "kind": "scan"
+        },
+        {
+          "title": "ГАТО170/9/276 · Георгий, №73, 1846",
+          "src": "docs/dranish-1846-udartsev-446.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+          "caption": "Отдельная семья Леонтия Савельева; не объединять с Ксенофонтом.",
+          "kind": "scan"
+        },
+        {
+          "title": "ГАТО170/9/276 · Елена, №100, 1846",
+          "src": "docs/dranish-1846-udartsev-454.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+          "caption": "Яков Тарасов: возможный брат Василия, пока не доказано.",
           "kind": "scan"
         }
       ]
@@ -16109,7 +16195,8 @@
         "dranishnikovo-original-1867-472",
         "udartsev-grigory-gaak-1917",
         "dranishnikovo-grigory-original-1860",
-        "dranishnikovo-census-1916-gato239-route"
+        "dranishnikovo-census-1916-gato239-route",
+        "udarcev-sergey-wwi-regimental-catalog"
       ],
       "facts": [
         {
@@ -16268,7 +16355,8 @@
       "status": "documented",
       "confidence": "high",
       "evidence": [
-        "dranishnikovo-original-1867-472"
+        "dranishnikovo-original-1867-472",
+        "dranish-stepan-birth-1863-65-catalog"
       ],
       "facts": [
         {
@@ -18227,7 +18315,10 @@
         "dranish-varvara-1859",
         "dranish-ananiy-evdokia-marriage-1859",
         "dranishnikovo-original-1867-471",
-        "dranishnikovo-original-1867-472"
+        "dranishnikovo-original-1867-472",
+        "dranish-vasiliy-irina-kseniya-birth-1846",
+        "udarcev-leontiy-savelyev-birth-1846-candidate",
+        "udarcev-yakov-tarasov-birth-1846-candidate"
       ],
       "researchGroup": "historical_dranishnikovo_candidates",
       "documents": [
@@ -18243,6 +18334,27 @@
           "src": "docs/dranishnikovo-1859-ananiy-evdokia-marriage.jpg",
           "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
           "caption": "ГАТО 170/9/664, кадр554, №34.",
+          "kind": "scan"
+        },
+        {
+          "title": "ГАТО 170/9/276 · рождение Ксении Ударцовой №18, 1846",
+          "src": "docs/dranishnikovo-1846-kseniya-420.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+          "caption": "Первичный акт: Дранишникова, Василий Тарасов Ударцов и Ирина Савельева — родители Ксении.",
+          "kind": "scan"
+        },
+        {
+          "title": "ГАТО170/9/276 · Георгий, №73, 1846",
+          "src": "docs/dranish-1846-udartsev-446.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+          "caption": "Отдельная семья Леонтия Савельева; не объединять с Ксенофонтом.",
+          "kind": "scan"
+        },
+        {
+          "title": "ГАТО170/9/276 · Елена, №100, 1846",
+          "src": "docs/dranish-1846-udartsev-454.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+          "caption": "Яков Тарасов: возможный брат Василия, пока не доказано.",
           "kind": "scan"
         }
       ],
@@ -19763,7 +19875,9 @@
         "belyaev-familio-fekla",
         "belyaev-familio-spiridon",
         "belyaev-vgd-fekla-natalia-2009",
-        "borisov-1922-olga-copy74"
+        "borisov-1922-olga-copy74",
+        "karluk-belyaev-divorces-1921-checked",
+        "karluk-belyaev-divorce-court-preservation"
       ],
       "archiveCandidateGroup": "karluk_belyaev",
       "facts": [
@@ -19853,7 +19967,8 @@
         "belyaev-petr-ekaterina-1919",
         "karluk-r3490-3-actual-inventory",
         "karluk-confession-1903-full-exclusion",
-        "borisov-1922-olga"
+        "borisov-1922-olga",
+        "karluk-belyaev-divorces-1921-checked"
       ],
       "archiveCandidateGroup": "karluk_belyaev",
       "facts": [
@@ -21241,7 +21356,8 @@
         "koplov-sedovo-grigory1888",
         "koplov-sedovo-konstantin1889",
         "koplov-sedovo-maria1893",
-        "koplov-sedovo-iosif1912-death"
+        "koplov-sedovo-iosif1912-death",
+        "koplov-sedovo-confession-1913-catalog"
       ],
       "branch": "unknown",
       "researchGroup": "koplov_sedovo_candidates"
@@ -21362,12 +21478,14 @@
       "role": "Седовское · архив",
       "status": "documented",
       "confidence": "high",
-      "bio": "Дочь Иосифа Романова и Ирины Давидовой по оригиналу.",
+      "bio": "Дочь Иосифа Романова и Ирины Давидовой по оригиналу рождения. Умерла в возрасте полугода 4 августа 1893 ст.ст. (=16.08 н.ст.) от кашля, в акте назван тот же отец и селение.",
       "evidence": [
-        "koplov-sedovo-maria1893"
+        "koplov-sedovo-maria1893",
+        "koplov-sedovo-maria1893-death"
       ],
       "branch": "unknown",
-      "researchGroup": "koplov_sedovo_candidates"
+      "researchGroup": "koplov_sedovo_candidates",
+      "death": "16.08.1893"
     },
     {
       "id": "koplov-sedovo-alexander1896",
@@ -21462,7 +21580,8 @@
         "koplov-sedovo-georgy-ioann1918",
         "koplov-sedovo-grigory1888",
         "koplov-gogolevka-chronicle1922",
-        "koplov-gogolevka-spouses-chronicle"
+        "koplov-gogolevka-spouses-chronicle",
+        "koplov-sedovo-confession-1913-catalog"
       ],
       "branch": "unknown",
       "researchGroup": "koplov_sedovo_candidates",
@@ -21531,7 +21650,8 @@
         "koplov-sedovo-ivan-marriage1919",
         "koplov-sedovo-alexander1896a",
         "koplov-gogolevka-chronicle1922",
-        "koplov-gogolevka-spouses-chronicle"
+        "koplov-gogolevka-spouses-chronicle",
+        "koplov-sedovo-confession-1913-catalog"
       ],
       "branch": "unknown",
       "researchGroup": "koplov_sedovo_candidates",
@@ -22533,7 +22653,8 @@
         "kuda-parfentyev-georgiy-serafima-marriage-1912",
         "kuda-parfenov-dimitry-anna-birth-1909",
         "irkutsk-parfentyev-pavel-birth-1915",
-        "irkutsk-parfentyev-marfa-birth-1913"
+        "irkutsk-parfentyev-marfa-birth-1913",
+        "kuda-parfenov-conscripts-1907-catalog"
       ],
       "birth": "ок. 1885",
       "dateNote": "Возраст19 в браке15.01.1906 ст.ст. (~1886–1887), 37 в акте1922 (~1884–1885). Точная дата рождения не установлена.",
@@ -23322,7 +23443,8 @@
         "kuda-stefan-nikolay-parfentyev-birth-1915",
         "kuda-stefan-alekseev-feodosia-marriage-1904",
         "kuda-feodosia-parfentyeva-death-1914",
-        "kuda-stepan-vera-dmitrieva-house207-candidate"
+        "kuda-stepan-vera-dmitrieva-house207-candidate",
+        "kuda-stefan-feodosia-births-1905-1908-ocr"
       ],
       "aliases": [
         "Степан Алексеевич Парфёнов"
@@ -23685,7 +23807,8 @@
       "evidence": [
         "kuda-stefan-alekseev-feodosia-marriage-1904",
         "kuda-feodosia-parfentyeva-death-1914",
-        "karluk-dyadkin-feodosia-1903-candidate"
+        "karluk-dyadkin-feodosia-1903-candidate",
+        "kuda-stefan-feodosia-births-1905-1908-ocr"
       ]
     },
     {
@@ -24782,6 +24905,197 @@
           "src": "docs/lushnikovo-1845-butarev-0580-full.jpg",
           "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
           "caption": "Полный подлинный кадр0580, ГАТО170/9/242.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "lush-efrey-eliazarov-1846",
+      "name": "Ефрей Елеазарович Оксенов",
+      "role": "Лушниково · отец Никифора1846",
+      "branch": "unknown",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "В акте рождения сына1846 назван крестьянином Лушниковой Ефреем Елиазаровым Оксеновым; буквальное прочтение имени, не заменено на Ефрем. Законная жена Агафия Яковлева. Одноимённый Елиазар Никифорович из ИР1867 — вероятный отец, в крестных Никифора его дочь Анисия; прямой записи родительства Ефрея нет.",
+      "evidence": [
+        "lush-oksenov-nikifor-birth-1846"
+      ],
+      "documents": [
+        {
+          "title": "ГАТО 170/9/276 · рождение Никифора, №35",
+          "src": "docs/lushnikovo-1846-oksenov-429.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+          "caption": "Вырезка оригинала: февраль 1846, родителей и восприемницу прочитали визуально, имя Анисии предположительно.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "lush-agafia-yakovleva-1846",
+      "name": "Агафия Яковлевна Оксенова",
+      "role": "Лушниково · мать Никифора1846",
+      "branch": "unknown",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Законная жена Ефрея Елиазарова Оксенова в записи о рождении их сына Никифора1846. Девичья фамилия неизвестна.",
+      "evidence": [
+        "lush-oksenov-nikifor-birth-1846"
+      ],
+      "documents": [
+        {
+          "title": "ГАТО 170/9/276 · рождение Никифора, №35",
+          "src": "docs/lushnikovo-1846-oksenov-429.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+          "caption": "Вырезка оригинала: февраль 1846, родителей и восприемницу прочитали визуально, имя Анисии предположительно.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "lush-nikifor-efreyev-1846",
+      "name": "Никифор Ефреевич Оксенов",
+      "role": "Лушниково · метрика 1846",
+      "branch": "unknown",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родился 7 февраля, крещён 6 марта 1846 ст.ст.; в метрической записи названы оба родителя. О дальнейшей судьбе сведений нет.",
+      "evidence": [
+        "lush-oksenov-nikifor-birth-1846"
+      ],
+      "documents": [
+        {
+          "title": "ГАТО 170/9/276 · рождение Никифора, №35",
+          "src": "docs/lushnikovo-1846-oksenov-429.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+          "caption": "Вырезка оригинала: февраль 1846, родителей и восприемницу прочитали визуально, имя Анисии предположительно.",
+          "kind": "scan"
+        }
+      ],
+      "birth": "19.02.1846"
+    },
+    {
+      "id": "lush-anisiya-eliazarovna-1846",
+      "name": "Анисия Елеазаровна Оксенова",
+      "role": "Лушниково · восприемница 1846",
+      "branch": "unknown",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "status": "documented",
+      "confidence": "medium",
+      "bio": "Названа незамужней дочерью крестьянина Лушниковой Елеазара Никифорова Оксенова при крещении Никифора1846. Имя прочитано предположительно Анисия; отец и фамилия читаемы. Совпадает полное имя отца и место с ИР1867; возможная сестра Ефрея.",
+      "evidence": [
+        "lush-oksenov-nikifor-birth-1846"
+      ],
+      "documents": [
+        {
+          "title": "ГАТО 170/9/276 · рождение Никифора, №35",
+          "src": "docs/lushnikovo-1846-oksenov-429.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+          "caption": "Вырезка оригинала: февраль 1846, родителей и восприемницу прочитали визуально, имя Анисии предположительно.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "dranish-kseniya-vasilyevna-1846",
+      "name": "Ксения Васильевна Ударцова",
+      "aliases": [
+        "Ксения Ударцева"
+      ],
+      "birth": "29.01.1846",
+      "role": "Дранишникова · архивная метрика 1846",
+      "branch": "unknown",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родилась 17.01.1846 ст.ст., крещена 30.01; дочь Василия Тарасова Ударцова и Ирины Савельевой. Те же родители названы в метрике Варвары1859. Дальнейшая судьба не установлена.",
+      "evidence": [
+        "dranish-vasiliy-irina-kseniya-birth-1846"
+      ],
+      "documents": [
+        {
+          "title": "ГАТО 170/9/276 · рождение Ксении Ударцовой №18, 1846",
+          "src": "docs/dranishnikovo-1846-kseniya-420.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+          "caption": "Первичный акт: Дранишникова, Василий Тарасов Ударцов и Ирина Савельева — родители Ксении.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "buranova-filipp-stepanov-shemonaev-1846",
+      "name": "Филипп Степанович Шемонаев",
+      "role": "Буранова · отец Иулиании, архив1846",
+      "branch": "unknown",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Крестьянин деревни Бурановой, назван отцом Иулиании Филипповны в записи её первого брака с Михаилом Ананьевичем Литвиновым 1846. Даты и супруга не установлены.",
+      "evidence": [
+        "lush-mikhail-ananiy-iuliania-marriage-1846"
+      ],
+      "documents": [
+        {
+          "title": "ГАТО 170/9/276 · брак Михаила и Иулиании №119",
+          "src": "docs/lushnikovo-1846-litvinov-541.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+          "caption": "Подлинный акт, в котором прямо назван отец жениха Ананий и отец невесты Филипп Степанов Шемонаев.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "bur-kseniya-ivanovna-dranishnikova-1824",
+      "name": "Ксения Ивановна Дранишникова (Оксенова)",
+      "birth": "15.02.1824",
+      "role": "Дочь Ивана · архив1824 и брак1846",
+      "branch": "unknown",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Дочь Ивана Дранишникова, родилась 03.02.1824 ст.ст.; в 1846 невеста 22 лет с тем же отцом вышла замуж за Михея Осипова Оксенова. Тождество с супругой вдовца ИР1867 пока гипотеза, поскольку возраст жениха отличается на 10 лет. Мать и дальнейшая судьба не установлены.",
+      "evidence": [
+        "dranish-kseniya-ivanovna-birth-1824",
+        "lush-mikhey-oksenov-marriage-1846-candidate"
+      ],
+      "documents": [
+        {
+          "title": "ГАТО 170/9/56 · рождение Ксении, №34",
+          "src": "docs/lushnikovo-1824-kseniya-dranishnikova-787.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+          "caption": "Оригинал 1824: дочь Ивана Дранишникова, совпадает с данными невесты в 1846.",
+          "kind": "scan"
+        },
+        {
+          "title": "ГАТО 170/9/276, кадр514 · брак Михея, №53",
+          "src": "docs/lushnikovo-1846-oksenov-514.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+          "caption": "Михей Осипов Оксенов и Ксения Иванова; поручитель Павел Осипов Оксенов. Возраст жениха расходится с ИР1867.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "bur-ivan-dranishnikov-1824",
+      "name": "Иван Дранишников",
+      "role": "Отец Ксении · архив1824/1846",
+      "branch": "unknown",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Крестьянин Боровлянской волости, деревня Бурновая/Буровая (чтение неуверенное). В метрике1824 и венчании1846 назван отцом Ксении; отчество и супруга не установлены.",
+      "evidence": [
+        "dranish-kseniya-ivanovna-birth-1824",
+        "lush-mikhey-oksenov-marriage-1846-candidate"
+      ],
+      "documents": [
+        {
+          "title": "ГАТО 170/9/56 · рождение Ксении, №34",
+          "src": "docs/lushnikovo-1824-kseniya-dranishnikova-787.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+          "caption": "Оригинал 1824: дочь Ивана Дранишникова, совпадает с данными невесты в 1846.",
           "kind": "scan"
         }
       ]
@@ -25976,14 +26290,14 @@
       "from": "hist-ananij",
       "to": "hist-mikhail1829",
       "type": "parent",
-      "status": "hypothesis",
-      "confidence": "medium",
-      "visualDash": true,
-      "origin": "historical_study",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
       "evidence": [
-        "historical-litvinov-study"
+        "historical-litvinov-study",
+        "lush-mikhail-ananiy-iuliania-marriage-1846"
       ],
-      "label": "По исторической росписи"
+      "label": "Прямо назван сыном в метрике брака1846"
     },
     {
       "from": "hist-vera",
@@ -31635,7 +31949,8 @@
       "type": "spouse",
       "status": "confirmed",
       "evidence": [
-        "dranish-varvara-1859"
+        "dranish-varvara-1859",
+        "dranish-vasiliy-irina-kseniya-birth-1846"
       ]
     },
     {
@@ -34385,7 +34700,8 @@
         "dranish-varvara-1859",
         "dranish-ananiy-evdokia-marriage-1859",
         "dranishnikovo-original-1867-471",
-        "dranishnikovo-original-1867-472"
+        "dranishnikovo-original-1867-472",
+        "dranish-vasiliy-irina-kseniya-birth-1846"
       ],
       "label": "1859 Василий Тарасов — супруг Ирины Савельевой и отец Варвары; в 1867 Ирина Савельева47, жена Василия старшего, дочь Варвара8. Вероятно, Василий47 и Василий Тарасов — один человек, но отчество в строке 1867 не указано. Младший Василий26 — другой человек."
     },
@@ -36262,6 +36578,101 @@
         "lush-butareva-vera-plotnikova-marriage-1839",
         "lushnikovo-original-1867-155"
       ]
+    },
+    {
+      "from": "lush-efrey-eliazarov-1846",
+      "to": "lush-agafia-yakovleva-1846",
+      "type": "spouse",
+      "status": "confirmed",
+      "evidence": [
+        "lush-oksenov-nikifor-birth-1846"
+      ]
+    },
+    {
+      "from": "lush-efrey-eliazarov-1846",
+      "to": "lush-nikifor-efreyev-1846",
+      "type": "parent",
+      "status": "confirmed",
+      "evidence": [
+        "lush-oksenov-nikifor-birth-1846"
+      ]
+    },
+    {
+      "from": "lush-agafia-yakovleva-1846",
+      "to": "lush-nikifor-efreyev-1846",
+      "type": "parent",
+      "status": "confirmed",
+      "evidence": [
+        "lush-oksenov-nikifor-birth-1846"
+      ]
+    },
+    {
+      "from": "lush1867-159-24",
+      "to": "lush-anisiya-eliazarovna-1846",
+      "type": "parent",
+      "status": "hypothesis",
+      "evidence": [
+        "lush-oksenov-nikifor-birth-1846"
+      ]
+    },
+    {
+      "from": "lush1867-159-24",
+      "to": "lush-efrey-eliazarov-1846",
+      "type": "parent",
+      "status": "hypothesis",
+      "evidence": [
+        "lush-oksenov-nikifor-birth-1846"
+      ]
+    },
+    {
+      "from": "dranish1859-vasiliy-tarasov",
+      "to": "dranish-kseniya-vasilyevna-1846",
+      "type": "parent",
+      "status": "confirmed",
+      "evidence": [
+        "dranish-vasiliy-irina-kseniya-birth-1846"
+      ]
+    },
+    {
+      "from": "dranish1867-471-34",
+      "to": "dranish-kseniya-vasilyevna-1846",
+      "type": "parent",
+      "status": "confirmed",
+      "evidence": [
+        "dranish-vasiliy-irina-kseniya-birth-1846"
+      ]
+    },
+    {
+      "from": "buranova-filipp-stepanov-shemonaev-1846",
+      "to": "hist-iuliania",
+      "type": "parent",
+      "status": "confirmed",
+      "evidence": [
+        "lush-mikhail-ananiy-iuliania-marriage-1846"
+      ]
+    },
+    {
+      "from": "bur-ivan-dranishnikov-1824",
+      "to": "bur-kseniya-ivanovna-dranishnikova-1824",
+      "type": "parent",
+      "status": "confirmed",
+      "evidence": [
+        "dranish-kseniya-ivanovna-birth-1824",
+        "lush-mikhey-oksenov-marriage-1846-candidate"
+      ]
+    },
+    {
+      "from": "lush1867-161-24",
+      "to": "bur-kseniya-ivanovna-dranishnikova-1824",
+      "type": "spouse",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "visualDash": true,
+      "label": "В браке1846 одноимённый Михей; возраст отличается на 10 лет",
+      "evidence": [
+        "lush-mikhey-oksenov-marriage-1846-candidate",
+        "dranish-kseniya-ivanovna-birth-1824"
+      ]
     }
   ],
   "evidence": [
@@ -36652,7 +37063,7 @@
       "kind": "archive",
       "title": "ГАИО ф.179 — Верхоленская поземельно-устроительная партия",
       "url": "https://ais.гаио.рф/archive1/funds/10000044925",
-      "note": "20 дел, 1911–1915; прошения о земельных наделах, документы переселенцев. Конкретное дело Дмитрия Мартышенко пока не найдено."
+      "note": "20 дел, 1911–1915; прошения о земельных наделах, документы переселенцев. Конкретное дело Дмитрия Мартышенко пока не найдено. В официальной описи д20: прошения и приговоры переселенцев об отводе земель, 1915; сам документ не просмотрен."
     },
     {
       "id": "sharaf-region-search",
@@ -40449,7 +40860,7 @@
       "kind": "research",
       "title": "ГАНО · письмо19.07.1921 о передаче волостей, стр.172",
       "url": "https://archportal.nso.ru/upload/iblock/26b/26bc7e5ea6e925632e4b7380673f4073.pdf#page=172",
-      "note": "Официальный источник подтверждает передачу Боровлянской волости из Барнаульского уезда. Для1921–24 проверять ГАНО, до1921 ГААК/ГАТО. ГАНО Р1133/1/7 л20 другая Тогучинская Боровлянская волость без Лушниково; Р2189/1/4–5 1920 не подтверждены как нужный приход. Не считать любое дело ГАНО подходящим."
+      "note": "Официальный источник подтверждает передачу Боровлянской волости из Барнаульского уезда. Для1921–24 проверять ГАНО, до1921 ГААК/ГАТО. ГАНО Р1133/1/7 л20 другая Тогучинская Боровлянская волость без Лушниково; Р2189/1/4–5 и Р2189/2/746–747 1920–21 относятся к другой Боровлянской волости, исключены после сверки географии. Не считать любое дело ГАНО подходящим."
     },
     {
       "id": "lushnikovo-butarev-1917-household-heads",
@@ -41024,6 +41435,125 @@
       "title": "ГАТО 170/9/242, кадр0580 л168об №216 · рождение Михаила Бутарева, 1845",
       "url": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
       "note": "Подлинный кадр из архива, скачанного пользователем; Лушникова. 30.10.1845 ст.ст. = 11.11 н.ст., крещение 04.12 ст.ст. по общей графе (чтение месяца требует осторожности). Отец Феодосий Венедиктов Бутарев, мать законная жена Вера Никитина. Восприемник Марко Павлов Литвинов, восприемница Ирина Панфилова, жена крестьянина Кузнецова (имя мужа не прочитано надёжно). Имя Михаил явно, не Мирон. В ИР1867 Мирон22 — имя другое; не объединять."
+    },
+    {
+      "id": "karluk-belyaev-divorces-1921-checked",
+      "kind": "research",
+      "title": "ГАИО 50/9/1862 · Хомутовская волость, разводы1921",
+      "url": "https://ya.ru/archive/catalog/bb70be1e-3553-4a66-8e5f-f2c85e2c3a3f/438",
+      "note": "Изучен реестр ск438–442: 9 записей, Пётр и Фёкла Беляевы не названы; ск443 начало рождений1922. Это отрицательный результат по одному реестру, не доказательство отсутствия развода. OCR 407–437 смерти1919 и 552–584 гражданские смерти1921 без целевых совпадений; рукописный текст не проверен полностью визуально. Дополнительно OCR смерти Хомутовского ВИК1922, ГАИО50/9/1862 ск495–524 (титул494), и Уриковского ВИК1922 50/9/1829 ск141–175: искомых не обнаружено; ск146 Василий Петров Беляев 1857 г.р. — другое лицо. В /1829 ск292 два развода Урика1922, не искомая пара. Не сплошная визуальная проверка."
+    },
+    {
+      "id": "karluk-belyaev-divorce-court-preservation",
+      "kind": "research",
+      "title": "ГАИО Р51/1 и Р267 — судебные участки Иркутского уезда",
+      "url": "https://ais.xn--80afqy.xn--p1ai/archive1/inventory/10000048871",
+      "note": "Хомутовские записи разводов1921 упоминают народных судей 1-го/2-го участков. Р51/1: 13 сохранившихся дел 1918–1926, по заголовкам нет бракоразводных. Р267: 0 дел; по официальному списку послереволюционных фондов (https://xn--80afqy.xn--p1ai/upload/Список%20послереволюционных%20фондов%202023.pdf#page=30) фонд списан 25.06.1946. Точная принадлежность Карлука не установлена. Искать акты смерти/повторного брака, не выводить факт развода."
+    },
+    {
+      "id": "lushnikovo-gano-1924-correct-volost",
+      "kind": "research",
+      "title": "ГАНО Р2189/1 д.720,722,724,725 · Боровлянская волость, 1924",
+      "url": "https://forum.vgd.ru/17/97805/10.htm?a=stdforum_view&o=",
+      "note": "По географически маркированному указателю исследователя: эти книги рождений1924 относятся к бывшей Барнаульской Боровлянской волости с центром Анисимово; браки д848 (Лушниково л20 и126), смерти д904. В д725 л4–4об выписка о рождении 23.08.1923 в Безменовой (https://forum.vgd.ru/post/1275/95736/p4006010.htm) подтверждает регистрацию более раннего рождения в книге1924. Феоктиса1920 не найдена, оригиналы не открылись. Дела Р2189/2/746–747 и Р2189/1/4–5 — другая одноимённая Боровлянская волость, исключены по цветовому указателю и записи Верх-Изилинска."
+    },
+    {
+      "id": "khogot-dmitry-tax-lists-1917",
+      "kind": "archive",
+      "title": "ГАИО 168/2/27 · именные списки домохозяев Баяндаевской волости, 1917",
+      "url": "https://xn--80afqy.xn--p1ai/upload/iblock/432/bs6nl3epmbe21bk1m9sds3fzzs0h7hc6.pdf#page=44",
+      "note": "Официальная опись: д27 списки домохозяев на уплату государственного налога Баяндаевской волости1917; д29 Ользоновская, д25–26 поселенные списки плательщиков, д30 списки податей Верхоленского уезда март–август1917; д44 журнал предприятий и занятий Хоготовской управы1919. Возможные документы на Дмитрия Мартышенко, оригиналы не просмотрены."
+    },
+    {
+      "id": "kuda-parfenov-conscripts-1907-catalog",
+      "kind": "research",
+      "title": "Иркутские губернские ведомости №4610, 28.03.1907, с7–11",
+      "url": "https://forum.vgd.ru/665/103782/10.htm",
+      "note": "Опубликован указатель призывников, родившихся 01.10.1885–10.10.1886, не приписавшихся к призывным участкам либо с неизвестным местом жительства; в выписках названы дата, церковь, отец/мать. РГБ микрофильм MFK813-16/116 (https://search.rsl.ru/ru/record/01004909645) подтверждает наличие номера; электронная копия не открылась. Возможность проверки происхождения Егора Ивановича, но его имя в газетном списке не прочитано. ГАИО698/1 — отдельный фонд сельской мобилизации1915–1918, опись по делам не введена."
+    },
+    {
+      "id": "kuda-stefan-feodosia-births-1905-1908-ocr",
+      "kind": "research",
+      "title": "ГАИО 50/9/1901 и 50/9/1903 · поиск детей Стефана и Феодосии",
+      "url": "https://ya.ru/archive/catalog/f62631ac-e487-4473-b53f-3aab4e2fa928/266",
+      "note": "1905: OCR рождений ск197–274, ск240 неполный; 1908: OCR ск174–267 (https://ya.ru/archive/catalog/2def957f-d74b-4d49-8932-73c3a298ccdb/174). Детей Стефана Алексеева и Феодосии Андреевой в распознанном тексте не выявлено. В ноябре1905 ск266 №102 восприемница Феодосия Андреева Парфенова, приписана Симбирской губернии; муж не назван, тождество с супругой Стефана1904 не доказано. OCR не равен полной ручной сверке."
+    },
+    {
+      "id": "udarcev-sergey-wwi-regimental-catalog",
+      "kind": "archive",
+      "title": "РГВИА 3356/1 — 22-й Сибирский стрелковый полк",
+      "url": "https://guides.rusarchives.ru/funds/14/22-y-sibirskiy-strelkovyy-polk",
+      "note": "Полковой фонд 1914–1917, 261 дело; именные списки потерь других военнослужащих РГВИА16196/1/771–772. Подлинная персональная карточка Сергея Федотовича пока не найдена; не доказано тождество с лицом в Р677/1/443 или родство с Григорием Федотовичем."
+    },
+    {
+      "id": "lush-oksenov-nikifor-birth-1846",
+      "kind": "archive",
+      "title": "ГАТО 170/9/276, кадр429, л.16 об., №35 · рождение Никифора Оксенова, 1846",
+      "url": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+      "note": "7 февраля 1846 ст.ст. родился, 6 марта крещён Никифор. Родители: крестьянин деревни Лушниковой Ефрей (буквальное чтение переноса Еф/рей) Елиазаров Оксенов и законная жена Агафия Яковлева. Восприемница — дочь крестьянина Лушниковой Елиазара Никифорова Оксенова, девица Анисия (чтение имени по оригиналу вероятное). Восприемник Иван Иванов, фамилия неуверенная. Полное имя и деревня указывают на Елеазара Никифоровича из ИР1867; его отцовство Ефрея только рабочая гипотеза, поскольку прямо не написано. Вырезка первоисточника приложена."
+    },
+    {
+      "id": "koplov-sedovo-maria1893-death",
+      "kind": "archive",
+      "title": "ГАИО 50/9/518 ск166, жен. №48 · смерть Марии Копыловой, 1893",
+      "url": "https://ya.ru/archive/catalog/69df626e-b8c7-40fc-b1a0-d75e39eaf5ab/166",
+      "note": "4 августа 1893 ст.ст. (=16 августа н.ст.) умерла Мария, полугодовалая дочь бессрочно-отпускного рядового Седовского селения Иосифа Романова Копылова, от кашля. Совпадают отец, место и возраст с записью о рождении 4 февраля. Оригинал прочитан. Обе графы смерти и погребения содержат 4 августа."
+    },
+    {
+      "id": "koplov-sedovo-confession-1913-catalog",
+      "kind": "archive",
+      "title": "ГАИО 50/1/9266 (50/ОЦ/2998) · исповедная роспись Седовской церкви 1913",
+      "url": "https://ais.xn--80afqy.xn--p1ai/archive1/inventory?id=10000644946&page=150",
+      "note": "Номер подтверждён официальной описью (https://xn--80afqy.xn--p1ai/resources/funds/%D0%A4.%2050/%D1%84%D0%BE%D0%BD%D0%B4%2050%20%D0%BE%D0%BF%D0%B8%D1%81%D1%8C%20%D0%9E%D0%A6%20%D1%82.5.pdf#page=80). 527 дворов, 3558 прихожан, Седовское и Копыловское. Возможный источник для установления семейного состава Иосифа Романова и Ивана/Егора; книги 1890–91 в серии 50/9/517–518 отсутствуют. Оригинал росписи не прочитан. Альтернативная книга 50/9/230 содержит Седовское 1892,1896,1897,1904, затем Качуг1905; 1893–95 и1898–1900 в этой копии нет. Поиск вариантов имени родителей в OCR не дал рождения Егора; это не визуальный отрицательный результат всех страниц."
+    },
+    {
+      "id": "dranish-stepan-birth-1863-65-catalog",
+      "kind": "archive",
+      "title": "ГААК 144/5/14, 144/5/23, 144/1/42 · Тальменская церковь 1864–1865",
+      "url": "https://nashipredki.com/archive/gaak-barnaul/fond-144/opis-1/delo-42",
+      "note": "ГАТО170/9/683 кадры950–972 (1861) и 170/9/796 кадры484–514 (1862) просмотрены визуально по родителям: Степана Федотова не обнаружено; известный Никон1862 ск493. Степану3 в ИР1867, искать рождение 1863–65, особенно фонд144/5/14 1864 и /23 1865, 144/1/42 1859–65. Оригиналы 1863–65 не открыты; тождество с главой хозяйства1917 не доказано."
+    },
+    {
+      "id": "lush-mikhey-oksenov-marriage-1846-candidate",
+      "kind": "archive",
+      "title": "ГАТО 170/9/276, кадр514, л100 об.–101, №53 · брак Михея Оксенова, 1846",
+      "url": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+      "note": "24.04.1846 ст.ст. (=06.05 н.ст.) крестьянин Лушниковой Михей Осипов Оксенов, 19 лет по оригиналу, первым браком с девицей Ксенией Ивановой, 22 года; дочь крестьянина Ивана Дранишникова из деревни Буровой/Боровой Боровлянской волости (точное написание неуверенно). Поручитель по жениху крестьянин Лушниковой Павел Осипов Оксенов, а также Василий Ермилов [фамилия неясна] из Безбожной; по невесте — Антип Васильев Чуров и Лаврентий Андреев Дранишников из Безбожной. Поручительство Павла что согласуется с именем брата Михея из ИР1867. Но 19 лет в1846 даёт около1827, на 10 лет расходится с 50 в1867 (~1817), поэтому тождество жениха и вдовца1867 лишь сильная рабочая гипотеза; материнство Ксении по детям1867 не установлено. Новых спорных связей не создавали. Метрический акт Ксении1824 найден; совпадают имя, имя отца, фамилия и возраст."
+    },
+    {
+      "id": "dranish-vasiliy-irina-kseniya-birth-1846",
+      "kind": "archive",
+      "title": "ГАТО 170/9/276, кадр420, л.7 об.–8, №18 · рождение Ксении Ударцовой, 1846",
+      "url": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+      "note": "17.01.1846 ст.ст. (=29.01 н.ст.) родилась Ксения, 30.01 крещена. Родители крестьянин деревни Дранишниковой Василий Тарасов Ударцов и законная жена Ирина Савельева. Совпадение обоих имён, отчества и селения с рождением Варвары1859 подтверждает ту же архивную семью и более длительный период брака. Восприемница жена Ксенофонта Савельева Ударцова Александра Мартынова; тождество с другими карточками не установлено. Василий Тарасов и Василий старший ИР1867 пока только вероятно один человек, отцовство всех детей1867 без отдельных актов не переносим."
+    },
+    {
+      "id": "lush-mikhail-ananiy-iuliania-marriage-1846",
+      "kind": "archive",
+      "title": "ГАТО 170/9/276, кадр541, л.127 об.–128, №119 · брак Михаила Литвинова, 1846",
+      "url": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+      "note": "08.11.1846 ст.ст. (=20.11 н.ст.) сын крестьянина Лушниковой Анания Литвинова Михаил Ананьев,18 лет, первым браком с девицей Иулианией Филипповой,19 лет, дочерью крестьянина деревни Бурановой Филиппа Степанова Шемонаева. Прямая формула отцовства подтверждает связь Ананий → Михаил, ранее известную из исторической росписи; имена супругов согласуются с актом рождения Параскевы1853. Возраст по браку Михаил ок1828, Иулиания ок1827; прежние 1829 приблизительны. Родство с Кириллом не установлено."
+    },
+    {
+      "id": "dranish-kseniya-ivanovna-birth-1824",
+      "kind": "archive",
+      "title": "ГАТО 170/9/56, кадр787, л.14, жен. №34 · рождение Ксении Дранишниковой, 1824",
+      "url": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+      "note": "03.02.1824 ст.ст. (=15.02 н.ст.) родилась Ксения, крест.05.03 по повтору «тож»; дочь крестьянина Ивана Дранишникова. Название деревни в рукописи читается вероятно Бурновой (в браке1846 Буровой/Боровой; точное историческое название требует сверки). Мать не названа. Совпадение имени, имени отца, фамилии, возраста22 в браке1846 поддерживает тождество невесты. Михей1846 и Михей1867 не объединены безусловно."
+    },
+    {
+      "id": "udarcev-leontiy-savelyev-birth-1846-candidate",
+      "kind": "archive",
+      "title": "ГАТО 170/9/276, кадр446, л.33 об.–34, №73 · рождение Георгия Ударцова",
+      "url": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+      "note": "16 апреля1846 ОС родился, 1 мая крещён Георгий. Родители деревни Безботной крестьянин Леонтий Савельев Ударцов (перенос Леон-/тий проверен) и Александра Мартынова. В №18 кадр420 жена Ксенофонта Савельева Ударцова тоже названа Александрой Мартыновой. Имена мужей различны, не объединять. Возможен круг родни, но документ не устанавливает кровное родство."
+    },
+    {
+      "id": "udarcev-yakov-tarasov-birth-1846-candidate",
+      "kind": "archive",
+      "title": "ГАТО 170/9/276, кадр454, л.41 об.–42, №100 · рождение Елены Ударцовой",
+      "url": "https://cloud.mail.ru/public/5uh9/5CxNCGPBc",
+      "note": "20 мая1846 ОС родилась, 9 июня крещена Елена. Родители Дранишниковой Яков Тарасов Ударцов и Евдокия Алексеева. Сходство отчества, фамилии и деревни с Василием Тарасовым допускает гипотезу братьев, но общий отец не доказан, не объединять двух известных Тарасов."
     }
   ]
 }
