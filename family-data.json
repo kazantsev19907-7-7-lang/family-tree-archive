@@ -1404,7 +1404,7 @@
         },
         {
           "label": "Вероятные брат и сестра по уточнению семьи",
-          "value": "Виктор около 1931–2024 и Мария (годы не названы) — вероятные брат и сестра Валентина Михайловича, после уточнения родителей; прежнее предположение об отсутствии братьев не считать установленным. Документы пока не найдены.",
+          "value": "Виктор около 1931–2024 по семейным сведениям; принадлежность к братьям Валентина остаётся гипотезой. Мария позднее уточнена как сестра Михаила Никонова, не Валентина.",
           "evidence": [
             "family-kopylov-siblings-20261227"
           ]
@@ -26259,24 +26259,20 @@
       "death": "ок. 2024"
     },
     {
-      "id": "kopylov-maria-family-hypothesis",
-      "name": "Мария Копылова (предп.)",
-      "role": "Предполагаемая сестра Валентина",
+      "id": "maria-nikonova-martyshenko-family",
+      "name": "Мария Мартышенко (Никонова)",
+      "role": "Сестра Михаила Никонова",
       "branch": "maternal",
-      "status": "hypothesis",
+      "status": "family",
       "confidence": "medium",
-      "bio": "Имя сообщено семьёй; принадлежность именно к братьям и сёстрам Валентина Михайловича уточнена как вероятная. Фамилия предположительна, отчество и документальная родственная формула не установлены.",
+      "bio": "Семья уточнила, что Маруся была сестрой Михаила Михайловича Никонова; предположительно жена Петра Дмитриевича Мартышенко. Прежняя версия о принадлежности к Копыловым не подтверждена.",
       "evidence": [
-        "family-kopylov-siblings-20261227"
+        "family-nikonov-martyshenko-new-20261227"
       ],
-      "facts": [
-        {
-          "label": "Семейная версия",
-          "value": "Предполагаемая сестра Валентина Копылова. Подтверждение архивом ожидается.",
-          "evidence": [
-            "family-kopylov-siblings-20261227"
-          ]
-        }
+      "aliases": [
+        "Маруся Никонова",
+        "Мария Никонова",
+        "Маруся Мартышенко"
       ]
     },
     {
@@ -26294,7 +26290,8 @@
         "zuev-gulyaeva-marriage-1910",
         "zuev-gulyaeva-marriage-1910-duplicate",
         "zuev-vasily-birth-1910",
-        "zueva-maria-birth-death-1912"
+        "zueva-maria-birth-death-1912",
+        "zuev-alexander-birth-1888-candidate"
       ],
       "facts": [
         {
@@ -26314,6 +26311,14 @@
             "zueva-maria-birth-death-1912",
             "manzura-zueva-valentina-birth-1914-candidate",
             "manzura-zuev-filipp-birth-1917"
+          ]
+        },
+        {
+          "label": "Сильный кандидат на метрическую запись рождения",
+          "value": "Александр Васильев Зуев, род.27.09.1888 ст.ст. (09.10 н.ст.), Манзура, 21 год в январе1910. Василий Кириков (возможно Кириаков) и Матрона Яковлева названы родителями этого кандидата; тождество с супругом Варвары ещё проверяется.",
+          "evidence": [
+            "zuev-alexander-birth-1888-candidate",
+            "zuev-gulyaeva-marriage-1910"
           ]
         }
       ],
@@ -26426,9 +26431,19 @@
       "role": "Отец Варвары",
       "branch": "maternal",
       "status": "documented",
-      "bio": "Родитель Варвары Тимофеевны Гуляевой по метрике Манзуры за 1886 год.",
+      "bio": "Родитель Варвары Тимофеевны Гуляевой по метрике Манзуры за 1886 год. В акте рождения дочери Натальи прямо указана сдача в солдаты в 1876 году.",
       "evidence": [
-        "gulyaeva-varvara-birth-1886"
+        "gulyaeva-varvara-birth-1886",
+        "gulyaeva-natalya-birth-1876"
+      ],
+      "facts": [
+        {
+          "label": "Военная служба",
+          "value": "В записи рождения Натальи 13 августа 1876 ст.ст. Тимофей назван крестьянином Манзурской слободы, сданным в солдаты в 1876 году.",
+          "evidence": [
+            "gulyaeva-natalya-birth-1876"
+          ]
+        }
       ]
     },
     {
@@ -26439,7 +26454,11 @@
       "status": "documented",
       "bio": "Родитель Варвары Тимофеевны Гуляевой по метрике Манзуры за 1886 год.",
       "evidence": [
-        "gulyaeva-varvara-birth-1886"
+        "gulyaeva-varvara-birth-1886",
+        "gulyaeva-natalya-birth-1876"
+      ],
+      "aliases": [
+        "Саломонида Ивановна Гуляева"
       ]
     },
     {
@@ -26452,6 +26471,76 @@
       "bio": "Род.1 июля1889 ст.ст., Манзура, крещён2 июля. Родители Тимофей Иванович Гуляев и Соломония Ивановна.",
       "evidence": [
         "gulyaev-sergey-birth-1889"
+      ]
+    },
+    {
+      "id": "gulyaeva-natalya-timofeevna-1876",
+      "name": "Наталья Тимофеевна Гуляева",
+      "birth": "25.08.1876",
+      "branch": "maternal",
+      "status": "documented",
+      "role": "Сестра Варвары",
+      "bio": "13.08.1876 ст.ст., крещена15.08. Манзурской слободы крестьянин, сданный в 1876 году в солдаты Тимофей Иванов Гуляев и законная жена Саломонида Иванова.",
+      "evidence": [
+        "gulyaeva-natalya-birth-1876"
+      ]
+    },
+    {
+      "id": "gulyaev-gerasim-timofeevich-1879",
+      "name": "Герасим Тимофеевич Гуляев",
+      "birth": "16.03.1879",
+      "branch": "maternal",
+      "status": "documented",
+      "role": "Брат Варвары",
+      "bio": "04.03.1879 ст.ст., крещён05.03, Манзура. Тимофей Иванов Гуляев и Соломония Иванова.",
+      "evidence": [
+        "gulyaev-gerasim-birth-1879"
+      ]
+    },
+    {
+      "id": "gulyaeva-marfa-timofeevna-1880",
+      "name": "Марфа Тимофеевна Гуляева",
+      "birth": "07.07.1880",
+      "branch": "maternal",
+      "status": "documented",
+      "role": "Сестра Варвары",
+      "bio": "25.06.1880 ст.ст., крещена26.06, Манзура. Тимофей Иванов Гуляев и Соломония Иванова.",
+      "evidence": [
+        "gulyaeva-marfa-birth-1880"
+      ]
+    },
+    {
+      "id": "gulyaeva-kseniya-timofeevna-1883",
+      "name": "Ксения Тимофеевна Гуляева",
+      "birth": "1883",
+      "branch": "maternal",
+      "status": "documented",
+      "role": "Сестра Варвары",
+      "bio": "1883, ж.№10, р.20 числа кр.23, месяц пока требует уточнения. Манзура. Тимофей Иванов Гуляев и Соломония Иванова.",
+      "evidence": [
+        "gulyaeva-kseniya-birth-1883"
+      ]
+    },
+    {
+      "id": "tatyana-martyshenko-family-mother",
+      "name": "Татьяна (фамилия неизвестна)",
+      "role": "Мать Людмилы",
+      "branch": "maternal",
+      "status": "family",
+      "bio": "Имя матери Людмилы сообщено семьёй. Фамилия, даты и документальные сведения неизвестны.",
+      "evidence": [
+        "family-nikonov-martyshenko-new-20261227"
+      ]
+    },
+    {
+      "id": "olga-nikonova-family-hypothesis",
+      "name": "Ольга Никонова",
+      "role": "Возможная сестра Михаила",
+      "branch": "maternal",
+      "status": "hypothesis",
+      "bio": "По семейному сообщению, Ольга Никонова переехала в Мирный, Якутия. Предположительная сестра Михаила; точные даты неизвестны.",
+      "evidence": [
+        "family-nikonov-martyshenko-new-20261227"
       ]
     }
   ],
@@ -38183,19 +38272,6 @@
       ]
     },
     {
-      "from": "vgd-19",
-      "to": "kopylov-maria-family-hypothesis",
-      "type": "sibling",
-      "status": "hypothesis",
-      "confidence": "medium",
-      "origin": "family",
-      "visualDash": true,
-      "label": "Предполагаемая связь, со слов семьи; документально не установлена.",
-      "evidence": [
-        "family-kopylov-siblings-20261227"
-      ]
-    },
-    {
       "from": "zuev-alexander-vasilievich-manzura",
       "to": "zueva-varvara-timofeevna-manzura",
       "type": "spouse",
@@ -38408,6 +38484,162 @@
       "label": "По метрической записи 1889 года.",
       "evidence": [
         "gulyaev-sergey-birth-1889"
+      ]
+    },
+    {
+      "from": "gulyaev-timofey-ivanovich-manzura",
+      "to": "gulyaeva-natalya-timofeevna-1876",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive",
+      "label": "По метрическому акту.",
+      "evidence": [
+        "gulyaeva-natalya-birth-1876"
+      ]
+    },
+    {
+      "from": "gulyaeva-solomoniya-ivanovna-manzura",
+      "to": "gulyaeva-natalya-timofeevna-1876",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive",
+      "label": "По метрическому акту.",
+      "evidence": [
+        "gulyaeva-natalya-birth-1876"
+      ]
+    },
+    {
+      "from": "gulyaev-timofey-ivanovich-manzura",
+      "to": "gulyaev-gerasim-timofeevich-1879",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive",
+      "label": "По метрическому акту.",
+      "evidence": [
+        "gulyaev-gerasim-birth-1879"
+      ]
+    },
+    {
+      "from": "gulyaeva-solomoniya-ivanovna-manzura",
+      "to": "gulyaev-gerasim-timofeevich-1879",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive",
+      "label": "По метрическому акту.",
+      "evidence": [
+        "gulyaev-gerasim-birth-1879"
+      ]
+    },
+    {
+      "from": "gulyaev-timofey-ivanovich-manzura",
+      "to": "gulyaeva-marfa-timofeevna-1880",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive",
+      "label": "По метрическому акту.",
+      "evidence": [
+        "gulyaeva-marfa-birth-1880"
+      ]
+    },
+    {
+      "from": "gulyaeva-solomoniya-ivanovna-manzura",
+      "to": "gulyaeva-marfa-timofeevna-1880",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive",
+      "label": "По метрическому акту.",
+      "evidence": [
+        "gulyaeva-marfa-birth-1880"
+      ]
+    },
+    {
+      "from": "gulyaev-timofey-ivanovich-manzura",
+      "to": "gulyaeva-kseniya-timofeevna-1883",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive",
+      "label": "По метрическому акту.",
+      "evidence": [
+        "gulyaeva-kseniya-birth-1883"
+      ]
+    },
+    {
+      "from": "gulyaeva-solomoniya-ivanovna-manzura",
+      "to": "gulyaeva-kseniya-timofeevna-1883",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive",
+      "label": "По метрическому акту.",
+      "evidence": [
+        "gulyaeva-kseniya-birth-1883"
+      ]
+    },
+    {
+      "from": "tatyana-martyshenko-family-mother",
+      "to": "vgd-20",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "family",
+      "label": "Мать по семейному свидетельству.",
+      "evidence": [
+        "family-nikonov-martyshenko-new-20261227"
+      ]
+    },
+    {
+      "from": "mikhail-nikonov-adoptive",
+      "to": "maria-nikonova-martyshenko-family",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "family",
+      "label": "Сестра Михаила по семейному свидетельству.",
+      "evidence": [
+        "family-nikonov-martyshenko-new-20261227"
+      ]
+    },
+    {
+      "from": "maria-nikonova-martyshenko-family",
+      "to": "pyotr-dmitrievich-martyshenko-family",
+      "type": "spouse",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "visualDash": true,
+      "origin": "family",
+      "label": "Вероятные супруги по семейному сообщению.",
+      "evidence": [
+        "family-nikonov-martyshenko-new-20261227"
+      ]
+    },
+    {
+      "from": "mikhail-nikonov-adoptive",
+      "to": "olga-nikonova-family-hypothesis",
+      "type": "sibling",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "visualDash": true,
+      "origin": "family",
+      "label": "Вероятная сестра, точная родственная связь уточняется.",
+      "evidence": [
+        "family-nikonov-martyshenko-new-20261227"
       ]
     }
   ],
@@ -43720,7 +43952,7 @@
       "id": "family-kopylov-siblings-20261227",
       "kind": "family",
       "title": "Семейное уточнение 27.12.2026 · вероятные брат и сестра Валентина Копылова",
-      "note": "Сначала сообщалось, что у Валентина были сёстры, братьев вроде не было. Позднее названы Виктор 1931 и сестра Мария, первоначально по ошибке отнесены к Никоновым; Кирилл уточнил «да, скорее всего» это брат и сестра Валентина Копылова. Виктор умер приблизительно в 2024. Фамилии/отчества родных не подтверждены актами, имя сестры Марии без года. Это рабочая гипотеза семьи, не установленное документальное родство."
+      "note": "Сначала сообщалось, что у Валентина были сёстры, братьев вроде не было. Позднее названы Виктор 1931 и сестра Мария, первоначально по ошибке отнесены к Никоновым; Кирилл уточнил «да, скорее всего» это брат и сестра Валентина Копылова. Виктор умер приблизительно в 2024. Фамилии/отчества родных не подтверждены актами, имя сестры Марии без года. Это рабочая гипотеза семьи, не установленное документальное родство. Позднее семья уточнила, что Маруся была сестрой Михаила Никонова; не считать её сестрой Валентина. Принадлежность Виктора уточняется."
     },
     {
       "id": "nikonov-award-r1933-1957-request",
@@ -43809,6 +44041,47 @@
       "title": "ГАИО 50/9/491 ск264 №38 · Сергий Тимофеевич Гуляев",
       "url": "https://ya.ru/archive/catalog/afcb3247-9a57-452f-95cb-cd508f657558/264",
       "note": "Манзура, р.1 июля 1889 ст.ст., кр.2 июля; родители крестьянин Тимофей Иванов Гуляев и законная жена Соломония Иванова. Те же родители, что у Варвары в1886."
+    },
+    {
+      "id": "gulyaeva-natalya-birth-1876",
+      "kind": "archive",
+      "title": "ГАИО 50/9/486 ск257 №82 · Наталья Гуляева",
+      "note": "13.08.1876 ст.ст., крещена15.08. Манзурской слободы крестьянин, сданный в 1876 году в солдаты Тимофей Иванов Гуляев и законная жена Саломонида Иванова.",
+      "url": "https://ya.ru/archive/catalog/a1ebb125-e786-4c88-9762-cb82e5d6120c/257"
+    },
+    {
+      "id": "gulyaev-gerasim-birth-1879",
+      "kind": "archive",
+      "title": "ГАИО 50/9/487 ск358 №24 · Герасим Гуляев",
+      "note": "04.03.1879 ст.ст., крещён05.03, Манзура. Тимофей Иванов Гуляев и Соломония Иванова.",
+      "url": "https://ya.ru/archive/catalog/8897f2ef-e766-4e30-b898-b2cfe803602a/358"
+    },
+    {
+      "id": "gulyaeva-marfa-birth-1880",
+      "kind": "archive",
+      "title": "ГАИО 50/9/488 ск33 №42 · Марфа Гуляева",
+      "note": "25.06.1880 ст.ст., крещена26.06, Манзура. Тимофей Иванов Гуляев и Соломония Иванова.",
+      "url": "https://ya.ru/archive/catalog/002bb8f7-ea61-45d2-b6c8-574890ede5a6/33"
+    },
+    {
+      "id": "gulyaeva-kseniya-birth-1883",
+      "kind": "archive",
+      "title": "ГАИО 50/9/490 ск8 №10 · Ксения Гуляева",
+      "note": "1883, ж.№10, р.20 числа кр.23, месяц пока требует уточнения. Манзура. Тимофей Иванов Гуляев и Соломония Иванова.",
+      "url": "https://ya.ru/archive/catalog/1c30f437-4e1f-4dd8-80a7-d6556b951f5a/8"
+    },
+    {
+      "id": "zuev-alexander-birth-1888-candidate",
+      "kind": "archive",
+      "title": "ГАИО 50/9/491 ск187 №65 · Александр Васильев Зуев, 1888",
+      "note": "27.09.1888 ст.ст. (09.10 н.ст.), крещён28.09, Манзура. Отец Василий Кириков, возможное чтение Кириаков; мать Матрона Яковлева. Помета призыва1909. Возраст 21 в январе1910 совпадает, но существуют другие однофамильцы; отождествление ещё проверяется.",
+      "url": "https://ya.ru/archive/catalog/afcb3247-9a57-452f-95cb-cd508f657558/187"
+    },
+    {
+      "id": "family-nikonov-martyshenko-new-20261227",
+      "kind": "family",
+      "title": "Семейное уточнение о родстве Никоновых и Мартышенко · 27.12.2026",
+      "note": "Семья сообщила: мать Людмилы звали Татьяна; Маруся (Мария) Никонова — сестра Михаила Михайловича, предположительно жена Петра Дмитриевича Мартышенко; после брака фамилия Мартышенко. Также упомянута Ольга Никонова, возможная сестра Михаила, переехавшая в Мирный, Якутия. Сведения о браке и точном родстве требуют документов."
     }
   ]
 }

@@ -133,6 +133,16 @@
       if(component.has(start)||children.some(c=>component.has(c)))continue;
       for(const member of component)connected.set(member,connected.get(member)+delta);
     }
+    // A cross-marriage can close an otherwise independent adoptive component. Reconcile
+    // sibling cohorts after the component shifts, only where co-adopters share their children.
+    for(const [id,children] of adoptionParents){if(id===start||children.length<2)continue;
+      const target=1+Math.max(...children.map(c=>connected.get(c))),oldRank=connected.get(id);
+      if(target<=oldRank||![...adoptionParents].some(([other,kids])=>other!==id&&connected.get(other)>=target&&children.every(c=>kids.includes(c))))continue;
+      const cohort=new Set([id]),pending=[id];
+      for(let i=0;i<pending.length;i++)for(const r of adj.get(pending[i])||[]){if(r.type!=="sibling")continue;const other=r.from===pending[i]?r.to:r.from;if(connected.get(other)!==oldRank||cohort.has(other)||other===start)continue;cohort.add(other);pending.push(other);}
+      if([...cohort].some(member=>(adj.get(member)||[]).some(r=>{const other=r.from===member?r.to:r.from;if(cohort.has(other)||!connected.has(other))return false;if(r.type==="parent")return connected.get(other)!==target+(r.from===member?-1:1);if(r.type==="spouse")return connected.get(other)!==target;return false;})))continue;
+      for(const member of cohort)connected.set(member,target);
+    }
     const result={nodes:queue.map(id=>people.get(id)),edges:eligible.filter(r=>connected.has(r.from)&&connected.has(r.to)),depth:connected,start};if(!allowed)graphMemo.set(key,result);return result;
   }
   function identityAliasMap(edges=rels,workingOnly=false){
@@ -206,7 +216,8 @@
     const levels=[...new Set(g.depth.values())].sort((a,b)=>b-a),rowIndex=new Map(levels.map((v,i)=>[v,i])),rows=levels.map(l=>g.nodes.filter(p=>g.depth.get(p.id)===l));
     const lanes=familyLanes(g,detached),byID=new Map(g.nodes.map(p=>[p.id,p])),neigh=new Map(g.nodes.map(p=>[p.id,[]])),same=[],vertical=[];
     const avg=a=>a.reduce((n,x)=>n+x,0)/Math.max(1,a.length);
-    for(const [i,e] of g.edges.entries()){const a=rowIndex.get(g.depth.get(e.from)),b=rowIndex.get(g.depth.get(e.to)),rec={...e,i,a,b};if(a===b)same.push(rec);else{vertical.push(rec);neigh.get(e.from)?.push(e.to);neigh.get(e.to)?.push(e.from);}}
+    const shownRelations=new Set(mapVisibleEdges(g.edges));
+    for(const [i,e] of g.edges.entries()){const a=rowIndex.get(g.depth.get(e.from)),b=rowIndex.get(g.depth.get(e.to)),rec={...e,i,a,b,suppressed:!shownRelations.has(e)};if(a===b)same.push(rec);else{vertical.push(rec);neigh.get(e.from)?.push(e.to);neigh.get(e.to)?.push(e.from);}}
     const buses=[],otherVertical=[];
     for(let ri=0;ri<levels.length-1;ri++){
       const byChild=new Map();
@@ -314,6 +325,21 @@
         const i=wifeUnit.ids.indexOf(wife),j=wifeUnit.ids.indexOf(anchor);[wifeUnit.ids[i],wifeUnit.ids[j]]=[wifeUnit.ids[j],wifeUnit.ids[i]];
       }
     }
+    // Keep an adoptive couple at the edge of the documented sibling cohort. Otherwise the
+    // biological parent bus spans over the unrelated partner, suggesting that partner is also
+    // the parents' child. The whole pair still stays adjacent and the data remain untouched.
+    for(const cluster of allClusters){if(cluster.units.length<2)continue;
+      const units=new Set(cluster.units),candidates=[];
+      for(const bus of buses.filter(b=>b.row===cluster.row-1&&b.type==="parent")){
+        const members=new Set(bus.children.filter(id=>units.has(unitByID.get(id))));if(members.size<2)continue;
+        for(const u of cluster.units){if(u.ids.length!==2)continue;const blood=u.ids.filter(id=>members.has(id));if(blood.length!==1)continue;
+          if(!buses.some(b=>b.row===cluster.row&&b.type==="step_parent"&&u.ids.every(id=>b.parents.includes(id))&&b.edges.every(e=>e.origin==="family_adoption"&&e.status==="confirmed")))continue;
+          candidates.push({unit:u,child:blood[0],partner:u.ids.find(id=>id!==blood[0])});}
+      }
+      if(candidates.length!==1)continue;const {unit,child,partner}=candidates[0],ids=idsOf(cluster),left=Math.min(...ids.map(id=>pos.get(id)))-nw/2,center=left+clusterWidth(cluster)/2;
+      const otherChildren=[...new Set(g.edges.filter(e=>unit.ids.includes(e.from)&&["family_adoption","family_care"].includes(e.origin)).map(e=>e.to))];
+      const right=avg(otherChildren.map(id=>pos.get(id)))>=center;cluster.units=cluster.units.filter(u=>u!==unit);if(right){cluster.units.push(unit);unit.ids=[child,partner];}else{cluster.units.unshift(unit);unit.ids=[partner,child];}assignCluster(cluster,left);
+    }
     const ordered=rows.map((_,ri)=>laneKeys.flatMap(l=>buckets[ri].get(l).flatMap(idsOf)));
 
     // Keep household placement unchanged, but never let a possible identity projection
@@ -332,7 +358,7 @@
     const cx=id=>Math.round(pos.get(id)-nw/2)+nw/2;
     const addRef=(table,id,key,aim)=>{if(!table.has(id))table.set(id,[]);if(!table.get(id).some(r=>r.key===key))table.get(id).push({key,aim});};
     for(const b of drawingBuses){const key="b"+b.id,childMean=avg(b.children.map(cx)),parentMean=avg(b.parents.map(cx));for(const p of b.parents)addRef(bottomRefs,p,key,childMean);for(const c of b.children)addRef(topRefs,c,key,parentMean);}
-    for(let ri=0;ri<ordered.length;ri++){const ind=new Map(ordered[ri].map((id,i)=>[id,i]));for(const e of same.filter(e=>e.a===ri)){
+    for(let ri=0;ri<ordered.length;ri++){const ind=new Map(ordered[ri].map((id,i)=>[id,i]));for(const e of same.filter(e=>e.a===ri&&!e.suppressed)){
       if(Math.abs(ind.get(e.from)-ind.get(e.to))===1&&["spouse","sibling"].includes(e.type)){e.direct=true;continue;}
       const key="s"+e.i;addRef(topRefs,e.from,key,cx(e.to));addRef(topRefs,e.to,key,cx(e.from));
     }}
@@ -340,11 +366,11 @@
     // Same pair can raise mother and granddaughter; the shared connector does not imply blood kinship.
     const localFamilies=new Map(),localEdgeKeys=new Map();
     for(const e of otherVertical){
-      if(e.a>=e.b||e.b-e.a<2||e.status!=="confirmed"||!["family_adoption","family_care"].includes(e.origin))continue;
+      if(e.suppressed||e.a>=e.b||e.b-e.a<2||e.status!=="confirmed"||!["family_adoption","family_care"].includes(e.origin))continue;
       const k=e.origin+"|"+e.to+"|"+e.a+"|"+e.b;if(!localFamilies.has(k))localFamilies.set(k,{key:"local"+e.i,edges:[],a:e.a,b:e.b,child:e.to});const family=localFamilies.get(k);family.edges.push(e);localEdgeKeys.set(e.i,family.key);
     }
     for(const f of localFamilies.values()){f.parents=[...new Set(f.edges.map(e=>e.from))];for(const id of f.parents)addRef(bottomRefs,id,f.key,cx(f.child));addRef(topRefs,f.child,f.key,avg(f.parents.map(cx)));}
-    for(const e of otherVertical){if(localEdgeKeys.has(e.i))continue;const upper=e.a<e.b?e.from:e.to,lower=upper===e.from?e.to:e.from,key="v"+e.i;addRef(bottomRefs,upper,key,cx(lower));addRef(topRefs,lower,key,cx(upper));}
+    for(const e of otherVertical){if(e.suppressed||localEdgeKeys.has(e.i))continue;const upper=e.a<e.b?e.from:e.to,lower=upper===e.from?e.to:e.from,key="v"+e.i;addRef(bottomRefs,upper,key,cx(lower));addRef(topRefs,lower,key,cx(upper));}
     for(const [side,table] of [["t",topRefs],["b",bottomRefs]])for(const [id,refs] of table){
       refs.sort((a,b)=>a.aim-b.aim||a.key.localeCompare(b.key));const spacing=refs.length>1?Math.min(48,(nw-44)/(refs.length-1)):0;
       refs.forEach((r,i)=>portByKey.set(side+"|"+id+"|"+r.key,Math.round(cx(id)+(i-(refs.length-1)/2)*spacing)));
@@ -375,7 +401,7 @@
       return Math.max(tracks.length,0);
     });
     const rowLanes=ordered.map((ids,ri)=>{
-      const rs=same.filter(e=>e.a===ri&&!e.direct),tracks=[];
+      const rs=same.filter(e=>e.a===ri&&!e.direct&&!e.suppressed),tracks=[];
       for(const e of rs){const key="s"+e.i,a=port("t",e.from,key),b=port("t",e.to,key),lo=Math.min(a,b),hi=Math.max(a,b);let t=tracks.findIndex(ts=>ts.every(x=>hi+18<x.lo||lo-18>x.hi));if(t<0)t=tracks.length;e.track=t;if(!tracks[t])tracks[t]=[];tracks[t].push({lo,hi,e});}
       return tracks.length;
     });
@@ -391,19 +417,21 @@
         edgeList.push({...e,d,qx,qy,busId:b.id,routeId:key,showQuestion});
       }
     }
-    for(const e of same){const a=coords.get(e.from),b=coords.get(e.to),key="s"+e.i,ax=port("t",e.from,key),bx=port("t",e.to,key),l=a.x<=b.x?a:b,r=l===a?b:a;let d,qx,qy;if(e.direct){qx=(l.x+nw+r.x)/2;qy=l.y+nh/2;d=`M${l.x+nw} ${qy} H${r.x}`;}else{const ty=rowY[e.a]-24-e.track*28;d=`M${ax} ${a.y} V${ty} H${bx} V${b.y}`;qx=(ax+bx)/2;qy=ty;}edgeList.push({...e,d,qx,qy,routeId:key});}
+    for(const e of same){if(e.suppressed){edgeList.push({...e,d:"",routeId:"suppressed"+e.i});continue;}const a=coords.get(e.from),b=coords.get(e.to),key="s"+e.i,ax=port("t",e.from,key),bx=port("t",e.to,key),l=a.x<=b.x?a:b,r=l===a?b:a;let d,qx,qy;if(e.direct){qx=(l.x+nw+r.x)/2;qy=l.y+nh/2;d=`M${l.x+nw} ${qy} H${r.x}`;}else{const ty=rowY[e.a]-24-e.track*28;d=`M${ax} ${a.y} V${ty} H${bx} V${b.y}`;qx=(ax+bx)/2;qy=ty;}edgeList.push({...e,d,qx,qy,routeId:key});}
     // The local corridor bypasses intermediate cards, not the whole pedigree. Keep distinct
     // routes for a confirmed adoptive relationship and for upbringing without legal adoption.
     const usedLocal=[],localGroups=[...localFamilies.values()].sort((a,b)=>a.a-b.a||a.b-b.b||cx(a.child)-cx(b.child));
     for(const [i,f] of localGroups.entries()){
       const parents=f.parents.map(id=>coords.get(id)),child=coords.get(f.child),x2=port("t",f.child,f.key),xs=f.parents.map(id=>port("b",id,f.key)),y1=parents[0].y+nh,y2=child.y,aim=avg([...xs,x2]);
-      const blockers=[...coords.values()].filter(c=>c.row>f.a&&c.row<f.b),safe=x=>x>14&&x<ww-14&&blockers.every(c=>x<c.x-11||x>c.x+c.w+11)&&usedLocal.every(u=>u.b<=f.a||u.a>=f.b||Math.abs(x-u.x)>14);
-      const candidates=[Math.round(aim),...blockers.flatMap(c=>[c.x-16,c.x+c.w+16]),...usedLocal.flatMap(u=>[u.x-17,u.x+17])].filter(safe).sort((a,b)=>Math.abs(a-aim)-Math.abs(b-aim));
-      const side=candidates[0]??Math.round(aim);usedLocal.push({a:f.a,b:f.b,x:side});
+      const blockers=[...coords.values()].filter(c=>c.row>f.a&&c.row<f.b),households=allClusters.filter(c=>c.row>f.a&&c.row<f.b).map(c=>{const xs=idsOf(c).map(id=>coords.get(id).x);return {x:Math.min(...xs)-17,w:Math.max(...xs)+nw-Math.min(...xs)+34};});
+      // Prefer a free corridor BETWEEN households, not a narrow gap inside a sibling/couple group.
+      // If the local lane is dense, fall back to a safe gap between individual cards.
+      const choose=obstacles=>{const safe=x=>x>14&&x<ww-14&&obstacles.every(c=>x<c.x-11||x>c.x+c.w+11)&&usedLocal.every(u=>u.b<=f.a||u.a>=f.b||Math.abs(x-u.x)>14);return [Math.round(aim),...obstacles.flatMap(c=>[c.x-16,c.x+c.w+16]),...usedLocal.flatMap(u=>[u.x-21,u.x+21])].filter(safe).sort((a,b)=>Math.abs(a-aim)-Math.abs(b-aim))[0];};
+      const side=choose(households)??choose(blockers)??ww-45-i*14;usedLocal.push({a:f.a,b:f.b,x:side});
       const top=y1+16+(i%3)*12,bottom=y2-18-(i%3)*12;
       for(const e of f.edges){const x1=port("b",e.from,f.key);edgeList.push({...e,d:`M${x1} ${y1}V${top}H${side}V${bottom}H${x2}V${y2}`,qx:side,qy:(y1+y2)/2,routeId:f.key});}
     }
-    for(const [i,e] of otherVertical.entries()){if(localEdgeKeys.has(e.i))continue;const a=coords.get(e.from),b=coords.get(e.to),u=a.row<b.row?a:b,l=u===a?b:a,upper=u===a?e.from:e.to,lower=u===a?e.to:e.from,key="v"+e.i,x1=port("b",upper,key),x2=port("t",lower,key),y1=u.y+nh,y2=l.y,side=ww-45-i*14;edgeList.push({...e,d:`M${x1} ${y1}V${y1+17}H${side}V${y2-19}H${x2}V${y2}`,qx:side,qy:(y1+y2)/2,routeId:key});}
+    for(const [i,e] of otherVertical.entries()){if(e.suppressed){edgeList.push({...e,d:"",routeId:"suppressed"+e.i});continue;}if(localEdgeKeys.has(e.i))continue;const a=coords.get(e.from),b=coords.get(e.to),u=a.row<b.row?a:b,l=u===a?b:a,upper=u===a?e.from:e.to,lower=u===a?e.to:e.from,key="v"+e.i,x1=port("b",upper,key),x2=port("t",lower,key),y1=u.y+nh,y2=l.y,side=ww-45-i*14;edgeList.push({...e,d:`M${x1} ${y1}V${y1+17}H${side}V${y2-19}H${x2}V${y2}`,qx:side,qy:(y1+y2)/2,routeId:key});}
 
     // At every independent crossing (including a T-shaped contact), insert a short break in the
     // less certain line. The foreground line is uninterrupted, so no false junction is implied.
