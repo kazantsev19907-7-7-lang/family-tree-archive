@@ -259,3 +259,24 @@ body{background:linear-gradient(180deg,#f7f1e7 0,#f2ecdf 100%);color:var(--ink)}
 .map-card.ped-card.ped-projected-representative{border:2px solid #6a9290;border-top:4px solid #3d7785;background:#f6faf8}.map-card.ped-card.ped-projected-representative>.ped-card-patronymic{color:#2e7078;font-weight:800}.ped-edge.projected-identity-edge{stroke:#3d7785;stroke-width:2.5;stroke-dasharray:6 5;stroke-linecap:round}.ped-legend .legend-identity{border-top:2px dashed #3d7785}
 
 .map-card.ped-card.ped-working-identity>.ped-card-patronymic{color:#856328;font-weight:800}.map-card.ped-card.ped-working-identity{border-top:3px solid #aa8747}
+/* Tree projection: a single mode switch hides the correct elements without per-node writes. */
+#desktop-chart[data-map-mode="main"] [data-map-part="archive"],
+#desktop-chart[data-map-mode="main"] [data-map-part="all"],
+#desktop-chart[data-map-mode="archive"] [data-map-part="main"],
+#desktop-chart[data-map-mode="archive"] [data-map-part="all"]{display:none!important}
+.ped-mobile-options,.ped-expand-label{display:none!important}
+@media(max-width:760px){
+ .ped-viewport .desktop-chart{height:clamp(340px,76dvh,850px);max-height:none}
+ .ped-expand-label{display:inline!important;white-space:nowrap}.ped-toolbar .expand-button{width:auto;min-width:40px;padding-inline:8px;gap:4px}.ped-toolbar .expand-button svg{width:13px;height:13px}
+ .pedigree-surface.ped-expanded{position:fixed;inset:0;z-index:90;box-sizing:border-box;width:100%;height:100vh;height:100dvh;max-height:none;background:#f6f1e4;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);overflow:hidden}
+ .ped-expanded .ped-footer,.ped-expanded:not(.ped-tools-open) .ped-top,.ped-expanded:not(.ped-tools-open) .ped-modebar,.ped-expanded:not(.ped-tools-open) .ped-toolbar .ped-jump,.ped-expanded:not(.ped-tools-open) .ped-toolbar .ped-find{display:none!important}
+ .ped-expanded .ped-mobile-options{display:inline-flex!important}.ped-expanded .ped-toolbar{display:flex;flex-flow:row wrap;gap:4px;padding:4px 5px}
+ .ped-expanded .ped-toolbar .zoom-tools{display:flex;width:100%;align-items:center;justify-content:space-between;gap:2px;order:-1}
+ .ped-expanded .ped-toolbar .zoom-tools button{min-height:40px;min-width:29px;font-size:.75rem;padding-inline:5px}
+ .ped-expanded .ped-toolbar .zoom-tools .expand-button{background:#234c3c;color:white}
+ .ped-expanded .ped-toolbar .expand-button svg{display:none}.ped-expanded .ped-toolbar .ped-find{flex:1 1 36%}.ped-expanded .ped-toolbar .ped-jump{flex:1 1 36%}
+ .ped-expanded .ped-viewport{display:flex;flex:1 1 0;min-height:0}.pedigree-surface.ped-expanded .ped-viewport .desktop-chart{flex:1 1 auto;height:100%;max-height:none;min-height:0}
+}
+
+/* Family care is not a legal adoption or a blood relationship. */
+.ped-edge.family-care-edge{stroke:#976ba2;stroke-dasharray:3 5;stroke-width:2.4}.ped-legend .legend-care{border-top:2.5px dotted #976ba2}

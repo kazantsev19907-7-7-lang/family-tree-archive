@@ -7,7 +7,8 @@
   <title>Казанцевы · Семейный архив</title>
   <meta name="description" content="Личный семейный архив: родословное древо, картотека и источники.">
   <link rel="icon" href="./mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./style.css"><script defer src="./app.js"></script>
+  <link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./geo-vendor/leaflet.css"><link rel="stylesheet" href="./geo-map.css">
+  <script defer src="./geo-vendor/leaflet.js"></script><script defer src="./geo-land.js"></script><script defer src="./geo-records.js"></script><script defer src="./geo-map.js"></script><script defer src="./app.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
@@ -19,7 +20,7 @@
       <div class="cover-copy"><div class="eyebrow cover-kicker">Личный семейный архив</div><h1>Казанцевы</h1><p>Поколения, семейные истории и подлинные документы</p></div>
       <img class="cover-tree" src="./oak.svg" width="535" height="208" alt="">
   </div></div>
-  <nav class="tabs-wrap" aria-label="Разделы семейного архива"><div class="wrap tabs"><a href="#tree" data-tab="tree" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 9v5M5 18v-4h14v4"/><rect x="9" y="3" width="6" height="6" rx="1"/><rect x="2.5" y="17" width="5" height="4" rx=".8"/><rect x="16.5" y="17" width="5" height="4" rx=".8"/></svg>Древо</a><a href="#people" data-tab="people"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="5" y="3" width="15" height="18" rx="2"/><path d="M3 7h3m-3 5h3m-3 5h3m3-1c.9-3.1 5.2-3.1 6.1 0"/><circle cx="12" cy="9" r="2.2"/></svg>Картотека</a><a href="#sources" data-tab="sources"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5.5c2.8-1 5.9-.5 9 2 3.1-2.5 6.2-3 9-2v13c-2.8-1-5.9-.5-9 2-3.1-2.5-6.2-3-9-2zM12 7.5v13"/></svg>Источники</a></div></nav>
+  <nav class="tabs-wrap" aria-label="Разделы семейного архива"><div class="wrap tabs"><a href="#tree" data-tab="tree" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 9v5M5 18v-4h14v4"/><rect x="9" y="3" width="6" height="6" rx="1"/><rect x="2.5" y="17" width="5" height="4" rx=".8"/><rect x="16.5" y="17" width="5" height="4" rx=".8"/></svg>Древо</a><a href="#people" data-tab="people"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="5" y="3" width="15" height="18" rx="2"/><path d="M3 7h3m-3 5h3m-3 5h3m3-1c.9-3.1 5.2-3.1 6.1 0"/><circle cx="12" cy="9" r="2.2"/></svg>Картотека</a><a href="#map" data-tab="map"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21s7-6.3 7-12a7 7 0 0 0-14 0c0 5.7 7 12 7 12z"/><circle cx="12" cy="9" r="2.3"/></svg>Карта</a><a href="#sources" data-tab="sources"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5.5c2.8-1 5.9-.5 9 2 3.1-2.5 6.2-3 9-2v13c-2.8-1-5.9-.5-9 2-3.1-2.5-6.2-3-9-2zM12 7.5v13"/></svg>Источники</a></div></nav>
   <main class="wrap main" id="main" tabindex="-1">
     <div id="app"><p class="loading" role="status">Открываем семейный архив…</p></div>
     <noscript><p>Для интерактивного древа включите JavaScript. <a href="./family-data.json">Открыть текстовые данные архива (JSON)</a>.</p></noscript>
