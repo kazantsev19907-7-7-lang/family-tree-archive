@@ -18453,6 +18453,16 @@
       "status": "family",
       "evidence": [
         "family-mikhail-anisiya"
+      ],
+      "facts": [
+        {
+          "label": "Отдельная архивная Анисия 1915",
+          "value": "У Дмитрия Ивановича Парфёнова и Матроны Михайловны есть дочь Анисия1915. Если Михаил1927 окажется сыном Егора Ивановича из двора173, архивная Анисия будет его двоюродной, а не родной сестрой. Ни отцовство Михаила, ни тождество Анисий не доказаны; карточки и семьи не объединены.",
+          "evidence": [
+            "kuda-parfenov-house173-1903",
+            "kuda-parfenov-anisiya-birth-1915"
+          ]
+        }
       ]
     },
     {
@@ -22364,7 +22374,7 @@
       "id": "kuda-parfenov-egor-ivanovich-1922",
       "name": "Егор Иванович Парфёнов",
       "role": "Куда · отдельная архивная семья",
-      "bio": "Супруг Иустины (Иустинии, Устиньи) Афанасьевны Хлызовой. В браке1906 записан Георгием Ивановым Парфёновым19, в1922 Егором37. Документально установлены четыре ребёнка 1911–1922; Алексей назван пятым ребёнком. Не отождествлён с предполагаемым отцом Михаила1927.",
+      "bio": "Супруг Иустины (Иустинии, Устиньи) Афанасьевны Хлызовой. В браке1906 записан Георгием Ивановым Парфёновым19, в1922 Егором37. Документально установлены четыре ребёнка 1911–1922; Алексей назван пятым ребёнком. Не отождествлён с предполагаемым отцом Михаила1927. В дворе173 Куды Георгий17, сын Ивана Михайлова Парфёнова46 и Татьяны Алексеевой46. Возраст17 в1903 и19 в1906, ФИО и место согласуются. Прямого доказательства связи с Михаилом1927 нет.",
       "branch": "unknown",
       "status": "documented",
       "confidence": "high",
@@ -22375,7 +22385,8 @@
         "kuda-parfenov-egor-ivanov-alexey-birth-1922",
         "kuda-parfenov-egor-iustina-marriage-1906",
         "kuda-parfenov-egor-ivanov-witness-1907-36",
-        "kuda-parfenov-egor-ivanov-witness-1907-42"
+        "kuda-parfenov-egor-ivanov-witness-1907-42",
+        "kuda-parfenov-house173-1903"
       ],
       "birth": "ок. 1885",
       "dateNote": "Возраст19 в браке15.01.1906 ст.ст. (~1886–1887), 37 в акте1922 (~1884–1885). Точная дата рождения не установлена.",
@@ -22398,6 +22409,14 @@
             "kuda-parfenov-egor-ivanov-witness-1907-36",
             "kuda-parfenov-egor-ivanov-witness-1907-42"
           ]
+        },
+        {
+          "label": "Родители и семья в исповедной росписи 1903",
+          "value": "В дворе173 Куды Георгий17, сын Ивана Михайлова Парфёнова46 и Татьяны Алексеевой46. Возраст17 в1903 и19 в1906, ФИО и место согласуются. Прямого доказательства связи с Михаилом1927 нет.",
+          "evidence": [
+            "kuda-parfenov-house173-1903",
+            "kuda-parfenov-egor-iustina-marriage-1906"
+          ]
         }
       ]
     },
@@ -22405,7 +22424,7 @@
       "id": "kuda-parfenova-iustiniya-afanasievna-1922",
       "name": "Иустиния Афанасьевна Парфёнова",
       "role": "Куда · отдельная архивная семья",
-      "bio": "Супруга Егора (Георгия) Ивановича. Девичья фамилия установлена по браку1906: Иустина Афанасьева Хлызова22, из Куды. В метриках детей Иустиния, в1922 Устинья39. Связь с Михаилом1927 не установлена.",
+      "bio": "Супруга Егора (Георгия) Ивановича. Девичья фамилия установлена по браку1906: Иустина Афанасьева Хлызова22, из Куды. В метриках детей Иустиния, в1922 Устинья39. Связь с Михаилом1927 не установлена. В Куде в дворе245 Иустина19, дочь Афанасия Симеонова Хлызова49 и Наталии Михаиловой41. Возраст, отчество и девичья фамилия согласуются с невестой Иустиной Афанасьевой Хлызовой22 в1906; тождество сильное, не доказано родство с Михаилом1927.",
       "branch": "unknown",
       "status": "documented",
       "confidence": "high",
@@ -22414,7 +22433,8 @@
         "kuda-parfenov-egor-ivanov-dimitry-birth-1912",
         "kuda-parfenov-egor-ivanov-anna-birth-1920",
         "kuda-parfenov-egor-ivanov-alexey-birth-1922",
-        "kuda-parfenov-egor-iustina-marriage-1906"
+        "kuda-parfenov-egor-iustina-marriage-1906",
+        "kuda-khlyzov-house245-1903"
       ],
       "birth": "ок. 1883",
       "dateNote": "Возраст22 в браке15.01.1906 ст.ст. (~1883–1884), 39 в акте1922 (~1882–1883). Точная дата рождения не установлена.",
@@ -22429,6 +22449,14 @@
           "label": "Венчание 1906 · девичья фамилия установлена",
           "value": "15.01.1906 ст.ст. = 28.01.1906 н.ст., Куда. Георгий Иванов Парфёнов19 и девица Иустина Афанасьева Хлызова22, оба из Куды и первым браком. Имена, отчества, место и возраст согласуются с последующими актами этой пары. Это отдельная архивная семья, связь с Михаилом1927 и Анисией не доказана.",
           "evidence": [
+            "kuda-parfenov-egor-iustina-marriage-1906"
+          ]
+        },
+        {
+          "label": "Родители и семья в исповедной росписи 1903",
+          "value": "В Куде в дворе245 Иустина19, дочь Афанасия Симеонова Хлызова49 и Наталии Михаиловой41. Возраст, отчество и девичья фамилия согласуются с невестой Иустиной Афанасьевой Хлызовой22 в1906; тождество сильное, не доказано родство с Михаилом1927.",
+          "evidence": [
+            "kuda-khlyzov-house245-1903",
             "kuda-parfenov-egor-iustina-marriage-1906"
           ]
         }
@@ -22520,6 +22548,279 @@
       ],
       "birth": "03.05.1834",
       "dateNote": "21.04.1834 ст.ст. = 03.05.1834 н.ст.; крещение20.05 ст.ст."
+    },
+    {
+      "id": "kuda-khlyzov-afanasiy-1903",
+      "name": "Афанасий Симеонович Хлызов",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "49 лет в росписи1903, двор245, жена Наталия Михаилова, шестеро детей; отец Иустины по сильному сопоставлению росписи и брака1906.",
+      "evidence": [
+        "kuda-khlyzov-house245-1903"
+      ],
+      "researchGroup": "historical_Куда",
+      "birth": "ок. 1854",
+      "aliases": [
+        "Афанасий Семёнович Хлызов"
+      ]
+    },
+    {
+      "id": "kuda-khlyzov-nataliya-mikhailovna-1903",
+      "name": "Наталия Михайловна Хлызова",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Жена Афанасия в росписи1903, 41 год. Девичья фамилия не названа.",
+      "evidence": [
+        "kuda-khlyzov-house245-1903"
+      ],
+      "researchGroup": "historical_Куда",
+      "birth": "ок. 1862"
+    },
+    {
+      "id": "kuda-khlyzov-adrian-1903",
+      "name": "Адриан Афанасьевич Хлызов",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Сын Афанасия и Наталии,15 лет в1903. Сильное сопоставление с мужем Наталии Кирилловой и отцом Валентины1910.",
+      "evidence": [
+        "kuda-khlyzov-house245-1903",
+        "kuda-khlyzov-valentina-birth-1910"
+      ],
+      "researchGroup": "historical_Куда",
+      "birth": "ок. 1888",
+      "aliases": [
+        "Адриан Афонасиев Хлызов"
+      ]
+    },
+    {
+      "id": "kuda-khlyzov-ilya-1903",
+      "name": "Илия Афанасьевич Хлызов",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Сын Афанасия и Наталии,11 лет в1903.",
+      "evidence": [
+        "kuda-khlyzov-house245-1903"
+      ],
+      "researchGroup": "historical_Куда",
+      "birth": "ок. 1892",
+      "aliases": [
+        "Илья Афанасьевич Хлызов"
+      ]
+    },
+    {
+      "id": "kuda-khlyzov-maria-1903",
+      "name": "Мария Афанасьевна Хлызова",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Дочь Афанасия и Наталии,20 лет в1903. Одноимённая восприемница Валентины1910 согласуется с окружением.",
+      "evidence": [
+        "kuda-khlyzov-house245-1903",
+        "kuda-khlyzov-valentina-birth-1910"
+      ],
+      "researchGroup": "historical_Куда",
+      "birth": "ок. 1883"
+    },
+    {
+      "id": "kuda-khlyzov-anna-1903",
+      "name": "Анна Афанасьевна Хлызова",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Дочь Афанасия и Наталии,9 лет в1903.",
+      "evidence": [
+        "kuda-khlyzov-house245-1903"
+      ],
+      "researchGroup": "historical_Куда",
+      "birth": "ок. 1894"
+    },
+    {
+      "id": "kuda-khlyzov-nataliya-afanasievna-1903",
+      "name": "Наталия Афанасьевна Хлызова",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Дочь Афанасия и Наталии,10 месяцев в1903; точная дата рождения неизвестна.",
+      "evidence": [
+        "kuda-khlyzov-house245-1903"
+      ],
+      "researchGroup": "historical_Куда",
+      "birth": "ок. 1902–1903"
+    },
+    {
+      "id": "kuda-khlyzov-nataliya-kirillovna-1910",
+      "name": "Наталия Кирилловна Хлызова",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Жена Адриана и мать Валентины в акте1910. Девичья фамилия неизвестна.",
+      "evidence": [
+        "kuda-khlyzov-valentina-birth-1910"
+      ],
+      "researchGroup": "historical_Куда"
+    },
+    {
+      "id": "kuda-khlyzov-valentina-1910",
+      "name": "Валентина Адриановна Хлызова",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Дочь Адриана Афонасиева и Наталии Кирилловой. Восприемница Мария Афонасиева Хлызова.",
+      "evidence": [
+        "kuda-khlyzov-valentina-birth-1910"
+      ],
+      "researchGroup": "historical_Куда",
+      "birth": "10.07.1910",
+      "dateNote": "27.06.1910 ст.ст. = 10.07 н.ст.; крещение 04.07 ст.ст. = 17.07 н.ст."
+    },
+    {
+      "id": "kuda-parfenov-house173-ivan",
+      "name": "Иван Михайлович Парфёнов",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "46 лет в росписи1903, двор173, жена Татьяна Алексеева, четверо детей.",
+      "evidence": [
+        "kuda-parfenov-house173-1903"
+      ],
+      "researchGroup": "historical_Куда",
+      "birth": "ок. 1857"
+    },
+    {
+      "id": "kuda-parfenov-house173-tatiana-alexeevna",
+      "name": "Татьяна Алексеевна Парфёнова",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Жена Ивана Михайлова,46 лет в1903. Девичья фамилия неизвестна.",
+      "evidence": [
+        "kuda-parfenov-house173-1903"
+      ],
+      "researchGroup": "historical_Куда",
+      "birth": "ок. 1857"
+    },
+    {
+      "id": "kuda-parfenov-house173-dimitry",
+      "name": "Дмитрий Иванович Парфёнов",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Сын Ивана Михайлова,27 лет в1903, жена Матрона Михайлова. Имена пары подтверждаются рождением Анисии1915.",
+      "evidence": [
+        "kuda-parfenov-house173-1903",
+        "kuda-parfenov-anisiya-birth-1915"
+      ],
+      "researchGroup": "historical_Куда",
+      "birth": "ок. 1876",
+      "aliases": [
+        "Димитрий Иванович Парфёнов"
+      ]
+    },
+    {
+      "id": "kuda-parfenov-house173-ioann",
+      "name": "Иоанн Иванович Парфёнов",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Сын Ивана Михайлова и Татьяны Алексеевой,11 лет в1903.",
+      "evidence": [
+        "kuda-parfenov-house173-1903"
+      ],
+      "researchGroup": "historical_Куда",
+      "birth": "ок. 1892",
+      "aliases": [
+        "Иван Иванович Парфёнов"
+      ]
+    },
+    {
+      "id": "kuda-parfenov-house173-tatiana",
+      "name": "Татьяна Ивановна Парфёнова",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Дочь Ивана Михайлова и Татьяны Алексеевой,8 лет в1903.",
+      "evidence": [
+        "kuda-parfenov-house173-1903"
+      ],
+      "researchGroup": "historical_Куда",
+      "birth": "ок. 1895"
+    },
+    {
+      "id": "kuda-parfenov-house173-matrona",
+      "name": "Матрона Михайловна Парфёнова",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Жена Дмитрия Иванова,24 года в1903. Девичья фамилия не установлена.",
+      "evidence": [
+        "kuda-parfenov-house173-1903",
+        "kuda-parfenov-anisiya-birth-1915"
+      ],
+      "researchGroup": "historical_Куда",
+      "birth": "ок. 1879"
+    },
+    {
+      "id": "kuda-parfenov-house173-dimitry-child",
+      "name": "Дмитрий Дмитриевич Парфёнов",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Сын Дмитрия Иванова и Матроны Михайловой,1 год в1903.",
+      "evidence": [
+        "kuda-parfenov-house173-1903"
+      ],
+      "researchGroup": "historical_Куда",
+      "birth": "ок. 1902"
+    },
+    {
+      "id": "kuda-parfenov-house173-iustina-child",
+      "name": "Иустина Дмитриевна Парфёнова",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Дочь Дмитрия и Матроны,4 года в1903. Не одноимённая Иустина Афанасьевна Хлызова.",
+      "evidence": [
+        "kuda-parfenov-house173-1903"
+      ],
+      "researchGroup": "historical_Куда",
+      "birth": "ок. 1899"
+    },
+    {
+      "id": "kuda-parfenov-house173-anisiya",
+      "name": "Анисия Дмитриевна Парфёнова",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Дочь Дмитрия Иванова и Матроны Михайловой по метрике1915. Не объединена с семейной сестрой Михаила1927.",
+      "evidence": [
+        "kuda-parfenov-anisiya-birth-1915",
+        "kuda-parfenov-house173-1903"
+      ],
+      "researchGroup": "historical_Куда",
+      "birth": "1915",
+      "dateNote": "Предварительно 17 и 26 декабря 1915 ст.ст.; точный день рождения и крещения требует сверки."
     }
   ],
   "relationships": [
@@ -32373,6 +32674,365 @@
       "evidence": [
         "lush-oksenov-iakov-osipovich-birth-1834"
       ]
+    },
+    {
+      "from": "kuda-khlyzov-afanasiy-1903",
+      "to": "kuda-khlyzov-nataliya-mikhailovna-1903",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-khlyzov-house245-1903"
+      ]
+    },
+    {
+      "from": "kuda-khlyzov-adrian-1903",
+      "to": "kuda-khlyzov-nataliya-kirillovna-1910",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-khlyzov-valentina-birth-1910"
+      ]
+    },
+    {
+      "from": "kuda-khlyzov-adrian-1903",
+      "to": "kuda-khlyzov-valentina-1910",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-khlyzov-valentina-birth-1910"
+      ]
+    },
+    {
+      "from": "kuda-khlyzov-nataliya-kirillovna-1910",
+      "to": "kuda-khlyzov-valentina-1910",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-khlyzov-valentina-birth-1910"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-house173-ivan",
+      "to": "kuda-parfenov-house173-tatiana-alexeevna",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-house173-1903"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-house173-dimitry",
+      "to": "kuda-parfenov-house173-matrona",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-house173-1903",
+        "kuda-parfenov-anisiya-birth-1915"
+      ]
+    },
+    {
+      "from": "kuda-khlyzov-afanasiy-1903",
+      "to": "kuda-khlyzov-adrian-1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-khlyzov-house245-1903"
+      ]
+    },
+    {
+      "from": "kuda-khlyzov-nataliya-mikhailovna-1903",
+      "to": "kuda-khlyzov-adrian-1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-khlyzov-house245-1903"
+      ]
+    },
+    {
+      "from": "kuda-khlyzov-afanasiy-1903",
+      "to": "kuda-khlyzov-ilya-1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-khlyzov-house245-1903"
+      ]
+    },
+    {
+      "from": "kuda-khlyzov-nataliya-mikhailovna-1903",
+      "to": "kuda-khlyzov-ilya-1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-khlyzov-house245-1903"
+      ]
+    },
+    {
+      "from": "kuda-khlyzov-afanasiy-1903",
+      "to": "kuda-khlyzov-maria-1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-khlyzov-house245-1903"
+      ]
+    },
+    {
+      "from": "kuda-khlyzov-nataliya-mikhailovna-1903",
+      "to": "kuda-khlyzov-maria-1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-khlyzov-house245-1903"
+      ]
+    },
+    {
+      "from": "kuda-khlyzov-afanasiy-1903",
+      "to": "kuda-parfenova-iustiniya-afanasievna-1922",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-khlyzov-house245-1903",
+        "kuda-parfenov-egor-iustina-marriage-1906"
+      ]
+    },
+    {
+      "from": "kuda-khlyzov-nataliya-mikhailovna-1903",
+      "to": "kuda-parfenova-iustiniya-afanasievna-1922",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-khlyzov-house245-1903",
+        "kuda-parfenov-egor-iustina-marriage-1906"
+      ]
+    },
+    {
+      "from": "kuda-khlyzov-afanasiy-1903",
+      "to": "kuda-khlyzov-anna-1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-khlyzov-house245-1903"
+      ]
+    },
+    {
+      "from": "kuda-khlyzov-nataliya-mikhailovna-1903",
+      "to": "kuda-khlyzov-anna-1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-khlyzov-house245-1903"
+      ]
+    },
+    {
+      "from": "kuda-khlyzov-afanasiy-1903",
+      "to": "kuda-khlyzov-nataliya-afanasievna-1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-khlyzov-house245-1903"
+      ]
+    },
+    {
+      "from": "kuda-khlyzov-nataliya-mikhailovna-1903",
+      "to": "kuda-khlyzov-nataliya-afanasievna-1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-khlyzov-house245-1903"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-house173-ivan",
+      "to": "kuda-parfenov-house173-dimitry",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-house173-1903"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-house173-tatiana-alexeevna",
+      "to": "kuda-parfenov-house173-dimitry",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-house173-1903"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-house173-ivan",
+      "to": "kuda-parfenov-egor-ivanovich-1922",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-house173-1903",
+        "kuda-parfenov-egor-iustina-marriage-1906"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-house173-tatiana-alexeevna",
+      "to": "kuda-parfenov-egor-ivanovich-1922",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-house173-1903",
+        "kuda-parfenov-egor-iustina-marriage-1906"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-house173-ivan",
+      "to": "kuda-parfenov-house173-ioann",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-house173-1903"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-house173-tatiana-alexeevna",
+      "to": "kuda-parfenov-house173-ioann",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-house173-1903"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-house173-ivan",
+      "to": "kuda-parfenov-house173-tatiana",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-house173-1903"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-house173-tatiana-alexeevna",
+      "to": "kuda-parfenov-house173-tatiana",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-house173-1903"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-house173-dimitry",
+      "to": "kuda-parfenov-house173-dimitry-child",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-house173-1903"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-house173-matrona",
+      "to": "kuda-parfenov-house173-dimitry-child",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-house173-1903"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-house173-dimitry",
+      "to": "kuda-parfenov-house173-iustina-child",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-house173-1903"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-house173-matrona",
+      "to": "kuda-parfenov-house173-iustina-child",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-house173-1903"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-house173-dimitry",
+      "to": "kuda-parfenov-house173-anisiya",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-anisiya-birth-1915",
+        "kuda-parfenov-house173-1903"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-house173-matrona",
+      "to": "kuda-parfenov-house173-anisiya",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-anisiya-birth-1915",
+        "kuda-parfenov-house173-1903"
+      ]
     }
   ],
   "evidence": [
@@ -36729,6 +37389,34 @@
       "title": "Исследование · Ударцев Василий Алексеевич, 1922–2011",
       "url": "https://www.moypolk.ru/soldier/udarcev-vasiliy-alekseevich",
       "note": "Публичная мемориальная карточка сообщает дату рождения 23.10.1922, год смерти 2011, службу моряком Дальневосточного флота и связь с Тальменским районом. Независимый список ветеранов Алтайского края на 2005 год подтверждает ФИО и дату рождения: https://www.pobediteli.ru/russia/sibir/altayskiy/u/index.html. Место рождения, полное имя отца, родство с современным Александром и основной семьёй не установлены; не присоединять по фамилии. Имена автора и ныне живущих родственников в дерево не перенесены."
+    },
+    {
+      "id": "kuda-khlyzov-house245-1903",
+      "kind": "archive",
+      "title": "ГАИО 50/1/7954, скан45 — Куда, исповедная роспись 1903, двор245",
+      "url": "https://ya.ru/archive/catalog/56e853c8-148d-4743-b8a5-2f8f44698874/45",
+      "note": "Афанасий Симеонов Хлызов49, жена Наталия Михаилова41; дети Адриан15, Илия11, Мария20, Иустина19, Анна9, Наталия10 месяцев. Иустина согласуется с браком1906 (22 года). Адриан согласуется с записью1910; восприемница Мария Афонасиева подкрепляет окружение. Связь с Михаилом1927 не установлена."
+    },
+    {
+      "id": "kuda-khlyzov-valentina-birth-1910",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1905, скан272, №87 — рождение Валентины Хлызовой, 1910",
+      "url": "https://ya.ru/archive/catalog/d697890e-5429-4d95-adad-d3d54a58d1e3/272",
+      "note": "Валентина родилась 27.06.1910 и крещена 04.07.1910 ст.ст. (10.07 и 17.07 н.ст.). Родители Адриан Афонасиев Хлызов и Наталия Кириллова. Восприемница Мария Афонасиева Хлызова. Девичья фамилия матери не названа."
+    },
+    {
+      "id": "kuda-parfenov-house173-1903",
+      "kind": "archive",
+      "title": "ГАИО 50/1/7954, скан27 — Куда, исповедная роспись 1903, двор173",
+      "url": "https://ya.ru/archive/catalog/56e853c8-148d-4743-b8a5-2f8f44698874/27",
+      "note": "Иван Михайлов Парфёнов46, жена Татьяна Алексеева46, дети Дмитрий27, Георгий17, Иоанн11, Татьяна8. Жена Дмитрия Матрона Михайлова24; их дети Дмитрий1 и Иустина4. Георгий17 сильно согласуется с браком1906 (19 лет). Не связывать с соседним двором175 или Михаилом1927 без документа."
+    },
+    {
+      "id": "kuda-parfenov-anisiya-birth-1915",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1896, скан156, жен. №134 — рождение Анисии Парфёновой, 1915",
+      "url": "https://ya.ru/archive/catalog/f054ef48-70f5-4547-aa7b-1bee339d0d30/156",
+      "note": "Анисия, дочь Дмитрия Иванова Парфёнова и Матроны Михайловой. Предварительное чтение дат: 17 и 26 декабря 1915 ст.ст.; требуется повторная сверка. Имена обоих родителей согласуются с двором173 росписи1903. Не тождественна автоматически семейной Анисии, сестре Михаила1927."
     }
   ]
 }
