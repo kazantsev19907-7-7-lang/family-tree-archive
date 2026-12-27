@@ -22,3 +22,7 @@
 
 /* A labelled family group is distinct from a genuinely numbered archive household. */
 .geo-map-foot .geo-family-key[hidden]{display:none}.geo-family-key i{width:12px;height:12px;background:#eef5ee;border:2px dashed #60796b;border-radius:4px}.geo-yard-marker.geo-family-marker{color:#314d3d;background:#eef5ee;border-color:#60796b}.geo-family-marker small{color:#4d6957}.geo-yard-marker.geo-family-marker.active,.geo-yard-root:focus-visible .geo-family-marker{background:#d9ecda;box-shadow:0 0 0 3px #60796b}.geo-yard-root:hover .geo-family-marker{background:#dcebdd}.geo-family-item>b{color:#476555}.geo-family-detail{background:#edf5ee}.geo-family-detail strong{color:#314d3d}
+
+.geo-address-pin{display:grid;place-items:center;box-sizing:border-box;width:26px;height:26px;border:2px solid #fff;border-radius:7px;background:#643c76;color:#fff;font-size:19px;font-weight:700;box-shadow:0 1px 5px #30223980}
+.geo-address-pin.street-only{background:#fff;color:#643c76;border:2px dashed #643c76}
+.geo-address-key{display:inline-block;width:11px;height:11px;border-radius:3px;background:#643c76}
