@@ -115,7 +115,8 @@
         "udarcev-talmenka-newspaper-deposit-library",
         "udarcev-zags-gaak-r1755-op5-transfer",
         "udarcev-talmenka-municipal-fund-3l",
-        "family-udarcev-grigory-spouse-alexandr-marriages-20261226"
+        "family-udarcev-grigory-spouse-alexandr-marriages-20261226",
+        "udarcev-talmenka-municipal-newspaper-r9"
       ],
       "role": "Дедушка по отцу",
       "confidence": "low",
@@ -310,7 +311,8 @@
         "udarcev-grigory-andreevich-sachkov-1975-letter",
         "udarcev-grigory-andreevich-agkm-photo",
         "altai-administrative-boundaries-1921-1937",
-        "gano-transfer-borovlyanskaya-1921-official"
+        "gano-transfer-borovlyanskaya-1921-official",
+        "udarcev-talmenka-municipal-newspaper-r9"
       ],
       "role": "Отец Александра Ударцева",
       "facts": [
@@ -2272,7 +2274,8 @@
         "karluk-homehold-r636-2",
         "family-kristina-2024-karluk-directions-20261226",
         "karluk-history-old-resident-families-p18",
-        "karluk-belyaev-aleksey-gavrilovich-p55"
+        "karluk-belyaev-aleksey-gavrilovich-p55",
+        "karluk-zags-1926-interview-2025"
       ],
       "role": "Мать Владимира Ильича",
       "confidence": "low",
@@ -2849,7 +2852,8 @@
         "karluk-homehold-r636-1",
         "karluk-homehold-r636-2",
         "family-ilya-parents-confirmed-20261226",
-        "family-kristina-2024-karluk-directions-20261226"
+        "family-kristina-2024-karluk-directions-20261226",
+        "urik-granovskoe-family-lists-143"
       ],
       "role": "Мать Ильи · по семье",
       "confidence": "high",
@@ -22434,7 +22438,8 @@
         "kuda-parfenov-egor-ivanov-anna-birth-1920",
         "kuda-parfenov-egor-ivanov-alexey-birth-1922",
         "kuda-parfenov-egor-iustina-marriage-1906",
-        "kuda-khlyzov-house245-1903"
+        "kuda-khlyzov-house245-1903",
+        "kuda-parfenova-ustinya-namesake-death-1922"
       ],
       "birth": "ок. 1883",
       "dateNote": "Возраст22 в браке15.01.1906 ст.ст. (~1883–1884), 39 в акте1922 (~1882–1883). Точная дата рождения не установлена.",
@@ -22458,6 +22463,13 @@
           "evidence": [
             "kuda-khlyzov-house245-1903",
             "kuda-parfenov-egor-iustina-marriage-1906"
+          ]
+        },
+        {
+          "label": "Устинья-тёзка: исключена",
+          "value": "Акт смерти 27.11.1922 относится к 74-летней женщине, не к супруге Егора Ивановича. Дата смерти Иустинии Хлызовой неизвестна.",
+          "evidence": [
+            "kuda-parfenova-ustinya-namesake-death-1922"
           ]
         }
       ]
@@ -37417,6 +37429,34 @@
       "title": "ГАИО 50/9/1896, скан156, жен. №134 — рождение Анисии Парфёновой, 1915",
       "url": "https://ya.ru/archive/catalog/f054ef48-70f5-4547-aa7b-1bee339d0d30/156",
       "note": "Анисия, дочь Дмитрия Иванова Парфёнова и Матроны Михайловой. Предварительное чтение дат: 17 и 26 декабря 1915 ст.ст.; требуется повторная сверка. Имена обоих родителей согласуются с двором173 росписи1903. Не тождественна автоматически семейной Анисии, сестре Михаила1927."
+    },
+    {
+      "id": "kuda-parfenova-ustinya-namesake-death-1922",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1862, ск.522 №144 — смерть другой Устиньи Парфёновой",
+      "url": "https://ya.ru/archive/catalog/bb70be1e-3553-4a66-8e5f-f2c85e2c3a3f/522",
+      "note": "27.11.1922, Куда. В подлиннике Устинья Афанасьева Парфёнова, 74 года, замужняя, заявитель сын Василий; регистрация 30.11. Это не Иустиния Афанасьева Хлызова, которой в 1906 было 22, а в 1922 при рождении Алексея — 39. Дату смерти Иустинии по этому акту не устанавливать."
+    },
+    {
+      "id": "udarcev-talmenka-municipal-newspaper-r9",
+      "kind": "archive",
+      "title": "Архив Тальменского района, Р-9 — редакция районной газеты",
+      "url": "https://altarchives.ru/stocks/441278279",
+      "note": "Фонд редакции районной газеты 1947–2023. Исторические названия «Ленинский завет», «За коммунизм», «Тальменская жизнь», «Тальменский вестник». Путеводитель: https://www.rgakfd.ru/funds/69/redakcii-gazet-universalnyh-massovyh-tematicheskih-obshchestvenno-politicheskih-chastnyh-1 (75 ед.хр. 1947–2000). Электронная периодика АКУНБ по «Тальменской жизни» включает лишь отдельные номера 2023–2025. Семейных сведений о Григории, Марии/Матроне или Александре не подтверждено."
+    },
+    {
+      "id": "karluk-zags-1926-interview-2025",
+      "kind": "web",
+      "title": "Ангарские огни №48, 19.12.2025, с.8 — интервью начальника отдела ЗАГС",
+      "url": "https://www.irkraion.ru/images/2025/12._%D0%94%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8C_2025/%D0%90%D0%9E/0048-.pdf#page=8",
+      "note": "Начальник отдела ЗАГС по Иркутскому району подтвердила, что книги 1918–1925 переданы в ГАИО в 2022, а записи с 1926 в тот момент хранились в отделе и оцифрованы в ЕГР ЗАГС. Поэтому акт рождения Евдокии около 1933, предполагаемая смерть Петра около 1934 и брак Евдокии около 1950 лежат вне открытого фонда Р-3490 оп.3 1920–1925. Наличие конкретных записей пока не подтверждено; это маршрут для законного получения документов, не доказательство родства."
+    },
+    {
+      "id": "urik-granovskoe-family-lists-143",
+      "kind": "archive",
+      "title": "ГАИО ф.143, оп.1 — посемейные списки Уриковской волости",
+      "url": "https://гаио.рф/resources/funds/Ф.%20143/фонд%20143%20опись%201.pdf",
+      "note": "Опись: д.10 Грановское общество 1893, д.134 Грановское селение 1902, д.50 выписки из переписи 1897, д.6 и 9 Уриковская волость 1893, д.7 Урик и Усть-Куда 1893. Могут содержать родителей Прасковьи Дмитриевны; сами именные списки пока не просмотрены, родство с Черепановыми или Бусаевыми не установлено."
     }
   ]
 }
