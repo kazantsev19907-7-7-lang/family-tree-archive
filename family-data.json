@@ -17668,7 +17668,11 @@
         "latyshev-evdokia-1921-second-copy",
         "khomutovo-latyshev-house497-1903",
         "khomutovo-latyshev-prokopiy-birth-1902",
-        "khomutovo-latyshev-agrippina-birth-1903-other"
+        "khomutovo-latyshev-agrippina-birth-1903-other",
+        "khomutovo-latyshev-house486-1903",
+        "khomutovo-latyshev-house486-alexandra-birth-1901",
+        "khomutovo-latyshev-house486-anna-birth-1908",
+        "khomutovo-latyshev-house497-evfimiya-birth-1908"
       ],
       "facts": [
         {
@@ -17727,6 +17731,16 @@
           "value": "В июне1903 найден Иоанн Александров Латышев с законной женой Иустиной Матвеевой, не Васса. Поэтому отчество и география недостаточны для установления брата Егора.",
           "evidence": [
             "khomutovo-latyshev-agrippina-birth-1903-other"
+          ]
+        },
+        {
+          "label": "Различены два Ивана Александровича",
+          "value": "Иван из двора486 (27 лет в 1903, мать вдова Иустина Васильевна55) не сын живого Александра Сергеевича. Иван из двора497 с Вассой/Василиссой остаётся кандидатом в братья Егора; восприемник его дочери Евфимии1908 Василий Александров Латышев. Родство и тождество Василия с двором496 пока не доказаны.",
+          "evidence": [
+            "khomutovo-latyshev-house486-1903",
+            "khomutovo-latyshev-house486-alexandra-birth-1901",
+            "khomutovo-latyshev-house486-anna-birth-1908",
+            "khomutovo-latyshev-house497-evfimiya-birth-1908"
           ]
         }
       ],
@@ -18339,7 +18353,11 @@
         "khomutovo-latyshev-house497-1903",
         "khomutovo-latyshev-prokopiy-birth-1902",
         "khomutovo-latyshev-agrippina-birth-1903-other",
-        "latyshev-alexandra-daughter-death-1887"
+        "latyshev-alexandra-daughter-death-1887",
+        "khomutovo-latyshev-house486-1903",
+        "khomutovo-latyshev-house486-alexandra-birth-1901",
+        "khomutovo-latyshev-house486-anna-birth-1908",
+        "khomutovo-latyshev-house497-evfimiya-birth-1908"
       ],
       "death": "11.02.1907",
       "dateNote": "Рождение 17.11.1850 ст. ст. = 29.11.1850 н. ст.; смерть 29.01.1907 ст. ст. = 11.02.1907 н. ст.",
@@ -18373,6 +18391,16 @@
           "value": "В акте смерти названа дочь Александра Сергиева Латышева из Хомутово, младенец Александра. Мать и точный возраст не установлены; не приписывать автоматически Екатерине Семёновне.",
           "evidence": [
             "latyshev-alexandra-daughter-death-1887"
+          ]
+        },
+        {
+          "label": "Различены два Ивана Александровича",
+          "value": "Иван из двора486 (27 лет в 1903, мать вдова Иустина Васильевна55) не сын живого Александра Сергеевича. Иван из двора497 с Вассой/Василиссой остаётся кандидатом в братья Егора; восприемник его дочери Евфимии1908 Василий Александров Латышев. Родство и тождество Василия с двором496 пока не доказаны.",
+          "evidence": [
+            "khomutovo-latyshev-house486-1903",
+            "khomutovo-latyshev-house486-alexandra-birth-1901",
+            "khomutovo-latyshev-house486-anna-birth-1908",
+            "khomutovo-latyshev-house497-evfimiya-birth-1908"
           ]
         }
       ]
@@ -18412,7 +18440,23 @@
       "birth": "ок. 1887",
       "status": "documented",
       "evidence": [
-        "latyshev-household-1903-496"
+        "latyshev-household-1903-496",
+        "khomutovo-latyshev-house486-1903",
+        "khomutovo-latyshev-house486-alexandra-birth-1901",
+        "khomutovo-latyshev-house486-anna-birth-1908",
+        "khomutovo-latyshev-house497-evfimiya-birth-1908"
+      ],
+      "facts": [
+        {
+          "label": "Различены два Ивана Александровича",
+          "value": "Иван из двора486 (27 лет в 1903, мать вдова Иустина Васильевна55) не сын живого Александра Сергеевича. Иван из двора497 с Вассой/Василиссой остаётся кандидатом в братья Егора; восприемник его дочери Евфимии1908 Василий Александров Латышев. Родство и тождество Василия с двором496 пока не доказаны.",
+          "evidence": [
+            "khomutovo-latyshev-house486-1903",
+            "khomutovo-latyshev-house486-alexandra-birth-1901",
+            "khomutovo-latyshev-house486-anna-birth-1908",
+            "khomutovo-latyshev-house497-evfimiya-birth-1908"
+          ]
+        }
       ]
     },
     {
@@ -22914,7 +22958,8 @@
         "khomutovo-latyshev-stefan-birth-1901",
         "khomutovo-latyshev-prokopiy-birth-1902",
         "khomutovo-latyshev-nikolay-birth-1905",
-        "khomutovo-latyshev-agrippina-birth-1903-other"
+        "khomutovo-latyshev-agrippina-birth-1903-other",
+        "khomutovo-latyshev-house497-evfimiya-birth-1908"
       ],
       "facts": [
         {
@@ -22940,7 +22985,8 @@
         "khomutovo-latyshev-house497-1903",
         "khomutovo-latyshev-stefan-birth-1901",
         "khomutovo-latyshev-prokopiy-birth-1902",
-        "khomutovo-latyshev-nikolay-birth-1905"
+        "khomutovo-latyshev-nikolay-birth-1905",
+        "khomutovo-latyshev-house497-evfimiya-birth-1908"
       ]
     },
     {
@@ -23031,10 +23077,14 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_Хомутово",
-      "bio": "Крестьянин Хомутово, супруг Иустины Матвеевой. В 1903 назван отцом Агрипины. Не объединён с Иваном из двора497; родители не установлены.",
+      "bio": "Иван Александрович из двора486, 27 лет в ИР1903; сын вдовы Иустины Васильевны. Супруг Иустины Матвеевны. Это не Иван из двора497. Мать вдова в 1903, поэтому не сын Александра Сергеевича, жившего в 1903. Совпадение с Иваном1876 из Книги памяти вероятное, но не установлено.",
       "evidence": [
-        "khomutovo-latyshev-agrippina-birth-1903-other"
-      ]
+        "khomutovo-latyshev-agrippina-birth-1903-other",
+        "khomutovo-latyshev-house486-1903",
+        "khomutovo-latyshev-house486-alexandra-birth-1901",
+        "khomutovo-latyshev-house486-anna-birth-1908"
+      ],
+      "birth": "ок. 1876"
     },
     {
       "id": "khomutovo-latysheva-iustina-matveevna-1903",
@@ -23044,10 +23094,89 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_Хомутово",
-      "bio": "Законная жена Иоанна Александрова; мать Агрипины по метрике 1903. Девичья фамилия неизвестна.",
+      "bio": "Жена Ивана Александровича из двора486, в росписи 1903 указана Иустиния Андреева26. Метрики детей Александры1901, Агрипины1903 и Анны1908 независимо называют Иустину Матвееву. Отчество Андреева в ИР вероятно ошибка; девичья фамилия неизвестна.",
       "evidence": [
-        "khomutovo-latyshev-agrippina-birth-1903-other"
-      ]
+        "khomutovo-latyshev-agrippina-birth-1903-other",
+        "khomutovo-latyshev-house486-1903",
+        "khomutovo-latyshev-house486-alexandra-birth-1901",
+        "khomutovo-latyshev-house486-anna-birth-1908"
+      ],
+      "birth": "ок. 1877"
+    },
+    {
+      "id": "khomutovo-latysheva-iustina-vasilievna-486",
+      "name": "Иустина Васильевна Латышева",
+      "role": "Хомутово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Хомутово",
+      "bio": "Вдова первого брака, 55 лет в 1903; в росписи назван её сын Иван Александров27. Восприемница Александры Ивановны в 1901, также названа вдовой. Имя умершего супруга по этому акту не установлено.",
+      "evidence": [
+        "khomutovo-latyshev-house486-1903",
+        "khomutovo-latyshev-house486-alexandra-birth-1901"
+      ],
+      "birth": "ок. 1848"
+    },
+    {
+      "id": "khomutovo-latysheva-varvara-486",
+      "name": "Варвара Ивановна Латышева",
+      "role": "Хомутово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Хомутово",
+      "bio": "Дочь Ивана и его жены, в ИР1903 двор486 5 лет. Метрика рождения ещё не обнаружена.",
+      "evidence": [
+        "khomutovo-latyshev-house486-1903"
+      ],
+      "birth": "ок. 1898"
+    },
+    {
+      "id": "khomutovo-latysheva-alexandra-486",
+      "name": "Александра Ивановна Латышева",
+      "role": "Хомутово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Хомутово",
+      "bio": "Дочь Ивана Александровича и Иустины Матвеевны. В метрике имя отца исправлено официально; восприемница вдова Иустина Васильевна. В ИР1903 два года.",
+      "evidence": [
+        "khomutovo-latyshev-house486-1903",
+        "khomutovo-latyshev-house486-alexandra-birth-1901"
+      ],
+      "birth": "16.03.1901",
+      "dateNote": "03.03.1901 ст.ст. = 16.03 н.ст.; крещение 13.03 ст.ст. = 26.03 н.ст."
+    },
+    {
+      "id": "khomutovo-latysheva-anna-486-1908",
+      "name": "Анна Ивановна Латышева",
+      "role": "Хомутово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Хомутово",
+      "bio": "Дочь Ивана Александровича и Иустины Матвеевны по метрике 1908.",
+      "evidence": [
+        "khomutovo-latyshev-house486-anna-birth-1908"
+      ],
+      "birth": "10.09.1908",
+      "dateNote": "28.08.1908 ст.ст. = 10.09 н.ст.; крещение 07.09 ст.ст. = 20.09 н.ст."
+    },
+    {
+      "id": "khomutovo-latysheva-evfimiya-497-1908",
+      "name": "Евфимия Ивановна Латышева",
+      "role": "Хомутово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Хомутово",
+      "bio": "Дочь Ивана Александровича и Василиссы Васильевны по метрике 1908. Восприемник Василий Александров Латышев; родство не установлено.",
+      "evidence": [
+        "khomutovo-latyshev-house497-evfimiya-birth-1908"
+      ],
+      "birth": "22.07.1908",
+      "dateNote": "09.07.1908 ст.ст. = 22.07 н.ст.; крещение 13.07 ст.ст. = 26.07 н.ст."
     }
   ],
   "relationships": [
@@ -33399,6 +33528,109 @@
       "evidence": [
         "khomutovo-latyshev-agrippina-birth-1903-other"
       ]
+    },
+    {
+      "from": "khomutovo-latysheva-iustina-vasilievna-486",
+      "to": "khomutovo-latyshev-ioann-iustina-1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "khomutovo-latyshev-house486-1903",
+        "khomutovo-latyshev-house486-alexandra-birth-1901"
+      ]
+    },
+    {
+      "from": "khomutovo-latyshev-ioann-iustina-1903",
+      "to": "khomutovo-latysheva-varvara-486",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "khomutovo-latyshev-house486-1903"
+      ]
+    },
+    {
+      "from": "khomutovo-latysheva-iustina-matveevna-1903",
+      "to": "khomutovo-latysheva-varvara-486",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "khomutovo-latyshev-house486-1903"
+      ]
+    },
+    {
+      "from": "khomutovo-latyshev-ioann-iustina-1903",
+      "to": "khomutovo-latysheva-alexandra-486",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "khomutovo-latyshev-house486-1903",
+        "khomutovo-latyshev-house486-alexandra-birth-1901"
+      ]
+    },
+    {
+      "from": "khomutovo-latysheva-iustina-matveevna-1903",
+      "to": "khomutovo-latysheva-alexandra-486",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "khomutovo-latyshev-house486-1903",
+        "khomutovo-latyshev-house486-alexandra-birth-1901"
+      ]
+    },
+    {
+      "from": "khomutovo-latyshev-ioann-iustina-1903",
+      "to": "khomutovo-latysheva-anna-486-1908",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "khomutovo-latyshev-house486-anna-birth-1908"
+      ]
+    },
+    {
+      "from": "khomutovo-latysheva-iustina-matveevna-1903",
+      "to": "khomutovo-latysheva-anna-486-1908",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "khomutovo-latyshev-house486-anna-birth-1908"
+      ]
+    },
+    {
+      "from": "khomutovo-latyshev-house497-ivan",
+      "to": "khomutovo-latysheva-evfimiya-497-1908",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "khomutovo-latyshev-house497-evfimiya-birth-1908"
+      ]
+    },
+    {
+      "from": "khomutovo-latyshev-house497-vassa",
+      "to": "khomutovo-latysheva-evfimiya-497-1908",
+      "type": "parent",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "origin": "archive_record",
+      "evidence": [
+        "khomutovo-latyshev-house497-evfimiya-birth-1908",
+        "khomutovo-latyshev-house486-1903"
+      ]
     }
   ],
   "evidence": [
@@ -37874,6 +38106,34 @@
       "title": "ГАИО 50/9/1818 ск105 жен. №87 — смерть Александры, 1887",
       "url": "https://ya.ru/archive/catalog/4f67c360-37e4-430a-a8bd-d96b167e36fe/105",
       "note": "13.09.1887 ст.ст. умерла младенец Александра, дочь крестьянина Хомутовской деревни Александра Сергиева Латышева; погребена 14.09. Возраст по OCR неуверенный, мать не названа. Одноимённость, место и время согласуются с Александром Сергеевичем из двора496; тождество отца ещё проверить."
+    },
+    {
+      "id": "khomutovo-latyshev-house486-1903",
+      "kind": "archive",
+      "title": "ГАИО 50/1/7954 ск71 двор №486 — вдова Иустина и сын Иван",
+      "url": "https://ya.ru/archive/catalog/56e853c8-148d-4743-b8a5-2f8f44698874/71",
+      "note": "Хомутово. Иустина Васильева Латышева55, вдова первого брака; её сын Иван Александров27; его жена Иустиния Андреева26, дети Варвара5 и Александра2. В метриках Александры1901, Агрипины1903, Анны1908 мать названа Матвеевой, поэтому отчество Андреева в росписи вероятно ошибка. Иван 1876 совпадает возрастом с именем из Книги памяти, но тождество с этим лицом не доказано. Мать Ивана вдова, поэтому этот Иван не сын живого в 1903 Александра Сергиева из двора496."
+    },
+    {
+      "id": "khomutovo-latyshev-house486-alexandra-birth-1901",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1898 ск179 жен.№27 — рождение Александры, 1901",
+      "url": "https://ya.ru/archive/catalog/21a41429-bc49-4296-8527-64fb9a858cb9/179",
+      "note": "Рождение 03.03.1901 ст.ст., крещение 13.03; первоначальное имя отца Александр Григорьев зачёркнуто, официальное исправление по документам и показаниям свидетелей — Иван Александрович Латышев. Законная жена Иустина Матфеева. Восприемники Александр Романов Латышев и крестьянская вдова Иустина Васильева Латышева. Возраст Александры в ИР1903 двор486 = 2; имя бабушки и исправление имени отца согласуются с домохозяйством486."
+    },
+    {
+      "id": "khomutovo-latyshev-house486-anna-birth-1908",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1903 ск240 жен.№122 — рождение Анны, 1908",
+      "url": "https://ya.ru/archive/catalog/2def957f-d74b-4d49-8932-73c3a298ccdb/240",
+      "note": "Хомутово, род.28.08.1908 ст.ст., крещена 07.09. Родители Иван Александров Латышев и Иустина Матвеева. Подтверждает патроним Матвеевна независимо от метрик 1901 и 1903."
+    },
+    {
+      "id": "khomutovo-latyshev-house497-evfimiya-birth-1908",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1903 ск225 жен.№98 — рождение Евфимии, 1908",
+      "url": "https://ya.ru/archive/catalog/2def957f-d74b-4d49-8932-73c3a298ccdb/225",
+      "note": "Хомутово, род.09.07.1908 ст.ст., крещена 13.07; родители Иван Александров Латышев и Василисса Васильева. Восприемник Василий Александров Латышев, восприемница Анна Георгиева Козанкова. Другой Иван с Иустиной имеет дочь Анну через 50 дней; две семьи параллельны. Восприемник Василий может совпадать с сыном Александра Сергиева из двора496, но братство не доказано."
     }
   ]
 }
