@@ -17665,7 +17665,9 @@
         "latyshev-household-1903-496",
         "family-latyshev-siblings-confirmed",
         "latyshev-egor-birth-1883",
-        "latyshev-evdokia-1921-second-copy"
+        "latyshev-evdokia-1921-second-copy",
+        "khomutovo-latyshev-house497-1903",
+        "khomutovo-latyshev-prokopiy-birth-1902"
       ],
       "facts": [
         {
@@ -17709,6 +17711,14 @@
           "evidence": [
             "latyshev-egor-alexandrovich-1921",
             "latyshev-evdokia-1921-second-copy"
+          ]
+        },
+        {
+          "label": "Соседняя архивная семья · проверка родства",
+          "value": "В 1903 двор497: Иван Александров Латышев31, жена Васса28, дети Прокопий1, Антонида4. При крещении Прокопия1902 восприемница Мария Александрова Латышева. Соседство с двором496 и отчество перспективны, но не доказывают отцовства Александра Сергеевича, братства Ивана и Егора или тождества Марии-восприемницы.",
+          "evidence": [
+            "khomutovo-latyshev-house497-1903",
+            "khomutovo-latyshev-prokopiy-birth-1902"
           ]
         }
       ],
@@ -18317,7 +18327,9 @@
         "latyshev-household-1903-496",
         "latyshev-alexander-birth-1850",
         "latyshev-alexander-death-1907",
-        "latyshev-egor-birth-1883"
+        "latyshev-egor-birth-1883",
+        "khomutovo-latyshev-house497-1903",
+        "khomutovo-latyshev-prokopiy-birth-1902"
       ],
       "death": "11.02.1907",
       "dateNote": "Рождение 17.11.1850 ст. ст. = 29.11.1850 н. ст.; смерть 29.01.1907 ст. ст. = 11.02.1907 н. ст.",
@@ -18329,6 +18341,14 @@
             "latyshev-egor-birth-1883",
             "latyshev-household-1903-496",
             "latyshev-egor-olga-marriage-1909"
+          ]
+        },
+        {
+          "label": "Соседняя архивная семья · проверка родства",
+          "value": "В 1903 двор497: Иван Александров Латышев31, жена Васса28, дети Прокопий1, Антонида4. При крещении Прокопия1902 восприемница Мария Александрова Латышева. Соседство с двором496 и отчество перспективны, но не доказывают отцовства Александра Сергеевича, братства Ивана и Егора или тождества Марии-восприемницы.",
+          "evidence": [
+            "khomutovo-latyshev-house497-1903",
+            "khomutovo-latyshev-prokopiy-birth-1902"
           ]
         }
       ]
@@ -18417,7 +18437,19 @@
       "birth": "ок. 1888",
       "status": "documented",
       "evidence": [
-        "latyshev-household-1903-496"
+        "latyshev-household-1903-496",
+        "khomutovo-latyshev-house497-1903",
+        "khomutovo-latyshev-prokopiy-birth-1902"
+      ],
+      "facts": [
+        {
+          "label": "Соседняя архивная семья · проверка родства",
+          "value": "В 1903 двор497: Иван Александров Латышев31, жена Васса28, дети Прокопий1, Антонида4. При крещении Прокопия1902 восприемница Мария Александрова Латышева. Соседство с двором496 и отчество перспективны, но не доказывают отцовства Александра Сергеевича, братства Ивана и Егора или тождества Марии-восприемницы.",
+          "evidence": [
+            "khomutovo-latyshev-house497-1903",
+            "khomutovo-latyshev-prokopiy-birth-1902"
+          ]
+        }
       ]
     },
     {
@@ -22833,6 +22865,120 @@
       "researchGroup": "historical_Куда",
       "birth": "1915",
       "dateNote": "Предварительно 17 и 26 декабря 1915 ст.ст.; точный день рождения и крещения требует сверки."
+    },
+    {
+      "id": "khomutovo-latyshev-house497-ivan",
+      "name": "Иван Александрович Латышев",
+      "role": "Хомутово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Хомутово",
+      "birth": "ок. 1872",
+      "bio": "Крестьянин Хомутово, 31 год в 1903. Супруг Вассы Васильевны. Родство с Егором Александровичем и соседним двором496 пока не доказано.",
+      "evidence": [
+        "khomutovo-latyshev-house497-1903",
+        "khomutovo-latyshev-stefan-birth-1901",
+        "khomutovo-latyshev-prokopiy-birth-1902",
+        "khomutovo-latyshev-agrippina-death-1903",
+        "khomutovo-latyshev-nikolay-birth-1905"
+      ]
+    },
+    {
+      "id": "khomutovo-latyshev-house497-vassa",
+      "name": "Васса Васильевна Латышева",
+      "role": "Хомутово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Хомутово",
+      "birth": "ок. 1875",
+      "bio": "Жена Ивана Александровича, 28 лет в 1903. В акте рождения Николая1905 названа Василиса Васильева: возможно, вариант имени Вассы, но это требует проверки. Девичья фамилия неизвестна.",
+      "evidence": [
+        "khomutovo-latyshev-house497-1903",
+        "khomutovo-latyshev-stefan-birth-1901",
+        "khomutovo-latyshev-prokopiy-birth-1902",
+        "khomutovo-latyshev-nikolay-birth-1905"
+      ]
+    },
+    {
+      "id": "khomutovo-latyshev-house497-antonida",
+      "name": "Антонида Ивановна Латышева",
+      "role": "Хомутово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Хомутово",
+      "birth": "ок. 1899",
+      "bio": "Дочь Ивана и Вассы, 4 года в исповедной росписи 1903.",
+      "evidence": [
+        "khomutovo-latyshev-house497-1903"
+      ]
+    },
+    {
+      "id": "khomutovo-latyshev-house497-prokopiy",
+      "name": "Прокопий Иванович Латышев",
+      "role": "Хомутово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Хомутово",
+      "birth": "15.07.1902",
+      "bio": "Сын Ивана и Вассы. Восприемница Мария Александрова Латышева (родство неизвестно).",
+      "evidence": [
+        "khomutovo-latyshev-house497-1903",
+        "khomutovo-latyshev-prokopiy-birth-1902"
+      ],
+      "dateNote": "02.07.1902 ст.ст. = 15.07.1902 н.ст."
+    },
+    {
+      "id": "khomutovo-latyshev-house497-stefan",
+      "name": "Стефан Иванович Латышев",
+      "role": "Хомутово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Хомутово",
+      "birth": "11.08.1901",
+      "bio": "Сын Ивана и Вассы, рождён и умер в 1901.",
+      "evidence": [
+        "khomutovo-latyshev-stefan-birth-1901",
+        "khomutovo-latyshev-stefan-death-1901"
+      ],
+      "death": "07.09.1901",
+      "dateNote": "Рождение 29.07 ст.ст. = 11.08 н.ст.; смерть 25.08 ст.ст. = 07.09 н.ст."
+    },
+    {
+      "id": "khomutovo-latyshev-house497-agrippina",
+      "name": "Агриппина Ивановна Латышева",
+      "role": "Хомутово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Хомутово",
+      "birth": "июнь 1903",
+      "bio": "В записи о смерти названа дочерью Ивана Александрова, возраст 2 недели. Мать неизвестна; точная дата рождения не установлена.",
+      "evidence": [
+        "khomutovo-latyshev-agrippina-death-1903"
+      ],
+      "death": "06.07.1903",
+      "dateNote": "Смерть 23.06.1903 ст.ст. = 06.07 н.ст."
+    },
+    {
+      "id": "khomutovo-latyshev-house497-nikolay",
+      "name": "Николай Иванович Латышев",
+      "role": "Хомутово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Хомутово",
+      "birth": "22.05.1905",
+      "bio": "Сын Ивана Александровича и Василисы Васильевны; вероятно та же Васса из двора497.",
+      "evidence": [
+        "khomutovo-latyshev-nikolay-birth-1905",
+        "khomutovo-latyshev-house497-1903"
+      ],
+      "dateNote": "09.05.1905 ст.ст. = 22.05 н.ст."
     }
   ],
   "relationships": [
@@ -33045,6 +33191,123 @@
         "kuda-parfenov-anisiya-birth-1915",
         "kuda-parfenov-house173-1903"
       ]
+    },
+    {
+      "to": "khomutovo-latyshev-house497-vassa",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "khomutovo-latyshev-house497-1903",
+        "khomutovo-latyshev-stefan-birth-1901",
+        "khomutovo-latyshev-prokopiy-birth-1902",
+        "khomutovo-latyshev-nikolay-birth-1905"
+      ],
+      "from": "khomutovo-latyshev-house497-ivan"
+    },
+    {
+      "to": "khomutovo-latyshev-house497-antonida",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "khomutovo-latyshev-house497-1903"
+      ],
+      "from": "khomutovo-latyshev-house497-ivan"
+    },
+    {
+      "to": "khomutovo-latyshev-house497-antonida",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "khomutovo-latyshev-house497-1903"
+      ],
+      "from": "khomutovo-latyshev-house497-vassa"
+    },
+    {
+      "to": "khomutovo-latyshev-house497-prokopiy",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "khomutovo-latyshev-house497-1903",
+        "khomutovo-latyshev-prokopiy-birth-1902"
+      ],
+      "from": "khomutovo-latyshev-house497-ivan"
+    },
+    {
+      "to": "khomutovo-latyshev-house497-prokopiy",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "khomutovo-latyshev-house497-1903",
+        "khomutovo-latyshev-prokopiy-birth-1902"
+      ],
+      "from": "khomutovo-latyshev-house497-vassa"
+    },
+    {
+      "to": "khomutovo-latyshev-house497-stefan",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "khomutovo-latyshev-stefan-birth-1901"
+      ],
+      "from": "khomutovo-latyshev-house497-ivan"
+    },
+    {
+      "to": "khomutovo-latyshev-house497-stefan",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "khomutovo-latyshev-stefan-birth-1901"
+      ],
+      "from": "khomutovo-latyshev-house497-vassa"
+    },
+    {
+      "to": "khomutovo-latyshev-house497-nikolay",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "khomutovo-latyshev-nikolay-birth-1905",
+        "khomutovo-latyshev-house497-1903"
+      ],
+      "from": "khomutovo-latyshev-house497-ivan"
+    },
+    {
+      "to": "khomutovo-latyshev-house497-nikolay",
+      "type": "parent",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "origin": "archive_record",
+      "evidence": [
+        "khomutovo-latyshev-nikolay-birth-1905",
+        "khomutovo-latyshev-house497-1903"
+      ],
+      "from": "khomutovo-latyshev-house497-vassa"
+    },
+    {
+      "to": "khomutovo-latyshev-house497-agrippina",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "khomutovo-latyshev-agrippina-death-1903"
+      ],
+      "from": "khomutovo-latyshev-house497-ivan"
     }
   ],
   "evidence": [
@@ -37457,6 +37720,48 @@
       "title": "ГАИО ф.143, оп.1 — посемейные списки Уриковской волости",
       "url": "https://гаио.рф/resources/funds/Ф.%20143/фонд%20143%20опись%201.pdf",
       "note": "Опись: д.10 Грановское общество 1893, д.134 Грановское селение 1902, д.50 выписки из переписи 1897, д.6 и 9 Уриковская волость 1893, д.7 Урик и Усть-Куда 1893. Могут содержать родителей Прасковьи Дмитриевны; сами именные списки пока не просмотрены, родство с Черепановыми или Бусаевыми не установлено."
+    },
+    {
+      "id": "khomutovo-latyshev-house497-1903",
+      "kind": "archive",
+      "title": "ГАИО 50/1/7954, ск.72, двор №497 — семья Ивана Латышева, 1903",
+      "url": "https://ya.ru/archive/catalog/56e853c8-148d-4743-b8a5-2f8f44698874/72",
+      "note": "Хомутово: Иван Александров Латышев 31, жена Васса Васильева 28, дети Прокопий 1 и Антонида 4. Соседний двор №496 Александра Сергиева; этого недостаточно для установления отцовства. Иван 1876 из Книги памяти может оказаться тёзкой."
+    },
+    {
+      "id": "khomutovo-latyshev-stefan-birth-1901",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1898, ск.207, муж. №87 — рождение Стефана, 1901",
+      "url": "https://ya.ru/archive/catalog/21a41429-bc49-4296-8527-64fb9a858cb9/207",
+      "note": "Хомутово: Стефан родился 29.07.1901 ст.ст., крещён 05.08; родители Иван Александров Латышев и Васса Васильева."
+    },
+    {
+      "id": "khomutovo-latyshev-stefan-death-1901",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1898, ск.291, муж. №65 — смерть Стефана, 1901",
+      "url": "https://ya.ru/archive/catalog/21a41429-bc49-4296-8527-64fb9a858cb9/291",
+      "note": "Стефан, младенец, умер 25.08.1901 ст.ст.; погребён 26.08."
+    },
+    {
+      "id": "khomutovo-latyshev-prokopiy-birth-1902",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1899, ск.113, муж. №71 — рождение Прокопия, 1902",
+      "url": "https://ya.ru/archive/catalog/93847989-dd7d-499b-b10e-94355897b448/113",
+      "note": "Прокопий родился 02.07.1902 ст.ст.; крещение 08.07; родители Иван Александров Латышев и Васса Васильева. Восприемница Мария Александрова Латышева, девица из Хомутово. Возможное совпадение с Марией из двора496, но не прямое доказательство сестринства."
+    },
+    {
+      "id": "khomutovo-latyshev-agrippina-death-1903",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1900, ск.266, жен. №50 — смерть Агриппины, 1903",
+      "url": "https://ya.ru/archive/catalog/506fab05-c81a-4945-a9b4-5964d8c0fa13/266",
+      "note": "Агриппина, дочь Ивана Александрова Латышева, 2 недели, умерла 23.06.1903 ст.ст.; погребена 24.06. Мать не названа, не устанавливать её по этому акту."
+    },
+    {
+      "id": "khomutovo-latyshev-nikolay-birth-1905",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1901, ск.227, муж. №43 — рождение Николая, 1905",
+      "url": "https://ya.ru/archive/catalog/f62631ac-e487-4473-b53f-3aab4e2fa928/227",
+      "note": "Николай родился 09.05.1905 ст.ст., крещён 15.05; родители Иван Александров Латышев и Василиса Васильева. Согласуется с семьёй Ивана и Вассы из двора497."
     }
   ]
 }
