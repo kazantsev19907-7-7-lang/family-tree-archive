@@ -17931,7 +17931,13 @@
         "kuda-parfenov-egor-ivanov-alexey-birth-1922",
         "kuda-parfenov-egor-iustina-marriage-1906",
         "kuda-parfenov-egor-ivanov-witness-1907-36",
-        "kuda-parfenov-egor-ivanov-witness-1907-42"
+        "kuda-parfenov-egor-ivanov-witness-1907-42",
+        "kuda-parfen-parfent-revision-1748",
+        "kuda-parfen-parfent-revision-1762",
+        "kuda-ulyana-parfentyev-godmother-1821",
+        "kuda-ulyana-parfenov-godmother-1826",
+        "kuda-iuliania-parfentyev-marriage-1828",
+        "kuda-parfen-parfent-house167-168-1903"
       ],
       "facts": [
         {
@@ -18066,6 +18072,20 @@
             "kuda-parfenov-egor-iustina-marriage-1906",
             "kuda-parfenov-egor-ivanov-witness-1907-36",
             "kuda-parfenov-egor-ivanov-witness-1907-42"
+          ]
+        },
+        {
+          "label": "Исторические формы фамилии",
+          "value": "В Кудинской слободе обе фамилии известны как минимум с 1748/1762. У дочери Козмы в 1821, 1826 и 1828 вероятен переход Парфентьев/Парфёнов. Официальное исправление 1939 относится к Стефану Алексееву и близнецам1920; 1919 брак Марии Парфёновой с Константином Парфентьевым подтверждает межсемейную связь. Не считать все фамилии одной семьёй.",
+          "evidence": [
+            "kuda-parfen-parfent-revision-1748",
+            "kuda-parfen-parfent-revision-1762",
+            "kuda-ulyana-parfentyev-godmother-1821",
+            "kuda-ulyana-parfenov-godmother-1826",
+            "kuda-iuliania-parfentyev-marriage-1828",
+            "kuda-parfen-variant-1920",
+            "parfenova-maria-parfentyev-marriage-1919",
+            "kuda-parfen-parfent-house167-168-1903"
           ]
         }
       ]
@@ -22491,7 +22511,10 @@
         "kuda-parfenov-egor-ivanov-witness-1907-36",
         "kuda-parfenov-egor-ivanov-witness-1907-42",
         "kuda-parfenov-house173-1903",
-        "kuda-parfentyev-georgiy-serafima-marriage-1912"
+        "kuda-parfentyev-georgiy-serafima-marriage-1912",
+        "kuda-parfenov-dimitry-anna-birth-1909",
+        "irkutsk-parfentyev-pavel-birth-1915",
+        "irkutsk-parfentyev-marfa-birth-1913"
       ],
       "birth": "ок. 1885",
       "dateNote": "Возраст19 в браке15.01.1906 ст.ст. (~1886–1887), 37 в акте1922 (~1884–1885). Точная дата рождения не установлена.",
@@ -22529,6 +22552,15 @@
           "evidence": [
             "kuda-parfentyev-georgiy-serafima-marriage-1912",
             "kuda-parfenov-egor-ivanov-dimitry-birth-1912"
+          ]
+        },
+        {
+          "label": "Общее имя восприемника у двух семей",
+          "value": "В 1915 у другого Георгия Иванова Парфентьева и Серафимы родился Павел, его восприемник Иван Иванов Парфенов. Такое же имя у восприемника Дмитрия1912 в семье этого Георгия и Иустины; в 1909 Иван и Иустина вместе восприемники дочери Дмитрия Иванова. Это сильная подсказка о близком круге, но не кровное доказательство.",
+          "evidence": [
+            "kuda-parfenov-dimitry-anna-birth-1909",
+            "irkutsk-parfentyev-pavel-birth-1915",
+            "irkutsk-parfentyev-marfa-birth-1913"
           ]
         }
       ]
@@ -22845,7 +22877,8 @@
       "bio": "Сын Ивана Михайлова,27 лет в1903, жена Матрона Михайлова. Имена пары подтверждаются рождением Анисии1915.",
       "evidence": [
         "kuda-parfenov-house173-1903",
-        "kuda-parfenov-anisiya-birth-1915"
+        "kuda-parfenov-anisiya-birth-1915",
+        "kuda-parfenov-dimitry-anna-birth-1909"
       ],
       "researchGroup": "historical_Куда",
       "birth": "ок. 1876",
@@ -22862,12 +22895,36 @@
       "confidence": "high",
       "bio": "Сын Ивана Михайлова и Татьяны Алексеевой,11 лет в1903.",
       "evidence": [
-        "kuda-parfenov-house173-1903"
+        "kuda-parfenov-house173-1903",
+        "kuda-parfenov-dimitry-anna-birth-1909",
+        "kuda-parfenov-ivan-merinova-marriage-1913",
+        "irkutsk-parfentyev-pavel-birth-1915",
+        "kuda-parfenov-egor-ivanov-dimitry-birth-1912",
+        "kuda-parfentyev-ivan-ivanov-household-1903-other"
       ],
       "researchGroup": "historical_Куда",
       "birth": "ок. 1892",
       "aliases": [
         "Иван Иванович Парфёнов"
+      ],
+      "facts": [
+        {
+          "label": "Возможные крестничества и брак",
+          "value": "Иван Иванов Парфенов вместе с Иустиной Афонасьевой — восприемник Анны Дмитриевны 1909; Иван Иванов в 1912 — восприемник Дмитрия от Георгия и Иустины; в 1915 — восприемник Павла от Георгия Парфентьева и Серафимы. В 1913 Иван Иванов20 вступил в брак с Марией Мериновой; возраст совпадает с двором173. Тождество каждого упоминания оценивается по отдельности; родство двух Георгиев не доказано.",
+          "evidence": [
+            "kuda-parfenov-dimitry-anna-birth-1909",
+            "kuda-parfenov-ivan-merinova-marriage-1913",
+            "irkutsk-parfentyev-pavel-birth-1915",
+            "kuda-parfenov-egor-ivanov-dimitry-birth-1912"
+          ]
+        },
+        {
+          "label": "Второй Иван Иванович в Куде",
+          "value": "В ИР1903 ск33 отдельно имеется вдовец Иван Иванов Парфентьев54. Это ещё один возможный восприемник при крещениях 1909–1915; не считать все упоминания именем одного человека. Жених20 в 1913 лучше согласуется с этим младшим Иваном.",
+          "evidence": [
+            "kuda-parfentyev-ivan-ivanov-household-1903-other"
+          ]
+        }
       ]
     },
     {
@@ -22894,7 +22951,8 @@
       "bio": "Жена Дмитрия Иванова,24 года в1903. Девичья фамилия не установлена.",
       "evidence": [
         "kuda-parfenov-house173-1903",
-        "kuda-parfenov-anisiya-birth-1915"
+        "kuda-parfenov-anisiya-birth-1915",
+        "kuda-parfenov-dimitry-anna-birth-1909"
       ],
       "researchGroup": "historical_Куда",
       "birth": "ок. 1879"
@@ -23177,6 +23235,408 @@
       ],
       "birth": "22.07.1908",
       "dateNote": "09.07.1908 ст.ст. = 22.07 н.ст.; крещение 13.07 ст.ст. = 26.07 н.ст."
+    },
+    {
+      "id": "kuda-kozma-ivanov-parfentyev-1828",
+      "name": "Козма Иванович Парфентьев",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Крестьянин Кудинской слободы. Назван отцом Иулиании в браке 1828. Вероятно отец Ульяны в 1821/1826; нельзя автоматически объединять с Козмой из 1780.",
+      "evidence": [
+        "kuda-iuliania-parfentyev-marriage-1828",
+        "kuda-ulyana-parfentyev-godmother-1821",
+        "kuda-ulyana-parfenov-godmother-1826",
+        "kuda-kozma-parfentyev-marriage-1780",
+        "kuda-parfen-parfent-revision-1762",
+        "kuda-kozma-ulyania-parfentyev-1818",
+        "kuda-kozma-parfentyev-evdokia-birth-1781"
+      ]
+    },
+    {
+      "id": "kuda-iuliania-kozminichna-parfentyeva-1828",
+      "name": "Иулиания Козьминична Парфентьева",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Девица из Куды, дочь Козмы Иванова Парфентьева. В 1828 вступила в брак с дьячком Ахепелмом Мурашевым. Вероятно та же Ульяна/Ульяния, дочь Кузьмы с разной фамилией в 1821 и 1826.",
+      "evidence": [
+        "kuda-iuliania-parfentyev-marriage-1828",
+        "kuda-ulyana-parfentyev-godmother-1821",
+        "kuda-ulyana-parfenov-godmother-1826",
+        "kuda-kozma-ulyania-parfentyev-1818"
+      ]
+    },
+    {
+      "id": "kuda-akhepelm-ilyin-murashev-1828",
+      "name": "Ахепелм Ильич Мурашев",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Дьячок Кудинской Троицкой церкви; венчался с Иулианией Козьминичной в 1828.",
+      "evidence": [
+        "kuda-iuliania-parfentyev-marriage-1828"
+      ]
+    },
+    {
+      "id": "kuda-stefan-alekseev-parfentyev-1920",
+      "name": "Стефан Алексеевич Парфентьев",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Крестьянин Куды, в 1915 — 29 лет, вторым браком с Матроной Георгиевой. В браке и рождении Николая1915 назван Парфентьевым, в рождении близнецов1920 — Парфеновым; официальная приписка1939 восстановила Парфентьев. Метрика1885 указана как основание. Первый брак в 1904 с Феодосией Андреевной Дерябиной из Карлука (умерла1914); возраст18 в 1904 согласуется с29 в1915.",
+      "evidence": [
+        "kuda-parfen-variant-1920",
+        "kuda-stefan-matrona-parfentyev-marriage-1915",
+        "kuda-stefan-nikolay-parfentyev-birth-1915",
+        "kuda-stefan-alekseev-feodosia-marriage-1904",
+        "kuda-feodosia-parfentyeva-death-1914"
+      ],
+      "aliases": [
+        "Степан Алексеевич Парфёнов"
+      ],
+      "birth": "ок. 1885"
+    },
+    {
+      "id": "kuda-matrona-georgieva-parfentyeva-1920",
+      "name": "Матрона Георгиевна Парфентьева",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Вдова, 31 год в 1915, третьим браком вступила в брак со Стефаном Алексеевым. В акте до брака указана Затопляева, девичья фамилия неизвестна. Мать Николая1915, Иннокентия и Евдокии1920.",
+      "evidence": [
+        "kuda-parfen-variant-1920",
+        "kuda-stefan-matrona-parfentyev-marriage-1915",
+        "kuda-stefan-nikolay-parfentyev-birth-1915"
+      ],
+      "aliases": [
+        "Матрона Георгиевна Парфёнова",
+        "Матрона Георгиевна Затопляева (до брака 1915)"
+      ],
+      "birth": "ок. 1884"
+    },
+    {
+      "id": "kuda-innokentiy-stefanovich-parfentyev-1920",
+      "name": "Иннокентий Степанович Парфентьев",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Близнец Евдокии, сын Стефана Алексеева и Матроны Георгиевой. Фамилия в метрике исправлена в 1939.",
+      "evidence": [
+        "kuda-parfen-variant-1920"
+      ],
+      "birth": "07.02.1920",
+      "dateNote": "07.02.1920 рождение, 09.02.1920 крещение по метрической книге; стиль календаря не установлен."
+    },
+    {
+      "id": "kuda-evdokia-stefanovna-parfentyeva-1920",
+      "name": "Евдокия Степановна Парфентьева",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Близнец Иннокентия, дочь Стефана Алексеева и Матроны Георгиевой. Фамилия в метрике исправлена в 1939.",
+      "evidence": [
+        "kuda-parfen-variant-1920"
+      ],
+      "birth": "07.02.1920",
+      "dateNote": "07.02.1920 рождение, 09.02.1920 крещение по метрической книге; стиль календаря не установлен."
+    },
+    {
+      "id": "kuda-georgiy-ivanovich-parfentyev-serafima",
+      "name": "Георгий Иванович Парфентьев",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Крестьянин Куды, 25 лет в 1912, первый брак с Серафимой. Именуется Егором при рождении Марфы1913 и Георгием при рождении Павла1915. Не объединён с Георгием Ивановичем Парфёновым, супругом Иустины.",
+      "evidence": [
+        "kuda-parfentyev-georgiy-serafima-marriage-1912",
+        "irkutsk-parfentyev-marfa-birth-1913",
+        "irkutsk-parfentyev-pavel-birth-1915"
+      ],
+      "birth": "ок. 1887",
+      "aliases": [
+        "Егор Иванович Парфентьев"
+      ]
+    },
+    {
+      "id": "kuda-serafima-feodorovna-parfentyeva",
+      "name": "Серафима Фёдоровна Парфентьева",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Воспитанница крестьянки Марии Данчиковой из Куды; в 1912 в возрасте21 вступила в первый брак с Георгием Ивановым Парфентьевым. В метриках детей отчество Феодорова.",
+      "evidence": [
+        "kuda-parfentyev-georgiy-serafima-marriage-1912",
+        "irkutsk-parfentyev-marfa-birth-1913",
+        "irkutsk-parfentyev-pavel-birth-1915"
+      ],
+      "birth": "ок. 1891"
+    },
+    {
+      "id": "irkutsk-marfa-egorovna-parfentyeva-1913",
+      "name": "Марфа Егоровна Парфентьева",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Дочь Егора и Серафимы, рождена в 1913, метрическая запись Иркутска; родители из Хомутовской волости.",
+      "evidence": [
+        "irkutsk-parfentyev-marfa-birth-1913"
+      ],
+      "birth": "11.09.1913",
+      "dateNote": "29.08.1913 ст.ст. = 11.09 н.ст."
+    },
+    {
+      "id": "irkutsk-pavel-egorovich-parfentyev-1915",
+      "name": "Павел Егорович Парфентьев",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Сын Георгия и Серафимы в 1915. Восприемник Иван Иванович Парфёнов.",
+      "evidence": [
+        "irkutsk-parfentyev-pavel-birth-1915"
+      ],
+      "birth": "23.01.1915",
+      "dateNote": "10.01.1915 ст.ст. = 23.01 н.ст."
+    },
+    {
+      "id": "kuda-parfenova-anna-dimitrievna-1909",
+      "name": "Анна Дмитриевна Парфёнова",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Дочь Дмитрия Иванова и Матроны Михайловой; восприемниками названы Иван Иванов Парфенов и Иустина Афонасьева Парфенова.",
+      "evidence": [
+        "kuda-parfenov-dimitry-anna-birth-1909"
+      ],
+      "birth": "12.12.1909",
+      "dateNote": "29.11.1909 ст.ст. = 12.12 н.ст."
+    },
+    {
+      "id": "kuda-maria-dimitrievna-merinova-1913",
+      "name": "Мария Дмитриевна Парфёнова (Меринова)",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Девица Халеутовской деревни, 20 лет, в 1913 вступила впервые в брак с Иваном Ивановым Парфёновым20. Его тождество с Иваном двора173 вероятно, не доказано.",
+      "evidence": [
+        "kuda-parfenov-ivan-merinova-marriage-1913"
+      ],
+      "birth": "ок. 1893"
+    },
+    {
+      "id": "kuda-konstantin-nikolaevich-parfentyev-1919",
+      "name": "Константин Николаевич Парфентьев",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Кудинский крестьянин, 22½ в 1919, муж Марии Николаевны Парфёновой. Возможный сын Николая Гаврииловича из двора222 1903; тождество не доказано.",
+      "evidence": [
+        "parfenova-maria-parfentyev-marriage-1919",
+        "parfentyev-evgeniya-birth-1919-baptism-1920",
+        "parfentyev-nikolai-household222-1903"
+      ],
+      "birth": "ок. 1896"
+    },
+    {
+      "id": "kuda-maria-nikolaevna-parfentyeva-1919",
+      "name": "Мария Николаевна Парфентьева (Парфёнова)",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "В 1919 уроженка Куды, девица22, вышла замуж за Константина Николаевича Парфентьева. Девичья фамилия в акте именно Парфёнова. Родители не названы.",
+      "evidence": [
+        "parfenova-maria-parfentyev-marriage-1919",
+        "parfentyev-evgeniya-birth-1919-baptism-1920"
+      ],
+      "birth": "ок. 1897"
+    },
+    {
+      "id": "irkutsk-evgeniya-konstantinovna-parfentyeva-1919",
+      "name": "Евгения Константиновна Парфентьева",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Дочь Константина и Марии по Иркутской метрике 1920; рождение 20.12.1919 по книге. Календарный стиль записи не установлен.",
+      "evidence": [
+        "parfentyev-evgeniya-birth-1919-baptism-1920"
+      ],
+      "birth": "20.12.1919"
+    },
+    {
+      "id": "kuda-stepan-parfentyev-maria-1921",
+      "name": "Стефан Борисович Парфентьев",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Крестьянин Куды, 21 год при первом браке с Марией Иннокентиевой Козанковой 1910. Дети Василий1913 и Наталия1916 подтверждены метриками. С высокой уверенностью тот же Степан31, отец третьего ребёнка Ивана1921; отчество в акте1921 отсутствует. Не тот Стефан Алексеевич, муж Матроны.",
+      "evidence": [
+        "kuda-ivan-stepanovich-parfentyev-birth-1921",
+        "kuda-parfentyev-natalia-birth-1916",
+        "kuda-stepan-borisov-kozankova-marriage-1910",
+        "kuda-vasiliy-stepanovich-parfentyev-birth-1913"
+      ],
+      "birth": "ок. 1889",
+      "facts": [
+        {
+          "label": "Реконструкция семьи в 1910–1921",
+          "value": "Брак 1910 и рождения Василия1913, Наталии1916 удостоверяют отчества и девичью фамилию Марии. Совпадение числа детей, имён и возраста с 1921 делает тождество родителей Ивана сильной гипотезой.",
+          "evidence": [
+            "kuda-stepan-borisov-kozankova-marriage-1910",
+            "kuda-vasiliy-stepanovich-parfentyev-birth-1913",
+            "kuda-parfentyev-natalia-birth-1916",
+            "kuda-ivan-stepanovich-parfentyev-birth-1921"
+          ]
+        }
+      ],
+      "aliases": [
+        "Степан Борисович Парфентьев"
+      ]
+    },
+    {
+      "id": "kuda-maria-parfentyeva-wife-stepan-1921",
+      "name": "Мария Иннокентьевна Парфентьева (Козанкова)",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Из Хомутово, в 20 лет вышла первым браком за Стефана Борисовича Парфентьева в 1910. Мать Василия1913 и Наталии1916. С высокой уверенностью та же Мария32, мать третьего ребёнка Ивана1921; отчество в акте1921 не указано.",
+      "evidence": [
+        "kuda-ivan-stepanovich-parfentyev-birth-1921",
+        "kuda-parfentyev-natalia-birth-1916",
+        "kuda-stepan-borisov-kozankova-marriage-1910",
+        "kuda-vasiliy-stepanovich-parfentyev-birth-1913"
+      ],
+      "birth": "ок. 1889",
+      "facts": [
+        {
+          "label": "Реконструкция семьи в 1910–1921",
+          "value": "Брак 1910 и рождения Василия1913, Наталии1916 удостоверяют отчества и девичью фамилию Марии. Совпадение числа детей, имён и возраста с 1921 делает тождество родителей Ивана сильной гипотезой.",
+          "evidence": [
+            "kuda-stepan-borisov-kozankova-marriage-1910",
+            "kuda-vasiliy-stepanovich-parfentyev-birth-1913",
+            "kuda-parfentyev-natalia-birth-1916",
+            "kuda-ivan-stepanovich-parfentyev-birth-1921"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kuda-ivan-stepanovich-parfentyev-1921",
+      "name": "Иван Степанович Парфентьев",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Родился в Куде 19.01.1921, третий ребёнок Степана и Марии. С высокой уверенностью совпадает с исторической биографией участника войны из амурской Книги памяти, с теми же датой и местом рождения. По справке в 2003 проживал в Белогорске Амурской области. Родство с семьёй Кирилла не доказано. Первые двое детей в семье Стефана Борисовича и Марии Иннокентьевны — Василий1913 и Наталия1916; числа детей, имена и возраста очень хорошо совпадают с актом1921. Это сильная реконструкция, не прямая запись отчества родителей Ивана.",
+      "evidence": [
+        "kuda-ivan-stepanovich-parfentyev-birth-1921",
+        "amur-soldiers-ivan-stepanovich-parfentyev",
+        "kuda-stepan-borisov-kozankova-marriage-1910",
+        "kuda-vasiliy-stepanovich-parfentyev-birth-1913",
+        "kuda-parfentyev-natalia-birth-1916"
+      ],
+      "birth": "19.01.1921"
+    },
+    {
+      "id": "kuda-nikolay-stefanovich-parfentyev-1915",
+      "name": "Николай Степанович Парфентьев",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Сын Стефана Алексеева и Матроны Георгиевой по записи1915; брат близнецов Иннокентия и Евдокии1920.",
+      "evidence": [
+        "kuda-stefan-nikolay-parfentyev-birth-1915",
+        "kuda-stefan-matrona-parfentyev-marriage-1915",
+        "kuda-parfen-variant-1920"
+      ],
+      "birth": "11.12.1915",
+      "dateNote": "28.11.1915 ст.ст. = 11.12 н.ст."
+    },
+    {
+      "id": "kuda-natalia-stepanovna-parfentyeva-1916",
+      "name": "Наталия Степановна Парфентьева",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "bio": "Дочь Стефана Борисова и Марии Иннокентиевой по метрике1916. Вероятно старшая сестра Ивана1921: тот записан третьим ребёнком, а Василий1913 и Наталия1916 подтверждены.",
+      "evidence": [
+        "kuda-parfentyev-natalia-birth-1916"
+      ],
+      "birth": "01.09.1916",
+      "dateNote": "19.08.1916 ст.ст. = 01.09 н.ст."
+    },
+    {
+      "id": "kuda-vasiliy-stepanovich-parfentyev-1913",
+      "name": "Василий Степанович Парфентьев",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "birth": "13.03.1913",
+      "dateNote": "28.02.1913 ст.ст. = 13.03 н.ст.",
+      "bio": "Сын Стефана Борисова и Марии Иннокентиевой по записи1913. Вероятно старший брат Наталии1916 и Ивана1921.",
+      "evidence": [
+        "kuda-vasiliy-stepanovich-parfentyev-birth-1913",
+        "kuda-stepan-borisov-kozankova-marriage-1910"
+      ]
+    },
+    {
+      "id": "kuda-feodosia-andreevna-parfentyeva",
+      "name": "Феодосия Андреевна Парфентьева (Дерябина)",
+      "role": "Куда · отдельное архивное семейство",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "birth": "ок. 1883",
+      "death": "16.02.1914",
+      "dateNote": "03.02.1914 ст.ст. = 16.02 н.ст.",
+      "bio": "Из Карлука, 21 год при первом браке в 1904 со Стефаном Алексеевичем Парфентьевым. В 1914 умерла в Куде в возрасте31.",
+      "evidence": [
+        "kuda-stefan-alekseev-feodosia-marriage-1904",
+        "kuda-feodosia-parfentyeva-death-1914"
+      ]
     }
   ],
   "relationships": [
@@ -33631,6 +34091,333 @@
         "khomutovo-latyshev-house497-evfimiya-birth-1908",
         "khomutovo-latyshev-house486-1903"
       ]
+    },
+    {
+      "from": "kuda-kozma-ivanov-parfentyev-1828",
+      "to": "kuda-iuliania-kozminichna-parfentyeva-1828",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-iuliania-parfentyev-marriage-1828"
+      ]
+    },
+    {
+      "from": "kuda-iuliania-kozminichna-parfentyeva-1828",
+      "to": "kuda-akhepelm-ilyin-murashev-1828",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-iuliania-parfentyev-marriage-1828"
+      ]
+    },
+    {
+      "from": "kuda-stefan-alekseev-parfentyev-1920",
+      "to": "kuda-matrona-georgieva-parfentyeva-1920",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-stefan-matrona-parfentyev-marriage-1915",
+        "kuda-stefan-nikolay-parfentyev-birth-1915",
+        "kuda-parfen-variant-1920"
+      ]
+    },
+    {
+      "from": "kuda-stefan-alekseev-parfentyev-1920",
+      "to": "kuda-innokentiy-stefanovich-parfentyev-1920",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfen-variant-1920"
+      ]
+    },
+    {
+      "from": "kuda-matrona-georgieva-parfentyeva-1920",
+      "to": "kuda-innokentiy-stefanovich-parfentyev-1920",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfen-variant-1920"
+      ]
+    },
+    {
+      "from": "kuda-stefan-alekseev-parfentyev-1920",
+      "to": "kuda-evdokia-stefanovna-parfentyeva-1920",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfen-variant-1920"
+      ]
+    },
+    {
+      "from": "kuda-matrona-georgieva-parfentyeva-1920",
+      "to": "kuda-evdokia-stefanovna-parfentyeva-1920",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfen-variant-1920"
+      ]
+    },
+    {
+      "from": "kuda-georgiy-ivanovich-parfentyev-serafima",
+      "to": "kuda-serafima-feodorovna-parfentyeva",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfentyev-georgiy-serafima-marriage-1912",
+        "irkutsk-parfentyev-marfa-birth-1913",
+        "irkutsk-parfentyev-pavel-birth-1915"
+      ]
+    },
+    {
+      "from": "kuda-georgiy-ivanovich-parfentyev-serafima",
+      "to": "irkutsk-marfa-egorovna-parfentyeva-1913",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "irkutsk-parfentyev-marfa-birth-1913"
+      ]
+    },
+    {
+      "from": "kuda-serafima-feodorovna-parfentyeva",
+      "to": "irkutsk-marfa-egorovna-parfentyeva-1913",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "irkutsk-parfentyev-marfa-birth-1913"
+      ]
+    },
+    {
+      "from": "kuda-georgiy-ivanovich-parfentyev-serafima",
+      "to": "irkutsk-pavel-egorovich-parfentyev-1915",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "irkutsk-parfentyev-pavel-birth-1915"
+      ]
+    },
+    {
+      "from": "kuda-serafima-feodorovna-parfentyeva",
+      "to": "irkutsk-pavel-egorovich-parfentyev-1915",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "irkutsk-parfentyev-pavel-birth-1915"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-house173-dimitry",
+      "to": "kuda-parfenova-anna-dimitrievna-1909",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-dimitry-anna-birth-1909"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-house173-matrona",
+      "to": "kuda-parfenova-anna-dimitrievna-1909",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-dimitry-anna-birth-1909"
+      ]
+    },
+    {
+      "from": "kuda-parfenov-house173-ioann",
+      "to": "kuda-maria-dimitrievna-merinova-1913",
+      "type": "spouse",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfenov-ivan-merinova-marriage-1913"
+      ]
+    },
+    {
+      "from": "kuda-konstantin-nikolaevich-parfentyev-1919",
+      "to": "kuda-maria-nikolaevna-parfentyeva-1919",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "parfenova-maria-parfentyev-marriage-1919",
+        "parfentyev-evgeniya-birth-1919-baptism-1920"
+      ]
+    },
+    {
+      "from": "kuda-konstantin-nikolaevich-parfentyev-1919",
+      "to": "irkutsk-evgeniya-konstantinovna-parfentyeva-1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "parfentyev-evgeniya-birth-1919-baptism-1920"
+      ]
+    },
+    {
+      "from": "kuda-maria-nikolaevna-parfentyeva-1919",
+      "to": "irkutsk-evgeniya-konstantinovna-parfentyeva-1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "parfentyev-evgeniya-birth-1919-baptism-1920"
+      ]
+    },
+    {
+      "from": "kuda-stepan-parfentyev-maria-1921",
+      "to": "kuda-maria-parfentyeva-wife-stepan-1921",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-stepan-borisov-kozankova-marriage-1910",
+        "kuda-vasiliy-stepanovich-parfentyev-birth-1913",
+        "kuda-parfentyev-natalia-birth-1916",
+        "kuda-ivan-stepanovich-parfentyev-birth-1921"
+      ]
+    },
+    {
+      "from": "kuda-stepan-parfentyev-maria-1921",
+      "to": "kuda-ivan-stepanovich-parfentyev-1921",
+      "type": "parent",
+      "status": "hypothesis",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-ivan-stepanovich-parfentyev-birth-1921",
+        "kuda-stepan-borisov-kozankova-marriage-1910",
+        "kuda-vasiliy-stepanovich-parfentyev-birth-1913",
+        "kuda-parfentyev-natalia-birth-1916"
+      ]
+    },
+    {
+      "from": "kuda-maria-parfentyeva-wife-stepan-1921",
+      "to": "kuda-ivan-stepanovich-parfentyev-1921",
+      "type": "parent",
+      "status": "hypothesis",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-ivan-stepanovich-parfentyev-birth-1921",
+        "kuda-stepan-borisov-kozankova-marriage-1910",
+        "kuda-vasiliy-stepanovich-parfentyev-birth-1913",
+        "kuda-parfentyev-natalia-birth-1916"
+      ]
+    },
+    {
+      "from": "kuda-stefan-alekseev-parfentyev-1920",
+      "to": "kuda-nikolay-stefanovich-parfentyev-1915",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-stefan-nikolay-parfentyev-birth-1915"
+      ]
+    },
+    {
+      "from": "kuda-matrona-georgieva-parfentyeva-1920",
+      "to": "kuda-nikolay-stefanovich-parfentyev-1915",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-stefan-nikolay-parfentyev-birth-1915"
+      ]
+    },
+    {
+      "from": "kuda-stepan-parfentyev-maria-1921",
+      "to": "kuda-natalia-stepanovna-parfentyeva-1916",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfentyev-natalia-birth-1916",
+        "kuda-stepan-borisov-kozankova-marriage-1910"
+      ]
+    },
+    {
+      "from": "kuda-maria-parfentyeva-wife-stepan-1921",
+      "to": "kuda-natalia-stepanovna-parfentyeva-1916",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-parfentyev-natalia-birth-1916",
+        "kuda-stepan-borisov-kozankova-marriage-1910"
+      ]
+    },
+    {
+      "from": "kuda-stepan-parfentyev-maria-1921",
+      "to": "kuda-vasiliy-stepanovich-parfentyev-1913",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-vasiliy-stepanovich-parfentyev-birth-1913",
+        "kuda-stepan-borisov-kozankova-marriage-1910"
+      ]
+    },
+    {
+      "from": "kuda-maria-parfentyeva-wife-stepan-1921",
+      "to": "kuda-vasiliy-stepanovich-parfentyev-1913",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-vasiliy-stepanovich-parfentyev-birth-1913",
+        "kuda-stepan-borisov-kozankova-marriage-1910"
+      ]
+    },
+    {
+      "from": "kuda-stefan-alekseev-parfentyev-1920",
+      "to": "kuda-feodosia-andreevna-parfentyeva",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kuda-stefan-alekseev-feodosia-marriage-1904",
+        "kuda-feodosia-parfentyeva-death-1914"
+      ]
     }
   ],
   "evidence": [
@@ -34958,7 +35745,7 @@
       "kind": "archive",
       "title": "ГАИО ф.50 оп.9 д.1857, скан18 · Кудинская метрика 1920",
       "url": "https://ya.ru/archive/catalog/b6a4050e-dd16-4075-9ebf-8019ebf3dd17/18",
-      "note": "На записи одной семьи поздняя приписка 1939 исправляет фамилию Парфенов на Парфентьев на основании метрики 1885. В той же книге встречаются и другие семьи Парфеновых. Это локальная особенность написания, не доказательство тождества всех однофамильцев."
+      "note": "ГАИО50/9/1857 ск18, 1920: близнецы Иннокентий и Евдокия, родители крестьянин Куды Стефан Алексеев Парфенов и законная жена Матрона Георгиева. На оригинале официальная фиолетовая приписка и печать 1939: согласно Кудинской метрической книге1885 правильная фамилия не Парфенов, а Парфентьев. Это документальный переход написания конкретной семьи; оба родились 07.02.1920 и крещены 09.02.1920 по книге (календарный стиль после реформы не установлен). Не соединять с другими семьями Степанов."
     },
     {
       "id": "kuda-khomutovo-fund-r636",
@@ -38134,6 +38921,167 @@
       "title": "ГАИО 50/9/1903 ск225 жен.№98 — рождение Евфимии, 1908",
       "url": "https://ya.ru/archive/catalog/2def957f-d74b-4d49-8932-73c3a298ccdb/225",
       "note": "Хомутово, род.09.07.1908 ст.ст., крещена 13.07; родители Иван Александров Латышев и Василисса Васильева. Восприемник Василий Александров Латышев, восприемница Анна Георгиева Козанкова. Другой Иван с Иустиной имеет дочь Анну через 50 дней; две семьи параллельны. Восприемник Василий может совпадать с сыном Александра Сергиева из двора496, но братство не доказано."
+    },
+    {
+      "id": "kuda-parfen-parfent-revision-1748",
+      "kind": "research",
+      "title": "РГАДА 350/2/1056 · Кудинская слобода, ревизия 1748",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1748-д-1056",
+      "note": "В опубликованной расшифровке л.187–188об одновременно встречаются Парфентьевы и Парфеновы в разных дворах. В дополнительной ревизии 350/2/1057 л.60об–61 отдельными строками перечислены семьи Осипа Парфентьева и Андрея/Тимофея Парфеновых. Это не опровергает возможного общего рода, но исключает автоматическое объединение всех носителей фамилий."
+    },
+    {
+      "id": "kuda-parfen-parfent-revision-1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059 · Кудинская слобода, ревизия 1762",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "В расшифровке л.129–130 Парфентьевы: Михайло, Карп, Назар Осиповы; дети умершего Андрея Василий, Кондратий, Никита. В л.134–135об отдельно Парфеновы Степан и Григорий Андреевы, Тимофей, Федот. Козма1 в семье Ивана Михайлова и Василисы Васильевой — кандидат на Козму Иванова Парфентьева в брачном акте 1780, не доказанное тождество."
+    },
+    {
+      "id": "kuda-ulyana-parfentyev-godmother-1821",
+      "kind": "archive",
+      "title": "ГАИО 50/3/363, ск297 · Ульяна, дочь Кузьмы Парфентьева, 1821",
+      "url": "https://ya.ru/archive/catalog/a1523f96-c231-4e4a-b3d0-8be472538c52/297",
+      "note": "Л.413, №22, 18.05.1821 ст.ст., Константин, сын Михаила Калинина; восприемники Иван Афанасенков из Оёка и дочь крестьянина Кузмы Парфентьева девица Ульяна. В оригинале фамилия Парфентьев прочитана. Сопоставление с 1826 и 1828 очень вероятно."
+    },
+    {
+      "id": "kuda-ulyana-parfenov-godmother-1826",
+      "kind": "archive",
+      "title": "ГАИО 50/3/377, ск311 · Ульяния, дочь Козмы Парфенова, 1826",
+      "url": "https://ya.ru/archive/catalog/313252c6-429b-429f-9856-18f311a9090b/311",
+      "note": "Л.344, №100, 19.08.1826 ст.ст., Наталия; восприемники Иван Балынкин и дочь крестьянина Козмы Парфенова Ульяния. В оригинале фамилия Парфенов читается отчётливо. Совпадает редкий набор имён отец/дочь и приход 1821 и 1828."
+    },
+    {
+      "id": "kuda-iuliania-parfentyev-marriage-1828",
+      "kind": "archive",
+      "title": "ГАИО 50/3/389, ск463 л650об №28 · брак Иулиании Парфентьевой, 1828",
+      "url": "https://ya.ru/archive/catalog/225bff9e-651a-4d33-a457-1910873a7473/463",
+      "note": "04.11.1828 ст.ст. Первый брак дьячка Кудинской Троицкой церкви Ахепелма Ильина Мурашева и девицы Иулиании, дочери крестьянина той же слободы Козмы Иванова Парфентьева."
+    },
+    {
+      "id": "kuda-kozma-parfentyev-marriage-1780",
+      "kind": "archive",
+      "title": "ГАИО 50/3/14, ск36 · брак Козмы Иванова Парфентьева, 1780",
+      "url": "https://ya.ru/archive/catalog/a967c19c-036c-4dde-a572-f7aed50379d8/36",
+      "note": "12.02.1780 ст.ст. Крестьянин Кудинского комиссарства Козма Иванов Парфентьев первым браком женится на девице Агафье, дочери умершего Козмы Волынкина и его вдовы Анны Петровой. Кандидат на отца Иулиании1828 и на Козму1 из 1762; тождество не доказано."
+    },
+    {
+      "id": "irkutsk-parfentyev-marfa-birth-1913",
+      "kind": "archive",
+      "title": "ГАИО 50/12/9, ск48 жен.№62 · рождение Марфы Парфентьевой, 1913",
+      "url": "https://ya.ru/archive/catalog/65f74069-dbcd-4996-9207-ab63a815f088/48",
+      "note": "29.08.1913 ст.ст., крещена 01.09. Родители крестьянин Иркутской губернии и уезда Хомутовской волости Егор Иванов Парфентьев и законная жена Серафима Феодорова. Крёстные Лука Михайлов Ливашев и девица Анна Никандрова Половникова."
+    },
+    {
+      "id": "irkutsk-parfentyev-pavel-birth-1915",
+      "kind": "archive",
+      "title": "ГАИО 50/12/58, ск85 муж.№9 · рождение Павла Парфентьева, 1915",
+      "url": "https://ya.ru/archive/catalog/3d477935-cdbe-4091-bff6-cdced2556d3c/85",
+      "note": "10.01.1915 ст.ст., крещён 18.01. Родители Георгий Иванов Парфентьев и Серафима Феодорова, Хомутовская волость. Восприемник Иван Иванов Парфёнов из той же волости; также имя Иван Иванов Парфенов названо при крещении Дмитрия от Георгия и Иустины 26.10.1912. Это возможная общая социальная связь, не доказательство тождества двух Георгиев."
+    },
+    {
+      "id": "kuda-parfenov-dimitry-anna-birth-1909",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1904, ск154 жен.№131 · рождение Анны Парфёновой, 1909",
+      "url": "https://ya.ru/archive/catalog/b0a04591-7a88-418e-9e97-843fb4578109/154",
+      "note": "29.11.1909 ст.ст., крещена 06.12; Куда, родители Дмитрий Иванов Парфенов и Матрона Михайлова. Восприемники Иван Иванов Парфенов и Иустина Афонасьева Парфенова. Согласуется с братьями Дмитрием, Георгием и Иваном из двора173 1903 и супругой Георгия Иустиной."
+    },
+    {
+      "id": "kuda-parfenov-ivan-merinova-marriage-1913",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1907 ск326 · брак Ивана Иванова Парфёнова, 1913",
+      "url": "https://ya.ru/archive/catalog/454a46a6-b6fa-4b64-b1c2-17b3c9b96ae1/326",
+      "note": "30.01.1913 ст.ст., Куда: Иван Иванов Парфенов20, первым браком с девицей Марией Димитриевой Мериновой20 из Халеутовской деревни. Поручители Петр Михайлов Латышев и Петр Николаев Парфенов; со стороны невесты Иннокентий Стефанов Парфентьев (чтение не вполне четкое) и Семен Алексеев Парфенов. Возраст и география согласуются с Иваном11 из двора173 1903; тождество пока вероятно."
+    },
+    {
+      "id": "kuda-ivan-stepanovich-parfentyev-birth-1921",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1856, ск438 л433 №16 · рождение Ивана Парфентьева, 1921",
+      "url": "https://ya.ru/archive/catalog/20e32e6f-6467-4d02-81f9-d9433b358a97/438",
+      "note": "19.01.1921, Куда (число повторено двоеточием/кавычками из предыдущего акта). Отец Степан Парфентьев31, мать Мария Парфентьева32, земледельцы; третий ребёнок. Регистрация29.01.1921; свидетельство выдано14.06.1932. Отличается от семьи Стефана Алексеева и Матроны Георгиевой."
+    },
+    {
+      "id": "amur-soldiers-ivan-stepanovich-parfentyev",
+      "kind": "web",
+      "title": "Книга памяти Амурской области «Солдаты Победы» · Иван Степанович Парфентьев",
+      "url": "https://xn--80afg3aiou.xn--p1ai/sources/history/gpw_memorybook_veteran/gpw_memorybook_veteran-x%3D065.php",
+      "note": "Родился 19.01.1921, с. Куда Иркутской области. Дата, имя, место и отчество совпадают с архивным актом №16; после войны работал в воинской части, в 2003 в амурском Белогорске. Это сильная идентификация и подтверждённое направление миграции, но родство с пользователем не установлено."
+    },
+    {
+      "id": "kuda-parfen-parfent-house167-168-1903",
+      "kind": "archive",
+      "title": "ГАИО 50/1/7954, ск26 · Василий Парфентьев и Анисия Парфёнова, 1903",
+      "url": "https://ya.ru/archive/catalog/56e853c8-148d-4743-b8a5-2f8f44698874/26",
+      "note": "На одной странице: в дворе167 Василий Григорьев Парфентьев62; в соседнем дворе168 Анисия Григорьева Парфенова60, девица. Соседство, возраст и отчество дают кандидатов на брата и сестру; прямой записи о родстве нет."
+    },
+    {
+      "id": "kuda-stefan-matrona-parfentyev-marriage-1915",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1896 ск166 №12 · брак Стефана Парфентьева и Матроны, 1915",
+      "url": "https://ya.ru/archive/catalog/f054ef48-70f5-4547-aa7b-1bee339d0d30/166",
+      "note": "12.04.1915 ст.ст. = 25.04 н.ст., Куда. Стефан Алексеев Парфентьев29, вторым браком (первоначальная помета исправлена и заверена священником); вдова Уриковской волости Матрона Георгиева Затопляева31, третьим браком. Затопляева — фамилия по предыдущему состоянию, не доказанная девичья. Поручители Иван Бахматов, Иннокентий Васильев Сычев; Георгий Юсков, Вакх Трофимов Затопляев."
+    },
+    {
+      "id": "kuda-stefan-nikolay-parfentyev-birth-1915",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1896 ск151 №122 · рождение Николая Парфентьева, 1915",
+      "url": "https://ya.ru/archive/catalog/f054ef48-70f5-4547-aa7b-1bee339d0d30/151",
+      "note": "28.11.1915 ст.ст. = 11.12 н.ст., крещён 29.11 ОС, Куда. Родители Стефан Алексеев Парфентьев и законная Матрона Георгиева; восприемники Георгий Васильев Юсков и Елена Васильева Юскова. Полный набор имён родителей совпадает с записью о близнецах1920 под фамилией Парфенов; официальный вариант восстановлен в 1939."
+    },
+    {
+      "id": "kuda-kozma-ulyania-parfentyev-1818",
+      "kind": "archive",
+      "title": "ГАИО 50/3/342 ск217 · Кузьма Парфентьев и дочь Ульяния, 1818",
+      "url": "https://ya.ru/archive/catalog/6d73bacf-6302-452f-9505-0889bbe4bfb2/217",
+      "note": "В записи о рождении Петра 19.06.1818 ст.ст., крещении 20.06, прямо названы Кузьма Парфентьев и его дочь девица Ульяния. Формулу о матери и восприемниках требуется сверить до установления отношения Петра к Ульянии; не добавлять автоматическое родительство."
+    },
+    {
+      "id": "kuda-kozma-parfentyev-evdokia-birth-1781",
+      "kind": "archive",
+      "title": "ГАИО 50/3/26 ск95 · рождение Евдокии у Козмы Парфентьева, 1781",
+      "url": "https://ya.ru/archive/catalog/b481441b-7f64-437d-8680-c9a2bcb0e051/95",
+      "note": "В метрической книге1781 назван отец Евдокии Козма Парфентьев; вероятная дата 09.08 ст.ст. по соседней рубрике; восприемники диакон Никита Родионов и Мавра, дочь Ивана Парфентьева. Вероятно дочери Козмы из брака1780, фамилии и возраст соответствуют, но мать не названа; дальнейшее тождество с Козмой из 1828 не установлено."
+    },
+    {
+      "id": "kuda-parfentyev-natalia-birth-1916",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1894 ск232 л230 жен.№64 · рождение Наталии Парфентьевой, 1916",
+      "url": "https://ya.ru/archive/catalog/48824fd7-ea60-43f7-9976-bfccaa1cc14c/232",
+      "note": "Куда, 19.08.1916 ст.ст. = 01.09 н.ст., крещение 26.08 ОС. Родители Стефан Борисов Парфентьев и Мария Иннокентиева. Возможно те же Степан31 и Мария32, родители Ивана в акте1921, где отчества не указаны; требуется независимая связующая запись. Брак1910 и рождение Василия1913 подтверждают именно эту пару. Запись об Иване как третьем ребёнке делает тождество семьи сильной гипотезой."
+    },
+    {
+      "id": "kuda-parfentyev-ivan-ivanov-household-1903-other",
+      "kind": "archive",
+      "title": "ГАИО 50/1/7954 ск33 · второй Иван Иванович Парфентьев, 1903",
+      "url": "https://ya.ru/archive/catalog/56e853c8-148d-4743-b8a5-2f8f44698874/33",
+      "note": "В Куде записан Иван Иванов Парфентьев54, вдовец, сын Василий22. Это другой взрослый Иван Иванович по отношению к Ивану11 из двора173. Поэтому имена восприемников 1909, 1912 и 1915 не доказывают, что это один человек. Жених20 в 1913 по возрасту согласуется с Иваном11 из двора173."
+    },
+    {
+      "id": "kuda-stepan-borisov-kozankova-marriage-1910",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1905 ск321 №9 · брак Стефана Борисова и Марии Козанковой, 1910",
+      "url": "https://ya.ru/archive/catalog/d697890e-5429-4d95-adad-d3d54a58d1e3/321",
+      "note": "24.01.1910 ст.ст. = 06.02 н.ст. Стефан Борисов Парфентьев21, Куда; девица Мария Иннокентиева Козанкова20, Хомутово; оба первым браком. Имена, возраст и местность согласуются с записью родителей Ивана1921 и двух ранее рождённых детей."
+    },
+    {
+      "id": "kuda-vasiliy-stepanovich-parfentyev-birth-1913",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1907 ск239 л236 муж.№30 · рождение Василия Парфентьева, 1913",
+      "url": "https://ya.ru/archive/catalog/454a46a6-b6fa-4b64-b1c2-17b3c9b96ae1/239",
+      "note": "28.02.1913 ст.ст. = 13.03 н.ст., Куда; крещение 03.03 ОС. Отец Стефан Борисов Парфентьев, мать Мария Иннокентиева. Восприемники Александр Иннокентиев Козанков и Мария Борисова Парфентьева; возможное родство с родителями не доказано."
+    },
+    {
+      "id": "kuda-stefan-alekseev-feodosia-marriage-1904",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1891 ск105 №6 · первый брак Стефана Парфентьева, 1904",
+      "url": "https://ya.ru/archive/catalog/f5035494-b09c-49d7-88dc-f1bf1d46aa09/105",
+      "note": "11.01.1904 ст.ст. = 24.01 н.ст., Куда. Стефан Алексеев Парфентьев18, первый брак; Феодосия Андреева Дерябина21, девица из Карлука, также первый брак."
+    },
+    {
+      "id": "kuda-feodosia-parfentyeva-death-1914",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1896 ск187 жен.№14 · смерть Феодосии, 1914",
+      "url": "https://ya.ru/archive/catalog/f054ef48-70f5-4547-aa7b-1bee339d0d30/187",
+      "note": "Куда, 03.02.1914 ст.ст. = 16.02 н.ст., погребена 05.02 ОС. Феодосия Андреева, жена крестьянина Стефана Алексеева Парфентьева,31. Год1914 указан в заголовке листа, несмотря на краткое описание дела 1915. Смерть предшествует второму браку Стефана в 1915."
     }
   ]
 }
