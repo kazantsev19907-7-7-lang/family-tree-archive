@@ -26641,7 +26641,8 @@
         "gulyaeva-varvara-birth-1886",
         "gulyaeva-natalya-birth-1876",
         "gulyaev-timofey-birth1854-candidate",
-        "family-zuev-gulyaev-parents-20261228"
+        "family-zuev-gulyaev-parents-20261228",
+        "gulyaev-vasily-solomonida-marriage1872-candidate"
       ],
       "facts": [
         {
@@ -26653,13 +26654,22 @@
         },
         {
           "label": "Сильная кандидатная метрика рождения",
-          "value": "Тимофей Гуляев, род.19.02.1854 ст.ст., Манзура, мать Вера Ивановна Гуляева. Та же мать указана в браке Василия1872; совпадают фамилия, место, предполагаемый возраст. Вопрос, разные ли это братья либо ошибка имени, ещё открыт.",
+          "value": "Тимофей Гуляев, род.19.02.1854 ст.ст., Манзура, мать Вера Ивановна Гуляева. Та же мать указана в браке Василия1872; совпадают фамилия, место, предполагаемый возраст. Вопрос, разные ли это братья либо ошибка имени, ещё открыт. В акте №15 младенец внесён как незаконнорождённый, отец не назван; это обстоятельство семейного Тимофея не доказано.",
+          "evidence": [
+            "gulyaev-timofey-birth1854-candidate",
+            "gulyaev-vasily-solomonida-marriage1872-candidate"
+          ]
+        },
+        {
+          "label": "Предполагаемая дата рождения — архивный кандидат",
+          "value": "Манзурская слобода. Родился 19.02.1854 ст. ст. (03.03.1854 н. ст.), крещён 21.02 ст. ст. Мать — крестьянка Вера Иванова Гуляева; в акте №15 прямо записано «Незаконнорожденный»; отец не указан. Это относится только к архивному кандидату, не к установленной личности семейного Тимофея. Тождество с семейным Тимофеем Ивановичем не установлено.",
           "evidence": [
             "gulyaev-timofey-birth1854-candidate",
             "gulyaev-vasily-solomonida-marriage1872-candidate"
           ]
         }
-      ]
+      ],
+      "birth": "03.03.1854?"
     },
     {
       "id": "gulyaeva-solomoniya-ivanovna-manzura",
@@ -26677,7 +26687,9 @@
         "family-zuev-gulyaev-parents-20261228"
       ],
       "aliases": [
-        "Саломонида Ивановна Гуляева"
+        "Саломонида Ивановна Гуляева",
+        "Соломония Ивановна Андреева (?)",
+        "Соломонида Иванова Андреева (?)"
       ],
       "facts": [
         {
@@ -26689,7 +26701,7 @@
         },
         {
           "label": "Кандидат на раннюю биографию и род Андреевых",
-          "value": "Найдена Соломония Иванова Андреева1852, дочь Ивана Егоровича Андреева и Устиньи Варфоломеевны, точное соответствие невесте Василия1872. В1877 солдатская жена Соломония Иванова Гуляева — крёстная ребёнка Андреевых. До доказательства второго брака/тождественности родители не присоединены.",
+          "value": "Найдена Соломония Иванова Андреева1852, дочь Ивана Егоровича Андреева и Устиньи Варфоломеевны, точное соответствие невесте Василия1872. В1877 солдатская жена Соломония Иванова Гуляева — крёстная ребёнка Андреевых. До доказательства второго брака/тождественности родительские связи показаны только пунктиром.",
           "evidence": [
             "solomonida-andreeva-birth1852-candidate",
             "solomonida-soldier-wife-1877",
@@ -26703,8 +26715,19 @@
             "gulyaeva-natalya-birth-1876",
             "solomonida-andreeva-birth1852-candidate"
           ]
+        },
+        {
+          "label": "Предполагаемая дата рождения — архивный кандидат",
+          "value": "Родилась 26.07.1852 ст. ст. (07.08.1852 н. ст.), крещена 27.07 ст. ст., Аргунская деревня. Имя, отчество и возраст совпадают с невестой Василия Гуляева 1872 года. Документ, который доказывал бы её тождество с супругой Тимофея, не найден.",
+          "evidence": [
+            "solomonida-andreeva-birth1852-candidate",
+            "gulyaev-vasily-solomonida-marriage1872-candidate",
+            "solomonida-soldier-wife-1877",
+            "gulyaeva-natalya-birth-1876"
+          ]
         }
-      ]
+      ],
+      "birth": "07.08.1852?"
     },
     {
       "id": "gulyaev-sergey-timofeevich-1889",
@@ -27059,55 +27082,14 @@
       ]
     },
     {
-      "id": "gulyaev-timofey-1854-candidate",
-      "name": "Тимофей Гуляев",
-      "birth": "03.03.1854",
-      "branch": "maternal",
-      "status": "documented",
-      "role": "Архивный кандидат на Тимофея Ивановича",
-      "bio": "Манзурская слобода. Родился 19.02.1854 ст. ст. (03.03.1854 н. ст.), крещён 21.02 ст. ст. Мать — крестьянка Вера Иванова Гуляева; отец в акте не указан. Тождество с семейным Тимофеем Ивановичем не установлено.",
-      "evidence": [
-        "gulyaev-timofey-birth1854-candidate",
-        "gulyaev-vasily-solomonida-marriage1872-candidate"
-      ]
-    },
-    {
       "id": "gulyaeva-vera-ivanovna-manzura-candidate",
       "name": "Вера Ивановна Гуляева",
       "branch": "maternal",
       "status": "documented",
-      "role": "Мать архивного Тимофея 1854",
+      "role": "Возможная мать Тимофея",
       "bio": "Крестьянка Манзурской слободы, названа матерью Тимофея Гуляева в метрике 1854 года. Родство с семейным Тимофеем Ивановичем зависит от пока не доказанного тождества. Год рождения и имя супруга не установлены.",
       "evidence": [
         "gulyaev-timofey-birth1854-candidate"
-      ]
-    },
-    {
-      "id": "andreeva-solomonida-1852-candidate",
-      "name": "Соломония Ивановна Андреева",
-      "aliases": [
-        "Соломонида Иванова Андреева"
-      ],
-      "birth": "07.08.1852",
-      "branch": "maternal",
-      "status": "documented",
-      "role": "Архивная кандидатка на Соломонию Гуляеву",
-      "bio": "Родилась 26.07.1852 ст. ст. (07.08.1852 н. ст.), крещена 27.07 ст. ст., Аргунская деревня. Имя, отчество и возраст совпадают с невестой Василия Гуляева 1872 года. Документ, который доказывал бы её тождество с супругой Тимофея, не найден.",
-      "evidence": [
-        "solomonida-andreeva-birth1852-candidate",
-        "gulyaev-vasily-solomonida-marriage1872-candidate",
-        "solomonida-soldier-wife-1877",
-        "gulyaeva-natalya-birth-1876"
-      ],
-      "facts": [
-        {
-          "label": "Косвенная связь с Андреевыми, 1876",
-          "value": "В рождении Натальи Гуляевой 13.08.1876 ст. ст. восприемница — крестьянская жена Аргунской деревни Иустина Варфоломеева Андреева. Имя, отчество и география согласуются с матерью архивной Соломонии Андреевой 1852 года (Устинья — форма Иустины). Это усиливает рабочую версию тождества Соломонии, но степень родства и причина различия имён мужей Василия и Тимофея пока не доказаны.",
-          "evidence": [
-            "gulyaeva-natalya-birth-1876",
-            "solomonida-andreeva-birth1852-candidate"
-          ]
-        }
       ]
     },
     {
@@ -27115,7 +27097,7 @@
       "name": "Иван Егорович Андреев",
       "branch": "maternal",
       "status": "documented",
-      "role": "Отец архивной Соломонии 1852",
+      "role": "Возможный отец Соломонии",
       "bio": "В метрике рождения Соломонии Ивановой Андреевой 26.07.1852 ст. ст. назван её отцом Иван Егоров Андреев. Собственные даты жизни пока не установлены. Связь с семейной Соломонией Гуляевой остаётся гипотезой через возможное тождество дочери.",
       "evidence": [
         "solomonida-andreeva-birth1852-candidate"
@@ -27126,7 +27108,7 @@
       "name": "Устинья Варфоломеевна",
       "branch": "maternal",
       "status": "documented",
-      "role": "Мать архивной Соломонии 1852",
+      "role": "Возможная мать Соломонии",
       "bio": "В метрике рождения Соломонии Ивановой Андреевой 26.07.1852 ст. ст. названа её матерью Устинья Варфоломеева. Девичья фамилия и собственные даты жизни пока не установлены. Связь с семейной Соломонией Гуляевой остаётся гипотезой.",
       "evidence": [
         "solomonida-andreeva-birth1852-candidate",
@@ -39515,71 +39497,41 @@
     },
     {
       "from": "gulyaeva-vera-ivanovna-manzura-candidate",
-      "to": "gulyaev-timofey-1854-candidate",
+      "to": "gulyaev-timofey-ivanovich-manzura",
       "type": "parent",
-      "status": "confirmed",
-      "confidence": "high",
-      "visualDash": false,
-      "origin": "archive",
-      "label": "По метрической записи 1854 года; тождество сына с семейным Тимофеем не доказано.",
+      "status": "hypothesis",
+      "confidence": "low",
+      "visualDash": true,
+      "origin": "archive_candidate",
+      "label": "Предполагаемое родство через архивную метрику: По метрической записи 1854 года; тождество сына с семейным Тимофеем не доказано.",
       "evidence": [
         "gulyaev-timofey-birth1854-candidate"
       ]
     },
     {
       "from": "andreev-ivan-egorovich-argunskaya-candidate",
-      "to": "andreeva-solomonida-1852-candidate",
+      "to": "gulyaeva-solomoniya-ivanovna-manzura",
       "type": "parent",
-      "status": "confirmed",
-      "confidence": "high",
-      "visualDash": false,
-      "origin": "archive",
-      "label": "По метрической записи 1852 года. Связь с семейной Соломонией не доказана.",
+      "status": "hypothesis",
+      "confidence": "low",
+      "visualDash": true,
+      "origin": "archive_candidate",
+      "label": "Предполагаемое родство через архивную метрику: По метрической записи 1852 года. Связь с семейной Соломонией не доказана.",
       "evidence": [
         "solomonida-andreeva-birth1852-candidate"
       ]
     },
     {
       "from": "andreeva-ustinya-varfolomeevna-argunskaya-candidate",
-      "to": "andreeva-solomonida-1852-candidate",
+      "to": "gulyaeva-solomoniya-ivanovna-manzura",
       "type": "parent",
-      "status": "confirmed",
-      "confidence": "high",
-      "visualDash": false,
-      "origin": "archive",
-      "label": "По метрической записи 1852 года. Связь с семейной Соломонией не доказана.",
+      "status": "hypothesis",
+      "confidence": "low",
+      "visualDash": true,
+      "origin": "archive_candidate",
+      "label": "Предполагаемое родство через архивную метрику: По метрической записи 1852 года. Связь с семейной Соломонией не доказана.",
       "evidence": [
         "solomonida-andreeva-birth1852-candidate"
-      ]
-    },
-    {
-      "from": "gulyaev-timofey-ivanovich-manzura",
-      "to": "gulyaev-timofey-1854-candidate",
-      "type": "possible_identity",
-      "status": "hypothesis",
-      "confidence": "low",
-      "visualDash": true,
-      "origin": "archive_candidate",
-      "label": "Возможное тождество: подходящие имя, фамилия, место и возраст. Отец кандидата не назван, а Вера Иванова также указана матерью Василия Гуляева в 1872; требуются дополнительные документы.",
-      "evidence": [
-        "gulyaev-timofey-birth1854-candidate",
-        "gulyaev-vasily-solomonida-marriage1872-candidate"
-      ]
-    },
-    {
-      "from": "gulyaeva-solomoniya-ivanovna-manzura",
-      "to": "andreeva-solomonida-1852-candidate",
-      "type": "possible_identity",
-      "status": "hypothesis",
-      "confidence": "low",
-      "visualDash": true,
-      "origin": "archive_candidate",
-      "label": "Возможное тождество: имя, отчество, возраст и местность совпадают с невестой Василия Гуляева 1872; в 1877 указана солдатская жена Соломония Иванова Гуляева. Второй брак или иное объяснение различия имён мужей не установлены. В 1876 в крещении дочери Натальи фигурирует Иустина Варфоломеева Андреева из Аргунской; это совпадает с именем матери кандидатки, но не устанавливает родство.",
-      "evidence": [
-        "solomonida-andreeva-birth1852-candidate",
-        "gulyaev-vasily-solomonida-marriage1872-candidate",
-        "solomonida-soldier-wife-1877",
-        "gulyaeva-natalya-birth-1876"
       ]
     },
     {
