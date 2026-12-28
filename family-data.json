@@ -21273,14 +21273,44 @@
     },
     {
       "id": "iosif-galina-spouse",
-      "name": "Иосиф",
-      "aliases": [],
+      "name": "Иосиф Сидорович Бамбаев",
+      "aliases": [
+        "Иосиф"
+      ],
       "branch": "maternal",
       "role": "Муж Галины Бамбаевой",
       "status": "family",
-      "bio": "Муж Галины Бамбаевой; полные ФИО и даты пока не сообщены.",
+      "bio": "Муж Галины Бамбаевой. По открытому списку выборов 2011 — депутат Думы муниципального образования Хогот. Кирилл подтвердил личность по полному имени. Документы о браке и отцовстве не проверены.",
       "evidence": [
-        "family-galina-bambaeva-descendants"
+        "family-galina-bambaeva-descendants",
+        "family-iosif-bambayev-identity-20261228",
+        "bambayev-iosif-khogot-election2011",
+        "bambayev-iosif-khogot-public-protocol2023"
+      ],
+      "birth": "1955",
+      "dateNote": "Год указан в публичном списке выборов 2011; акт рождения не проверен.",
+      "facts": [
+        {
+          "label": "Общественная деятельность",
+          "value": "Депутат Думы муниципального образования Хогот (открытый список выборов 2011).",
+          "evidence": [
+            "bambayev-iosif-khogot-election2011"
+          ]
+        },
+        {
+          "label": "Семейное подтверждение",
+          "value": "Кирилл подтвердил тождество Иосифа Сидоровича Бамбаева с мужем Галины.",
+          "evidence": [
+            "family-iosif-bambayev-identity-20261228"
+          ]
+        },
+        {
+          "label": "Публичное упоминание",
+          "value": "В муниципальном протоколе от 19.05.2023 указан Бамбаев И. С.; совпадение инициалов.",
+          "evidence": [
+            "bambayev-iosif-khogot-public-protocol2023"
+          ]
+        }
       ]
     },
     {
@@ -28719,7 +28749,8 @@
       ],
       "confidence": "high",
       "origin": "old_tree",
-      "visualDash": true
+      "visualDash": true,
+      "displayUncertainty": false
     },
     {
       "from": "anastasiya-litvinova",
@@ -28738,7 +28769,8 @@
       ],
       "confidence": "high",
       "origin": "old_tree",
-      "visualDash": true
+      "visualDash": true,
+      "displayUncertainty": false
     },
     {
       "from": "semyon-litvinov",
@@ -28774,7 +28806,8 @@
       ],
       "confidence": "high",
       "origin": "old_tree",
-      "visualDash": true
+      "visualDash": true,
+      "displayUncertainty": false
     },
     {
       "from": "vladimir-kazantsev",
@@ -28788,7 +28821,8 @@
         "hypothesis-method"
       ],
       "confidence": "low",
-      "visualDash": false
+      "visualDash": false,
+      "displayUncertainty": false
     },
     {
       "from": "vgd-58",
@@ -28803,7 +28837,8 @@
       ],
       "confidence": "medium",
       "origin": "old_tree",
-      "visualDash": false
+      "visualDash": false,
+      "displayUncertainty": false
     },
     {
       "from": "vgd-57",
@@ -28818,7 +28853,8 @@
       ],
       "confidence": "low",
       "origin": "old_tree",
-      "visualDash": false
+      "visualDash": false,
+      "displayUncertainty": false
     },
     {
       "from": "pavel-kazantsev",
@@ -28880,7 +28916,8 @@
       ],
       "confidence": "medium",
       "origin": "old_tree",
-      "visualDash": true
+      "visualDash": true,
+      "displayUncertainty": false
     },
     {
       "from": "vgd-60",
@@ -28895,7 +28932,8 @@
       ],
       "confidence": "low",
       "origin": "old_tree",
-      "visualDash": true
+      "visualDash": true,
+      "displayUncertainty": false
     },
     {
       "from": "galina",
@@ -28961,7 +28999,8 @@
       "evidence": [
         "vgd-graph-view"
       ],
-      "label": "По старому дереву Кристины"
+      "label": "По старому дереву Кристины",
+      "displayUncertainty": false
     },
     {
       "from": "vgd-20",
@@ -29018,7 +29057,8 @@
         "v121-butarev-1917-90",
         "family-kristina-2024-butarev-20261226"
       ],
-      "label": "Семейная Физа Димьяновна; архивная Анфиса Даниловна — сильная кандидатка, отличается отчество. Рождение Феоктисы не найдено."
+      "label": "Семейная Физа Димьяновна; архивная Анфиса Даниловна — сильная кандидатка, отличается отчество. Рождение Феоктисы не найдено.",
+      "displayUncertainty": false
     },
     {
       "from": "feoktisa",
@@ -47148,6 +47188,26 @@
       "title": "ГААК 233/5/71 · Лушниково, Мелентий Степанов Бутарев, 1917",
       "url": "https://altarchives.ru/case/533633139",
       "note": "Кадр62, л.61, хозяйство №125: домохозяин Мелентий Степанов Бутарев60, в мужской части также Роман10; в женской Екатерина50, Ксения20, Ульяна(?)16. Степень родства членов хозяйства в строках не обозначена. Полное имя, деревня и возраст совпадают с 1897, имя супруги соответствует Екатерине."
+    },
+    {
+      "id": "family-iosif-bambayev-identity-20261228",
+      "kind": "family",
+      "title": "Семейное подтверждение личности Иосифа Бамбаева",
+      "note": "Кирилл подтвердил, что муж Галины — Иосиф Сидорович Бамбаев из Хогота. Это семейное свидетельство личности, не документ о браке или отцовстве."
+    },
+    {
+      "id": "bambayev-iosif-khogot-election2011",
+      "kind": "research",
+      "title": "Выборы депутатов Думы муниципального образования «Хогот», 2011",
+      "url": "https://elections.istra-da.ru/election/62788/",
+      "note": "В открытом списке выборов указан Иосиф Сидорович Бамбаев, 1955 года рождения, депутат Думы муниципального образования Хогот. Тождество с семейным Иосифом подтверждено Кириллом; первичный акт рождения не проверен."
+    },
+    {
+      "id": "bambayev-iosif-khogot-public-protocol2023",
+      "kind": "research",
+      "title": "Публичный муниципальный протокол, 19.05.2023",
+      "url": "https://bayanday.irkmo.ru/society/public/komitet-po-upravleniyu-munitsipalnym-imushchestvom/%D0%9C%D0%B0%D0%BD%D0%B6%D0%B5%D0%B5%D0%B2.pdf",
+      "note": "В протоколе публичного мероприятия указан Бамбаев И. С.; это дополнительное открытое упоминание с совпадающими инициалами, а не документ о родстве."
     }
   ]
 }
