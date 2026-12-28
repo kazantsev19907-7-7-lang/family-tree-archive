@@ -309,3 +309,31 @@ body{background:linear-gradient(180deg,#f7f1e7 0,#f2ecdf 100%);color:var(--ink)}
 #person-dialog .profile-life {
   grid-template-columns: minmax(85px, 31%) minmax(0, 1fr);
 }
+
+/* Family lineage tones are visual only; relation types and archival identity retain their own styles. */
+.ped-edge.tone-paternal-gf.type-parent:not(.projected-identity-edge){stroke:#3f6849}
+.map-card.ped-card.tone-paternal-gf:not(.ped-archive-candidate):not(.ped-projected-representative):not(.ped-working-identity){border-top-color:#3f6849}
+.ped-lane-caption.tone-paternal-gf{border-left-color:#3f6849;color:#3f6849}
+.mini-node.tone-paternal-gf{fill:#3f6849}
+.ped-legend .legend-paternal-gf{border-top:3px solid #3f6849}
+.ped-edge.tone-paternal-gm.type-parent:not(.projected-identity-edge){stroke:#718d51}
+.map-card.ped-card.tone-paternal-gm:not(.ped-archive-candidate):not(.ped-projected-representative):not(.ped-working-identity){border-top-color:#718d51}
+.ped-lane-caption.tone-paternal-gm{border-left-color:#718d51;color:#50683a}
+.mini-node.tone-paternal-gm{fill:#718d51}
+.ped-legend .legend-paternal-gm{border-top:3px solid #718d51}
+.ped-edge.tone-maternal-gf.type-parent:not(.projected-identity-edge){stroke:#76513e}
+.map-card.ped-card.tone-maternal-gf:not(.ped-archive-candidate):not(.ped-projected-representative):not(.ped-working-identity){border-top-color:#76513e}
+.ped-lane-caption.tone-maternal-gf{border-left-color:#76513e;color:#76513e}
+.mini-node.tone-maternal-gf{fill:#76513e}
+.ped-legend .legend-maternal-gf{border-top:3px solid #76513e}
+.ped-edge.tone-maternal-gm.type-parent:not(.projected-identity-edge){stroke:#aa7448}
+.map-card.ped-card.tone-maternal-gm:not(.ped-archive-candidate):not(.ped-projected-representative):not(.ped-working-identity){border-top-color:#aa7448}
+.ped-lane-caption.tone-maternal-gm{border-left-color:#aa7448;color:#80502d}
+.mini-node.tone-maternal-gm{fill:#aa7448}
+.ped-legend .legend-maternal-gm{border-top:3px solid #aa7448}
+.ped-edge.tone-paternal-bio.type-parent:not(.projected-identity-edge){stroke:#71848a}
+.map-card.ped-card.tone-paternal-bio:not(.ped-archive-candidate):not(.ped-projected-representative):not(.ped-working-identity){border-top-color:#71848a}
+.ped-lane-caption.tone-paternal-bio{border-left-color:#71848a;color:#71848a}
+.mini-node.tone-paternal-bio{fill:#71848a}
+.ped-legend .legend-paternal-bio{border-top:3px solid #71848a}
+.ped-lineage-legend{font-size:.76rem}.ped-legend .ped-lineage-legend i{width:18px;flex-shrink:0}@media(max-width:600px){.ped-lineage-legend{font-size:.72rem}.ped-legend .ped-lineage-legend i{width:14px}}
