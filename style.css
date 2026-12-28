@@ -338,9 +338,6 @@ body{background:linear-gradient(180deg,#f7f1e7 0,#f2ecdf 100%);color:var(--ink)}
 .ped-legend .legend-paternal-bio{border-top:3px solid #71848a}
 .ped-lineage-legend{font-size:.76rem}.ped-legend .ped-lineage-legend i{width:18px;flex-shrink:0}@media(max-width:600px){.ped-lineage-legend{font-size:.72rem}.ped-legend .ped-lineage-legend i{width:14px}}
 
-/* Blended households: show each documented or proposed parental junction separately. */
-.ped-family-bus-label{pointer-events:none}.ped-family-bus-label rect{fill:#fffaf0;stroke:#adbd9c;stroke-width:1.15}.ped-family-bus-label text{font:650 12px var(--sans);fill:#38543d}.ped-family-bus-label.uncertain rect{stroke:#b89555;stroke-dasharray:3 2}.ped-family-bus-label.uncertain text{fill:#805e30}.ped-family-bus-label.nonblood rect{stroke:#976ba2}.ped-family-bus-label.nonblood text{fill:#765181}.ped-edge.local-uncertain-father.type-parent{stroke-dasharray:6 5;stroke-width:2.2;stroke:#9d794b}
-
 /* Main-branch working identities retain their version label, but inherit the branch palette. */
 .map-card.ped-card.ped-working-identity[data-map-part="main"].tone-paternal-gf{border-top-color:#3f6849}.map-card.ped-card.ped-working-identity[data-map-part="main"].tone-paternal-gf>.ped-card-patronymic{color:#3f6849}
 .map-card.ped-card.ped-working-identity[data-map-part="main"].tone-paternal-gm{border-top-color:#50683a}.map-card.ped-card.ped-working-identity[data-map-part="main"].tone-paternal-gm>.ped-card-patronymic{color:#50683a}
