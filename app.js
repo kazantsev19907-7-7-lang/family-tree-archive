@@ -292,7 +292,7 @@
       const size=Math.max(320,...buckets.map(b=>groupWidth(b.get(lane))))+110;
       bounds.set(lane,{lo:total,hi:total+size});total+=size+laneGap;
     }
-    const ww=total-laneGap+pad,span=ww-pad*2,pos=new Map(),idsOf=c=>c.units.flatMap(u=>u.ids);
+    let ww=total-laneGap+pad;const span=ww-pad*2,pos=new Map(),idsOf=c=>c.units.flatMap(u=>u.ids);
     function eachBucket(fn){for(let ri=0;ri<buckets.length;ri++)for(const lane of laneKeys)fn(buckets[ri].get(lane),ri,lane);}
     function assignCluster(c,left){let x=left;for(const u of c.units){for(const id of u.ids){pos.set(id,x+nw/2);x+=nw+cardGap;}x+=unitGap-cardGap;}}
     function rankRows(){eachBucket((cs,ri,lane)=>{const b=bounds.get(lane);let x=(b.lo+b.hi-groupWidth(cs))/2;for(const c of cs){assignCluster(c,x);x+=clusterWidth(c)+clusterGap;}});}
@@ -382,6 +382,40 @@
       const slots=unit.ids.map(id=>pos.get(id)).sort((a,b)=>a-b),movement=xs=>xs.reduce((n,id,i)=>n+Math.abs(pos.get(id)-slots[i]),0);
       if(movement([...chain].reverse())<movement(chain))chain.reverse();
       unit.ids=chain;chain.forEach((id,i)=>pos.set(id,slots[i]));
+    }
+    // Use real row-local lane silhouettes instead of permanently reserving a lane's
+    // widest generation everywhere. Keep each whole branch group intact.
+    if(!detached){
+      const ext=rows.map((_,ri)=>laneKeys.map(l=>{const ids=buckets[ri].get(l).flatMap(idsOf);if(!ids.length)return null;
+        const lo=Math.min(...ids.map(id=>pos.get(id)))-nw/2,hi=Math.max(...ids.map(id=>pos.get(id)))+nw/2;
+        return {lane:l,ids,lo,hi,w:hi-lo};}).filter(Boolean));
+      const gap=2*nw,old=new Map(pos), rowWidth=rs=>rs.reduce((n,r,i)=>n+r.w+(i?gap:0),0);
+      ww=Math.ceil(Math.max(...ext.map(rowWidth))+pad*2+200);
+      const place=(r,left)=>{const shift=left-r.lo;for(const id of r.ids)pos.set(id,old.get(id)+shift);};
+      for(const rs of ext){let x=(ww-rowWidth(rs))/2;for(const r of rs){place(r,x);x+=r.w+gap;}}
+      function alignBranches(ri){
+        const rs=ext[ri],pools=[],items=[];let offset=0;
+        for(const [i,r] of rs.entries()){
+          const aim=r.ids.flatMap(id=>neigh.get(id).map(other=>pos.get(other)-(old.get(id)-r.lo)));
+          const current=pos.get(r.ids[0])-(old.get(r.ids[0])-r.lo);
+          const desired=aim.length?.85*avg(aim)+.15*current:current;
+          const item={start:i,end:i,w:r.ids.length,val:desired-offset,offset};items.push(item);offset+=r.w+gap;pools.push({...item});
+          while(pools.length>=2&&pools.at(-2).val>pools.at(-1).val){const a=pools.pop(),z=pools.pop();pools.push({start:z.start,end:a.end,w:a.w+z.w,val:(a.val*a.w+z.val*z.w)/(a.w+z.w)});}
+        }
+        const hi=ww-pad-rowWidth(rs);for(const pool of pools){const v=Math.min(hi,Math.max(pad,pool.val));for(let i=pool.start;i<=pool.end;i++)place(rs[i],v+items[i].offset);}
+      }
+      for(let n=0;n<12;n++){for(let ri=0;ri<rows.length;ri++)alignBranches(ri);for(let ri=rows.length-1;ri>=0;ri--)alignBranches(ri);}
+      // The recent generations have only a few household groups; compress every empty
+      // block here to two card widths, leaving older dense groups near their actual relatives.
+      for(let ri=Math.max(0,rows.length-4);ri<rows.length;ri++){
+        const cs=laneKeys.flatMap(l=>buckets[ri].get(l)),gaps=cs.map((c,i)=>i?c.lane===cs[i-1].lane?clusterGap:gap:0);
+        const oldPositions=new Map(pos),origins=[],widths=cs.map(clusterWidth);let x=0;
+        for(let i=0;i<cs.length;i++){x+=gaps[i];origins.push(x);x+=widths[i];}
+        const weights=cs.flatMap((c,i)=>idsOf(c).flatMap(id=>neigh.get(id).map(other=>pos.get(other)-(oldPositions.get(id)-(oldPositions.get(idsOf(c)[0])-nw/2))-origins[i]))).sort((a,b)=>a-b);
+        const m=weights.length>>1,aim=weights.length?weights.length%2?weights[m]:(weights[m-1]+weights[m])/2:(ww-x)/2,left=Math.max(pad,Math.min(ww-pad-x,aim));
+        cs.forEach((c,i)=>assignCluster(c,left+origins[i]));
+      }
+      for(const l of laneKeys){const ids=allClusters.filter(c=>c.lane===l).flatMap(idsOf);bounds.set(l,{lo:Math.min(...ids.map(id=>pos.get(id)))-nw/2,hi:Math.max(...ids.map(id=>pos.get(id)))+nw/2});}
     }
     const ordered=rows.map((_,ri)=>laneKeys.flatMap(l=>buckets[ri].get(l).flatMap(idsOf)));
 
@@ -519,9 +553,10 @@
     // Keep question marks away from the little crossing gaps.
     for(const e of edgeList.filter(diagramQuestion)){const h=mergedCuts.get([e.routeId,true,e.qy].join("|"))||[];if(h.some(r=>e.qx>=r[0]-8&&e.qx<=r[1]+8))e.qx+=26;}
     edgeList.sort((a,b)=>a.i-b.i);
+    const laneRows=laneKeys.map(l=>[l,rows.map((_,ri)=>{const ids=buckets[ri].get(l).flatMap(idsOf);if(!ids.length)return null;return {row:ri,lo:Math.min(...ids.map(id=>coords.get(id).x)),hi:Math.max(...ids.map(id=>coords.get(id).x+nw)),y:rowY[ri]};}).filter(Boolean)]);
     const householdGroups=allClusters.filter(c=>idsOf(c).length>1).map(c=>{const ids=idsOf(c),first=coords.get(ids[0]),last=coords.get(ids.at(-1)),tones=ids.map(id=>toneOf(people.get(id),detached)),tone=tones.every(t=>t===tones[0])?tones[0]:"core";return {x:first.x-17,y:first.y-14,w:last.x+nw-first.x+34,h:nh+28,title:"Семейная группа",tone,level:levels[c.row]};});
     const busCrossings=(()=>{let n=0;for(const a of drawingBuses)for(const b of drawingBuses)if(a.id<b.id&&a.row===b.row&&!a.parents.some(p=>b.parents.includes(p))){for(const c of a.children)for(const d of b.children)if(c!==d&&(a.cx-b.cx)*(pos.get(c)-pos.get(d))<0)n++;}return n;})();
-    return {ww,height,coords,edges:edgeList,levels,rowY,rowTop,rowEnd,ordered,nw,nh,leftLabel,detached,householdGroups,cost:bestCost,busCrossings,buses:drawingBuses,lanes:[...bounds],crossingGaps:crossings.size,overlapFallbacks:overlaps.length};
+    return {ww,height,coords,edges:edgeList,levels,rowY,rowTop,rowEnd,ordered,nw,nh,leftLabel,detached,householdGroups,cost:bestCost,busCrossings,buses:drawingBuses,lanes:[...bounds],laneRows,crossingGaps:crossings.size,overlapFallbacks:overlaps.length};
   }
   // A sibling relation remains in the family record. When a shared biological parent is
   // already connected to both cards, the parent bus expresses that kinship without a
@@ -693,10 +728,10 @@
       const targetAbsY=histY+hist.rowY[alignRow]+hist.nh/2;
       const targetLocalY=family?family.y+family.h/2:anchor?anchor.y+anchor.h/2:base.rowY[0];
       mainY=Math.max(60,targetAbsY-targetLocalY);
-      const litLane=base.lanes?.find(([n])=>n===0)?.[1],litLeft=mainX+(litLane?.lo||130)-32;
+      const litRow=base.laneRows?.find(([n])=>n===0)?.[1]?.find(r=>r.row===anchor?.row),litLeft=mainX+(litRow?.lo||130)-32;
       const bridgeY=mainY+targetLocalY,histRight=histRegion.x+histRegion.w,bridgeCenter=(litLeft+histRight)/2;
       bridge={d:`M${histRight} ${bridgeY} H${litLeft}`,labelX:bridgeCenter,labelY:bridgeY-107,targetX:litLeft,targetY:bridgeY,markX:bridgeCenter,markY:bridgeY};
-      if(litLane)litRegion={x:litLeft,y:mainY+base.rowY[0]-34,w:litLane.hi-litLane.lo+64,h:base.height-base.rowY[0]+4};
+      // The adaptive branches may shift across generations; a full-height lane rectangle would enclose unrelated people.
       sections.push({L:hist,x:histX,y:histY,history:true,kind:"historical",place:"lushnikovo"});
     }else{
       mainX=cursor+(lushPlan.width?lushPlan.width+245:0);mainY=60;
@@ -776,7 +811,7 @@
     const heading=(L.villageRegions||[]).filter(r=>r.outline).map(r=>`<div class="ped-village-title" data-map-part="archive" style="left:${r.x+36}px;top:${r.y+21}px"><span>САМОСТОЯТЕЛЬНЫЙ ИСТОРИЧЕСКИЙ АРХИВ</span><strong>${esc(r.title)}</strong><small>${r.count} ${plural(r.count,"карточка","карточки","карточек")} · ${r.families} ${plural(r.families,"семейная группа","семейные группы","семейных групп")} · связь с Кириллом не установлена</small></div>`).join("")+(L.histRegion?`<div class="ped-history-title" data-map-part="archive" style="left:${L.histRegion.x+32}px;top:${L.histRegion.y+16}px"><span>ИСТОРИЧЕСКАЯ РОСПИСЬ · XVII–XX ВЕКА</span><strong>Лушниково</strong><small>Самостоятельно документированная ветвь</small></div>`:"")+(L.litRegion?`<div class="ped-lane-title" data-map-part="main" style="left:${L.litRegion.x+36}px;top:${L.litRegion.y+12}px">Линия Литвиновых и Бутаревых</div>`:"")+(L.candidateRegions||[]).map(r=>`<div class="ped-candidate-title" data-map-part="archive" style="left:${r.x+24}px;top:${r.y+17}px"><strong>? ${esc(r.name||"Отдельная архивная семья")}</strong><small>${esc(r.placeTitle||"Исторический архив")} · ${r.count} ${plural(r.count,"карточка","карточки","карточек")} · связь не установлена</small></div>`).join("");
     const laneNames=["Литвиновы · Бутаревы","Казанцевы · Беляевы","Ударцевы","Ближайшая семья","Парфеновы","Копыловы · Мартышенко","Старковы","Шарафановичи"];
     const mainSection=L.sections?.find(q=>q.kind==="main"||!q.history);
-    const laneHeadings=!detached&&mainSection?mainSection.L.lanes.filter(([n])=>n!==0).map(([n,b])=>`<span class="ped-lane-caption" data-map-part="main" style="left:${mainSection.x+b.lo}px;top:${mainSection.y+12}px">${esc(laneNames[n]||"Семейная ветвь")}</span>`).join(""):"";
+    const laneHeadings=!detached&&mainSection?(mainSection.L.laneRows||[]).map(([n,rs])=>{const r=rs[0];return r?`<span class="ped-lane-caption" data-map-part="main" style="left:${mainSection.x+r.lo}px;top:${mainSection.y+r.y-26}px;max-width:${Math.max(218,Math.min(360,r.hi-r.lo))}px;background:#f7f1e5;">${esc(laneNames[n]||"Семейная ветвь")}</span>`:"";}).join(""):"";
     const bridge=L.bridge?`<g class="ped-bridge" data-map-part="all" aria-label="Предполагаемая связь · промежуточные поколения не найдены"><path d="${L.bridge.d}"/><circle class="ped-bridge-end" cx="${L.bridge.targetX}" cy="${L.bridge.targetY}" r="6"/><g transform="translate(${L.bridge.markX} ${L.bridge.markY})"><circle r="20"/><text text-anchor="middle" y="7">?</text></g></g>`:"";
     const bridgeNote=L.bridge?`<div class="ped-bridge-note" data-map-part="all" style="left:${L.bridge.labelX}px;top:${L.bridge.labelY}px"><strong>Предполагаемая связь</strong><span>Промежуточные поколения не найдены</span><small>Переход между ветвями, не родительство</small></div>`:"";
     const paths=L.visibleEdges.map((e,i)=>{const a=people.get(e.from),b=people.get(e.to),historic=detached||e.history,tone=toneOf(a,historic)===toneOf(b,historic)?toneOf(a,historic):"core";return `<path data-edge="${i}" data-map-part="${e.history?"archive":"main"}" data-from="${esc(e.from)}" data-to="${esc(e.to)}" data-relation-type="${esc(e.type)}" class="ped-edge tone-${tone} type-${esc(e.type)} ${e.origin==="family_care"?"family-care-edge":""} ${diagramQuestion(e)?"uncertain":""} ${e.projectedIdentity?"projected-identity-edge":""}" transform="translate(${e.dx||0} ${e.dy||0})" d="${e.d}"><title>${esc((e.workingIdentityProjection?"Связь архивной основы · тождество — основная версия · ":e.projectedIdentity?"Возможная связь через сопоставление записей · ":"")+relName(e,e.to)+(edgeOrigin(e)?" · "+edgeOrigin(e):""))}</title></path>`;}).join("");
