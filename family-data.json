@@ -29334,12 +29334,23 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_Зимовье",
-      "bio": "Отец в акте рождения Павел Михайлович Аксёнов (1920); Зимовье. Обоим по 26 лет в акте рождения Павла; у пары указано трое детей, имена старших не известны. Родство с семьёй Кирилла не установлено.",
+      "bio": "Михаил Александрович Аксёнов, Ганюшкино-Зимовье. 02.05.1918,22 года, первым браком женился на вдове Надежде Степановне Аровой(?). Документированы дети Дмитрий (февраль1919) и Павел (23.12.1920). В акте Павла обоим по26, ребёнок третий; имя ещё одного ребёнка неизвестно. Совпадение ФИО и местности документирует одну архивную семью. Родство с семьёй Кирилла не установлено.",
       "evidence": [
-        "gano-zimovye-aksenov-mikhail-nadezhda-pavel-birth1920"
+        "gano-zimovye-aksenov-mikhail-nadezhda-pavel-birth1920",
+        "gano-zimovye-aksenov-mikhail-nadezhda-marriage1918",
+        "gano-zimovye-aksenov-mikhail-nadezhda-dimitriy-birth1919"
       ],
-      "birth": "ок. 1894",
-      "dateNote": "Приблизительно по возрасту в акте рождения ребёнка."
+      "birth": "ок. 1893–1896",
+      "dateNote": "22 года в браке 1918 (ок.1895–1896); 26 лет в акте рождения Павла 1920 (ок.1893–1894). Оценка приблизительная.",
+      "facts": [
+        {
+          "label": "Документированный брак",
+          "value": "02.05.1918 по книге, Ганюшкино-Зимовье, акт №97; оба22 года, для Михаила первый брак, для Надежды второй.",
+          "evidence": [
+            "gano-zimovye-aksenov-mikhail-nadezhda-marriage1918"
+          ]
+        }
+      ]
     },
     {
       "id": "zimovye-aksenov-mikhail-nadezhda-mother",
@@ -29349,12 +29360,26 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_Зимовье",
-      "bio": "Мать в акте рождения Павел Михайлович Аксёнов (1920); Зимовье. Фамилия указана по семье; девичья фамилия не установлена. Обоим по 26 лет в акте рождения Павла; у пары указано трое детей, имена старших не известны. Родство с семьёй Кирилла не установлено.",
+      "bio": "Надежда Степановна Аксёнова, в браке 02.05.1918 записана вдовой Надеждой Степановной Аровой(?)22, второй брак. Чтение фамилии предварительное, возможно по покойному мужу; девичья фамилия не установлена. С Михаилом Александровичем Аксёновым документирована в Ганюшкино-Зимовье и актах рождения Дмитрия (февраль1919) и Павла (23.12.1920). В1920 обоим по26, Павел третий ребёнок; имя ещё одного ребёнка неизвестно. Родство с семьёй Кирилла не установлено.",
       "evidence": [
-        "gano-zimovye-aksenov-mikhail-nadezhda-pavel-birth1920"
+        "gano-zimovye-aksenov-mikhail-nadezhda-pavel-birth1920",
+        "gano-zimovye-aksenov-mikhail-nadezhda-marriage1918",
+        "gano-zimovye-aksenov-mikhail-nadezhda-dimitriy-birth1919"
       ],
-      "birth": "ок. 1894",
-      "dateNote": "Приблизительно по возрасту в акте рождения ребёнка."
+      "birth": "ок. 1893–1896",
+      "dateNote": "22 года в браке 1918 (ок.1895–1896); 26 лет в акте рождения Павла 1920 (ок.1893–1894). Оценка приблизительная.",
+      "aliases": [
+        "Надежда Степановна Арова (?)"
+      ],
+      "facts": [
+        {
+          "label": "Документированный брак",
+          "value": "02.05.1918 по книге, Ганюшкино-Зимовье, акт №97; оба22 года, для Михаила первый брак, для Надежды второй.",
+          "evidence": [
+            "gano-zimovye-aksenov-mikhail-nadezhda-marriage1918"
+          ]
+        }
+      ]
     },
     {
       "id": "zimovye-aksenov-mikhail-nadezhda-pavel-1920",
@@ -29415,6 +29440,117 @@
       "evidence": [
         "gano-romanovo-aksenov-aleksey-maria-yakov-birth1921"
       ]
+    },
+    {
+      "id": "zimovye-aksenov-mikhail-nadezhda-dimitriy-1919",
+      "name": "Дмитрий Михайлович Аксёнов",
+      "role": "Зимовье · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Зимовье",
+      "bio": "Сын Михаила Александровича и Надежды Степановны, февраль1919. У тех же родителей документирован Павел1920. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-zimovye-aksenov-mikhail-nadezhda-dimitriy-birth1919",
+        "gano-zimovye-aksenov-mikhail-nadezhda-marriage1918",
+        "gano-zimovye-aksenov-mikhail-nadezhda-pavel-birth1920"
+      ],
+      "birth": "февраль 1919",
+      "dateNote": "Вероятно рождение7-го, крещение13-го; точные числа не подтверждены."
+    },
+    {
+      "id": "romanovo-kazantsev-afanasiy-akimov-evdokia-father",
+      "name": "Афанасий Акимович Казанцев",
+      "role": "Романово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Романово",
+      "bio": "Отец Иоанна1918 и Анны1923, обе записи называют ту же пару родителей и деревню. В1923 ему27 лет. Не Афанасий Алексеевич из отдельной записи ск114. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-romanovo-kazantsev-afanasiy-akimov-ioann-birth1918",
+        "gano-romanovo-kazantsev-afanasiy-akimov-anna-birth1923"
+      ],
+      "birth": "ок. 1895–1896",
+      "dateNote": "Приблизительно по возрасту27 лет в акте1923."
+    },
+    {
+      "id": "romanovo-kazantsev-afanasiy-akimov-evdokia-mother",
+      "name": "Евдокия Емельяновна Казанцева",
+      "role": "Романово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Романово",
+      "bio": "Мать Иоанна1918 и Анны1923. В1923 ей24, Анна третья, второй ребёнок выжил. Девичья фамилия и имя ещё одного ребёнка неизвестны. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-romanovo-kazantsev-afanasiy-akimov-ioann-birth1918",
+        "gano-romanovo-kazantsev-afanasiy-akimov-anna-birth1923"
+      ],
+      "birth": "ок. 1898–1899",
+      "dateNote": "Приблизительно по возрасту24 года в акте1923."
+    },
+    {
+      "id": "romanovo-kazantsev-afanasiy-akimov-evdokia-ioann-1918",
+      "name": "Иоанн Афанасьевич Казанцев",
+      "role": "Романово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Романово",
+      "bio": "Сын Афанасия Акимовича и Евдокии Емельяновны, Романово; в1923 у той же пары родилась дочь Анна. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-romanovo-kazantsev-afanasiy-akimov-ioann-birth1918",
+        "gano-romanovo-kazantsev-afanasiy-akimov-anna-birth1923"
+      ],
+      "birth": "06.04.1918",
+      "dateNote": "Рождение6 и крещение15 апреля1918 по книге; календарь отдельно не установлен."
+    },
+    {
+      "id": "romanovo-kazantsev-afanasiy-akimov-evdokia-anna-1923",
+      "name": "Анна Афанасьевна Казанцева",
+      "role": "Романово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Романово",
+      "bio": "Дочь Афанасия Акимовича и Евдокии Емельяновны; третий ребёнок. В1918 у тех же родителей, в том же селе, родился Иоанн. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-romanovo-kazantsev-afanasiy-akimov-ioann-birth1918",
+        "gano-romanovo-kazantsev-afanasiy-akimov-anna-birth1923"
+      ],
+      "birth": "07.03.1923",
+      "dateNote": "Дата по актовой записи."
+    },
+    {
+      "id": "zimovye-bubenshchikov-andrey-fedorovich-1918",
+      "name": "Андрей Фёдорович Бубенщиков",
+      "role": "Зимовье · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Зимовье",
+      "bio": "21 год, первый брак с Олимпиадой Потаповной Огневой 21.02.1918. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-zimovye-bubenshchikov-andrey-ogneva-olimpiada-marriage1918"
+      ],
+      "birth": "ок. 1896–1897",
+      "dateNote": "Приблизительно по возрасту21 год в браке1918."
+    },
+    {
+      "id": "zimovye-ogneva-olimpiada-potapovna-1918",
+      "name": "Олимпиада Потаповна Огнева",
+      "role": "Зимовье · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Зимовье",
+      "bio": "19 лет, первый брак с Андреем Фёдоровичем Бубенщиковым 21.02.1918. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-zimovye-bubenshchikov-andrey-ogneva-olimpiada-marriage1918"
+      ],
+      "birth": "ок. 1898–1899",
+      "dateNote": "Приблизительно по возрасту19 лет в браке1918."
     }
   ],
   "relationships": [
@@ -42566,6 +42702,96 @@
       "evidence": [
         "gano-romanovo-aksenov-aleksey-maria-yakov-birth1921"
       ]
+    },
+    {
+      "from": "zimovye-aksenov-mikhail-nadezhda-father",
+      "to": "zimovye-aksenov-mikhail-nadezhda-mother",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-zimovye-aksenov-mikhail-nadezhda-marriage1918"
+      ],
+      "label": "Брак 02.05.1918, акт №97."
+    },
+    {
+      "from": "zimovye-aksenov-mikhail-nadezhda-father",
+      "to": "zimovye-aksenov-mikhail-nadezhda-dimitriy-1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-zimovye-aksenov-mikhail-nadezhda-dimitriy-birth1919"
+      ]
+    },
+    {
+      "from": "zimovye-aksenov-mikhail-nadezhda-mother",
+      "to": "zimovye-aksenov-mikhail-nadezhda-dimitriy-1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-zimovye-aksenov-mikhail-nadezhda-dimitriy-birth1919"
+      ]
+    },
+    {
+      "from": "romanovo-kazantsev-afanasiy-akimov-evdokia-father",
+      "to": "romanovo-kazantsev-afanasiy-akimov-evdokia-ioann-1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-romanovo-kazantsev-afanasiy-akimov-ioann-birth1918"
+      ]
+    },
+    {
+      "from": "romanovo-kazantsev-afanasiy-akimov-evdokia-mother",
+      "to": "romanovo-kazantsev-afanasiy-akimov-evdokia-ioann-1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-romanovo-kazantsev-afanasiy-akimov-ioann-birth1918"
+      ]
+    },
+    {
+      "from": "romanovo-kazantsev-afanasiy-akimov-evdokia-father",
+      "to": "romanovo-kazantsev-afanasiy-akimov-evdokia-anna-1923",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-romanovo-kazantsev-afanasiy-akimov-anna-birth1923"
+      ]
+    },
+    {
+      "from": "romanovo-kazantsev-afanasiy-akimov-evdokia-mother",
+      "to": "romanovo-kazantsev-afanasiy-akimov-evdokia-anna-1923",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-romanovo-kazantsev-afanasiy-akimov-anna-birth1923"
+      ]
+    },
+    {
+      "from": "zimovye-bubenshchikov-andrey-fedorovich-1918",
+      "to": "zimovye-ogneva-olimpiada-potapovna-1918",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-zimovye-bubenshchikov-andrey-ogneva-olimpiada-marriage1918"
+      ],
+      "label": "Брак 21.02.1918, акт №82."
     }
   ],
   "evidence": [
@@ -48692,6 +48918,40 @@
       "title": "ГАНО Р2189/2/877, ск27, №100 · рождение Яков Алексеевич Аксёнов, 26.03.1921",
       "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417909020&attributeId=3596&serial=1&group=2966&ext=.jpg",
       "note": "Яков родился 26 марта 1921, третий ребёнок; Романово, Алексей Фёдорович Аксёнов30 и Мария Павловна32. Старшие дети не названы. Оригинал прочитан визуально; платный скан хранится локально. Родство с семьёй Кирилла не установлено."
+    },
+    {
+      "id": "gano-zimovye-aksenov-mikhail-nadezhda-marriage1918",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4444, ск84, л81об–82, №97 · брак Аксёновых 02.05.1918",
+      "note": "2 мая1918 по книге, Ганюшкино-Зимовье. Михаил Александрович Аксёнов22, первый брак; вдова Надежда Степановна Арова(?)22, второй брак. Фамилия Арова — вероятное чтение, возможно по покойному мужу, не установленная девичья. Поручители жениха Кондратий Александрович Аксёнов и Николай Аксёнов; их родство не указано. Совпадение ФИО обоих родителей и места с актом рождения Павла 23.12.1920 подтверждает ту же архивную семью; возраст обоих 26 лет в 1920, приблизительная оценка года рождения расходится на два года. Оригинал прочитан визуально; скан хранится локально. Родство с семьёй Кирилла не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929650&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-zimovye-aksenov-mikhail-nadezhda-dimitriy-birth1919",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4444, ск126, л122об–123, муж. №33 · рождение Дмитрия Аксёнова, февраль1919",
+      "note": "Дмитрий, февраль1919; предположительно родился7-го, крещён13-го (точные числа неуверенные, не фиксировать как установленные). Зимовье, родители Михаил Александрович Аксёнов и Надежда Степановна. Совпадает с браком1918 и рождением Павла1920, второй документированный ребёнок пары. Оригинал прочитан визуально; скан хранится локально. Родство с семьёй Кирилла не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929650&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-romanovo-kazantsev-afanasiy-akimov-ioann-birth1918",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4444, ск17, л14об–15, м51 · рождение Иоанна Казанцева 1918",
+      "note": "Иоанн родился 6 апреля и крещён 15 апреля1918 по книге. Романово, родители Афанасий Акимович Казанцев и Евдокия Емельяновна. Даты сохранены как записано, без самостоятельного пересчёта календаря. Оригинал прочитан визуально; скан хранится локально. Родство с семьёй Кирилла не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929650&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-romanovo-kazantsev-afanasiy-akimov-anna-birth1923",
+      "kind": "archive",
+      "title": "ГАНО Р2189/2/877а, ск147–148, №73 · рождение Анны Казанцевой 1923",
+      "note": "Анна родилась 07.03.1923, Романово. Отец Афанасий Акимович Казанцев27, мать Евдокия Емельяновна24, третий ребёнок, второй выжил. Совпадение ФИО обоих родителей и места с метрикой Иоанна1918 подтверждает семью; судьба Иоанна и личность другого ребёнка отдельно не установлены. Не смешивать с отдельной семьёй Афанасия Алексеевича Казанцева из ск114. Оригинал прочитан визуально; скан хранится локально. Родство с семьёй Кирилла не установлено."
+    },
+    {
+      "id": "gano-zimovye-bubenshchikov-andrey-ogneva-olimpiada-marriage1918",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4444, ск81, л78об–79, №82 · брак Бубенщикова и Огневой 1918",
+      "note": "21.02.1918 по книге, Зимовье. Андрей Фёдорович Бубенщиков21 и Олимпиада Потаповна Огнева19, оба первым браком. Оригинал прочитан визуально; скан хранится локально. Родство с семьёй Кирилла не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929650&attributeId=3596&serial=1&group=2966&ext=.jpg"
     }
   ]
 }
