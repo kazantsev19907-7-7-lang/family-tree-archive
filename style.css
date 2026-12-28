@@ -280,3 +280,32 @@ body{background:linear-gradient(180deg,#f7f1e7 0,#f2ecdf 100%);color:var(--ink)}
 
 /* Family care is not a legal adoption or a blood relationship. */
 .ped-edge.family-care-edge{stroke:#976ba2;stroke-dasharray:3 5;stroke-width:2.4}.ped-legend .legend-care{border-top:2.5px dotted #976ba2}
+
+/* Person-card source notes: keep the full contents inside the popup at every width. */
+#person-dialog .dialog-wrap,
+#person-dialog .dialog-body,
+#person-dialog .profile-details,
+#person-dialog .entry-source-list,
+#person-dialog .entry-source,
+#person-dialog .relation-list > li,
+#person-dialog .fact-dl > dt,
+#person-dialog .fact-dl > dd {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+#person-dialog .entry-source-list,
+#person-dialog .relation-list {
+  grid-template-columns: minmax(0, 1fr);
+}
+#person-dialog .entry-source > a,
+#person-dialog .entry-source > strong,
+#person-dialog .entry-source > small {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  white-space: normal;
+  word-break: normal;
+}
+#person-dialog .profile-life {
+  grid-template-columns: minmax(85px, 31%) minmax(0, 1fr);
+}
