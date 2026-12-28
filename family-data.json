@@ -28929,6 +28929,492 @@
           ]
         }
       ]
+    },
+    {
+      "id": "bezmen-oksenov-kiprian-natalia-father",
+      "name": "Киприан Ильич Оксенов",
+      "role": "Безменово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Безменова",
+      "bio": "Отец в актеах рождения Михаил Киприанович Оксенов (1909), Анатолий Киприанович Оксенов (1919); Безменово. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-bezmen-oksenov-kiprian-natalia-mikhail-birth1909",
+        "gano-bezmen-oksenov-kiprian-natalia-anatoliy-birth1919"
+      ]
+    },
+    {
+      "id": "bezmen-oksenov-kiprian-natalia-mother",
+      "name": "Наталия Никифоровна Оксенова",
+      "role": "Безменово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Безменова",
+      "bio": "Мать в актеах рождения Михаил Киприанович Оксенов (1909), Анатолий Киприанович Оксенов (1919); Безменово. Фамилия указана по семье; девичья фамилия не установлена. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-bezmen-oksenov-kiprian-natalia-mikhail-birth1909",
+        "gano-bezmen-oksenov-kiprian-natalia-anatoliy-birth1919"
+      ]
+    },
+    {
+      "id": "bezmen-oksenov-kiprian-natalia-mikhail-1909",
+      "name": "Михаил Киприанович Оксенов",
+      "birth": "14.11.1909",
+      "dateNote": "01.11.1909 ст.ст. = 14.11.1909 н.ст.; крещение 08.11.1909 ст.ст.",
+      "role": "Безменово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Безменова",
+      "bio": "Михаил родился 1 ноября и крещён 8 ноября 1909 ст.ст.; в Безменово отец Киприан Ильич Оксенов, мать Наталия Никифоровна. Родство с семьёй Кирилла не установлено. Второй ребёнок той же пары родителей документирован отдельным актом; обе записи согласуются.",
+      "evidence": [
+        "gano-bezmen-oksenov-kiprian-natalia-mikhail-birth1909",
+        "gano-bezmen-oksenov-kiprian-natalia-anatoliy-birth1919"
+      ]
+    },
+    {
+      "id": "bezmen-oksenov-kiprian-natalia-anatoliy-1919",
+      "name": "Анатолий Киприанович Оксенов",
+      "birth": "18.11.1919",
+      "dateNote": "18.11.1919 по записи; без пересчёта календаря.",
+      "role": "Безменово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Безменова",
+      "bio": "Анатолий родился 18 ноября 1919; Безменово, отец Киприан Ильич Оксенов, мать Наталия Никифоровна. Совпадение обоих родителей и места с актом 1909 подтверждает братьев Михаила и Анатолия. Родство с семьёй Кирилла не установлено. Второй ребёнок той же пары родителей документирован отдельным актом; обе записи согласуются.",
+      "evidence": [
+        "gano-bezmen-oksenov-kiprian-natalia-mikhail-birth1909",
+        "gano-bezmen-oksenov-kiprian-natalia-anatoliy-birth1919"
+      ]
+    },
+    {
+      "id": "bezmen-oksenov-ivan-apollinaria-father",
+      "name": "Иван Григорьевич Оксенов (Аксёнов)",
+      "role": "Безменово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Безменова",
+      "bio": "Отец в актеах рождения Августа Ивановна Оксенова (1909), Павел Иванович Аксёнов (1919); Безменово. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-bezmen-oksenov-ivan-apollinaria-avgusta-birth1909",
+        "gano-bezmen-oksenov-ivan-apollinaria-pavel-birth1919"
+      ],
+      "aliases": [
+        "Иван Григорьевич Аксёнов",
+        "Иван Григорьевич Аксенов"
+      ]
+    },
+    {
+      "id": "bezmen-oksenov-ivan-apollinaria-mother",
+      "name": "Аполлинария Феоктистовна Оксенова (Аксёнова)",
+      "role": "Безменово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Безменова",
+      "bio": "Мать в актеах рождения Августа Ивановна Оксенова (1909), Павел Иванович Аксёнов (1919); Безменово. Фамилия указана по семье; девичья фамилия не установлена. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-bezmen-oksenov-ivan-apollinaria-avgusta-birth1909",
+        "gano-bezmen-oksenov-ivan-apollinaria-pavel-birth1919"
+      ],
+      "aliases": [
+        "Аполлинария Феоктистовна Аксёнова"
+      ]
+    },
+    {
+      "id": "bezmen-oksenov-ivan-apollinaria-avgusta-1909",
+      "name": "Августа Ивановна Оксенова",
+      "birth": "20.11.1909",
+      "dateNote": "07.11.1909 ст.ст. = 20.11.1909 н.ст.; крещение 10.11.1909 ст.ст.",
+      "role": "Безменово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Безменова",
+      "bio": "Августа родилась 7 ноября и крещена 10 ноября 1909 ст.ст.; Безменово, Иван Григорьевич Оксенов и Аполлинария Феоктистовна. Родство с семьёй Кирилла не установлено. Второй ребёнок той же пары родителей документирован отдельным актом; обе записи согласуются.",
+      "evidence": [
+        "gano-bezmen-oksenov-ivan-apollinaria-avgusta-birth1909",
+        "gano-bezmen-oksenov-ivan-apollinaria-pavel-birth1919"
+      ]
+    },
+    {
+      "id": "bezmen-oksenov-ivan-apollinaria-pavel-1919",
+      "name": "Павел Иванович Аксёнов",
+      "birth": "20.08.1919",
+      "dateNote": "20.08.1919 по записи; без пересчёта календаря.",
+      "role": "Безменово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Безменова",
+      "bio": "Павел родился 20 августа 1919; Безменово, Иван Григорьевич Аксёнов и Аполлинария Феоктистовна (сокращённая форма в акте). Совпадают оба родителя и место с Августой1909. Оксенов/Аксёнов — непосредственно зафиксированный вариант фамилии этой семьи. Родство с семьёй Кирилла не установлено. Второй ребёнок той же пары родителей документирован отдельным актом; обе записи согласуются.",
+      "evidence": [
+        "gano-bezmen-oksenov-ivan-apollinaria-avgusta-birth1909",
+        "gano-bezmen-oksenov-ivan-apollinaria-pavel-birth1919"
+      ]
+    },
+    {
+      "id": "anisimovo-cherepanov-aleksey-irina-father",
+      "name": "Алексей Михеевич Черепанов",
+      "role": "Анисимово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Анисимово",
+      "bio": "Отец в актеах рождения Таисия Алексеевна Черепанова (1909), Анна Алексеевна Черепанова (1919); Анисимово. Связь с Прасковьей Дмитриевной Черепановой из Карлука не установлена. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-anisimovo-cherepanov-aleksey-irina-taisiya-birth1909",
+        "gano-anisimovo-cherepanov-aleksey-irina-anna-birth1919"
+      ]
+    },
+    {
+      "id": "anisimovo-cherepanov-aleksey-irina-mother",
+      "name": "Ирина Дмитриевна Черепанова",
+      "role": "Анисимово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Анисимово",
+      "bio": "Мать в актеах рождения Таисия Алексеевна Черепанова (1909), Анна Алексеевна Черепанова (1919); Анисимово. Фамилия указана по семье; девичья фамилия не установлена. Связь с Прасковьей Дмитриевной Черепановой из Карлука не установлена. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-anisimovo-cherepanov-aleksey-irina-taisiya-birth1909",
+        "gano-anisimovo-cherepanov-aleksey-irina-anna-birth1919"
+      ]
+    },
+    {
+      "id": "anisimovo-cherepanov-aleksey-irina-taisiya-1909",
+      "name": "Таисия Алексеевна Черепанова",
+      "birth": "21.10.1909",
+      "dateNote": "08.10.1909 ст.ст. = 21.10.1909 н.ст.; крещение 18.10.1909 ст.ст.",
+      "role": "Анисимово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Анисимово",
+      "bio": "Таисия родилась 8 октября, крещена 18 октября 1909 ст.ст.; Анисимово, Алексей Михеевич Черепанов и Ирина Дмитриевна. Родство с семьёй Кирилла не установлено. Второй ребёнок той же пары родителей документирован отдельным актом; обе записи согласуются.",
+      "evidence": [
+        "gano-anisimovo-cherepanov-aleksey-irina-taisiya-birth1909",
+        "gano-anisimovo-cherepanov-aleksey-irina-anna-birth1919"
+      ]
+    },
+    {
+      "id": "anisimovo-cherepanov-aleksey-irina-anna-1919",
+      "name": "Анна Алексеевна Черепанова",
+      "birth": "20.08.1919",
+      "dateNote": "20.08.1919 по записи; без пересчёта календаря.",
+      "role": "Анисимово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Анисимово",
+      "bio": "Анна родилась 20 августа 1919; Анисимово, Алексей Михеевич Черепанов и Ирина Дмитриевна. Совпадают оба родителя и место с Таисией1909. Отдельная семья; связь с Прасковьей Дмитриевной Черепановой (Карлук) не доказана. Родство с семьёй Кирилла не установлено. Второй ребёнок той же пары родителей документирован отдельным актом; обе записи согласуются.",
+      "evidence": [
+        "gano-anisimovo-cherepanov-aleksey-irina-taisiya-birth1909",
+        "gano-anisimovo-cherepanov-aleksey-irina-anna-birth1919"
+      ]
+    },
+    {
+      "id": "dranish-udartsev-leontiy-nadezhda-father",
+      "name": "Леонтий Петрович Ударцев",
+      "role": "Дранишникова · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_1909_candidates",
+      "bio": "Отец в акте рождения Димитрий Леонтьевич Ударцев (1909); Дранишникова. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-dranish-udartsev-leontiy-nadezhda-dimitriy-birth1909"
+      ]
+    },
+    {
+      "id": "dranish-udartsev-leontiy-nadezhda-mother",
+      "name": "Надежда Григорьевна Ударцева",
+      "role": "Дранишникова · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_1909_candidates",
+      "bio": "Мать в акте рождения Димитрий Леонтьевич Ударцев (1909); Дранишникова. Фамилия указана по семье; девичья фамилия не установлена. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-dranish-udartsev-leontiy-nadezhda-dimitriy-birth1909"
+      ]
+    },
+    {
+      "id": "dranish-udartsev-leontiy-nadezhda-dimitriy-1909",
+      "name": "Димитрий Леонтьевич Ударцев",
+      "birth": "05.10.1909",
+      "dateNote": "22.09.1909 ст.ст. = 05.10.1909 н.ст.; крещение 27.09.1909 ст.ст.",
+      "role": "Дранишникова · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_1909_candidates",
+      "bio": "Димитрий родился 22 сентября, крещён 27 сентября 1909 ст.ст.; Дранишникова, Леонтий Петрович и Надежда Григорьевна Ударцевы. Крёстный Иван Кондратьевич, родство отдельно не названо. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-dranish-udartsev-leontiy-nadezhda-dimitriy-birth1909"
+      ]
+    },
+    {
+      "id": "dranish-udartsev-yakov-matrona-father",
+      "name": "Яков Петрович Ударцев",
+      "role": "Дранишникова · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_1909_candidates",
+      "bio": "Отец в акте рождения Иоанн Яковлевич Ударцев (1909); Дранишникова. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-dranish-udartsev-yakov-matrona-ioann-birth1909"
+      ]
+    },
+    {
+      "id": "dranish-udartsev-yakov-matrona-mother",
+      "name": "Матрёна Дмитриевна Ударцева",
+      "role": "Дранишникова · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_1909_candidates",
+      "bio": "Мать в акте рождения Иоанн Яковлевич Ударцев (1909); Дранишникова. Фамилия указана по семье; девичья фамилия не установлена. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-dranish-udartsev-yakov-matrona-ioann-birth1909"
+      ]
+    },
+    {
+      "id": "dranish-udartsev-yakov-matrona-ioann-1909",
+      "name": "Иоанн Яковлевич Ударцев",
+      "birth": "22.10.1909",
+      "dateNote": "09.10.1909 ст.ст. = 22.10.1909 н.ст.; крещение 18.10.1909 ст.ст.",
+      "role": "Дранишникова · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_1909_candidates",
+      "bio": "Иоанн родился 9 октября, крещён 18 октября 1909 ст.ст.; Дранишникова, Яков Петрович и Матрёна Дмитриевна Ударцевы. Крёстный Иван Тимофеевич, родство отдельно не названо. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-dranish-udartsev-yakov-matrona-ioann-birth1909"
+      ]
+    },
+    {
+      "id": "dranish-udartsev-ivan-maria-father",
+      "name": "Иван Карпович Ударцев",
+      "role": "Дранишникова · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_1909_candidates",
+      "bio": "Отец в акте рождения Анастасия Ивановна Ударцева (1909); Дранишникова. В ИР1867 есть Иван Карпович Ударцов (ок.1866), имя и местность совпадают, однако нет связывающего документа; карточки не объединены. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-dranish-udartsev-ivan-maria-anastasiya-birth1909"
+      ]
+    },
+    {
+      "id": "dranish-udartsev-ivan-maria-mother",
+      "name": "Мария Григорьевна Ударцева",
+      "role": "Дранишникова · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_1909_candidates",
+      "bio": "Мать в акте рождения Анастасия Ивановна Ударцева (1909); Дранишникова. Фамилия указана по семье; девичья фамилия не установлена. В ИР1867 есть Иван Карпович Ударцов (ок.1866), имя и местность совпадают, однако нет связывающего документа; карточки не объединены. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-dranish-udartsev-ivan-maria-anastasiya-birth1909"
+      ]
+    },
+    {
+      "id": "dranish-udartsev-ivan-maria-anastasiya-1909",
+      "name": "Анастасия Ивановна Ударцева",
+      "birth": "31.10.1909",
+      "dateNote": "18.10.1909 ст.ст. = 31.10.1909 н.ст.; крещение 26.10.1909 ст.ст.",
+      "role": "Дранишникова · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_1909_candidates",
+      "bio": "Анастасия родилась 18 октября, крещена 26 октября 1909 ст.ст.; Дранишниково, Иван Карпович и Мария Григорьевна Ударцевы. Крёстная Елена Никитична, родство отдельно не названо. В ИР1867 есть Иван Карпович Ударцов (ок.1866), но тождество не установлено. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-dranish-udartsev-ivan-maria-anastasiya-birth1909"
+      ]
+    },
+    {
+      "id": "dranish-udartsev-vasiliy-maria-father",
+      "name": "Василий Кассианович Ударцев (?)",
+      "role": "Дранишникова · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_1909_candidates",
+      "bio": "Отец в акте рождения Варвара Васильевна Ударцева (1909); Дранишникова. Не объединять Марию с вдовой Марией Николаевной из брака1923 №92: смерть Василия либо иной документ о тождестве не найдены. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-dranish-udartsev-vasiliy-maria-varvara-birth1909"
+      ]
+    },
+    {
+      "id": "dranish-udartsev-vasiliy-maria-mother",
+      "name": "Мария Николаевна Ударцева",
+      "role": "Дранишникова · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_1909_candidates",
+      "bio": "Мать в акте рождения Варвара Васильевна Ударцева (1909); Дранишникова. Фамилия указана по семье; девичья фамилия не установлена. Не объединять Марию с вдовой Марией Николаевной из брака1923 №92: смерть Василия либо иной документ о тождестве не найдены. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-dranish-udartsev-vasiliy-maria-varvara-birth1909"
+      ]
+    },
+    {
+      "id": "dranish-udartsev-vasiliy-maria-varvara-1909",
+      "name": "Варвара Васильевна Ударцева",
+      "birth": "10.12.1909",
+      "dateNote": "27.11.1909 ст.ст. = 10.12.1909 н.ст.; крещение 06.12.1909 ст.ст.",
+      "role": "Дранишникова · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_1909_candidates",
+      "bio": "Варвара родилась 27 ноября, крещена 6 декабря 1909 ст.ст.; Дранишниково, Василий Кассианов(?) и Мария Николаевна Ударцевы. Крёстная Екатерина Федоровна. Отчество отца предварительное. Тождество матери с вдовой Марией55 из брака1923 №92 не установлено. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-dranish-udartsev-vasiliy-maria-varvara-birth1909"
+      ]
+    },
+    {
+      "id": "romanovo-litvinov-mikhail-maria-father",
+      "name": "Михаил Литвинов (Литвинев)",
+      "role": "Романово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Романово",
+      "bio": "Отец в акте рождения Василий Михайлович Литвинов (Литвинев) (1922); Романово. Обоим по 25 лет в акте 1922; отчество отца не указано. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-romanovo-litvinov-mikhail-maria-vasiliy-birth1922"
+      ],
+      "birth": "ок. 1896–1897",
+      "dateNote": "Приблизительно по возрасту в акте рождения ребёнка."
+    },
+    {
+      "id": "romanovo-litvinov-mikhail-maria-mother",
+      "name": "Мария Матвеевна Литвинова",
+      "role": "Романово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Романово",
+      "bio": "Мать в акте рождения Василий Михайлович Литвинов (Литвинев) (1922); Романово. Фамилия указана по семье; девичья фамилия не установлена. Обоим по 25 лет в акте 1922; отчество отца не указано. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-romanovo-litvinov-mikhail-maria-vasiliy-birth1922"
+      ],
+      "birth": "ок. 1896–1897",
+      "dateNote": "Приблизительно по возрасту в акте рождения ребёнка."
+    },
+    {
+      "id": "romanovo-litvinov-mikhail-maria-vasiliy-1922",
+      "name": "Василий Михайлович Литвинов (Литвинев)",
+      "birth": "01.01.1922",
+      "dateNote": "01.01.1922 по записи; без пересчёта календаря.",
+      "role": "Романово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Романово",
+      "bio": "Василий, родился 1 января 1922, первый ребёнок; Романово, Михаил Литвинов (Литвинев)25 и Мария Матвеевна25. Отчество отца не указано. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-romanovo-litvinov-mikhail-maria-vasiliy-birth1922"
+      ]
+    },
+    {
+      "id": "zimovye-aksenov-mikhail-nadezhda-father",
+      "name": "Михаил Александрович Аксёнов",
+      "role": "Зимовье · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Зимовье",
+      "bio": "Отец в акте рождения Павел Михайлович Аксёнов (1920); Зимовье. Обоим по 26 лет в акте рождения Павла; у пары указано трое детей, имена старших не известны. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-zimovye-aksenov-mikhail-nadezhda-pavel-birth1920"
+      ],
+      "birth": "ок. 1894",
+      "dateNote": "Приблизительно по возрасту в акте рождения ребёнка."
+    },
+    {
+      "id": "zimovye-aksenov-mikhail-nadezhda-mother",
+      "name": "Надежда Степановна Аксёнова",
+      "role": "Зимовье · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Зимовье",
+      "bio": "Мать в акте рождения Павел Михайлович Аксёнов (1920); Зимовье. Фамилия указана по семье; девичья фамилия не установлена. Обоим по 26 лет в акте рождения Павла; у пары указано трое детей, имена старших не известны. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-zimovye-aksenov-mikhail-nadezhda-pavel-birth1920"
+      ],
+      "birth": "ок. 1894",
+      "dateNote": "Приблизительно по возрасту в акте рождения ребёнка."
+    },
+    {
+      "id": "zimovye-aksenov-mikhail-nadezhda-pavel-1920",
+      "name": "Павел Михайлович Аксёнов",
+      "birth": "23.12.1920",
+      "dateNote": "23.12.1920 по записи; без пересчёта календаря.",
+      "role": "Зимовье · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Зимовье",
+      "bio": "Павел родился 23 декабря 1920, третий ребёнок; Зимовье, Михаил Александрович Аксёнов26 и Надежда Степановна26. Старшие дети не названы. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-zimovye-aksenov-mikhail-nadezhda-pavel-birth1920"
+      ]
+    },
+    {
+      "id": "romanovo-aksenov-aleksey-maria-father",
+      "name": "Алексей Фёдорович Аксёнов",
+      "role": "Романово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Романово",
+      "bio": "Отец в акте рождения Яков Алексеевич Аксёнов (1921); Романово. Отец30, мать32 года в акте 1921; третий ребёнок, имена старших не известны. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-romanovo-aksenov-aleksey-maria-yakov-birth1921"
+      ],
+      "birth": "ок. 1890–1891",
+      "dateNote": "Приблизительно по возрасту в акте рождения ребёнка."
+    },
+    {
+      "id": "romanovo-aksenov-aleksey-maria-mother",
+      "name": "Мария Павловна Аксёнова",
+      "role": "Романово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Романово",
+      "bio": "Мать в акте рождения Яков Алексеевич Аксёнов (1921); Романово. Фамилия указана по семье; девичья фамилия не установлена. Отец30, мать32 года в акте 1921; третий ребёнок, имена старших не известны. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-romanovo-aksenov-aleksey-maria-yakov-birth1921"
+      ],
+      "birth": "ок. 1888–1889",
+      "dateNote": "Приблизительно по возрасту в акте рождения ребёнка."
+    },
+    {
+      "id": "romanovo-aksenov-aleksey-maria-yakov-1921",
+      "name": "Яков Алексеевич Аксёнов",
+      "birth": "26.03.1921",
+      "dateNote": "26.03.1921 по записи; без пересчёта календаря.",
+      "role": "Романово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Романово",
+      "bio": "Яков родился 26 марта 1921, третий ребёнок; Романово, Алексей Фёдорович Аксёнов30 и Мария Павловна32. Старшие дети не названы. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-romanovo-aksenov-aleksey-maria-yakov-birth1921"
+      ]
     }
   ],
   "relationships": [
@@ -41794,6 +42280,292 @@
         "gano-talmenka-marriages1923-act159"
       ],
       "label": "Брак 26.11.1923, акт №159."
+    },
+    {
+      "from": "bezmen-oksenov-kiprian-natalia-father",
+      "to": "bezmen-oksenov-kiprian-natalia-mikhail-1909",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-bezmen-oksenov-kiprian-natalia-mikhail-birth1909"
+      ]
+    },
+    {
+      "from": "bezmen-oksenov-kiprian-natalia-mother",
+      "to": "bezmen-oksenov-kiprian-natalia-mikhail-1909",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-bezmen-oksenov-kiprian-natalia-mikhail-birth1909"
+      ]
+    },
+    {
+      "from": "bezmen-oksenov-kiprian-natalia-father",
+      "to": "bezmen-oksenov-kiprian-natalia-anatoliy-1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-bezmen-oksenov-kiprian-natalia-anatoliy-birth1919"
+      ]
+    },
+    {
+      "from": "bezmen-oksenov-kiprian-natalia-mother",
+      "to": "bezmen-oksenov-kiprian-natalia-anatoliy-1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-bezmen-oksenov-kiprian-natalia-anatoliy-birth1919"
+      ]
+    },
+    {
+      "from": "bezmen-oksenov-ivan-apollinaria-father",
+      "to": "bezmen-oksenov-ivan-apollinaria-avgusta-1909",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-bezmen-oksenov-ivan-apollinaria-avgusta-birth1909"
+      ]
+    },
+    {
+      "from": "bezmen-oksenov-ivan-apollinaria-mother",
+      "to": "bezmen-oksenov-ivan-apollinaria-avgusta-1909",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-bezmen-oksenov-ivan-apollinaria-avgusta-birth1909"
+      ]
+    },
+    {
+      "from": "bezmen-oksenov-ivan-apollinaria-father",
+      "to": "bezmen-oksenov-ivan-apollinaria-pavel-1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-bezmen-oksenov-ivan-apollinaria-pavel-birth1919"
+      ]
+    },
+    {
+      "from": "bezmen-oksenov-ivan-apollinaria-mother",
+      "to": "bezmen-oksenov-ivan-apollinaria-pavel-1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-bezmen-oksenov-ivan-apollinaria-pavel-birth1919"
+      ]
+    },
+    {
+      "from": "anisimovo-cherepanov-aleksey-irina-father",
+      "to": "anisimovo-cherepanov-aleksey-irina-taisiya-1909",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-anisimovo-cherepanov-aleksey-irina-taisiya-birth1909"
+      ]
+    },
+    {
+      "from": "anisimovo-cherepanov-aleksey-irina-mother",
+      "to": "anisimovo-cherepanov-aleksey-irina-taisiya-1909",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-anisimovo-cherepanov-aleksey-irina-taisiya-birth1909"
+      ]
+    },
+    {
+      "from": "anisimovo-cherepanov-aleksey-irina-father",
+      "to": "anisimovo-cherepanov-aleksey-irina-anna-1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-anisimovo-cherepanov-aleksey-irina-anna-birth1919"
+      ]
+    },
+    {
+      "from": "anisimovo-cherepanov-aleksey-irina-mother",
+      "to": "anisimovo-cherepanov-aleksey-irina-anna-1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-anisimovo-cherepanov-aleksey-irina-anna-birth1919"
+      ]
+    },
+    {
+      "from": "dranish-udartsev-leontiy-nadezhda-father",
+      "to": "dranish-udartsev-leontiy-nadezhda-dimitriy-1909",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-dranish-udartsev-leontiy-nadezhda-dimitriy-birth1909"
+      ]
+    },
+    {
+      "from": "dranish-udartsev-leontiy-nadezhda-mother",
+      "to": "dranish-udartsev-leontiy-nadezhda-dimitriy-1909",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-dranish-udartsev-leontiy-nadezhda-dimitriy-birth1909"
+      ]
+    },
+    {
+      "from": "dranish-udartsev-yakov-matrona-father",
+      "to": "dranish-udartsev-yakov-matrona-ioann-1909",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-dranish-udartsev-yakov-matrona-ioann-birth1909"
+      ]
+    },
+    {
+      "from": "dranish-udartsev-yakov-matrona-mother",
+      "to": "dranish-udartsev-yakov-matrona-ioann-1909",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-dranish-udartsev-yakov-matrona-ioann-birth1909"
+      ]
+    },
+    {
+      "from": "dranish-udartsev-ivan-maria-father",
+      "to": "dranish-udartsev-ivan-maria-anastasiya-1909",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-dranish-udartsev-ivan-maria-anastasiya-birth1909"
+      ]
+    },
+    {
+      "from": "dranish-udartsev-ivan-maria-mother",
+      "to": "dranish-udartsev-ivan-maria-anastasiya-1909",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-dranish-udartsev-ivan-maria-anastasiya-birth1909"
+      ]
+    },
+    {
+      "from": "dranish-udartsev-vasiliy-maria-father",
+      "to": "dranish-udartsev-vasiliy-maria-varvara-1909",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-dranish-udartsev-vasiliy-maria-varvara-birth1909"
+      ]
+    },
+    {
+      "from": "dranish-udartsev-vasiliy-maria-mother",
+      "to": "dranish-udartsev-vasiliy-maria-varvara-1909",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-dranish-udartsev-vasiliy-maria-varvara-birth1909"
+      ]
+    },
+    {
+      "from": "romanovo-litvinov-mikhail-maria-father",
+      "to": "romanovo-litvinov-mikhail-maria-vasiliy-1922",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-romanovo-litvinov-mikhail-maria-vasiliy-birth1922"
+      ]
+    },
+    {
+      "from": "romanovo-litvinov-mikhail-maria-mother",
+      "to": "romanovo-litvinov-mikhail-maria-vasiliy-1922",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-romanovo-litvinov-mikhail-maria-vasiliy-birth1922"
+      ]
+    },
+    {
+      "from": "zimovye-aksenov-mikhail-nadezhda-father",
+      "to": "zimovye-aksenov-mikhail-nadezhda-pavel-1920",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-zimovye-aksenov-mikhail-nadezhda-pavel-birth1920"
+      ]
+    },
+    {
+      "from": "zimovye-aksenov-mikhail-nadezhda-mother",
+      "to": "zimovye-aksenov-mikhail-nadezhda-pavel-1920",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-zimovye-aksenov-mikhail-nadezhda-pavel-birth1920"
+      ]
+    },
+    {
+      "from": "romanovo-aksenov-aleksey-maria-father",
+      "to": "romanovo-aksenov-aleksey-maria-yakov-1921",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-romanovo-aksenov-aleksey-maria-yakov-birth1921"
+      ]
+    },
+    {
+      "from": "romanovo-aksenov-aleksey-maria-mother",
+      "to": "romanovo-aksenov-aleksey-maria-yakov-1921",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-romanovo-aksenov-aleksey-maria-yakov-birth1921"
+      ]
     }
   ],
   "evidence": [
@@ -47829,6 +48601,97 @@
       "title": "ГАНО Р2189/1/651 · Тальменский раздел браков1923, свидетельские упоминания и охват",
       "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418493704&attributeId=3596&serial=1&group=2966&ext=.jpg",
       "note": "Визуально прочитаны все325 кадров целевого Тальменского раздела (кадры1–325), оригиналы сохранены локально. Дефект архивной нумерации/комплектации на переходе176→177: лицевая часть акта88 → оборот акта89, подтверждено просмотрщиком. Свидетели: Анастасия Ударцева, акт100, кадры198–199; Николай Ударцев, акты112–113, кадры222–225; Александр Кириллович Ударцев (чтение отчества предварительно), акт134, кадры266–267; неразборчивое имя Ударцева, акт143, кадры284–285. Это свидетельские упоминания, не подтверждение личностей или родства с пользователем."
+    },
+    {
+      "id": "gano-bezmen-oksenov-kiprian-natalia-mikhail-birth1909",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4415, ск37, л35об–36, м417 · рождение Михаил Киприанович Оксенов, 01.11.1909",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417891351&attributeId=3596&serial=2&group=2966&ext=.png",
+      "note": "Михаил родился 1 ноября и крещён 8 ноября 1909 ст.ст.; в Безменово отец Киприан Ильич Оксенов, мать Наталия Никифоровна. Оригинал прочитан визуально; платный скан хранится локально. Родство с семьёй Кирилла не установлено."
+    },
+    {
+      "id": "gano-bezmen-oksenov-kiprian-natalia-anatoliy-birth1919",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/5382, ск27, л14, №247/м123 · рождение Анатолий Киприанович Оксенов, 18.11.1919",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418061965&attributeId=3596&serial=1&group=2966&ext=.jpg",
+      "note": "Анатолий родился 18 ноября 1919; Безменово, отец Киприан Ильич Оксенов, мать Наталия Никифоровна. Совпадение обоих родителей и места с актом 1909 подтверждает братьев Михаила и Анатолия. Оригинал прочитан визуально; платный скан хранится локально. Родство с семьёй Кирилла не установлено."
+    },
+    {
+      "id": "gano-bezmen-oksenov-ivan-apollinaria-avgusta-birth1909",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4415, ск38, л36об–37, ж385 · рождение Августа Ивановна Оксенова, 07.11.1909",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417891351&attributeId=3596&serial=2&group=2966&ext=.png",
+      "note": "Августа родилась 7 ноября и крещена 10 ноября 1909 ст.ст.; Безменово, Иван Григорьевич Оксенов и Аполлинария Феоктистовна. Оригинал прочитан визуально; платный скан хранится локально. Родство с семьёй Кирилла не установлено."
+    },
+    {
+      "id": "gano-bezmen-oksenov-ivan-apollinaria-pavel-birth1919",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/5382, ск19, №169/м92 · рождение Павел Иванович Аксёнов, 20.08.1919",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418061965&attributeId=3596&serial=1&group=2966&ext=.jpg",
+      "note": "Павел родился 20 августа 1919; Безменово, Иван Григорьевич Аксёнов и Аполлинария Феоктистовна (сокращённая форма в акте). Совпадают оба родителя и место с Августой1909. Оксенов/Аксёнов — непосредственно зафиксированный вариант фамилии этой семьи. Оригинал прочитан визуально; платный скан хранится локально. Родство с семьёй Кирилла не установлено."
+    },
+    {
+      "id": "gano-anisimovo-cherepanov-aleksey-irina-taisiya-birth1909",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4415, ск30, ж363 · рождение Таисия Алексеевна Черепанова, 08.10.1909",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417891351&attributeId=3596&serial=2&group=2966&ext=.png",
+      "note": "Таисия родилась 8 октября, крещена 18 октября 1909 ст.ст.; Анисимово, Алексей Михеевич Черепанов и Ирина Дмитриевна. Оригинал прочитан визуально; платный скан хранится локально. Родство с семьёй Кирилла не установлено."
+    },
+    {
+      "id": "gano-anisimovo-cherepanov-aleksey-irina-anna-birth1919",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/5382, ск19, №165/ж76 · рождение Анна Алексеевна Черепанова, 20.08.1919",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418061965&attributeId=3596&serial=1&group=2966&ext=.jpg",
+      "note": "Анна родилась 20 августа 1919; Анисимово, Алексей Михеевич Черепанов и Ирина Дмитриевна. Совпадают оба родителя и место с Таисией1909. Отдельная семья; связь с Прасковьей Дмитриевной Черепановой (Карлук) не доказана. Оригинал прочитан визуально; платный скан хранится локально. Родство с семьёй Кирилла не установлено."
+    },
+    {
+      "id": "gano-dranish-udartsev-leontiy-nadezhda-dimitriy-birth1909",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4415, ск21, м348 · рождение Димитрий Леонтьевич Ударцев, 22.09.1909",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417891351&attributeId=3596&serial=2&group=2966&ext=.png",
+      "note": "Димитрий родился 22 сентября, крещён 27 сентября 1909 ст.ст.; Дранишникова, Леонтий Петрович и Надежда Григорьевна Ударцевы. Крёстный Иван Кондратьевич, родство отдельно не названо. Оригинал прочитан визуально; платный скан хранится локально. Родство с семьёй Кирилла не установлено."
+    },
+    {
+      "id": "gano-dranish-udartsev-yakov-matrona-ioann-birth1909",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4415, ск29, м387 · рождение Иоанн Яковлевич Ударцев, 09.10.1909",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417891351&attributeId=3596&serial=2&group=2966&ext=.png",
+      "note": "Иоанн родился 9 октября, крещён 18 октября 1909 ст.ст.; Дранишникова, Яков Петрович и Матрёна Дмитриевна Ударцевы. Крёстный Иван Тимофеевич, родство отдельно не названо. Оригинал прочитан визуально; платный скан хранится локально. Родство с семьёй Кирилла не установлено."
+    },
+    {
+      "id": "gano-dranish-udartsev-ivan-maria-anastasiya-birth1909",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4415, ск33, ж373 · рождение Анастасия Ивановна Ударцева, 18.10.1909",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417891351&attributeId=3596&serial=2&group=2966&ext=.png",
+      "note": "Анастасия родилась 18 октября, крещена 26 октября 1909 ст.ст.; Дранишниково, Иван Карпович и Мария Григорьевна Ударцевы. Крёстная Елена Никитична, родство отдельно не названо. В ИР1867 есть Иван Карпович Ударцов (ок.1866), но тождество не установлено. Оригинал прочитан визуально; платный скан хранится локально. Родство с семьёй Кирилла не установлено."
+    },
+    {
+      "id": "gano-dranish-udartsev-vasiliy-maria-varvara-birth1909",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4415, ск47, ж420 · рождение Варвара Васильевна Ударцева, 27.11.1909",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417891351&attributeId=3596&serial=2&group=2966&ext=.png",
+      "note": "Варвара родилась 27 ноября, крещена 6 декабря 1909 ст.ст.; Дранишниково, Василий Кассианов(?) и Мария Николаевна Ударцевы. Крёстная Екатерина Федоровна. Отчество отца предварительное. Тождество матери с вдовой Марией55 из брака1923 №92 не установлено. Оригинал прочитан визуально; платный скан хранится локально. Родство с семьёй Кирилла не установлено."
+    },
+    {
+      "id": "gano-romanovo-litvinov-mikhail-maria-vasiliy-birth1922",
+      "kind": "archive",
+      "title": "ГАНО Р2189/2/877, ск58, л55об–56, акт8 · рождение Василий Михайлович Литвинов (Литвинев), 01.01.1922",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417909020&attributeId=3596&serial=1&group=2966&ext=.jpg",
+      "note": "Василий, родился 1 января 1922, первый ребёнок; Романово, Михаил Литвинов (Литвинев)25 и Мария Матвеевна25. Отчество отца не указано. Оригинал прочитан визуально; платный скан хранится локально. Родство с семьёй Кирилла не установлено."
+    },
+    {
+      "id": "gano-zimovye-aksenov-mikhail-nadezhda-pavel-birth1920",
+      "kind": "archive",
+      "title": "ГАНО Р2189/2/877, ск12, л9об–10, №33 · рождение Павел Михайлович Аксёнов, 23.12.1920",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417909020&attributeId=3596&serial=1&group=2966&ext=.jpg",
+      "note": "Павел родился 23 декабря 1920, третий ребёнок; Зимовье, Михаил Александрович Аксёнов26 и Надежда Степановна26. Старшие дети не названы. Оригинал прочитан визуально; платный скан хранится локально. Родство с семьёй Кирилла не установлено."
+    },
+    {
+      "id": "gano-romanovo-aksenov-aleksey-maria-yakov-birth1921",
+      "kind": "archive",
+      "title": "ГАНО Р2189/2/877, ск27, №100 · рождение Яков Алексеевич Аксёнов, 26.03.1921",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417909020&attributeId=3596&serial=1&group=2966&ext=.jpg",
+      "note": "Яков родился 26 марта 1921, третий ребёнок; Романово, Алексей Фёдорович Аксёнов30 и Мария Павловна32. Старшие дети не названы. Оригинал прочитан визуально; платный скан хранится локально. Родство с семьёй Кирилла не установлено."
     }
   ]
 }
