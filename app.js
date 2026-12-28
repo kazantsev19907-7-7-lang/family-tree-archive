@@ -405,6 +405,16 @@
       for(const l of laneKeys){const d=shift.get(l),rs=byLane(l);bounds.set(l,{lo:Math.min(...rs.map(r=>r.lo))+d,hi:Math.max(...rs.map(r=>r.hi))+d});}
       ww=Math.max(...pos.values())+nw/2+pad;
     }
+    // Three different fathers in this blended household: put the likely father
+    // of Irina on the left (towards her central card), the documented pair in the
+    // middle, and the likely father of Galina on the right (towards her card).
+    if(!detached){
+      const ids=["vgd-19","vladimir-parfenov-tatyana-father","vgd-20","pyotr-tykheev-family-hypothesis"],unit=unitByID.get(ids[0]);
+      if(unit&&ids.every(id=>unitByID.get(id)===unit)&&ids.every(id=>pos.has(id))){
+        const slots=ids.map(id=>pos.get(id)).sort((a,b)=>a-b),positions=unit.ids.map((id,i)=>ids.includes(id)?i:-1).filter(i=>i>=0);
+        positions.forEach((i,j)=>{unit.ids[i]=ids[j];pos.set(ids[j],slots[j]);});
+      }
+    }
     const ordered=rows.map((_,ri)=>laneKeys.flatMap(l=>buckets[ri].get(l).flatMap(idsOf)));
 
     // Keep household placement unchanged, but never let a possible identity projection
@@ -473,13 +483,21 @@
     let y=32;const rowY=[],rowTop=[],rowEnd=[];
     for(let i=0;i<levels.length;i++){rowTop[i]=y;rowY[i]=y+(rowLanes[i]?42+rowLanes[i]*28:24);rowEnd[i]=rowY[i]+nh;y=rowEnd[i]+(i<levels.length-1?Math.max(116,72+joinTracks[i]*21+gapTracks[i]*32):90);}
     const height=y,coords=new Map();ordered.forEach((ids,ri)=>ids.forEach(id=>coords.set(id,{x:Math.round(pos.get(id)-nw/2),y:rowY[ri],level:levels[ri],row:ri,w:nw,h:nh})));
-    const edgeList=[];
+    const edgeList=[],familyBusLabels=[];
     // All relation records retain their own paths; a genuinely shared family bus is intentional.
     for(const b of drawingBuses){const y1=rowEnd[b.row],y2=rowY[b.row+1],mid=b.cx,ty=y1+58+joinTracks[b.row]*21+(b.track||0)*32,py=y1+34+(b.joinTrack||0)*21,childMarked=new Set(),key="b"+b.id;
-      for(const e of b.edges){const ax=port("b",e.from,key),bx=port("t",e.to,key),isQ=diagramQuestion(e),showQuestion=isQ&&!childMarked.has(e.to);if(showQuestion)childMarked.add(e.to);
-        const d=`M${ax} ${y1} V${py} H${mid} V${ty} H${bx} V${y2}`;
+      const localMother=b.parents.includes("vgd-20"),father=b.parents.find(id=>id!=="vgd-20"),paternalMother=b.parents.includes("galina"),paternalFather=b.parents.find(id=>id!=="galina");
+      const familyLabel=localMother&&b.parents.length===2?({"vgd-19":"Валентин? + Людмила","pyotr-tykheev-family-hypothesis":"Пётр? + Людмила","vladimir-parfenov-tatyana-father":"Владимир + Людмила"}[father]):paternalMother&&b.parents.length===2?({"aleksandr-udartsev":"Александр? + Галина","vladimir-kazantsev":"Владимир + Галина"}[paternalFather]):b.parents.length===1&&b.parents[0]==="aleksandr-udartsev"&&b.children.includes("maxim-udartsev-family")?"Александр → Максим":b.type==="step_parent"&&b.parents.includes("vladimir-kazantsev")&&b.children.includes("viktor")?"Владимир · некровная линия":null;
+      if(familyLabel){const width=familyLabel.length*7+18,nonblood=b.type==="step_parent",paternal=familyLabel.includes("Галина")||familyLabel.includes("Максим")||nonblood;
+        let x=b.children.length===1?(mid+b.childXs[0])/2:avg(b.childXs),y=ty;
+        if(paternal){x=b.childXs[0];y=y2-40;if(b.children.includes("viktor"))x+=nonblood?width/2+12:-width/2-12;}
+        familyBusLabels.push({x,y,text:familyLabel,uncertain:b.edges.some(e=>e.status==="hypothesis"),nonblood,width});}
+      for(const e of b.edges){const ax=port("b",e.from,key),bx=port("t",e.to,key),isQ=diagramQuestion(e),localUncertain=!!familyLabel&&b.parents.length===2&&b.edges.some(other=>other.status==="confirmed")&&e.status==="hypothesis"&&e.type==="parent",showQuestion=isQ&&!localUncertain&&!childMarked.has(e.to);if(showQuestion)childMarked.add(e.to);
+        // Keep a questionable father’s own connector separate from the common,
+        // confirmed maternal path. The labeled family junction makes the children clear.
+        const d=localUncertain?`M${ax} ${y1} V${py} H${mid}`:`M${ax} ${y1} V${py} H${mid} V${ty} H${bx} V${y2}`;
         const qx=bx,qy=y2-(b.type==="step_parent"?32:18);
-        edgeList.push({...e,d,qx,qy,busId:b.id,routeId:key,showQuestion});
+        edgeList.push({...e,d,qx,qy,busId:b.id,routeId:key,showQuestion,localUncertain});
       }
     }
     for(const e of same){if(e.suppressed){edgeList.push({...e,d:"",routeId:"suppressed"+e.i});continue;}const a=coords.get(e.from),b=coords.get(e.to),key="s"+e.i,ax=port("t",e.from,key),bx=port("t",e.to,key),l=a.x<=b.x?a:b,r=l===a?b:a;let d,qx,qy;if(e.direct){qx=(l.x+nw+r.x)/2;qy=l.y+nh/2;d=`M${l.x+nw} ${qy} H${r.x}`;}else{const ty=rowY[e.a]-24-e.track*28;d=`M${ax} ${a.y} V${ty} H${bx} V${b.y}`;qx=(ax+bx)/2;qy=ty;}edgeList.push({...e,d,qx,qy,routeId:key});}
@@ -544,7 +562,7 @@
     const laneRows=laneKeys.map(l=>[l,rows.map((_,ri)=>{const ids=buckets[ri].get(l).flatMap(idsOf);if(!ids.length)return null;return {row:ri,lo:Math.min(...ids.map(id=>coords.get(id).x)),hi:Math.max(...ids.map(id=>coords.get(id).x+nw)),y:rowY[ri]};}).filter(Boolean)]);
     const householdGroups=allClusters.filter(c=>idsOf(c).length>1).map(c=>{const ids=idsOf(c),first=coords.get(ids[0]),last=coords.get(ids.at(-1)),tones=ids.map(id=>toneOf(people.get(id),detached,lanes)),tone=tones.every(t=>t===tones[0])?tones[0]:"core";return {x:first.x-17,y:first.y-14,w:last.x+nw-first.x+34,h:nh+28,title:"Семейная группа",tone,level:levels[c.row]};});
     const busCrossings=(()=>{let n=0;for(const a of drawingBuses)for(const b of drawingBuses)if(a.id<b.id&&a.row===b.row&&!a.parents.some(p=>b.parents.includes(p))){for(const c of a.children)for(const d of b.children)if(c!==d&&(a.cx-b.cx)*(pos.get(c)-pos.get(d))<0)n++;}return n;})();
-    return {ww,height,coords,edges:edgeList,levels,rowY,rowTop,rowEnd,ordered,nw,nh,leftLabel,detached,householdGroups,cost:bestCost,busCrossings,buses:drawingBuses,lanes:[...bounds],laneRows,branchLanes:lanes,crossingGaps:crossings.size,overlapFallbacks:overlaps.length};
+    return {ww,height,coords,edges:edgeList,levels,rowY,rowTop,rowEnd,ordered,nw,nh,leftLabel,detached,householdGroups,cost:bestCost,busCrossings,buses:drawingBuses,lanes:[...bounds],laneRows,branchLanes:lanes,familyBusLabels,crossingGaps:crossings.size,overlapFallbacks:overlaps.length};
   }
   // A sibling relation remains in the family record. When a shared biological parent is
   // already connected to both cards, the parent bus expresses that kinship without a
@@ -802,9 +820,10 @@
     const laneHeadings=!detached&&mainSection?(mainSection.L.laneRows||[]).map(([n,rs])=>{const r=rs[0];return r?`<span class="ped-lane-caption tone-${branchToneByLane[n]||"core"}" data-map-part="main" style="left:${mainSection.x+r.lo}px;top:${mainSection.y+r.y-26}px;max-width:${Math.max(218,Math.min(360,r.hi-r.lo))}px;background:#f7f1e5;">${esc(laneNames[n]||"Семейная ветвь")}</span>`:"";}).join(""):"";
     const bridge=L.bridge?`<g class="ped-bridge" data-map-part="all" aria-label="Предполагаемая связь · промежуточные поколения не найдены"><path d="${L.bridge.d}"/><circle class="ped-bridge-end" cx="${L.bridge.targetX}" cy="${L.bridge.targetY}" r="6"/><g transform="translate(${L.bridge.markX} ${L.bridge.markY})"><circle r="20"/><text text-anchor="middle" y="7">?</text></g></g>`:"";
     const bridgeNote=L.bridge?`<div class="ped-bridge-note" data-map-part="all" style="left:${L.bridge.labelX}px;top:${L.bridge.labelY}px"><strong>Предполагаемая связь</strong><span>Промежуточные поколения не найдены</span><small>Переход между ветвями, не родительство</small></div>`:"";
-    const paths=L.visibleEdges.map((e,i)=>{const a=people.get(e.from),b=people.get(e.to),historic=detached||e.history,tone=toneOf(a,historic,L.branchLanes)===toneOf(b,historic,L.branchLanes)?toneOf(a,historic,L.branchLanes):"core";return `<path data-edge="${i}" data-map-part="${e.history?"archive":"main"}" data-from="${esc(e.from)}" data-to="${esc(e.to)}" data-relation-type="${esc(e.type)}" class="ped-edge tone-${tone} type-${esc(e.type)} ${e.origin==="family_care"?"family-care-edge":""} ${diagramQuestion(e)?"uncertain":""} ${e.projectedIdentity?"projected-identity-edge":""}" transform="translate(${e.dx||0} ${e.dy||0})" d="${e.d}"><title>${esc((e.workingIdentityProjection?"Связь архивной основы · тождество — основная версия · ":e.projectedIdentity?"Возможная связь через сопоставление записей · ":"")+relName(e,e.to)+(edgeOrigin(e)?" · "+edgeOrigin(e):""))}</title></path>`;}).join("");
+    const paths=L.visibleEdges.map((e,i)=>{const a=people.get(e.from),b=people.get(e.to),historic=detached||e.history,tone=toneOf(a,historic,L.branchLanes)===toneOf(b,historic,L.branchLanes)?toneOf(a,historic,L.branchLanes):"core";return `<path data-edge="${i}" data-map-part="${e.history?"archive":"main"}" data-from="${esc(e.from)}" data-to="${esc(e.to)}" data-relation-type="${esc(e.type)}" class="ped-edge tone-${tone} type-${esc(e.type)} ${e.origin==="family_care"?"family-care-edge":""} ${diagramQuestion(e)?"uncertain":""} ${e.projectedIdentity?"projected-identity-edge":""} ${e.localUncertain?"local-uncertain-father":""}" transform="translate(${e.dx||0} ${e.dy||0})" d="${e.d}"><title>${esc((e.workingIdentityProjection?"Связь архивной основы · тождество — основная версия · ":e.projectedIdentity?"Возможная связь через сопоставление записей · ":"")+relName(e,e.to)+(edgeOrigin(e)?" · "+edgeOrigin(e):""))}</title></path>`;}).join("");
+    const familyLabels=(mainSection?.L.familyBusLabels||[]).map(r=>`<g class="ped-family-bus-label ${r.uncertain?"uncertain":""} ${r.nonblood?"nonblood":""}" data-map-part="main" transform="translate(${r.x+mainSection.x} ${r.y+mainSection.y})"><rect x="${-r.width/2}" y="-11" width="${r.width}" height="22" rx="4"/><text text-anchor="middle" y="4">${esc(r.text)}</text></g>`).join("");
     const cards=[...g.nodes,...(history?.nodes||[]),...candidates.flatMap(c=>c.nodes)].sort((a,b)=>L.coords.get(a.id).y-L.coords.get(b.id).y||L.coords.get(a.id).x-L.coords.get(b.id).x).map(p=>mapCard(p,L.coords.get(p.id),detached||L.historicalIds?.has(p.id),L.projection,L.branchLanes)).join("");
-    outer.innerHTML=`<div class="map-stage"><div class="map-inner ped-inner" style="width:${L.ww}px;height:${L.height}px">${rowLabels}${heading}${laneHeadings}<svg class="map-lines" width="${L.ww}" height="${L.height}" viewBox="0 0 ${L.ww} ${L.height}" aria-hidden="true">${region}${bands}${bridge}${paths}${L.visibleEdges.map(markerSVG).join("")}</svg>${bridgeNote}${cards}</div></div>`;
+    outer.innerHTML=`<div class="map-stage"><div class="map-inner ped-inner" style="width:${L.ww}px;height:${L.height}px">${rowLabels}${heading}${laneHeadings}<svg class="map-lines" width="${L.ww}" height="${L.height}" viewBox="0 0 ${L.ww} ${L.height}" aria-hidden="true">${region}${bands}${bridge}${paths}${familyLabels}${L.visibleEdges.map(markerSVG).join("")}</svg>${bridgeNote}${cards}</div></div>`;
     focusMemo.delete(outer);outer.dataset.fullWidth=String(L.ww);outer.dataset.fullHeight=String(L.height);viewCache.delete(outer);
     if(!detached)applyModeVisibility(outer,L,false);
     setMapScale(outer,detached?"fit":state.mapScale);if(!detached){buildMiniMap(L,outer);applyBranchFocus(false);}
