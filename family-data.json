@@ -29672,6 +29672,231 @@
       ],
       "birth": "05.03.1919",
       "dateNote": "Дата по книге и выписке, без отдельного пересчёта календаря."
+    },
+    {
+      "id": "novo-pyatkova-litvinov-yakov-mariamna-father",
+      "name": "Яков Евдокимович Литвинов",
+      "role": "Ново-Пяткова · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Пяткова",
+      "bio": "Отец Анфизы1911 и Анастасии1912. Совпадает редкое сочетание ФИО обоих родителей и деревня; в акте1912 фамилия возможно Литвинников/Литвинков. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-novo-pyatkova-litvinov-yakov-anfiza-birth1911",
+        "gano-novo-pyatkova-litvinov-yakov-anastasiya-birth1912"
+      ],
+      "aliases": [
+        "Яков Евдокимович Литвинников (?)",
+        "Яков Евдокимович Литвинков (?)"
+      ]
+    },
+    {
+      "id": "novo-pyatkova-litvinov-yakov-mariamna-mother",
+      "name": "Мариамна Фёдоровна Литвинова",
+      "role": "Ново-Пяткова · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Пяткова",
+      "bio": "Мать Анфизы1911 и Анастасии1912, девичья фамилия неизвестна. Совпадает редкое сочетание имени/отчества матери и отца, место записи. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-novo-pyatkova-litvinov-yakov-anfiza-birth1911",
+        "gano-novo-pyatkova-litvinov-yakov-anastasiya-birth1912"
+      ]
+    },
+    {
+      "id": "novo-pyatkova-litvinov-yakov-mariamna-anfiza-1911",
+      "name": "Анфиза Яковлевна Литвинова",
+      "role": "Ново-Пяткова · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Пяткова",
+      "bio": "Дочь Якова Евдокимовича и Мариамны Фёдоровны; у тех же родителей в1912 родилась Анастасия. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-novo-pyatkova-litvinov-yakov-anfiza-birth1911",
+        "gano-novo-pyatkova-litvinov-yakov-anastasiya-birth1912"
+      ],
+      "birth": "15.08.1911",
+      "dateNote": "02.08.1911 ст.ст. = 15.08.1911 н.ст.; крещение 14.08.1911 ст.ст."
+    },
+    {
+      "id": "novo-pyatkova-litvinov-yakov-mariamna-anastasiya-1912",
+      "name": "Анастасия Яковлевна Литвинова",
+      "role": "Ново-Пяткова · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Пяткова",
+      "bio": "Дочь Якова Евдокимовича и Мариамны Фёдоровны; фамилия в акте1912 читается предварительно Литвинников/Литвинков. В1911 у тех же родителей и в той же деревне родилась Анфиза. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-novo-pyatkova-litvinov-yakov-anfiza-birth1911",
+        "gano-novo-pyatkova-litvinov-yakov-anastasiya-birth1912"
+      ],
+      "birth": "12.11.1912",
+      "dateNote": "30.10.1912 ст.ст. = 12.11.1912 н.ст.; крещение 04.11.1912 ст.ст."
+    },
+    {
+      "id": "bochkarevo-bochkarev-osip-ilyich-1911",
+      "name": "Осип Ильич Бочкарёв",
+      "role": "Бочкарёво · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Бочкарёво",
+      "bio": "19 лет, первый брак с Марией Дмитриевной Аксёновой из Безменовой 09.02.1911 ст.ст. =22.02 н.ст. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-bezmen-aksenova-maria-bochkarev-osip-marriage1911"
+      ],
+      "birth": "ок. 1891–1892",
+      "dateNote": "Приблизительно по возрасту19 лет в браке1911."
+    },
+    {
+      "id": "bezmen-aksenova-maria-dmitrievna-1911",
+      "name": "Мария Дмитриевна Аксёнова",
+      "role": "Безменова · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Безменова",
+      "bio": "17 лет, первый брак с Осипом Ильичом Бочкарёвым из Бочкарёво 09.02.1911 ст.ст. =22.02 н.ст. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-bezmen-aksenova-maria-bochkarev-osip-marriage1911"
+      ],
+      "birth": "ок. 1893–1894",
+      "dateNote": "Приблизительно по возрасту17 лет в браке1911."
+    },
+    {
+      "id": "anisimovo-cherepanov-dmitriy-varvara-father",
+      "name": "Дмитрий Евграфович Черепанов",
+      "role": "Анисимово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Анисимово",
+      "bio": "Отец Николая1912 по метрической записи. Тождество с Дмитрием Евграфиевичем из смертной записи Петра1912 в Ганюшкино-Зимовье не установлено. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-anisimovo-cherepanov-dmitriy-nikolay-birth1912"
+      ]
+    },
+    {
+      "id": "anisimovo-cherepanov-dmitriy-varvara-mother",
+      "name": "Варвара Потаповна Черепанова",
+      "role": "Анисимово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Анисимово",
+      "bio": "Мать Николая1912 по метрической записи. Девичья фамилия неизвестна. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-anisimovo-cherepanov-dmitriy-nikolay-birth1912"
+      ]
+    },
+    {
+      "id": "anisimovo-cherepanov-dmitriy-varvara-nikolay-1912",
+      "name": "Николай Дмитриевич Черепанов",
+      "role": "Анисимово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Анисимово",
+      "bio": "Сын Дмитрия Евграфовича и Варвары Потаповны. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-anisimovo-cherepanov-dmitriy-nikolay-birth1912"
+      ],
+      "birth": "19.12.1912",
+      "dateNote": "06.12.1912 ст.ст. =19.12 н.ст.; крещение13 декабря ст.ст."
+    },
+    {
+      "id": "zimovye-cherepanov-petr-death1912",
+      "name": "Пётр Дмитриевич Черепанов",
+      "role": "Ганюшкино-Зимовье · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Зимовье",
+      "bio": "Сын Дмитрия Евграфиевича Черепанова, умер в возрасте одного года. Возможный брат Николая из Анисимово; пока нет мостика между записями, родительская связь с его карточкой не создана. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-zimovye-cherepanov-petr-death1912"
+      ],
+      "birth": "ок. 1911",
+      "death": "26.07.1912",
+      "dateNote": "Возраст1 год; смерть13.07.1912 ст.ст. =26.07 н.ст., погребён14.07 ст.ст."
+    },
+    {
+      "id": "zimovye-kazantsev-iosif-gavriil-father",
+      "name": "Иосиф Дмитриевич Казанцев",
+      "role": "Ганюшкино-Зимовье · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Зимовье",
+      "bio": "Отец умершего Гавриила1912. Возможно, тождественен Осипу Дмитриевичу из рождения Марии1922; документальный мост пока отсутствует. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-zimovye-kazantsev-iosif-gavriil-death1912"
+      ]
+    },
+    {
+      "id": "zimovye-kazantsev-iosif-gavriil-gavriil-1912",
+      "name": "Гавриил Иосифович Казанцев",
+      "role": "Ганюшкино-Зимовье · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Зимовье",
+      "bio": "Сын Иосифа Дмитриевича, умер в возрасте двух недель; мать в выписке не установлена. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-zimovye-kazantsev-iosif-gavriil-death1912"
+      ],
+      "birth": "ок. июль 1912",
+      "death": "30.07.1912",
+      "dateNote": "Возраст2 недели; точный день рождения не известен, смерть17.07.1912 ст.ст. =30.07 н.ст."
+    },
+    {
+      "id": "kazantsev-osip-dmitrievich-anna-sidorovna-father",
+      "name": "Осип Дмитриевич Казанцев",
+      "role": "Место уточняется · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_место_уточняется",
+      "bio": "Отец Марии1922, 45 лет. Возможно, совпадает с Иосифом Дмитриевичем из Ганюшкино-Зимовья1912, но пока не объединён. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-kazantsev-osip-maria-birth1922"
+      ],
+      "birth": "ок. 1876–1877",
+      "dateNote": "Приблизительно по возрасту45 лет в акте1922."
+    },
+    {
+      "id": "kazantsev-osip-dmitrievich-anna-sidorovna-mother",
+      "name": "Анна Сидоровна Казанцева",
+      "role": "Место уточняется · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_место_уточняется",
+      "bio": "Мать Марии1922, 45 лет; девичья фамилия не известна. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-kazantsev-osip-maria-birth1922"
+      ],
+      "birth": "ок. 1876–1877",
+      "dateNote": "Приблизительно по возрасту45 лет в акте1922."
+    },
+    {
+      "id": "kazantsev-osip-dmitrievich-anna-sidorovna-maria-1922",
+      "name": "Мария Осиповна Казанцева",
+      "role": "Место уточняется · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_место_уточняется",
+      "bio": "Дочь Осипа Дмитриевича и Анны Сидоровны, запись рождения1922 №48. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-kazantsev-osip-maria-birth1922"
+      ],
+      "birth": "1922",
+      "dateNote": "Точные день и место рождения не уточнены в текущей выписке."
     }
   ],
   "relationships": [
@@ -43000,6 +43225,117 @@
         "gano-romanovo-pankov-aleksey-birth1919",
         "gano-romanovo-pankov-aleksey-birth1919-duplicate"
       ]
+    },
+    {
+      "from": "novo-pyatkova-litvinov-yakov-mariamna-father",
+      "to": "novo-pyatkova-litvinov-yakov-mariamna-anfiza-1911",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-novo-pyatkova-litvinov-yakov-anfiza-birth1911"
+      ]
+    },
+    {
+      "from": "novo-pyatkova-litvinov-yakov-mariamna-mother",
+      "to": "novo-pyatkova-litvinov-yakov-mariamna-anfiza-1911",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-novo-pyatkova-litvinov-yakov-anfiza-birth1911"
+      ]
+    },
+    {
+      "from": "novo-pyatkova-litvinov-yakov-mariamna-father",
+      "to": "novo-pyatkova-litvinov-yakov-mariamna-anastasiya-1912",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-novo-pyatkova-litvinov-yakov-anastasiya-birth1912"
+      ]
+    },
+    {
+      "from": "novo-pyatkova-litvinov-yakov-mariamna-mother",
+      "to": "novo-pyatkova-litvinov-yakov-mariamna-anastasiya-1912",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-novo-pyatkova-litvinov-yakov-anastasiya-birth1912"
+      ]
+    },
+    {
+      "from": "bochkarevo-bochkarev-osip-ilyich-1911",
+      "to": "bezmen-aksenova-maria-dmitrievna-1911",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-bezmen-aksenova-maria-bochkarev-osip-marriage1911"
+      ],
+      "label": "Брак 09.02.1911 ст.ст. (22.02 н.ст.), №32."
+    },
+    {
+      "from": "anisimovo-cherepanov-dmitriy-varvara-father",
+      "to": "anisimovo-cherepanov-dmitriy-varvara-nikolay-1912",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-anisimovo-cherepanov-dmitriy-nikolay-birth1912"
+      ]
+    },
+    {
+      "from": "anisimovo-cherepanov-dmitriy-varvara-mother",
+      "to": "anisimovo-cherepanov-dmitriy-varvara-nikolay-1912",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-anisimovo-cherepanov-dmitriy-nikolay-birth1912"
+      ]
+    },
+    {
+      "from": "zimovye-kazantsev-iosif-gavriil-father",
+      "to": "zimovye-kazantsev-iosif-gavriil-gavriil-1912",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-zimovye-kazantsev-iosif-gavriil-death1912"
+      ]
+    },
+    {
+      "from": "kazantsev-osip-dmitrievich-anna-sidorovna-father",
+      "to": "kazantsev-osip-dmitrievich-anna-sidorovna-maria-1922",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-kazantsev-osip-maria-birth1922"
+      ]
+    },
+    {
+      "from": "kazantsev-osip-dmitrievich-anna-sidorovna-mother",
+      "to": "kazantsev-osip-dmitrievich-anna-sidorovna-maria-1922",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-kazantsev-osip-maria-birth1922"
+      ]
     }
   ],
   "evidence": [
@@ -49223,6 +49559,55 @@
       "title": "ГАНО Д156/1/4444а, ск63, л31об, №71 · брак Вассы Литвиновой и Фёдора Миханова 21.07.1919",
       "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929651&attributeId=3596&serial=206&group=2966&ext=.jpg",
       "note": "Независимая визуальная сверка выписки №71: 21 июля1919, Фёдор Иванович Миханов18, Романово Зимовской волости, и Васса Даниловна Литвинова18, с.Лушниково Боровлянской волости, оба первым браком. Подтверждает точный день, номер и факт брака в повреждённой основной записи /4444 ск178. Не устанавливает личность отца Вассы и связь с семьёй Кирилла. Скан хранится локально."
+    },
+    {
+      "id": "gano-novo-pyatkova-litvinov-yakov-anfiza-birth1911",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4430, ск45, л42об–43, ж106 · рождение Анфизы Литвиновой 1911",
+      "note": "Анфиза родилась 02.08.1911 ст.ст., крещена 14.08.1911 ст.ст.; д.Ново-Пяткова, родители Яков Евдокимов Литвинов и Мариамна Феодорова. Оригинал прочитан визуально; скан хранится локально. Родство с семьёй Кирилла не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417928936&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-novo-pyatkova-litvinov-yakov-anastasiya-birth1912",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4432, ск65, л63об–64, ж190 · рождение Анастасии Литвиновой 1912",
+      "note": "Анастасия родилась30.10.1912 ст.ст., крещена04.11.1912 ст.ст.; д.Ново-Пяткова, та же редкая пара Яков Евдокимов и Мариамна Феодорова. Фамилия в акте1912 вероятно Литвинников/Литвинков; предварительное чтение, совпадают оба родителя и место с Анфизой1911. Оригинал прочитан визуально; скан хранится локально. Родство с семьёй Кирилла не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417928938&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-bezmen-aksenova-maria-bochkarev-osip-marriage1911",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4430, ск77, л74об–75, №32 · брак Бочкарёва и Аксёновой 1911",
+      "note": "09.02.1911 ст.ст. Мария Дмитриевна Аксёнова17, Безменова, и Осип Ильич Бочкарёв19, д.Бочкарёво, оба первым браком. Оригинал прочитан визуально; скан хранится локально. Родство с семьёй Кирилла не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417928936&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-anisimovo-cherepanov-dmitriy-nikolay-birth1912",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4432, ск71, м199 · рождение Николая Черепанова 1912",
+      "note": "Николай родился6 декабря1912 ст.ст., крещён13 декабря; Анисимово, родители Дмитрий Евграфович Черепанов и Варвара Потапова. Оригинал прочитан визуально; скан хранится локально. Родство с семьёй Кирилла не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417928938&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-zimovye-cherepanov-petr-death1912",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4432, ск105, л103об–105, м46 · смерть Петра Черепанова 1912",
+      "note": "Пётр,1 год, сын Дмитрия Евграфиевича Черепанова, Ганюшкино-Зимовье. Умер13 июля1912, погребён14 июля по метрической книге (ст.ст.). Возможный брат Николая из Анисимово, однако место отличается, матери в смерти нет; тождество отца не установлено. Оригинал прочитан визуально; скан хранится локально. Родство с семьёй Кирилла не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417928938&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-zimovye-kazantsev-iosif-gavriil-death1912",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4432, ск107, л106об–107, м53 · смерть Гавриила Казанцева 1912",
+      "note": "Гавриил,2 недели, сын Иосифа Дмитриевича Казанцева, Ганюшкино-Зимовье, умер17.07.1912 ст.ст. Возможное имя-отчество отца Осип/Иосиф из записи рождения Марии1922 (/877 ск68 №48), но тождество не доказано. Оригинал прочитан визуально; скан хранится локально. Родство с семьёй Кирилла не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417928938&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-kazantsev-osip-maria-birth1922",
+      "kind": "archive",
+      "title": "ГАНО Р2189/2/877, ск68, №48 · рождение Марии Казанцевой 1922",
+      "note": "Мария, запись рождения1922 №48, отец Осип Дмитриевич Казанцев45, мать Анна Сидоровна45. Возможное тождество отца с Иосифом Дмитриевичем из смерти Гавриила1912, не доказано. День и место рождения в текущей выписке отдельно не уточнены. Оригинал прочитан визуально; скан хранится локально. Родство с семьёй Кирилла не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417909020&attributeId=3596&serial=1&group=2966&ext=.jpg"
     }
   ]
 }
