@@ -65,7 +65,7 @@ function build(D,confirmed,candidates){
  const people=new Map(D.persons.map(p=>[p.id,p])),sources=new Map(D.evidence.map(e=>[e.id,e])),rows=new Map();
  function add(p,place,kind,note,source="",house="",street="",familyScope=""){
   if(!p||!places[place])return;const key=p.id+"|"+place;if(rows.has(key))return;
-  const section=kind==="guess"?"candidate":(familyScope==="main"||confirmed.has(p.id)||["vgd-57","vgd-58","vgd-18","irina","anatoliy"].includes(p.id))?"main":p.researchGroup||p.archiveCandidateGroup||p.branch==="unknown"?"archive":candidates.has(p.id)?"candidate":"archive";
+  const section=kind==="guess"?"candidate":(familyScope==="main"||p.displayAsMainFamily===true||confirmed.has(p.id)||["vgd-57","vgd-58","vgd-18","irina","anatoliy"].includes(p.id))?"main":p.researchGroup||p.archiveCandidateGroup||p.branch==="unknown"?"archive":candidates.has(p.id)?"candidate":"archive";
   rows.set(key,{person:p.id,place,kind,note,source:sources.has(source)?source:"",house,street,section,line:p.branch||"unknown",accuracy:house?"historical_household_unlocated":places[place].lat==null?"unlocated":"settlement"});
  }
  for(const [ids,place,kind,note,ref,house,street,familyScope] of basis)for(const id of ids.split(" "))add(people.get(id),place,kind,note,ref,house||"",street||"",familyScope);

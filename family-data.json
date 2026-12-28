@@ -3432,7 +3432,8 @@
             "borisov-1922-olga"
           ]
         }
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "vgd-60",
@@ -3608,7 +3609,8 @@
             "historical-irkutsk-2versty-1916"
           ]
         }
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "pavel-kazantsev",
@@ -5110,7 +5112,8 @@
       ],
       "birth": "24.07.1843",
       "dateNote": "12 июля 1843 ст.ст. = 24 июля н.ст.",
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-maria-arkhipova",
@@ -5137,7 +5140,8 @@
         }
       ],
       "birth": "ок. 1845",
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-ivan-semenov",
@@ -21029,7 +21033,8 @@
           ]
         }
       ],
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-stefan-ivanov-d820",
@@ -21125,7 +21130,8 @@
             "belyaev-nikolai-ivanov-birth-1857"
           ]
         }
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-agrippina-ivanova-d820",
@@ -21165,7 +21171,8 @@
             "belyaev-stefan-agrippina-marriage-1883"
           ]
         }
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-vasiliy-stepanov-d820",
@@ -21601,7 +21608,8 @@
             "historical-irkutsk-2versty-1916"
           ]
         }
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-natalia-ilyinichna-1903",
@@ -21682,7 +21690,8 @@
           ]
         }
       ],
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-georgiy-petrov-1849",
@@ -23519,7 +23528,8 @@
             "tsygankova-natalia-birth-1856"
           ]
         }
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-belyaev-ivan-nikifor-1820",
@@ -40913,7 +40923,8 @@
       "evidence": [
         "family-parfenov-ulyana-kartseva-20261227",
         "kuda-parfenov-egor-ivanov-iuliania-birth-1911"
-      ]
+      ],
+      "displayInArchive": true
     },
     {
       "from": "zuev-kirik-konstantinovich-manzura",
