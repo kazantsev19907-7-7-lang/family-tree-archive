@@ -344,3 +344,6 @@ body{background:linear-gradient(180deg,#f7f1e7 0,#f2ecdf 100%);color:var(--ink)}
 .map-card.ped-card.ped-working-identity[data-map-part="main"].tone-maternal-gf{border-top-color:#76513e}.map-card.ped-card.ped-working-identity[data-map-part="main"].tone-maternal-gf>.ped-card-patronymic{color:#76513e}
 .map-card.ped-card.ped-working-identity[data-map-part="main"].tone-maternal-gm{border-top-color:#80502d}.map-card.ped-card.ped-working-identity[data-map-part="main"].tone-maternal-gm>.ped-card-patronymic{color:#80502d}
 .map-card.ped-card.ped-working-identity[data-map-part="main"].tone-paternal-bio{border-top-color:#596b70}.map-card.ped-card.ped-working-identity[data-map-part="main"].tone-paternal-bio>.ped-card-patronymic{color:#596b70}
+
+/* Parents and children in the central household keep neutral connectors. */
+.ped-edge.tone-core.type-parent[data-from="svetlana"],.ped-edge.tone-core.type-parent[data-from="viktor"]{stroke:#827b70}
