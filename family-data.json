@@ -116,7 +116,9 @@
         "udarcev-zags-gaak-r1755-op5-transfer",
         "udarcev-talmenka-municipal-fund-3l",
         "family-udarcev-grigory-spouse-alexandr-marriages-20261226",
-        "udarcev-talmenka-municipal-newspaper-r9"
+        "udarcev-talmenka-municipal-newspaper-r9",
+        "udarcev-sarapion-grigorievich-r677-1-997",
+        "udarcev-gennadiy-serapionovich-biography"
       ],
       "role": "Дедушка по отцу",
       "confidence": "low",
@@ -221,6 +223,14 @@
           "value": "Григорий и его супруга подтверждены семьёй как родители Александра. Имя матери ранее Мария, возможно Матрона/Матрёна; архивный акт не найден.",
           "evidence": [
             "family-udarcev-grigory-spouse-alexandr-marriages-20261226"
+          ]
+        },
+        {
+          "label": "Новая отдельная архивная зацепка по Ударцевым",
+          "value": "Сарапион Григорьевич Ударцев в личном деле Ново-Троицкого сельсовета 1934–36. Геннадий Серапионович Ударцев 1938–2016 связан с Анисимово; редкое отчество и район дают кандидатную связь этих двоих, но не нашего Александра/Григория. Не добавлять однофамильцев до доказательства.",
+          "evidence": [
+            "udarcev-sarapion-grigorievich-r677-1-997",
+            "udarcev-gennadiy-serapionovich-biography"
           ]
         }
       ]
@@ -329,7 +339,9 @@
         "udarcev-akunb-book-memory-v5-655-735",
         "dranishnikovo-metrika-1905-1913",
         "udarcev-gaak-r677-4-family-lists",
-        "udarcev-p8913-sovkhoz-party-inventory"
+        "udarcev-p8913-sovkhoz-party-inventory",
+        "udarcev-sarapion-grigorievich-r677-1-997",
+        "udarcev-gennadiy-serapionovich-biography"
       ],
       "role": "Отец Александра Ударцева",
       "facts": [
@@ -569,6 +581,14 @@
           "evidence": [
             "udarcev-gaak-r677-4-family-lists",
             "udarcev-p8913-sovkhoz-party-inventory"
+          ]
+        },
+        {
+          "label": "Новая отдельная архивная зацепка по Ударцевым",
+          "value": "Сарапион Григорьевич Ударцев в личном деле Ново-Троицкого сельсовета 1934–36. Геннадий Серапионович Ударцев 1938–2016 связан с Анисимово; редкое отчество и район дают кандидатную связь этих двоих, но не нашего Александра/Григория. Не добавлять однофамильцев до доказательства.",
+          "evidence": [
+            "udarcev-sarapion-grigorievich-r677-1-997",
+            "udarcev-gennadiy-serapionovich-biography"
           ]
         }
       ]
@@ -1623,7 +1643,12 @@
         "family-martyshenko-brother-20261227",
         "family-valentina-zueva-name-unions-20261227",
         "family-irina-voice-transcripts-20261227",
-        "family-martyshenko-military-confirmed-20261228"
+        "family-martyshenko-military-confirmed-20261228",
+        "yudinskaya-martynenko-marya1924-candidate",
+        "yudinskaya-dmitry-martyshenko-wounded1915",
+        "koshkul-metrika-1916-1919-target",
+        "martyshenko-martynenko-variant-1902",
+        "martyshenko-martynenko-variant-1904"
       ],
       "facts": [
         {
@@ -1826,6 +1851,23 @@
           "value": "Бабушка Ирина подтвердила, что военный с наградами — именно Константин Дмитриевич из семьи; по её словам прошёл войну от начала до конца.",
           "evidence": [
             "family-martyshenko-military-confirmed-20261228"
+          ]
+        },
+        {
+          "label": "Новая версия происхождения — без установленного родства",
+          "value": "Форумная выписка акта399: Марья род.27.02.1924 в Троицкой Юдинской волости, пятый живой ребёнок Дмитрия Ивановича Мартыненко34 и Екатерины Митрофановны34. По имени и волости Дмитрий совпадает с кандидатом из военного списка1915 (ранен07.03.1915), но написания фамилий различаются. Кошкульский приход, ГАНО Д-156/1/4571,1916–1919; открытых сканов нет. Документального моста к Константину Дмитриевичу пока нет.",
+          "evidence": [
+            "yudinskaya-martynenko-marya1924-candidate",
+            "yudinskaya-dmitry-martyshenko-wounded1915",
+            "koshkul-metrika-1916-1919-target"
+          ]
+        },
+        {
+          "label": "Историческая вариативность фамилии (другая пара)",
+          "value": "В метриках1902 и1904 одна пара Иван Васильевич и Устиния Васильевна (Каинский уезд, Вознесенская волость), родители Евгении и Петра, записана с вариативным написанием фамилии Мартышенко/Мартыненко. Это отдельная семья; никакого установленного родства с Константином.",
+          "evidence": [
+            "martyshenko-martynenko-variant-1902",
+            "martyshenko-martynenko-variant-1904"
           ]
         }
       ],
@@ -23547,7 +23589,7 @@
       "id": "kuda-parfenov-egor-ivanovich-1922",
       "name": "Егор Иванович Парфёнов",
       "role": "Куда · отдельная архивная семья",
-      "bio": "Супруг Иустины (Иустинии, Устиньи) Афанасьевны Хлызовой. В браке1906 записан Георгием Ивановым Парфёновым19, в1922 Егором37. Документально установлены четыре ребёнка 1911–1922; Алексей назван пятым ребёнком. Не отождествлён с предполагаемым отцом Михаила1927. В дворе173 Куды Георгий17, сын Ивана Михайлова Парфёнова46 и Татьяны Алексеевой46. Возраст17 в1903 и19 в1906, ФИО и место согласуются. Прямого доказательства связи с Михаилом1927 нет.",
+      "bio": "Супруг Иустины (Иустинии, Устиньи) Афанасьевны Хлызовой. В браке1906 записан Георгием Ивановым Парфёновым19, в1922 Егором37. Документально установлены четыре ребёнка 1911–1922; Алексей назван пятым ребёнком. Не отождествлён с предполагаемым отцом Михаила1927. Георгий17 двора173 — основной кандидат, но в дворе223 в том же 1903 году второй Георгий Иванович17. Родительские связи мужа Иустины с двором173 остаются гипотезой. Прямого доказательства связи с Михаилом1927 нет.",
       "branch": "unknown",
       "status": "documented",
       "confidence": "high",
@@ -23569,7 +23611,10 @@
         "kuda-mikhail-romanov-natalya-birth-death-1857",
         "kuda-1903-alexey-mikhailov-absent-house178",
         "parfentyev-alexey-mikhailov-marriage-1884",
-        "parfentyev-alexey-elizaveta-1885"
+        "parfentyev-alexey-elizaveta-1885",
+        "kuda-parfenov-egor-1885-repression1938",
+        "kuda-parfentyev-house223-1903-competitor",
+        "kuda-georgiy-ivan-gavrilov-parfentyev-birth1887"
       ],
       "birth": "ок. 1885",
       "dateNote": "Возраст19 в браке15.01.1906 ст.ст. (~1886–1887), 37 в акте1922 (~1884–1885). Точная дата рождения не установлена.",
@@ -23594,11 +23639,13 @@
           ]
         },
         {
-          "label": "Родители и семья в исповедной росписи 1903",
-          "value": "В дворе173 Куды Георгий17, сын Ивана Михайлова Парфёнова46 и Татьяны Алексеевой46. Возраст17 в1903 и19 в1906, ФИО и место согласуются. Прямого доказательства связи с Михаилом1927 нет.",
+          "label": "Кандидатное тождество с Георгием двора173, 1903",
+          "value": "В дворе173 Куды Георгий17, сын Ивана Михайлова Парфёнова46 и Татьяны Алексеевой46. Возраст17 в1903 и19 в1906, ФИО и место согласуются. Прямого доказательства связи с Михаилом1927 нет. Однако в дворе223 также Георгий Иванович17; поэтому совпадение имени и возраста недостаточно. Двор173 — основная гипотеза, не доказанное отцовство.",
           "evidence": [
             "kuda-parfenov-house173-1903",
-            "kuda-parfenov-egor-iustina-marriage-1906"
+            "kuda-parfenov-egor-iustina-marriage-1906",
+            "kuda-parfentyev-house223-1903-competitor",
+            "kuda-georgiy-ivan-gavrilov-parfentyev-birth1887"
           ]
         },
         {
@@ -23627,6 +23674,15 @@
             "kuda-1903-alexey-mikhailov-absent-house178",
             "parfentyev-alexey-mikhailov-marriage-1884",
             "parfentyev-alexey-elizaveta-1885"
+          ]
+        },
+        {
+          "label": "Вероятное совпадение: репрессированный Егор Иванович",
+          "value": "Сильный кандидат, не установленное тождество: в Книге памяти назван Егор Иванович Парфёнов 1885 г.р., уроженец и житель Куды, плотник колхоза «Пятилетка»; арестован 12.03.1938, 20.03.1938 приговорён к 10 годам ИТЛ, реабилитирован 27.06.1989. Есть близкий конкурент — другой Георгий Иванович Парфентьев около1887, супруг Серафимы. Состав семьи не сообщён; следственное дело может помочь проверить, кто был отцом Михаила1927. Двор223 и акт рождения другого Георгия1887 подтверждают существование альтернативного тёзки.",
+          "evidence": [
+            "kuda-parfenov-egor-1885-repression1938",
+            "kuda-parfentyev-house223-1903-competitor",
+            "kuda-georgiy-ivan-gavrilov-parfentyev-birth1887"
           ]
         }
       ]
@@ -26642,7 +26698,9 @@
         "gulyaeva-natalya-birth-1876",
         "gulyaev-timofey-birth1854-candidate",
         "family-zuev-gulyaev-parents-20261228",
-        "gulyaev-vasily-solomonida-marriage1872-candidate"
+        "gulyaev-vasily-solomonida-marriage1872-candidate",
+        "gulyaev-ivan-vera-marriage1839",
+        "gulyaev-vasily-1851-birth-death"
       ],
       "facts": [
         {
@@ -26666,6 +26724,14 @@
           "evidence": [
             "gulyaev-timofey-birth1854-candidate",
             "gulyaev-vasily-solomonida-marriage1872-candidate"
+          ]
+        },
+        {
+          "label": "Уточнение кандидата матери",
+          "value": "Брак1839 у Веры Ивановой и Ивана Сидорова Гуляева и их сын Василий1851. Младенец умер в четыре месяца; это не жених Василий1872. Ивана Сидорова нельзя считать установленным отцом Тимофея1854: в записи рождения отец не назван.",
+          "evidence": [
+            "gulyaev-ivan-vera-marriage1839",
+            "gulyaev-vasily-1851-birth-death"
           ]
         }
       ],
@@ -27087,9 +27153,29 @@
       "branch": "maternal",
       "status": "documented",
       "role": "Возможная мать Тимофея",
-      "bio": "Крестьянка Манзурской слободы, названа матерью Тимофея Гуляева в метрике 1854 года. Родство с семейным Тимофеем Ивановичем зависит от пока не доказанного тождества. Год рождения и имя супруга не установлены.",
+      "bio": "Крестьянка Манзурской слободы, названа матерью Тимофея Гуляева в метрике1854. Возможное тождество с Верой Ивановой, невестой Ивана Сидорова Гуляева1839 и дочерью Ивана Михайлова большого Шомина. Оба тождества и связь с семейным Тимофеем остаются гипотезами.",
       "evidence": [
-        "gulyaev-timofey-birth1854-candidate"
+        "gulyaev-timofey-birth1854-candidate",
+        "gulyaev-ivan-vera-marriage1839",
+        "gulyaev-vasily-1851-birth-death",
+        "gulyaev-ivan-vera-other-children-1840-1848-ocr"
+      ],
+      "facts": [
+        {
+          "label": "Возможная идентификация в браке1839",
+          "value": "20.07.1839 ст.ст. Вера Иванова, дочь умершего крестьянина Ивана Михайлова большого Шомина, вступает в брак с водворённым поселенцем Иваном Сидоровым Гуляевым,28 лет. В1851 у пары был сын Василий (08.04 ст.ст., крещён09.04, умер в четыре месяца). Не отождествлять младенца с женихом Василием1872 и не считать Ивана Сидорова установленным отцом Тимофея1854.",
+          "evidence": [
+            "gulyaev-ivan-vera-marriage1839",
+            "gulyaev-vasily-1851-birth-death"
+          ]
+        },
+        {
+          "label": "Другие дети супругов — архивные кандидаты",
+          "value": "OCR указывает Стефаниду1840, Мирона1843, Михея1846, Матрону1848. Не отдельные карточки до сверки оригиналов; степень связи с семейным Тимофеем не установлена.",
+          "evidence": [
+            "gulyaev-ivan-vera-other-children-1840-1848-ocr"
+          ]
+        }
       ]
     },
     {
@@ -27142,6 +27228,41 @@
       "evidence": [
         "zuev-kirik-anastasiya-marriage1842",
         "pavlutskikh-surname1842-variant"
+      ]
+    },
+    {
+      "id": "gulyaev-ivan-sidorovich-1839",
+      "name": "Иван Сидорович Гуляев",
+      "role": "Возможный супруг архивной Веры",
+      "branch": "maternal",
+      "status": "documented",
+      "birth": "ок. 1811",
+      "bio": "Водворённый поселенец,28 лет в браке 20.07.1839 с Верой Ивановой. В1851 сын Василий, умер младенцем. Отец Тимофея не установлен; не проводить к нему родительское ребро.",
+      "evidence": [
+        "gulyaev-ivan-vera-marriage1839",
+        "gulyaev-vasily-1851-birth-death",
+        "gulyaev-ivan-vera-other-children-1840-1848-ocr"
+      ],
+      "facts": [
+        {
+          "label": "Другие дети супругов — архивные кандидаты",
+          "value": "OCR указывает Стефаниду1840, Мирона1843, Михея1846, Матрону1848. Не отдельные карточки до сверки оригиналов; степень связи с семейным Тимофеем не установлена.",
+          "evidence": [
+            "gulyaev-ivan-vera-other-children-1840-1848-ocr"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shomin-ivan-mikhailovich-bolshoy-1839",
+      "name": "Иван Михайлович Шомин (большой)",
+      "role": "Отец Веры из брака1839",
+      "branch": "maternal",
+      "status": "documented",
+      "death": "до 20.07.1839",
+      "bio": "Умерший крестьянин, прямо назван отцом невесты Веры Ивановой в браке1839. Тождество невесты с Верой из метрики1854 вероятно, документально не установлено.",
+      "evidence": [
+        "gulyaev-ivan-vera-marriage1839"
       ]
     }
   ],
@@ -37237,25 +37358,33 @@
       "from": "kuda-parfenov-house173-ivan",
       "to": "kuda-parfenov-egor-ivanovich-1922",
       "type": "parent",
-      "status": "confirmed",
-      "confidence": "high",
-      "origin": "archive_record",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "origin": "archive_candidate",
       "evidence": [
         "kuda-parfenov-house173-1903",
-        "kuda-parfenov-egor-iustina-marriage-1906"
-      ]
+        "kuda-parfenov-egor-iustina-marriage-1906",
+        "kuda-parfentyev-house223-1903-competitor",
+        "kuda-georgiy-ivan-gavrilov-parfentyev-birth1887"
+      ],
+      "visualDash": true,
+      "label": "В 1903 документирован их сын Георгий17; тождество с мужем Иустины не доказано, поскольку в дворе223 также Георгий Иванович17."
     },
     {
       "from": "kuda-parfenov-house173-tatiana-alexeevna",
       "to": "kuda-parfenov-egor-ivanovich-1922",
       "type": "parent",
-      "status": "confirmed",
-      "confidence": "high",
-      "origin": "archive_record",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "origin": "archive_candidate",
       "evidence": [
         "kuda-parfenov-house173-1903",
-        "kuda-parfenov-egor-iustina-marriage-1906"
-      ]
+        "kuda-parfenov-egor-iustina-marriage-1906",
+        "kuda-parfentyev-house223-1903-competitor",
+        "kuda-georgiy-ivan-gavrilov-parfentyev-birth1887"
+      ],
+      "visualDash": true,
+      "label": "В 1903 документирован их сын Георгий17; тождество с мужем Иустины не доказано, поскольку в дворе223 также Георгий Иванович17."
     },
     {
       "from": "kuda-parfenov-house173-ivan",
@@ -39558,6 +39687,33 @@
       "label": "Прямо назван отцом невесты в её брачной метрике 1842 года; точное чтение фамилии уточняется.",
       "evidence": [
         "zuev-kirik-anastasiya-marriage1842"
+      ]
+    },
+    {
+      "from": "gulyaev-ivan-sidorovich-1839",
+      "to": "gulyaeva-vera-ivanovna-manzura-candidate",
+      "type": "spouse",
+      "status": "hypothesis",
+      "origin": "archive_candidate",
+      "confidence": "medium",
+      "visualDash": true,
+      "label": "Документальный брак1839; тождество Веры Ивановой1839 с Верой Гуляевой1854 вероятное.",
+      "evidence": [
+        "gulyaev-ivan-vera-marriage1839",
+        "gulyaev-vasily-1851-birth-death"
+      ]
+    },
+    {
+      "from": "shomin-ivan-mikhailovich-bolshoy-1839",
+      "to": "gulyaeva-vera-ivanovna-manzura-candidate",
+      "type": "parent",
+      "status": "hypothesis",
+      "origin": "archive_candidate",
+      "confidence": "medium",
+      "visualDash": true,
+      "label": "Отец невесты Веры документирован в 1839; тождество с матерью Тимофея1854 вероятное.",
+      "evidence": [
+        "gulyaev-ivan-vera-marriage1839"
       ]
     }
   ],
@@ -45196,6 +45352,97 @@
       "title": "ГАИО 50/9/3 ск17 · вариант написания Павлуцких, 1842",
       "url": "https://ya.ru/archive/catalog/814fdab6-3ca0-4264-81d4-d2451d122053/17",
       "note": "В этой же метрической книге крестный Лука Артемьев Павлуцких. Подтверждает местное употребление написания Павлуцких; родство Луки с Ильёй не установлено."
+    },
+    {
+      "id": "kuda-parfenov-egor-1885-repression1938",
+      "kind": "web",
+      "title": "Книга памяти Иркутской области, т.7 (2004) · Егор Иванович Парфёнов 1885",
+      "note": "Егор Иванович Парфёнов, 1885 г.р., уроженец и житель д. Куда, плотник колхоза «Пятилетка». Арест 12.03.1938; 20.03.1938 приговор к 10 годам ИТЛ; реабилитация 27.06.1989. Справку составил Н. И. Черниговский. Имя, место, год согласуются с мужем Иустины, но существовал и другой Георгий Иванович. Жена и дети в справке отсутствуют; Михаил1927 как сын не установлен.",
+      "url": "https://bessmertnybarak.com/books/person/1978335/"
+    },
+    {
+      "id": "gulyaev-ivan-vera-marriage1839",
+      "kind": "archive",
+      "title": "ГАИО 50/3/539 ск166 · брак Ивана Гуляева и Веры Ивановой, 1839",
+      "note": "20.07.1839 ст.ст. (01.08 н.ст.), водворённый поселенец Иван Сидоров Гуляев28 и Вера Иванова, дочь умершего крестьянина Ивана Михайлова большого Шомина. Тождество этой Веры с матерью Тимофея1854 сильная гипотеза, не доказано. Иван Сидоров не установлен отцом Тимофея.",
+      "url": "https://ya.ru/archive/catalog/c3aae4d1-cb76-49e5-93f7-3cda6bd3559c/166"
+    },
+    {
+      "id": "gulyaev-vasily-1851-birth-death",
+      "kind": "archive",
+      "title": "ГАИО 50/3/704 ск183 и 244 · рождение и смерть Василия Гуляева, 1851",
+      "note": "Сын Ивана Сидорова Гуляева и Веры Ивановой Василий родился 08.04.1851 ст.ст., крещён 09.04; умер в возрасте четырёх месяцев. Не тождественен Василию из брака1872. Запись о смерти: https://ya.ru/archive/catalog/78afb606-b6d4-410e-9e95-2759eedb1eda/244.",
+      "url": "https://ya.ru/archive/catalog/78afb606-b6d4-410e-9e95-2759eedb1eda/183"
+    },
+    {
+      "id": "yudinskaya-martynenko-marya1924-candidate",
+      "kind": "web",
+      "title": "Выписка ГАНО Р-2189/2/910 акт399 · Троицкая Юдинской волости, 1924",
+      "note": "27.02.1924 дочь Марья, пятый живой ребёнок Дмитрия Ивановича Мартыненко34 и Екатерины Митрофановны34. Форумная выписка; оригинал не прочитан. Кандидат по ФИО и волости похож на раненого Дмитрия Ивановича Мартышенко1915, тождество и родство с Константином1916 не доказаны.",
+      "url": "https://forum.vgd.ru/post/7808/154948/p5096252.htm"
+    },
+    {
+      "id": "yudinskaya-dmitry-martyshenko-wounded1915",
+      "kind": "web",
+      "title": "Алфавитный список раненых Первой мировой · Дмитрий Иванович Мартышенко, 1915",
+      "note": "Каинский уезд, Юдинская волость; Дмитрий Иванович Мартышенко ранен 07.03.1915. Индекс списка1177, печатная стр18819; место рождения и семья не названы.",
+      "url": "https://svrt.ru/1914/tomsk/1914-tomsk-m.pdf#page=12"
+    },
+    {
+      "id": "koshkul-metrika-1916-1919-target",
+      "kind": "research",
+      "title": "ГАНО Д-156/1/4571 · Богородице-Казанская церковь Кошкуль, 1916–1919",
+      "note": "Троицкая Юдинской волости относилась к Кошкульскому приходу. Открытого просмотра сканов дела нет; поиск потенциальных старших детей 1924 семьи остаётся открытым.",
+      "url": "https://nashipredki.com/archive/gano-novosibirsk/fond-156/opis-1/delo-4571"
+    },
+    {
+      "id": "martyshenko-martynenko-variant-1902",
+      "kind": "archive",
+      "title": "ГАИО 50/10/9 ск23 · Евгения, 1902",
+      "note": "Отдельная пара Иван Васильевич и Устиния Васильевна, Каинский уезд Вознесенская волость. Документ подтверждает употребление одной из форм фамилии; не отождествлять с родителями Константина.",
+      "url": "https://ya.ru/archive/catalog/115d1cfc-869e-44f8-93c5-03f227c37403/23"
+    },
+    {
+      "id": "martyshenko-martynenko-variant-1904",
+      "kind": "archive",
+      "title": "ГАИО 50/10/17 ск43 · Пётр, 1904",
+      "note": "Та же отдельная пара Иван Васильевич и Устиния Васильевна, Каинский уезд Вознесенская волость. Вместе с актом1902 показывает вариативное написание фамилии Мартышенко/Мартыненко. Не свидетельство родства с Константином.",
+      "url": "https://ya.ru/archive/catalog/59db2e06-c259-433e-a1bc-7115e0f7a35a/43"
+    },
+    {
+      "id": "gulyaev-ivan-vera-other-children-1840-1848-ocr",
+      "kind": "archive",
+      "title": "ГАИО · другие дети Ивана Сидорова и Веры Ивановой, предв. OCR",
+      "url": "https://ya.ru/archive/catalog/1990ed09-75a9-47a4-bdda-a87eda15de94/577",
+      "note": "Постраничный OCR: Стефанида 1840 (ск577); Мирон 1843 https://ya.ru/archive/catalog/da99ff69-ab44-4070-9e74-d826e0d08285/223; Михей 1846 https://ya.ru/archive/catalog/54e7aea3-c923-4c3b-a546-167fc3cfab74/516; Матрона 1848 https://ya.ru/archive/catalog/5c465d5a-883d-4021-b483-5cabdd0190b8/88. Оригиналы всех записей еще не сверены."
+    },
+    {
+      "id": "kuda-parfentyev-house223-1903-competitor",
+      "kind": "archive",
+      "title": "ГАИО50/1/7954 ск34, двор223, 1903",
+      "url": "https://ya.ru/archive/catalog/56e853c8-148d-4743-b8a5-2f8f44698874/34",
+      "note": "Вдова Анна Каллистратова Парфентьева50, дети Георгий17, Иоанн11, Стефанида19, над ними Ивановы. Второй Георгий сопоставимого возраста; отождествление с мужем Иустины не уникально."
+    },
+    {
+      "id": "kuda-georgiy-ivan-gavrilov-parfentyev-birth1887",
+      "kind": "archive",
+      "title": "ГАИО50/9/1818 ск24 №38, Георгий, 1887",
+      "url": "https://ya.ru/archive/catalog/4f67c360-37e4-430a-a8bd-d96b167e36fe/24",
+      "note": "23.04.1887 ст.ст., крещён28.04; родители Иоанн Гаврилов Парфентьев и Анна Каллистратова, Куда. Вероятно, именно этот Георгий женился на Серафиме в1912, но прямого доказательства тождества нет."
+    },
+    {
+      "id": "udarcev-sarapion-grigorievich-r677-1-997",
+      "kind": "archive",
+      "title": "ГААК Р-677/1/997 · личное дело Сарапиона Ударцева",
+      "url": "https://altarchives.ru/case/536973799",
+      "note": "Ново-Троицкий сельсовет Тальменского района; 08.03.1934–05.12.1936. Дело не оцифровано, родство с нашей семьей не установлено."
+    },
+    {
+      "id": "udarcev-gennadiy-serapionovich-biography",
+      "kind": "web",
+      "title": "Биографический очерк о Геннадии Серапионовиче Ударцеве",
+      "url": "https://www.chitalnya.ru/work/3769860/",
+      "note": "Поэт и журналист 1938–2016, учился в Анисимовском отделении сельхозтехники. Возможное отцовство Сарапиона не установлено; связи с Александром Ударцевым нет."
     }
   ]
 }
