@@ -5690,7 +5690,8 @@
       "birth": "12.06.1916",
       "death": "30.09.1916",
       "dateNote": "30 мая и 17 сентября 1916 ст.ст. = 12 июня и 30 сентября н.ст.",
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-ivan-belyaev",
@@ -5740,7 +5741,8 @@
       ],
       "role": "Возможный брат Наталии",
       "birth": "ок. 1876",
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-evdokia-iustinova",
@@ -5789,7 +5791,8 @@
       ],
       "role": "Супруга Ивана",
       "birth": "ок. 1881",
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-stefan-belyaev",
@@ -5826,7 +5829,8 @@
       "role": "Возможный брат Наталии",
       "birth": "07.01.1888",
       "dateNote": "26.12.1887 ст. ст. = 07.01.1888 н. ст.",
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-gavriil-kazantsev",
@@ -5918,7 +5922,8 @@
       "facts": [],
       "role": "Сын Ивана и Евдокии",
       "birth": "18.02.1906",
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-agrippina",
@@ -5945,7 +5950,8 @@
       "role": "Возможная сестра Наталии",
       "birth": "02.07.1879",
       "dateNote": "20.06.1879 ст. ст. = 02.07.1879 н. ст.",
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-georgiy-baranov",
@@ -5969,7 +5975,8 @@
           ]
         }
       ],
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-ioann-younger-belyaev",
@@ -6004,7 +6011,8 @@
       ],
       "death": "21.02.1908",
       "dateNote": "9 сентября 1883 ст. ст. = 21 сентября н. ст.; 8 февраля 1908 ст. ст. = 21 февраля н. ст., смерть.",
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-ivan-child-iustina",
@@ -6019,7 +6027,8 @@
         "karluk-ivan-child-iustina-birth"
       ],
       "facts": [],
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-ivan-child-alexandra",
@@ -6034,7 +6043,8 @@
         "karluk-ivan-child-alexandra-birth"
       ],
       "facts": [],
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-ivan-child-petr",
@@ -6049,7 +6059,8 @@
         "karluk-ivan-child-petr-birth"
       ],
       "facts": [],
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-ivan-child-evdokia",
@@ -6064,7 +6075,8 @@
         "karluk-ivan-child-evdokia-birth"
       ],
       "facts": [],
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-ivan-child-serafima",
@@ -6079,7 +6091,8 @@
         "karluk-ivan-child-serafima-birth"
       ],
       "facts": [],
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-ivan-child-ekaterina",
@@ -6094,7 +6107,8 @@
         "karluk-ivan-child-ekaterina-birth"
       ],
       "facts": [],
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-ivan-child-matrona",
@@ -6122,7 +6136,8 @@
       "archiveCandidateGroup": "karluk_belyaev",
       "aliases": [
         "Матрёна Ивановна Беляева"
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "lush1867-155-1",
@@ -21186,7 +21201,8 @@
       "evidence": [
         "karluk-belyaev-household-820-1903"
       ],
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-aleksey-stepanov-d820",
@@ -21200,7 +21216,8 @@
       "evidence": [
         "karluk-belyaev-household-820-1903"
       ],
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-matrona-stepanova-d820",
@@ -21214,7 +21231,8 @@
       "evidence": [
         "karluk-belyaev-household-820-1903"
       ],
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-agafiya-stepanova-d820",
@@ -21228,7 +21246,8 @@
       "evidence": [
         "karluk-belyaev-household-820-1903"
       ],
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-alexandra-stepanova-d820",
@@ -21242,7 +21261,8 @@
       "evidence": [
         "karluk-belyaev-household-820-1903"
       ],
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "boyanov-pavel-mikhailovich-1900",
@@ -21489,7 +21509,8 @@
             "belyaev-petr-ekaterina-1919"
           ]
         }
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "belyaeva-ekaterina-petrovna-1919",
@@ -21504,7 +21525,8 @@
       "evidence": [
         "belyaev-petr-ekaterina-1919"
       ],
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-petr-stepanovich-1885",
@@ -21727,7 +21749,8 @@
           ]
         }
       ],
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-vassa-ivanovna",
@@ -21768,7 +21791,8 @@
           ]
         }
       ],
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-geo-paraskeva-vasilieva",
@@ -21800,7 +21824,8 @@
             "karluk-geo-household818-1903"
           ]
         }
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-geo-dmitriy",
@@ -21813,7 +21838,8 @@
       "evidence": [
         "karluk-geo-household818-1903"
       ],
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-geo-innokenty",
@@ -21826,7 +21852,8 @@
       "evidence": [
         "karluk-geo-household818-1903"
       ],
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-geo-ioann",
@@ -21839,7 +21866,8 @@
       "evidence": [
         "karluk-geo-household818-1903"
       ],
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-geo-mikhail",
@@ -21876,7 +21904,8 @@
             "karluk-mikhail-evdokia-ioann-birth-1919"
           ]
         }
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-geo-afanasia",
@@ -21919,7 +21948,8 @@
       ],
       "aliases": [
         "Афанасия Георгиевна Дядькина (Беляева)"
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-geo-uliana",
@@ -21932,7 +21962,8 @@
       "evidence": [
         "karluk-geo-household818-1903"
       ],
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-geo-paraskeva-twin1",
@@ -21963,7 +21994,8 @@
             "belyaev-praskovya-1896-1897-checked"
           ]
         }
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-geo-paraskeva-twin2",
@@ -21994,7 +22026,8 @@
             "belyaev-praskovya-1896-1897-checked"
           ]
         }
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-iustina-belyaeva-1844",
@@ -22014,7 +22047,8 @@
       "death": "19.10.1850",
       "aliases": [
         "Устинья Петровна Беляева"
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-uliania-petrovna-1853",
@@ -22029,7 +22063,8 @@
       "bio": "Родилась в Карлуке у Петра Александровича Беляева и Вассы Ивановны. Сестра Георгия и Иустины по обоим родителям, Ильи по отцу.",
       "evidence": [
         "karluk-uliania-birth-1853"
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-anna-petrovna-belyaeva-1847",
@@ -22044,7 +22079,8 @@
       "bio": "Дочь Петра Александровича Беляева из Карлука, умерла от оспы в возрасте трёх лет. Мать в записи не названа. Сестра Иустины, Ильи, Георгия и Ульянии по отцу.",
       "evidence": [
         "karluk-anna-death-1850"
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "latyshev-pavel-ilyich-1836",
@@ -22712,7 +22748,8 @@
             "borisov-1922-olga"
           ]
         }
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-spiridon-borisov-1903",
@@ -22767,7 +22804,8 @@
             "borisov-1922-olga"
           ]
         }
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-georgiy-spiridonov-borisov-1906",
@@ -22794,7 +22832,8 @@
             "karluk-borisov-georgiy-1909-birth"
           ]
         }
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-klavdia-spiridonovna-borisova-1915",
@@ -22820,7 +22859,8 @@
             "belyaev-petr-ekaterina-1919"
           ]
         }
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-andrei-spiridonov-borisov-1917",
@@ -22836,7 +22876,8 @@
         "borisov-andrei-familio",
         "belyaev-vgd-fekla-natalia-2009"
       ],
-      "death": "1990?"
+      "death": "1990?",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-ioann-spiridonov-borisov-1904",
@@ -22860,7 +22901,8 @@
             "karluk-borisov-ioann-godparent-1920"
           ]
         }
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-alexander-spiridonov-borisov-1907",
@@ -22874,7 +22916,8 @@
       "aliases": [],
       "evidence": [
         "karluk-borisov-alexander-1907"
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-ekaterina-spiridonovna-borisova-1910",
@@ -22888,7 +22931,8 @@
       "aliases": [],
       "evidence": [
         "karluk-borisov-twins-1910"
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-avgusta-spiridonovna-borisova-1910",
@@ -22902,7 +22946,8 @@
       "aliases": [],
       "evidence": [
         "karluk-borisov-twins-1910"
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-stefan-spiridonov-borisov-1911",
@@ -22935,7 +22980,8 @@
             "karluk-borisov-stefan-1911"
           ]
         }
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "latyshev-evdokia-1921",
@@ -23986,7 +24032,8 @@
             "shutkin-tuturina-marriage-1855"
           ]
         }
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "urik-tsygankova-natalia-ivanovna-1856",
@@ -24001,7 +24048,8 @@
       "branch": "paternal",
       "archiveCandidateGroup": "karluk_belyaev",
       "birth": "21.08.1856",
-      "dateNote": "9 августа 1856 ст. ст. = 21 августа н. ст.; в графе крещения прочерк."
+      "dateNote": "9 августа 1856 ст. ст. = 21 августа н. ст.; в графе крещения прочерк.",
+      "displayAsMainFamily": true
     },
     {
       "id": "lush1867-155-anisim",
@@ -24181,7 +24229,8 @@
       "archiveCandidateGroup": "karluk_belyaev",
       "aliases": [
         "Тимофей Иннокентиев Дятькин"
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-dyatkin-matfiy-1904",
@@ -24199,7 +24248,8 @@
       "archiveCandidateGroup": "karluk_belyaev",
       "aliases": [
         "Матвей Тимофеевич Дядькин"
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-dyatkin-ivan-1922",
@@ -24213,7 +24263,8 @@
         "karluk-dyatkin-ivan-birth-1922"
       ],
       "birth": "28.02.1922",
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-arsentyeva-evdokia-petrovna-1915",
@@ -24241,7 +24292,8 @@
             "karluk-mikhail-evdokia-ioann-birth-1919"
           ]
         }
-      ]
+      ],
+      "displayAsMainFamily": true
     },
     {
       "id": "karluk-belyaev-mikhail-mikhailovich-1922",
@@ -24255,7 +24307,8 @@
         "karluk-mikhail-evdokia-mikhail-birth-1922"
       ],
       "birth": "1922",
-      "archiveCandidateGroup": "karluk_belyaev"
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true
     },
     {
       "id": "kuda-parfenov-egor-ivanovich-1922",
