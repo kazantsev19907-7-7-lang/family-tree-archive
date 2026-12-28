@@ -29334,11 +29334,12 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_Зимовье",
-      "bio": "Михаил Александрович Аксёнов, Ганюшкино-Зимовье. 02.05.1918,22 года, первым браком женился на вдове Надежде Степановне Аровой(?). Документированы дети Дмитрий (февраль1919) и Павел (23.12.1920). В акте Павла обоим по26, ребёнок третий; имя ещё одного ребёнка неизвестно. Совпадение ФИО и местности документирует одну архивную семью. Родство с семьёй Кирилла не установлено.",
+      "bio": "Михаил Александрович Аксёнов, Ганюшкино-Зимовье. 02.05.1918,22 года, первым браком женился на вдове Надежде Степановне Аровой(?). Документированы дети Дмитрий (07.02.1919) и Павел (23.12.1920). В акте Павла обоим по26, ребёнок третий; имя ещё одного ребёнка неизвестно. Совпадение ФИО и местности документирует одну архивную семью. Родство с семьёй Кирилла не установлено.",
       "evidence": [
         "gano-zimovye-aksenov-mikhail-nadezhda-pavel-birth1920",
         "gano-zimovye-aksenov-mikhail-nadezhda-marriage1918",
-        "gano-zimovye-aksenov-mikhail-nadezhda-dimitriy-birth1919"
+        "gano-zimovye-aksenov-mikhail-nadezhda-dimitriy-birth1919",
+        "gano-zimovye-aksenov-mikhail-nadezhda-dimitriy-birth1919-duplicate"
       ],
       "birth": "ок. 1893–1896",
       "dateNote": "22 года в браке 1918 (ок.1895–1896); 26 лет в акте рождения Павла 1920 (ок.1893–1894). Оценка приблизительная.",
@@ -29360,11 +29361,12 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_Зимовье",
-      "bio": "Надежда Степановна Аксёнова, в браке 02.05.1918 записана вдовой Надеждой Степановной Аровой(?)22, второй брак. Чтение фамилии предварительное, возможно по покойному мужу; девичья фамилия не установлена. С Михаилом Александровичем Аксёновым документирована в Ганюшкино-Зимовье и актах рождения Дмитрия (февраль1919) и Павла (23.12.1920). В1920 обоим по26, Павел третий ребёнок; имя ещё одного ребёнка неизвестно. Родство с семьёй Кирилла не установлено.",
+      "bio": "Надежда Степановна Аксёнова, в браке 02.05.1918 записана вдовой Надеждой Степановной Аровой(?)22, второй брак. Чтение фамилии предварительное, возможно по покойному мужу; девичья фамилия не установлена. С Михаилом Александровичем Аксёновым документирована в Ганюшкино-Зимовье и актах рождения Дмитрия (07.02.1919) и Павла (23.12.1920). В1920 обоим по26, Павел третий ребёнок; имя ещё одного ребёнка неизвестно. Родство с семьёй Кирилла не установлено.",
       "evidence": [
         "gano-zimovye-aksenov-mikhail-nadezhda-pavel-birth1920",
         "gano-zimovye-aksenov-mikhail-nadezhda-marriage1918",
-        "gano-zimovye-aksenov-mikhail-nadezhda-dimitriy-birth1919"
+        "gano-zimovye-aksenov-mikhail-nadezhda-dimitriy-birth1919",
+        "gano-zimovye-aksenov-mikhail-nadezhda-dimitriy-birth1919-duplicate"
       ],
       "birth": "ок. 1893–1896",
       "dateNote": "22 года в браке 1918 (ок.1895–1896); 26 лет в акте рождения Павла 1920 (ок.1893–1894). Оценка приблизительная.",
@@ -29404,9 +29406,11 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_Романово",
-      "bio": "Отец в акте рождения Яков Алексеевич Аксёнов (1921); Романово. Отец30, мать32 года в акте 1921; третий ребёнок, имена старших не известны. Родство с семьёй Кирилла не установлено.",
+      "bio": "Отец в акте рождения Яков Алексеевич Аксёнов (1921); Романово. Отец30, мать32 года в акте 1921; третий ребёнок, имя ещё одного старшего ребёнка не известно. Родство с семьёй Кирилла не установлено. Родители Евдокии1919 и Якова1921 совпадают; имя матери Мария Павловна подтверждено выпиской1919.",
       "evidence": [
-        "gano-romanovo-aksenov-aleksey-maria-yakov-birth1921"
+        "gano-romanovo-aksenov-aleksey-maria-yakov-birth1921",
+        "gano-romanovo-aksenov-aleksey-maria-evdokia-birth1919",
+        "gano-romanovo-aksenov-aleksey-maria-evdokia-birth1919-duplicate"
       ],
       "birth": "ок. 1890–1891",
       "dateNote": "Приблизительно по возрасту в акте рождения ребёнка."
@@ -29419,9 +29423,11 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_Романово",
-      "bio": "Мать в акте рождения Яков Алексеевич Аксёнов (1921); Романово. Фамилия указана по семье; девичья фамилия не установлена. Отец30, мать32 года в акте 1921; третий ребёнок, имена старших не известны. Родство с семьёй Кирилла не установлено.",
+      "bio": "Мать в акте рождения Яков Алексеевич Аксёнов (1921); Романово. Фамилия указана по семье; девичья фамилия не установлена. Отец30, мать32 года в акте 1921; третий ребёнок, имя ещё одного старшего ребёнка не известно. Родство с семьёй Кирилла не установлено. Родители Евдокии1919 и Якова1921 совпадают; имя матери Мария Павловна подтверждено выпиской1919.",
       "evidence": [
-        "gano-romanovo-aksenov-aleksey-maria-yakov-birth1921"
+        "gano-romanovo-aksenov-aleksey-maria-yakov-birth1921",
+        "gano-romanovo-aksenov-aleksey-maria-evdokia-birth1919",
+        "gano-romanovo-aksenov-aleksey-maria-evdokia-birth1919-duplicate"
       ],
       "birth": "ок. 1888–1889",
       "dateNote": "Приблизительно по возрасту в акте рождения ребёнка."
@@ -29449,14 +29455,15 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_Зимовье",
-      "bio": "Сын Михаила Александровича и Надежды Степановны, февраль1919. У тех же родителей документирован Павел1920. Родство с семьёй Кирилла не установлено.",
+      "bio": "Сын Михаила Александровича и Надежды Степановны, 07.02.1919. У тех же родителей документирован Павел1920. Родство с семьёй Кирилла не установлено.",
       "evidence": [
         "gano-zimovye-aksenov-mikhail-nadezhda-dimitriy-birth1919",
         "gano-zimovye-aksenov-mikhail-nadezhda-marriage1918",
-        "gano-zimovye-aksenov-mikhail-nadezhda-pavel-birth1920"
+        "gano-zimovye-aksenov-mikhail-nadezhda-pavel-birth1920",
+        "gano-zimovye-aksenov-mikhail-nadezhda-dimitriy-birth1919-duplicate"
       ],
-      "birth": "февраль 1919",
-      "dateNote": "Вероятно рождение7-го, крещение13-го; точные числа не подтверждены."
+      "birth": "07.02.1919",
+      "dateNote": "07.02.1919 подтверждено выпиской /4444а; крещение13 февраля в основном акте пока предварительно."
     },
     {
       "id": "romanovo-kazantsev-afanasiy-akimov-evdokia-father",
@@ -29530,9 +29537,11 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_Зимовье",
-      "bio": "21 год, первый брак с Олимпиадой Потаповной Огневой 21.02.1918. Родство с семьёй Кирилла не установлено.",
+      "bio": "21 год, первый брак с Олимпиадой Потаповной Огневой 21.02.1918. Родство с семьёй Кирилла не установлено. У той же пары 22.02.1919 в Ганюшкино-Зимовье родился Николай; запись подтверждена независимой выпиской.",
       "evidence": [
-        "gano-zimovye-bubenshchikov-andrey-ogneva-olimpiada-marriage1918"
+        "gano-zimovye-bubenshchikov-andrey-ogneva-olimpiada-marriage1918",
+        "gano-zimovye-bubenshchikov-nikolay-birth1919",
+        "gano-zimovye-bubenshchikov-nikolay-birth1919-duplicate"
       ],
       "birth": "ок. 1896–1897",
       "dateNote": "Приблизительно по возрасту21 год в браке1918."
@@ -29545,12 +29554,124 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_Зимовье",
-      "bio": "19 лет, первый брак с Андреем Фёдоровичем Бубенщиковым 21.02.1918. Родство с семьёй Кирилла не установлено.",
+      "bio": "19 лет, первый брак с Андреем Фёдоровичем Бубенщиковым 21.02.1918. Родство с семьёй Кирилла не установлено. У той же пары 22.02.1919 в Ганюшкино-Зимовье родился Николай; запись подтверждена независимой выпиской.",
       "evidence": [
-        "gano-zimovye-bubenshchikov-andrey-ogneva-olimpiada-marriage1918"
+        "gano-zimovye-bubenshchikov-andrey-ogneva-olimpiada-marriage1918",
+        "gano-zimovye-bubenshchikov-nikolay-birth1919",
+        "gano-zimovye-bubenshchikov-nikolay-birth1919-duplicate"
       ],
       "birth": "ок. 1898–1899",
       "dateNote": "Приблизительно по возрасту19 лет в браке1918."
+    },
+    {
+      "id": "romanovo-mikhanov-fedor-ivanovich-1919",
+      "name": "Фёдор Иванович Миханов",
+      "role": "Романово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Романово",
+      "bio": "18 лет, первый брак 21.07.1919 с Вассой Даниловной Литвиновой из Лушниковского. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-lushnikovskoe-romanovo-litvinova-vassa-mikhanov-fedor-marriage1919",
+        "gano-lushnikovskoe-romanovo-litvinova-vassa-mikhanov-fedor-marriage1919-duplicate"
+      ],
+      "birth": "ок. 1900–1901",
+      "dateNote": "Приблизительно по возрасту18 лет в браке1919."
+    },
+    {
+      "id": "lushnikovskoe-litvinova-vassa-danilovna-1919",
+      "name": "Васса Даниловна Литвинова",
+      "role": "Лушниковское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "18 лет, село Лушниковское Боровлянской волости; первый брак 21.07.1919 с Фёдором Ивановичем Михановым из Романово. Отец Данила по отчеству, его личность не установлена. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-lushnikovskoe-romanovo-litvinova-vassa-mikhanov-fedor-marriage1919",
+        "gano-lushnikovskoe-romanovo-litvinova-vassa-mikhanov-fedor-marriage1919-duplicate"
+      ],
+      "birth": "ок. 1900–1901",
+      "dateNote": "Приблизительно по возрасту18 лет в браке1919."
+    },
+    {
+      "id": "zimovye-bubenshchikov-andrey-ogneva-nikolay-1919",
+      "name": "Николай Андреевич Бубенщиков",
+      "role": "Ганюшкино-Зимовье · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Зимовье",
+      "bio": "Сын Андрея Фёдоровича Бубенщикова и Олимпиады Потаповны Огневой. Родился 22.02.1919, родители документированы браком1918. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-zimovye-bubenshchikov-nikolay-birth1919",
+        "gano-zimovye-bubenshchikov-nikolay-birth1919-duplicate",
+        "gano-zimovye-bubenshchikov-andrey-ogneva-olimpiada-marriage1918"
+      ],
+      "birth": "22.02.1919",
+      "dateNote": "Рождение22 и крещение25 февраля по книге, без отдельного пересчёта календаря."
+    },
+    {
+      "id": "romanovo-aksenov-aleksey-maria-evdokia-1919",
+      "name": "Евдокия Алексеевна Аксёнова",
+      "role": "Романово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Романово",
+      "bio": "Дочь Алексея Фёдоровича и Марии Павловны, 24.02.1919; в1921 у той же пары документирован сын Яков. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-romanovo-aksenov-aleksey-maria-evdokia-birth1919",
+        "gano-romanovo-aksenov-aleksey-maria-evdokia-birth1919-duplicate",
+        "gano-romanovo-aksenov-aleksey-maria-yakov-birth1921"
+      ],
+      "birth": "24.02.1919",
+      "dateNote": "Рождение24 и крещение25 февраля по книге, без отдельного пересчёта календаря."
+    },
+    {
+      "id": "romanovo-pankov-grigory-anna-father",
+      "name": "Григорий Сидорович Паньков",
+      "role": "Романово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Романово",
+      "bio": "Отец Алексея по метрике и выписке 1919. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-romanovo-pankov-aleksey-birth1919",
+        "gano-romanovo-pankov-aleksey-birth1919-duplicate"
+      ]
+    },
+    {
+      "id": "romanovo-pankov-grigory-anna-mother",
+      "name": "Анна Васильевна Панькова",
+      "role": "Романово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Романово",
+      "bio": "Мать Алексея по метрике и выписке 1919. Девичья фамилия неизвестна. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-romanovo-pankov-aleksey-birth1919",
+        "gano-romanovo-pankov-aleksey-birth1919-duplicate"
+      ]
+    },
+    {
+      "id": "romanovo-pankov-grigory-anna-aleksey-1919",
+      "name": "Алексей Григорьевич Паньков",
+      "role": "Романово · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Романово",
+      "bio": "Сын Григория Сидоровича и Анны Васильевны; дата рождения подтверждена двумя записями. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-romanovo-pankov-aleksey-birth1919",
+        "gano-romanovo-pankov-aleksey-birth1919-duplicate"
+      ],
+      "birth": "05.03.1919",
+      "dateNote": "Дата по книге и выписке, без отдельного пересчёта календаря."
     }
   ],
   "relationships": [
@@ -42723,7 +42844,8 @@
       "confidence": "high",
       "origin": "archive_record",
       "evidence": [
-        "gano-zimovye-aksenov-mikhail-nadezhda-dimitriy-birth1919"
+        "gano-zimovye-aksenov-mikhail-nadezhda-dimitriy-birth1919",
+        "gano-zimovye-aksenov-mikhail-nadezhda-dimitriy-birth1919-duplicate"
       ]
     },
     {
@@ -42734,7 +42856,8 @@
       "confidence": "high",
       "origin": "archive_record",
       "evidence": [
-        "gano-zimovye-aksenov-mikhail-nadezhda-dimitriy-birth1919"
+        "gano-zimovye-aksenov-mikhail-nadezhda-dimitriy-birth1919",
+        "gano-zimovye-aksenov-mikhail-nadezhda-dimitriy-birth1919-duplicate"
       ]
     },
     {
@@ -42792,6 +42915,91 @@
         "gano-zimovye-bubenshchikov-andrey-ogneva-olimpiada-marriage1918"
       ],
       "label": "Брак 21.02.1918, акт №82."
+    },
+    {
+      "from": "romanovo-mikhanov-fedor-ivanovich-1919",
+      "to": "lushnikovskoe-litvinova-vassa-danilovna-1919",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-lushnikovskoe-romanovo-litvinova-vassa-mikhanov-fedor-marriage1919",
+        "gano-lushnikovskoe-romanovo-litvinova-vassa-mikhanov-fedor-marriage1919-duplicate"
+      ],
+      "label": "Брак 21.07.1919, акт №71 (две записи)."
+    },
+    {
+      "from": "zimovye-bubenshchikov-andrey-fedorovich-1918",
+      "to": "zimovye-bubenshchikov-andrey-ogneva-nikolay-1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-zimovye-bubenshchikov-nikolay-birth1919",
+        "gano-zimovye-bubenshchikov-nikolay-birth1919-duplicate"
+      ]
+    },
+    {
+      "from": "zimovye-ogneva-olimpiada-potapovna-1918",
+      "to": "zimovye-bubenshchikov-andrey-ogneva-nikolay-1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-zimovye-bubenshchikov-nikolay-birth1919",
+        "gano-zimovye-bubenshchikov-nikolay-birth1919-duplicate"
+      ]
+    },
+    {
+      "from": "romanovo-aksenov-aleksey-maria-father",
+      "to": "romanovo-aksenov-aleksey-maria-evdokia-1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-romanovo-aksenov-aleksey-maria-evdokia-birth1919",
+        "gano-romanovo-aksenov-aleksey-maria-evdokia-birth1919-duplicate"
+      ]
+    },
+    {
+      "from": "romanovo-aksenov-aleksey-maria-mother",
+      "to": "romanovo-aksenov-aleksey-maria-evdokia-1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-romanovo-aksenov-aleksey-maria-evdokia-birth1919",
+        "gano-romanovo-aksenov-aleksey-maria-evdokia-birth1919-duplicate"
+      ]
+    },
+    {
+      "from": "romanovo-pankov-grigory-anna-father",
+      "to": "romanovo-pankov-grigory-anna-aleksey-1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-romanovo-pankov-aleksey-birth1919",
+        "gano-romanovo-pankov-aleksey-birth1919-duplicate"
+      ]
+    },
+    {
+      "from": "romanovo-pankov-grigory-anna-mother",
+      "to": "romanovo-pankov-grigory-anna-aleksey-1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-romanovo-pankov-aleksey-birth1919",
+        "gano-romanovo-pankov-aleksey-birth1919-duplicate"
+      ]
     }
   ],
   "evidence": [
@@ -48930,7 +49138,7 @@
       "id": "gano-zimovye-aksenov-mikhail-nadezhda-dimitriy-birth1919",
       "kind": "archive",
       "title": "ГАНО Д156/1/4444, ск126, л122об–123, муж. №33 · рождение Дмитрия Аксёнова, февраль1919",
-      "note": "Дмитрий, февраль1919; предположительно родился7-го, крещён13-го (точные числа неуверенные, не фиксировать как установленные). Зимовье, родители Михаил Александрович Аксёнов и Надежда Степановна. Совпадает с браком1918 и рождением Павла1920, второй документированный ребёнок пары. Оригинал прочитан визуально; скан хранится локально. Родство с семьёй Кирилла не установлено.",
+      "note": "Дмитрий, февраль1919; предположительно родился7-го, крещён13-го (точные числа неуверенные, не фиксировать как установленные). Зимовье, родители Михаил Александрович Аксёнов и Надежда Степановна. Совпадает с браком1918 и рождением Павла1920, второй документированный ребёнок пары. Оригинал прочитан визуально; скан хранится локально. Родство с семьёй Кирилла не установлено. Повторная сверка выписки /4444а ск9 №66 (м33) подтверждает дату рождения 07.02.1919; число крещения остаётся предварительным.",
       "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929650&attributeId=3596&serial=1&group=2966&ext=.jpg"
     },
     {
@@ -48952,6 +49160,69 @@
       "title": "ГАНО Д156/1/4444, ск81, л78об–79, №82 · брак Бубенщикова и Огневой 1918",
       "note": "21.02.1918 по книге, Зимовье. Андрей Фёдорович Бубенщиков21 и Олимпиада Потаповна Огнева19, оба первым браком. Оригинал прочитан визуально; скан хранится локально. Родство с семьёй Кирилла не установлено.",
       "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929650&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-lushnikovskoe-romanovo-litvinova-vassa-mikhanov-fedor-marriage1919",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4444, ск178, л174об–175 · брак Вассы Литвиновой и Фёдора Миханова 1919",
+      "note": "Июль1919, край с числом и номером повреждён; номер вероятно71, точный не установлен. Васса Даниловна Литвинова18 из села Лушниковского Боровлянской волости и Фёдор Иванович Миханов18 из д.Романово Зимовской волости, оба первым браком. Документальное пересечение двух сёл; личность отца Вассы и его родство не установлены. Оригинал прочитан визуально; скан хранится локально. Родство с семьёй Кирилла не установлено. Повторная визуальная сверка выписки /4444а ск63 л31об №71 подтверждает точную дату 21.07.1919 и номер71.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929650&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-zimovye-bubenshchikov-nikolay-birth1919",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4444, ск128, л124об–125, м37 · рождение Николая Бубенщикова 1919",
+      "note": "Николай родился 22 февраля и крещён 25 февраля1919 по книге. Ганюшкино-Зимовье, Андрей Фёдорович Бубенщиков и Олимпиада Потапова; восприемник Иван Фёдорович Бубенщиков, родство отдельно не названо. Родители и место совпадают с браком1918. Оригинал прочитан визуально; скан хранится локально. Родство с семьёй Кирилла не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929650&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-zimovye-bubenshchikov-nikolay-birth1919-duplicate",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4444а, ск10, №76 · выписка рождения Николая Бубенщикова 1919",
+      "note": "Независимая выписка того же события: Николай, 22.02.1919; родители Андрей Фёдорович Бубенщиков и Олимпиада Потаповна; Ганюшкино-Зимовье. Это не отдельное рождение. Оригинал прочитан визуально; скан хранится локально. Родство с семьёй Кирилла не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929651&attributeId=3596&serial=206&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-romanovo-aksenov-aleksey-maria-evdokia-birth1919",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4444, ск127, л123об–124, ж38 · рождение Евдокии Аксёновой 1919",
+      "note": "Евдокия родилась24 февраля, крещена25 февраля1919 по книге; Романово, Алексей Фёдорович Аксёнов и Мария. Отчество матери в основной книге первоначально прочитано неуверенно, выписка /4444а ск9 №73 подтверждает Павловна. Пара совпадает с родителями Якова1921. Оригинал прочитан визуально; скан хранится локально. Родство с семьёй Кирилла не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929650&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-romanovo-aksenov-aleksey-maria-evdokia-birth1919-duplicate",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4444а, ск9, №73 · выписка рождения Евдокии Аксёновой 1919",
+      "note": "Евдокия, 24.02.1919, Романово, Алексей Фёдорович Аксёнов и Мария Павловна. Выписка подтверждает отчество матери и тождество родителей с актом Якова1921. Это второе прочтение того же рождения, не отдельное событие. Оригинал прочитан визуально; скан хранится локально. Родство с семьёй Кирилла не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929651&attributeId=3596&serial=206&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-zimovye-aksenov-mikhail-nadezhda-dimitriy-birth1919-duplicate",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4444а, ск9, №66 (м33) · выписка рождения Дмитрия Аксёнова 1919",
+      "note": "Выписка подтверждает 07.02.1919; родители Михаил Александрович Аксёнов и Надежда Степановна, Зимовье. Это независимое чтение того же акта, не новое событие. День крещения13 февраля пока прочитан предварительно. Оригинал прочитан визуально; скан хранится локально. Родство с семьёй Кирилла не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929651&attributeId=3596&serial=206&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-romanovo-pankov-aleksey-birth1919",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4444, ск131, м48 · рождение Алексея Панькова 1919",
+      "note": "Алексей родился05.03.1919 по книге, Романово, Григорий Сидорович Паньков и Анна Васильевна. Оригинал прочитан визуально; скан хранится локально. Родство с семьёй Кирилла не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929650&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-romanovo-pankov-aleksey-birth1919-duplicate",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4444а, ск12, №99 · выписка рождения Алексея Панькова 1919",
+      "note": "Выписка подтверждает рождение05.03.1919 в Романово; Григорий Сидорович Паньков и Анна Васильевна. Это то же событие, второе чтение. Оригинал прочитан визуально; скан хранится локально. Родство с семьёй Кирилла не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929651&attributeId=3596&serial=206&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-lushnikovskoe-romanovo-litvinova-vassa-mikhanov-fedor-marriage1919-duplicate",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4444а, ск63, л31об, №71 · брак Вассы Литвиновой и Фёдора Миханова 21.07.1919",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929651&attributeId=3596&serial=206&group=2966&ext=.jpg",
+      "note": "Независимая визуальная сверка выписки №71: 21 июля1919, Фёдор Иванович Миханов18, Романово Зимовской волости, и Васса Даниловна Литвинова18, с.Лушниково Боровлянской волости, оба первым браком. Подтверждает точный день, номер и факт брака в повреждённой основной записи /4444 ск178. Не устанавливает личность отца Вассы и связь с семьёй Кирилла. Скан хранится локально."
     }
   ]
 }
