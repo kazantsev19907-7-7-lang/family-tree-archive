@@ -28,15 +28,17 @@ const places=Object.fromEntries([
 ].map(([id,name,region,lat,lon,url,alias])=>[id,{id,name,region,lat,lon,url,aliases:alias?alias.split("|"):[]}]));
 const normalize=s=>String(s||"").toLocaleLowerCase("ru").replace(/ё/g,"е").replace(/[^а-яa-z0-9]+/g," ").trim();
 const addr=/двор(?:а|е)?\s*№?\s*(\d{1,3}(?:\s*[–−-]\s*\d{1,3})?)/iu;
-const mainFamilyPlaces=new Set(["vgd-57","vgd-58","vgd-18","irina","anatoliy","prokopiy-litvinov","feoktisa","semyon-litvinov","anastasiya-litvinova"]);
 const basis=[
- ["prokopiy-litvinov","lush","archive","Лушниково указано в записи военкомата. Связь с Галиной отмечена в древе как семейная версия.","prokopiy-rvk"],
- ["semyon-litvinov","lush","archive","Лушниково указано для Семёна Спиридоновича в переписи 1917 года. Связь с Прокопием требует проверки.","sem-spiridon"],
- ["anastasiya-litvinova","lush","family","По семейной записи, мать Прокопия Анастасия Прокопьевна похоронена в Лушниково. Место проживания и тождество с невестой 1916 года требуют проверки.","family-kristina-2024-litvinov-prokopiy-20261226"],
  ["vgd-57 vgd-58","karluk","family","По семейному свидетельству, родом из Карлука и жили здесь. Акт рождения не найден.","family-karluk-ilya-evdokia-origin-20261226"],
  ["aleksandr-udartsev","talm","family","Место жительства семьи Александра по воспоминаниям; не переносится на Григория.","family-udartsev-talmenka"],
  ["vgd-18","kuda","family","По семейным сведениям, Мария жила в деревне Куда.","kuda-family-recollection"],
- ["anatoliy irina","khom","family","По семейному сообщению, связаны с улицей Ленина в Хомутово. Улица указана по семейному свидетельству, без геопривязки жилища.","family-khomutovo-street-level-20261227","","улица Ленина"],
+ ["anatoliy irina","kuda","family","Семья уточнила: деревня Куда, улица Ленина. Улица указана по семейному свидетельству, без геопривязки жилища.","family-khomutovo-street-level-20261227","","улица Ленина"],
+ // The family identified these two individuals as Galina's parents and residents of Lushnikovo.
+ // Only these place records get the editorial main-family scope; no archival namesakes are promoted.
+ ["prokopiy-litvinov","lush","archive","Место рождения — Лушниково по записи военкомата; проживание здесь и родство с Галиной подтверждены семьёй. Улица и двор не установлены.","prokopiy-rvk","","","main"],
+ ["feoktisa","lush","family","По семейному сообщению Кирилла, родители его бабушки Галины жили в Лушниково. Улица и двор не установлены.","family-account","","","main"],
+ ["semyon-litvinov","lush","archive","Лушниково указано для Семёна Спиридоновича в переписи 1917 года. Связь с Прокопием требует проверки.","sem-spiridon"],
+ ["anastasiya-litvinova","lush","family","По семейной записи, мать Прокопия Анастасия Прокопьевна похоронена в Лушниково. Место проживания и тождество с невестой 1916 года требуют проверки.","family-kristina-2024-litvinov-prokopiy-20261226"],
  ["galina","khom","family","Семейное сообщение о проживании в Хомутово. Показан только населённый пункт, без частного адреса.","family-account"],
  ["vgd-37 iosif-galina-spouse anna-bambaeva-daughter mikhail-galina-son","khogot","family","Семейное сообщение о проживании семьи Галины в Хоготе. Улица не указывается.","family-galina-bambaeva-descendants"],
  ["mikhail-nikonov-adoptive valentina-nikonova-adoptive","shith","guess","Мама Кирилла назвала Шитхулун или Хандагай в районе Хогота. Это альтернативы, не два доказанных места жительства.","family-nikonov-geography-age-20261227"],
@@ -61,12 +63,12 @@ const basis=[
 ];
 function build(D,confirmed,candidates){
  const people=new Map(D.persons.map(p=>[p.id,p])),sources=new Map(D.evidence.map(e=>[e.id,e])),rows=new Map();
- function add(p,place,kind,note,source="",house="",street=""){
+ function add(p,place,kind,note,source="",house="",street="",familyScope=""){
   if(!p||!places[place])return;const key=p.id+"|"+place;if(rows.has(key))return;
-  const section=kind==="guess"?"candidate":(confirmed.has(p.id)||mainFamilyPlaces.has(p.id))?"main":p.researchGroup||p.archiveCandidateGroup||p.branch==="unknown"?"archive":candidates.has(p.id)?"candidate":"archive";
+  const section=kind==="guess"?"candidate":(familyScope==="main"||confirmed.has(p.id)||["vgd-57","vgd-58","vgd-18","irina","anatoliy"].includes(p.id))?"main":p.researchGroup||p.archiveCandidateGroup||p.branch==="unknown"?"archive":candidates.has(p.id)?"candidate":"archive";
   rows.set(key,{person:p.id,place,kind,note,source:sources.has(source)?source:"",house,street,section,line:p.branch||"unknown",accuracy:house?"historical_household_unlocated":places[place].lat==null?"unlocated":"settlement"});
  }
- for(const [ids,place,kind,note,ref,house,street] of basis)for(const id of ids.split(" "))add(people.get(id),place,kind,note,ref,house||"",street||"");
+ for(const [ids,place,kind,note,ref,house,street,familyScope] of basis)for(const id of ids.split(" "))add(people.get(id),place,kind,note,ref,house||"",street||"",familyScope);
  const all=Object.values(places), fromText=t=>{const words=" "+normalize(t)+" ";return words.includes(" боровлянская волость ")&&/ безменов[аой]* /u.test(words)?places["bez-hist"]:all.find(a=>[a.name,...a.aliases].some(b=>words.includes(" "+normalize(b)+" ")));};
  for(const p of D.persons){
   for(const f of p.facts||[]){

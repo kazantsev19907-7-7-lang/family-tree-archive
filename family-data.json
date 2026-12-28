@@ -239,7 +239,8 @@
         "lush-households",
         "lush-households-1955",
         "lush-households-1958",
-        "vgd-graph-view"
+        "vgd-graph-view",
+        "family-litvinov-parents-confirmed-20261227"
       ],
       "role": "Бабушка по отцу",
       "facts": [
@@ -250,6 +251,13 @@
             "lush-households",
             "lush-households-1955",
             "lush-households-1958"
+          ]
+        },
+        {
+          "label": "Подтверждённое семейное родство",
+          "value": "Кирилл подтвердил родителей бабушки Галины: Прокопий Семёнович Литвинов и Феоктиса Егоровна Литвинова (Бутарева), семья жила в Лушниково.",
+          "evidence": [
+            "family-litvinov-parents-confirmed-20261227"
           ]
         }
       ]
@@ -596,7 +604,7 @@
       ],
       "branch": "paternal",
       "birth": "01.07.1918",
-      "status": "hypothesis",
+      "status": "family",
       "bio": "Родился 01.07.1918 по семейной записи2024 (архивно подтверждён только год1918). Военная карточка из Лушниково: рядовой, призван в1945, 200-й запасной стрелковый полк.",
       "evidence": [
         "vgd",
@@ -624,7 +632,8 @@
         "lushniki-bitkovskaya-index-distinction",
         "family-kristina-2024-litvinov-prokopiy-20261226",
         "prokopiy-1919-mogilev-distinct-candidate",
-        "marriage1916"
+        "marriage1916",
+        "family-litvinov-parents-confirmed-20261227"
       ],
       "facts": [
         {
@@ -728,6 +737,13 @@
             "marriage1916",
             "official-lushnikovo-birth1918"
           ]
+        },
+        {
+          "label": "Подтверждённое семейное родство",
+          "value": "Кирилл подтвердил родителей бабушки Галины: Прокопий Семёнович Литвинов и Феоктиса Егоровна Литвинова (Бутарева), семья жила в Лушниково.",
+          "evidence": [
+            "family-litvinov-parents-confirmed-20261227"
+          ]
         }
       ],
       "role": "Прадед",
@@ -742,7 +758,7 @@
       ],
       "branch": "paternal",
       "birth": "1920",
-      "status": "hypothesis",
+      "status": "family",
       "bio": "Феоктиса Егоровна Литвинова (Бутарева), 1920 г. р. по семейному перечню. Фамилия Бутаревых встречается в переписи Лушниково.",
       "evidence": [
         "vgd",
@@ -753,7 +769,8 @@
         "lush-households-1958",
         "vgd-graph-view",
         "family-kristina-2024-butarev-20261226",
-        "lushnikovo-gano-1924-correct-volost"
+        "lushnikovo-gano-1924-correct-volost",
+        "family-litvinov-parents-confirmed-20261227"
       ],
       "role": "Прабабушка",
       "confidence": "low",
@@ -772,6 +789,13 @@
           "value": "Феоктиса (вариант Фиактиса) Егоровна1920, дочь Егора и Физы Димьяновны по семейной записи2024; архивный акт рождения не найден.",
           "evidence": [
             "family-kristina-2024-butarev-20261226"
+          ]
+        },
+        {
+          "label": "Подтверждённое семейное родство",
+          "value": "Кирилл подтвердил родителей бабушки Галины: Прокопий Семёнович Литвинов и Феоктиса Егоровна Литвинова (Бутарева), семья жила в Лушниково.",
+          "evidence": [
+            "family-litvinov-parents-confirmed-20261227"
           ]
         }
       ]
@@ -1470,7 +1494,8 @@
         "family-lyudmila-pyotr-tykheev-20261227",
         "tykheev-pyotr-vgd-candidate",
         "tykheev-pyotr-khogot-biography",
-        "family-tykheev-portrait-identified-20261227"
+        "family-tykheev-portrait-identified-20261227",
+        "family-martyshenko-military-confirmed-20261228"
       ],
       "role": "Мать Ирины, Татьяны, Галины, Елены и Ольги",
       "birth": "ок. 17.08.1939",
@@ -1488,7 +1513,7 @@
         },
         {
           "label": "Рабочая гипотеза по старому дереву",
-          "value": "Фамилия Мартышенко, отец Константин Дмитриевич и мать Татьяна подтверждены воспоминаниями бабушки Ирины; родилась ориентировочно17.08.1939, умерла около13.12.1983. Тождество военного кандидата1916 с родственником не доказано.",
+          "value": "По семейным свидетельствам родилась ориентировочно17.08.1939, умерла около13.12.1983; родители Константин Дмитриевич Мартышенко и Татьяна. Идентичность военного Константина1916 подтверждена бабушкой28.12.2026.",
           "evidence": [
             "vgd-graph-view",
             "bayanday-history-1941-boundaries",
@@ -1561,8 +1586,8 @@
       "aliases": [],
       "branch": "maternal",
       "birth": "1916",
-      "status": "hypothesis",
-      "bio": "Семейное свидетельство: Константин Дмитриевич — отец Людмилы и её старшей умершей сестры Валентины, после смерти Татьяны супруг Валентины Зуевой. В военном архиве имеется тёзка 1916 года рождения, призванный Усть-Ордынским РВК; тождество с родственником требует подтверждения.",
+      "status": "documented",
+      "bio": "Константин Дмитриевич Мартышенко, 1916 года рождения, призван Усть-Ордынским РВК. Наградные документы подтверждены семьёй как документы именно этого родственника. По словам бабушки Ирины, прошёл войну от начала до конца. Отец Людмилы и старшей Валентины; после смерти Татьяны супруг Валентины Зуевой. Послевоенная судьба, дата смерти и место погребения не подтверждены документами.",
       "evidence": [
         "vgd",
         "konstantin-pn",
@@ -1597,11 +1622,12 @@
         "khogot-1902-04-06-1910-13-births-martyshenko-ocr",
         "family-martyshenko-brother-20261227",
         "family-valentina-zueva-name-unions-20261227",
-        "family-irina-voice-transcripts-20261227"
+        "family-irina-voice-transcripts-20261227",
+        "family-martyshenko-military-confirmed-20261228"
       ],
       "facts": [
         {
-          "label": "Место рождения кандидата",
+          "label": "Место, указанное в военном источнике",
           "value": "Хогот, Баяндаевский район, Иркутская область",
           "evidence": [
             "konstantin-pn"
@@ -1697,7 +1723,7 @@
         },
         {
           "label": "Районный список награждений 1946–1947",
-          "value": "Константин Д. Мартюшенко указан в районном краеведческом списке награждённых работников Баяндаевской МТС, 1946–1947. Возможно тот же Константин Дмитриевич (1916, Хогот); нужно сопоставить дату рождения или личное дело. Родство с Людмилой всё ещё гипотеза. Медаль отмечала труд во время войны; военная служба кандидата требует проверки совместимости, поэтому возможно речь о другом человеке.",
+          "value": "В районном очерке указан Константин Д. Мартюшенко, работник Баяндаевской МТС, награждённый за труд 1946–47. С семьёй не отождествлять: рассказ о службе всю войну и требования тыловой медали создают существенное противоречие. Нужен отдельный кадровый документ.",
           "evidence": [
             "martyshenko-bayanday-mts-1946-47"
           ]
@@ -1776,14 +1802,14 @@
         },
         {
           "label": "Брат по семейным сведениям",
-          "value": "Пётр Дмитриевич Мартышенко. Это усиливает совпадение отчества, но прямое тождество с военным архивным кандидатом требует проверки.",
+          "value": "Пётр Дмитриевич Мартышенко, родной брат по семейному сообщению. Идентичность военного Константина подтверждена бабушкой 28.12.2026; документы брата пока не найдены.",
           "evidence": [
             "family-martyshenko-brother-20261227"
           ]
         },
         {
           "label": "Семейное уточнение",
-          "value": "После смерти Татьяны, матери Людмилы, Константин стал супругом Валентины Зуевой. Валентина была мачехой Людмилы; юридическая регистрация союза и тождество архивного кандидата не доказаны.",
+          "value": "После смерти Татьяны Константин стал супругом Валентины Зуевой, мачехи Людмилы. Юридическое оформление союза неизвестно; личность Константина военного теперь подтверждена семьёй.",
           "evidence": [
             "family-valentina-zueva-name-unions-20261227"
           ]
@@ -1793,6 +1819,13 @@
           "value": "До союза с Валентиной Зуевой у Константина и Татьяны были дочери Валентина и Людмила. После смерти Татьяны Константин вступил в союз с Зуевой, по семейному свидетельству.",
           "evidence": [
             "family-irina-voice-transcripts-20261227"
+          ]
+        },
+        {
+          "label": "Личность подтверждена семьёй",
+          "value": "Бабушка Ирина подтвердила, что военный с наградами — именно Константин Дмитриевич из семьи; по её словам прошёл войну от начала до конца.",
+          "evidence": [
+            "family-martyshenko-military-confirmed-20261228"
           ]
         }
       ],
@@ -1827,7 +1860,7 @@
         }
       ],
       "confidence": "medium",
-      "role": "Отец Людмилы по семье"
+      "role": "Отец Людмилы"
     },
     {
       "id": "vgd-23",
@@ -20171,7 +20204,8 @@
         "family-ludmila-nikonov-upbringing-20261227",
         "family-irina-branch-new-20261227",
         "family-valentina-zueva-name-unions-20261227",
-        "family-irina-voice-transcripts-20261227"
+        "family-irina-voice-transcripts-20261227",
+        "family-martyshenko-military-confirmed-20261228"
       ],
       "facts": [
         {
@@ -26383,7 +26417,7 @@
       "role": "Отец Валентины",
       "branch": "maternal",
       "status": "documented",
-      "bio": "В метриках Манзуры 1914 и 1917 указан отцом Валентины и Филиппа. Семья независимо назвала Александра, начальника почты в Хоготе; служебные документы пока не найдены.",
+      "bio": "В метриках Манзуры 1914 и 1917 указан отцом Валентины и Филиппа. Семья подтвердила родителей Василия Кириаковича и Матрону Яковлевну, что согласуется с метрикой 1888 и браком 1910. Начальник почты в Хоготе и расстрел на Соловецких островах — семейные сведения; служебное и репрессивное дела ещё не найдены.",
       "evidence": [
         "manzura-zueva-valentina-birth-1914-candidate",
         "manzura-zuev-filipp-birth-1917",
@@ -26398,7 +26432,9 @@
         "zuev-alexander-other-1897",
         "zuev-alexander-godfather-1903",
         "zuev-alexander-godfather-1905",
-        "zuev-alexander-witness-1909"
+        "zuev-alexander-witness-1909",
+        "family-zuev-gulyaev-parents-20261228",
+        "family-zuev-solovki-20261228"
       ],
       "facts": [
         {
@@ -26470,9 +26506,25 @@
             "zuev-alexander-witness-1909",
             "zuev-alexander-godfather-1903"
           ]
+        },
+        {
+          "label": "Семейное подтверждение родителей",
+          "value": "Бабушка Ирина подтвердила Василия Кириаковича и Матрону Яковлевну Корнилову. Совпадает с архивными актами рождения Александра1888 и брака родителей1867.",
+          "evidence": [
+            "family-zuev-gulyaev-parents-20261228",
+            "zuev-alexander-birth-1888-candidate",
+            "zuev-vasily-kiriakov-marriage-1867"
+          ]
+        },
+        {
+          "label": "Судьба по семейному свидетельству",
+          "value": "По семейному сообщению, был расстрелян на Соловецких островах. Дата, обстоятельства и архивный документ ещё не установлены.",
+          "evidence": [
+            "family-zuev-solovki-20261228"
+          ]
         }
       ],
-      "birth": "09.10.1888 (вероятно)"
+      "birth": "09.10.1888"
     },
     {
       "id": "zueva-varvara-timofeevna-manzura",
@@ -26489,7 +26541,8 @@
         "zuev-gulyaeva-marriage-1910-duplicate",
         "zuev-vasily-birth-1910",
         "zueva-maria-birth-death-1912",
-        "gulyaeva-varvara-birth-1886"
+        "gulyaeva-varvara-birth-1886",
+        "family-zuev-gulyaev-parents-20261228"
       ],
       "facts": [
         {
@@ -26573,7 +26626,8 @@
       "bio": "Назван семьёй братом Константина Мартышенко. Даты и место не установлены.",
       "evidence": [
         "family-martyshenko-brother-20261227",
-        "family-irina-voice-transcripts-20261227"
+        "family-irina-voice-transcripts-20261227",
+        "family-martyshenko-military-confirmed-20261228"
       ]
     },
     {
@@ -26586,7 +26640,8 @@
       "evidence": [
         "gulyaeva-varvara-birth-1886",
         "gulyaeva-natalya-birth-1876",
-        "gulyaev-timofey-birth1854-candidate"
+        "gulyaev-timofey-birth1854-candidate",
+        "family-zuev-gulyaev-parents-20261228"
       ],
       "facts": [
         {
@@ -26618,7 +26673,8 @@
         "gulyaeva-natalya-birth-1876",
         "gulyaev-vasily-solomonida-marriage1872-candidate",
         "solomonida-andreeva-birth1852-candidate",
-        "solomonida-soldier-wife-1877"
+        "solomonida-soldier-wife-1877",
+        "family-zuev-gulyaev-parents-20261228"
       ],
       "aliases": [
         "Саломонида Ивановна Гуляева"
@@ -26638,6 +26694,14 @@
             "solomonida-andreeva-birth1852-candidate",
             "solomonida-soldier-wife-1877",
             "gulyaev-vasily-solomonida-marriage1872-candidate"
+          ]
+        },
+        {
+          "label": "Косвенная связь с Андреевыми, 1876",
+          "value": "В рождении Натальи Гуляевой 13.08.1876 ст. ст. восприемница — крестьянская жена Аргунской деревни Иустина Варфоломеева Андреева. Имя, отчество и география согласуются с матерью архивной Соломонии Андреевой 1852 года (Устинья — форма Иустины). Это усиливает рабочую версию тождества Соломонии, но степень родства и причина различия имён мужей Василия и Тимофея пока не доказаны.",
+          "evidence": [
+            "gulyaeva-natalya-birth-1876",
+            "solomonida-andreeva-birth1852-candidate"
           ]
         }
       ]
@@ -26711,7 +26775,8 @@
       "bio": "Мать Людмилы и старшей дочери Валентины, по воспоминаниям бабушки Ирины. Умерла до последующего союза Константина с Валентиной Зуевой. Фамилия, даты и место смерти не установлены.",
       "evidence": [
         "family-nikonov-martyshenko-new-20261227",
-        "family-irina-voice-transcripts-20261227"
+        "family-irina-voice-transcripts-20261227",
+        "family-martyshenko-military-confirmed-20261228"
       ]
     },
     {
@@ -26735,7 +26800,8 @@
       "death": "1940-е (9–11 лет)",
       "bio": "Старшая дочь Татьяны и Константина Дмитриевича Мартышенко, сестра Людмилы по прямому семейному свидетельству. Умерла в 1940-х в возрасте примерно девяти–одиннадцати лет. Не путать с Валентиной Александровной Зуевой.",
       "evidence": [
-        "family-irina-voice-transcripts-20261227"
+        "family-irina-voice-transcripts-20261227",
+        "family-martyshenko-military-confirmed-20261228"
       ]
     },
     {
@@ -26744,13 +26810,14 @@
       "birth": "01.01.1845",
       "branch": "maternal",
       "status": "documented",
-      "role": "Предполагаемый отец Александра",
-      "bio": "Крестьянин Манзурской слободы, 22 года при браке с Матроной Корниловой 15.01.1867 ст.ст. Отец Александра Васильева 1888 по метрике; тождество того Александра с супругом Варвары высоковероятно по возрасту и исключению.",
+      "role": "Отец Александра",
+      "bio": "Крестьянин Манзурской слободы, 22 года при браке с Матроной Корниловой 15.01.1867 ст.ст. Отец Александра1888 по метрике и семейному подтверждению 28.12.2026.",
       "evidence": [
         "zuev-vasily-kiriakov-marriage-1867",
         "zuev-alexander-birth-1888-candidate",
         "zuev-alexander-other-1897",
-        "zuev-vasily-birth1844"
+        "zuev-vasily-birth1844",
+        "family-zuev-gulyaev-parents-20261228"
       ],
       "facts": [
         {
@@ -26769,13 +26836,14 @@
       "birth": "17.11.1846",
       "branch": "maternal",
       "status": "documented",
-      "role": "Предполагаемая мать Александра",
-      "bio": "Крестьянка из Аргунской деревни, 20 лет при браке 1867. Мать Александра 1888 по метрике; тождество Александра с супругом Варвары ещё проверяется.",
+      "role": "Мать Александра",
+      "bio": "Крестьянка из Аргунской деревни, 20 лет при браке 1867. Мать Александра1888 по метрике и семейному подтверждению 28.12.2026.",
       "evidence": [
         "zuev-vasily-kiriakov-marriage-1867",
         "zuev-alexander-birth-1888-candidate",
         "zuev-alexander-other-1897",
-        "kornilova-matrona-birth1846"
+        "kornilova-matrona-birth1846",
+        "family-zuev-gulyaev-parents-20261228"
       ],
       "facts": [
         {
@@ -26912,6 +26980,187 @@
       "evidence": [
         "family-ulyana-granddaughter-20261227"
       ]
+    },
+    {
+      "id": "zuev-kirik-konstantinovich-manzura",
+      "name": "Кирик Константинович Зуев",
+      "role": "Отец Василия Зуева",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "В метрике рождения Василия 20 декабря 1844 года по старому стилю (1 января 1845 по новому) в Манзуре назван «Кирик Константинов Зуев». Возраст 21 лет при браке 12.07.1842 ст. ст. Год рождения вычислен приблизительно.",
+      "evidence": [
+        "zuev-vasily-birth1844",
+        "zuev-kirik-anastasiya-marriage1842"
+      ],
+      "birth": "ок. 1821",
+      "facts": [
+        {
+          "label": "Метрический брак",
+          "value": "Брак 12.07.1842 ст. ст. (24.07.1842 н. ст.); возраст 21 лет. Год рождения ок. 1821 — возрастная оценка.",
+          "evidence": [
+            "zuev-kirik-anastasiya-marriage1842"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zueva-anastasiya-ilinichna-manzura",
+      "name": "Анастасия Ильинична",
+      "role": "Мать Василия Зуева",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "В метрике рождения Василия 20 декабря 1844 года по старому стилю (1 января 1845 по новому) в Манзуре названа «Анастасия Ильина». Возраст 20 лет при браке 12.07.1842 ст. ст. Год рождения вычислен приблизительно.",
+      "evidence": [
+        "zuev-vasily-birth1844",
+        "zuev-kirik-anastasiya-marriage1842"
+      ],
+      "birth": "ок. 1822",
+      "facts": [
+        {
+          "label": "Метрический брак",
+          "value": "Брак 12.07.1842 ст. ст. (24.07.1842 н. ст.); возраст 20 лет. Год рождения ок. 1822 — возрастная оценка.",
+          "evidence": [
+            "zuev-kirik-anastasiya-marriage1842"
+          ]
+        },
+        {
+          "label": "Отец и девичья фамилия в акте брака",
+          "value": "Невеста названа дочерью крестьянина из поселенцов Ильи Матфеева. Его фамилия читается предварительно как Паблуцких, возможен вариант Павлуцких.",
+          "evidence": [
+            "zuev-kirik-anastasiya-marriage1842"
+          ]
+        }
+      ],
+      "aliases": [
+        "Анастасия Ильинична Паблуцких (?)",
+        "Анастасия Ильинична Павлуцких (?)"
+      ]
+    },
+    {
+      "id": "kornilov-yakov-lukich-argunskaya",
+      "name": "Яков Лукич Корнилов",
+      "role": "Отец Матроны Корниловой",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "В метрике рождения Матроны 5 ноября 1846 года по старому стилю (17 ноября по новому) в Аргунской назван «Яков Лукин Корнилов». Даты его собственной жизни пока неизвестны.",
+      "evidence": [
+        "kornilova-matrona-birth1846"
+      ]
+    },
+    {
+      "id": "kornilova-akilina-alekseevna-argunskaya",
+      "name": "Акилина Алексеевна",
+      "role": "Мать Матроны Корниловой",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "В метрике рождения Матроны 5 ноября 1846 года по старому стилю (17 ноября по новому) в Аргунской названа «Акилина Алексеева». Девичья фамилия и даты её собственной жизни пока неизвестны.",
+      "evidence": [
+        "kornilova-matrona-birth1846"
+      ]
+    },
+    {
+      "id": "gulyaev-timofey-1854-candidate",
+      "name": "Тимофей Гуляев",
+      "birth": "03.03.1854",
+      "branch": "maternal",
+      "status": "documented",
+      "role": "Архивный кандидат на Тимофея Ивановича",
+      "bio": "Манзурская слобода. Родился 19.02.1854 ст. ст. (03.03.1854 н. ст.), крещён 21.02 ст. ст. Мать — крестьянка Вера Иванова Гуляева; отец в акте не указан. Тождество с семейным Тимофеем Ивановичем не установлено.",
+      "evidence": [
+        "gulyaev-timofey-birth1854-candidate",
+        "gulyaev-vasily-solomonida-marriage1872-candidate"
+      ]
+    },
+    {
+      "id": "gulyaeva-vera-ivanovna-manzura-candidate",
+      "name": "Вера Ивановна Гуляева",
+      "branch": "maternal",
+      "status": "documented",
+      "role": "Мать архивного Тимофея 1854",
+      "bio": "Крестьянка Манзурской слободы, названа матерью Тимофея Гуляева в метрике 1854 года. Родство с семейным Тимофеем Ивановичем зависит от пока не доказанного тождества. Год рождения и имя супруга не установлены.",
+      "evidence": [
+        "gulyaev-timofey-birth1854-candidate"
+      ]
+    },
+    {
+      "id": "andreeva-solomonida-1852-candidate",
+      "name": "Соломония Ивановна Андреева",
+      "aliases": [
+        "Соломонида Иванова Андреева"
+      ],
+      "birth": "07.08.1852",
+      "branch": "maternal",
+      "status": "documented",
+      "role": "Архивная кандидатка на Соломонию Гуляеву",
+      "bio": "Родилась 26.07.1852 ст. ст. (07.08.1852 н. ст.), крещена 27.07 ст. ст., Аргунская деревня. Имя, отчество и возраст совпадают с невестой Василия Гуляева 1872 года. Документ, который доказывал бы её тождество с супругой Тимофея, не найден.",
+      "evidence": [
+        "solomonida-andreeva-birth1852-candidate",
+        "gulyaev-vasily-solomonida-marriage1872-candidate",
+        "solomonida-soldier-wife-1877",
+        "gulyaeva-natalya-birth-1876"
+      ],
+      "facts": [
+        {
+          "label": "Косвенная связь с Андреевыми, 1876",
+          "value": "В рождении Натальи Гуляевой 13.08.1876 ст. ст. восприемница — крестьянская жена Аргунской деревни Иустина Варфоломеева Андреева. Имя, отчество и география согласуются с матерью архивной Соломонии Андреевой 1852 года (Устинья — форма Иустины). Это усиливает рабочую версию тождества Соломонии, но степень родства и причина различия имён мужей Василия и Тимофея пока не доказаны.",
+          "evidence": [
+            "gulyaeva-natalya-birth-1876",
+            "solomonida-andreeva-birth1852-candidate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "andreev-ivan-egorovich-argunskaya-candidate",
+      "name": "Иван Егорович Андреев",
+      "branch": "maternal",
+      "status": "documented",
+      "role": "Отец архивной Соломонии 1852",
+      "bio": "В метрике рождения Соломонии Ивановой Андреевой 26.07.1852 ст. ст. назван её отцом Иван Егоров Андреев. Собственные даты жизни пока не установлены. Связь с семейной Соломонией Гуляевой остаётся гипотезой через возможное тождество дочери.",
+      "evidence": [
+        "solomonida-andreeva-birth1852-candidate"
+      ]
+    },
+    {
+      "id": "andreeva-ustinya-varfolomeevna-argunskaya-candidate",
+      "name": "Устинья Варфоломеевна",
+      "branch": "maternal",
+      "status": "documented",
+      "role": "Мать архивной Соломонии 1852",
+      "bio": "В метрике рождения Соломонии Ивановой Андреевой 26.07.1852 ст. ст. названа её матерью Устинья Варфоломеева. Девичья фамилия и собственные даты жизни пока не установлены. Связь с семейной Соломонией Гуляевой остаётся гипотезой.",
+      "evidence": [
+        "solomonida-andreeva-birth1852-candidate",
+        "gulyaeva-natalya-birth-1876"
+      ],
+      "facts": [
+        {
+          "label": "Косвенная связь с Андреевыми, 1876",
+          "value": "В рождении Натальи Гуляевой 13.08.1876 ст. ст. восприемница — крестьянская жена Аргунской деревни Иустина Варфоломеева Андреева. Имя, отчество и география согласуются с матерью архивной Соломонии Андреевой 1852 года (Устинья — форма Иустины). Это усиливает рабочую версию тождества Соломонии, но степень родства и причина различия имён мужей Василия и Тимофея пока не доказаны.",
+          "evidence": [
+            "gulyaeva-natalya-birth-1876",
+            "solomonida-andreeva-birth1852-candidate"
+          ]
+        }
+      ],
+      "aliases": [
+        "Иустина Варфоломеевна",
+        "Иустина Варфоломеева Андреева (восприемница 1876; возможное тождество)"
+      ]
+    },
+    {
+      "id": "pablutskikh-ilya-matveevich-1842",
+      "name": "Илья Матфеевич Павлуцких",
+      "aliases": [
+        "Илья Матфеевич Паблуцких (вариант чтения)"
+      ],
+      "branch": "maternal",
+      "status": "documented",
+      "role": "Отец Анастасии Ильиничны",
+      "bio": "В метрической записи брака дочери Анастасии 12 июля 1842 ст. ст. назван крестьянином из поселенцов, православного исповедания, Ильёй Матфеевым. В акте фамилия читается как Паблуцких; нормализованный вариант Павлуцких подтверждается употреблением той же фамилии в другой записи данной книги (родственная связь с её участником не установлена). Даты жизни и происхождение не установлены.",
+      "evidence": [
+        "zuev-kirik-anastasiya-marriage1842",
+        "pavlutskikh-surname1842-variant"
+      ]
     }
   ],
   "relationships": [
@@ -27034,15 +27283,16 @@
       "from": "prokopiy-litvinov",
       "to": "galina",
       "type": "parent",
-      "status": "hypothesis",
-      "label": "Возможный отец Галины: одинаковая девичья фамилия и подходящий возраст, кандидат 1918 из военного архива; запись о рождении Галины нужна.",
+      "status": "confirmed",
+      "label": "По прямому семейному подтверждению Кирилла.",
       "evidence": [
         "vgd",
         "prokopiy-pn",
         "hypothesis-method",
-        "vgd-graph-view"
+        "vgd-graph-view",
+        "family-litvinov-parents-confirmed-20261227"
       ],
-      "confidence": "low",
+      "confidence": "high",
       "visualDash": false,
       "origin": "old_tree"
     },
@@ -27050,14 +27300,15 @@
       "from": "feoktisa",
       "to": "galina",
       "type": "parent",
-      "status": "hypothesis",
-      "label": "Возможная мать Галины: указана фамилия Литвинова (Бутарева), по семейному списку р.1920, подходит по возрасту. Доказательств родства нет.",
+      "status": "confirmed",
+      "label": "По прямому семейному подтверждению Кирилла.",
       "evidence": [
         "vgd",
         "hypothesis-method",
-        "vgd-graph-view"
+        "vgd-graph-view",
+        "family-litvinov-parents-confirmed-20261227"
       ],
-      "confidence": "low",
+      "confidence": "high",
       "visualDash": false,
       "origin": "old_tree"
     },
@@ -27346,15 +27597,16 @@
       "from": "konstantin-martyshenko",
       "to": "vgd-20",
       "type": "parent",
-      "status": "hypothesis",
+      "status": "confirmed",
       "confidence": "high",
-      "visualDash": true,
+      "visualDash": false,
       "origin": "old_tree",
       "evidence": [
         "vgd-graph-view",
-        "family-irina-voice-transcripts-20261227"
+        "family-irina-voice-transcripts-20261227",
+        "family-martyshenko-military-confirmed-20261228"
       ],
-      "label": "Отец по прямому семейному свидетельству; совпадение с военным кандидатом ещё проверяется."
+      "label": "Родственная связь подтверждена семейными сведениями; личность военного Константина подтверждена бабушкой. Актовая регистрация союза/родства отдельно не получена."
     },
     {
       "from": "vgd-42",
@@ -38775,13 +39027,14 @@
       "from": "konstantin-martyshenko",
       "to": "pyotr-dmitrievich-martyshenko-family",
       "type": "sibling",
-      "status": "hypothesis",
-      "confidence": "medium",
-      "visualDash": true,
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
       "origin": "family",
-      "label": "Семья подтвердила братство; тождество Константина с архивным кандидатом не доказано.",
+      "label": "Родственная связь подтверждена семейными сведениями; личность военного Константина подтверждена бабушкой. Актовая регистрация союза/родства отдельно не получена.",
       "evidence": [
-        "family-martyshenko-brother-20261227"
+        "family-martyshenko-brother-20261227",
+        "family-martyshenko-military-confirmed-20261228"
       ]
     },
     {
@@ -38792,9 +39045,10 @@
       "origin": "archive",
       "confidence": "high",
       "visualDash": false,
-      "label": "По метрической записи 1886 года.",
+      "label": "Совпадающие метрические сведения; родители подтверждены семейным свидетельством 28.12.2026.",
       "evidence": [
-        "gulyaeva-varvara-birth-1886"
+        "gulyaeva-varvara-birth-1886",
+        "family-zuev-gulyaev-parents-20261228"
       ]
     },
     {
@@ -38805,9 +39059,10 @@
       "origin": "archive",
       "confidence": "high",
       "visualDash": false,
-      "label": "По метрической записи 1886 года.",
+      "label": "Совпадающие метрические сведения; родители подтверждены семейным свидетельством 28.12.2026.",
       "evidence": [
-        "gulyaeva-varvara-birth-1886"
+        "gulyaeva-varvara-birth-1886",
+        "family-zuev-gulyaev-parents-20261228"
       ]
     },
     {
@@ -39010,14 +39265,15 @@
       "from": "konstantin-martyshenko",
       "to": "valentina-nikonova-adoptive",
       "type": "spouse",
-      "status": "hypothesis",
+      "status": "confirmed",
       "confidence": "high",
-      "visualDash": true,
+      "visualDash": false,
       "origin": "family",
-      "label": "Союз после смерти Татьяны по прямому свидетельству бабушки Ирины; юридический акт и военный кандидат не подтверждены.",
+      "label": "Родственная связь подтверждена семейными сведениями; личность военного Константина подтверждена бабушкой. Актовая регистрация союза/родства отдельно не получена.",
       "evidence": [
         "family-valentina-zueva-name-unions-20261227",
-        "family-irina-voice-transcripts-20261227"
+        "family-irina-voice-transcripts-20261227",
+        "family-martyshenko-military-confirmed-20261228"
       ]
     },
     {
@@ -39037,56 +39293,60 @@
       "from": "konstantin-martyshenko",
       "to": "valentina-martyshenko-child-family",
       "type": "parent",
-      "status": "hypothesis",
+      "status": "confirmed",
       "confidence": "high",
-      "visualDash": true,
+      "visualDash": false,
       "origin": "family",
-      "label": "Отец по семейному свидетельству; архивная идентичность Константина пока не подтверждена.",
+      "label": "Родственная связь подтверждена семейными сведениями; личность военного Константина подтверждена бабушкой. Актовая регистрация союза/родства отдельно не получена.",
       "evidence": [
-        "family-irina-voice-transcripts-20261227"
+        "family-irina-voice-transcripts-20261227",
+        "family-martyshenko-military-confirmed-20261228"
       ]
     },
     {
       "from": "tatyana-martyshenko-family-mother",
       "to": "konstantin-martyshenko",
       "type": "spouse",
-      "status": "hypothesis",
+      "status": "confirmed",
       "confidence": "high",
-      "visualDash": true,
+      "visualDash": false,
       "origin": "family",
-      "label": "Семейный союз и общие дочери до смерти Татьяны; акт брака не найден.",
+      "label": "Родственная связь подтверждена семейными сведениями; личность военного Константина подтверждена бабушкой. Актовая регистрация союза/родства отдельно не получена.",
       "evidence": [
-        "family-irina-voice-transcripts-20261227"
+        "family-irina-voice-transcripts-20261227",
+        "family-martyshenko-military-confirmed-20261228"
       ]
     },
     {
       "from": "zuev-vasily-kiriakovich-1845",
       "to": "zuev-alexander-vasilievich-manzura",
       "type": "parent",
-      "status": "hypothesis",
+      "status": "confirmed",
       "confidence": "high",
-      "visualDash": true,
+      "visualDash": false,
       "origin": "archive",
-      "label": "Родительство в рождении1888 подтверждено; отождествление с женихом1910 высоковероятное, по возрасту и исключению тёзки.",
+      "label": "Совпадающие метрические сведения; родители подтверждены семейным свидетельством 28.12.2026.",
       "evidence": [
         "zuev-vasily-kiriakov-marriage-1867",
         "zuev-alexander-birth-1888-candidate",
-        "zuev-alexander-other-1897"
+        "zuev-alexander-other-1897",
+        "family-zuev-gulyaev-parents-20261228"
       ]
     },
     {
       "from": "zueva-matrona-yakovlevna-kornilova-1847",
       "to": "zuev-alexander-vasilievich-manzura",
       "type": "parent",
-      "status": "hypothesis",
+      "status": "confirmed",
       "confidence": "high",
-      "visualDash": true,
+      "visualDash": false,
       "origin": "archive",
-      "label": "Родительство в рождении1888 подтверждено; отождествление с женихом1910 высоковероятное, по возрасту и исключению тёзки.",
+      "label": "Совпадающие метрические сведения; родители подтверждены семейным свидетельством 28.12.2026.",
       "evidence": [
         "zuev-vasily-kiriakov-marriage-1867",
         "zuev-alexander-birth-1888-candidate",
-        "zuev-alexander-other-1897"
+        "zuev-alexander-other-1897",
+        "family-zuev-gulyaev-parents-20261228"
       ]
     },
     {
@@ -39199,6 +39459,153 @@
       "evidence": [
         "family-parfenov-ulyana-kartseva-20261227",
         "kuda-parfenov-egor-ivanov-iuliania-birth-1911"
+      ]
+    },
+    {
+      "from": "zuev-kirik-konstantinovich-manzura",
+      "to": "zuev-vasily-kiriakovich-1845",
+      "type": "parent",
+      "status": "confirmed",
+      "origin": "archive",
+      "confidence": "high",
+      "visualDash": false,
+      "label": "По метрической записи о рождении ребёнка.",
+      "evidence": [
+        "zuev-vasily-birth1844"
+      ]
+    },
+    {
+      "from": "zueva-anastasiya-ilinichna-manzura",
+      "to": "zuev-vasily-kiriakovich-1845",
+      "type": "parent",
+      "status": "confirmed",
+      "origin": "archive",
+      "confidence": "high",
+      "visualDash": false,
+      "label": "По метрической записи о рождении ребёнка.",
+      "evidence": [
+        "zuev-vasily-birth1844"
+      ]
+    },
+    {
+      "from": "kornilov-yakov-lukich-argunskaya",
+      "to": "zueva-matrona-yakovlevna-kornilova-1847",
+      "type": "parent",
+      "status": "confirmed",
+      "origin": "archive",
+      "confidence": "high",
+      "visualDash": false,
+      "label": "По метрической записи о рождении ребёнка.",
+      "evidence": [
+        "kornilova-matrona-birth1846"
+      ]
+    },
+    {
+      "from": "kornilova-akilina-alekseevna-argunskaya",
+      "to": "zueva-matrona-yakovlevna-kornilova-1847",
+      "type": "parent",
+      "status": "confirmed",
+      "origin": "archive",
+      "confidence": "high",
+      "visualDash": false,
+      "label": "По метрической записи о рождении ребёнка.",
+      "evidence": [
+        "kornilova-matrona-birth1846"
+      ]
+    },
+    {
+      "from": "gulyaeva-vera-ivanovna-manzura-candidate",
+      "to": "gulyaev-timofey-1854-candidate",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive",
+      "label": "По метрической записи 1854 года; тождество сына с семейным Тимофеем не доказано.",
+      "evidence": [
+        "gulyaev-timofey-birth1854-candidate"
+      ]
+    },
+    {
+      "from": "andreev-ivan-egorovich-argunskaya-candidate",
+      "to": "andreeva-solomonida-1852-candidate",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive",
+      "label": "По метрической записи 1852 года. Связь с семейной Соломонией не доказана.",
+      "evidence": [
+        "solomonida-andreeva-birth1852-candidate"
+      ]
+    },
+    {
+      "from": "andreeva-ustinya-varfolomeevna-argunskaya-candidate",
+      "to": "andreeva-solomonida-1852-candidate",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive",
+      "label": "По метрической записи 1852 года. Связь с семейной Соломонией не доказана.",
+      "evidence": [
+        "solomonida-andreeva-birth1852-candidate"
+      ]
+    },
+    {
+      "from": "gulyaev-timofey-ivanovich-manzura",
+      "to": "gulyaev-timofey-1854-candidate",
+      "type": "possible_identity",
+      "status": "hypothesis",
+      "confidence": "low",
+      "visualDash": true,
+      "origin": "archive_candidate",
+      "label": "Возможное тождество: подходящие имя, фамилия, место и возраст. Отец кандидата не назван, а Вера Иванова также указана матерью Василия Гуляева в 1872; требуются дополнительные документы.",
+      "evidence": [
+        "gulyaev-timofey-birth1854-candidate",
+        "gulyaev-vasily-solomonida-marriage1872-candidate"
+      ]
+    },
+    {
+      "from": "gulyaeva-solomoniya-ivanovna-manzura",
+      "to": "andreeva-solomonida-1852-candidate",
+      "type": "possible_identity",
+      "status": "hypothesis",
+      "confidence": "low",
+      "visualDash": true,
+      "origin": "archive_candidate",
+      "label": "Возможное тождество: имя, отчество, возраст и местность совпадают с невестой Василия Гуляева 1872; в 1877 указана солдатская жена Соломония Иванова Гуляева. Второй брак или иное объяснение различия имён мужей не установлены. В 1876 в крещении дочери Натальи фигурирует Иустина Варфоломеева Андреева из Аргунской; это совпадает с именем матери кандидатки, но не устанавливает родство.",
+      "evidence": [
+        "solomonida-andreeva-birth1852-candidate",
+        "gulyaev-vasily-solomonida-marriage1872-candidate",
+        "solomonida-soldier-wife-1877",
+        "gulyaeva-natalya-birth-1876"
+      ]
+    },
+    {
+      "from": "zuev-kirik-konstantinovich-manzura",
+      "to": "zueva-anastasiya-ilinichna-manzura",
+      "type": "spouse",
+      "status": "confirmed",
+      "origin": "archive",
+      "confidence": "high",
+      "visualDash": false,
+      "label": "Метрический брак 12.07.1842 ст. ст.",
+      "evidence": [
+        "zuev-kirik-anastasiya-marriage1842"
+      ]
+    },
+    {
+      "from": "pablutskikh-ilya-matveevich-1842",
+      "to": "zueva-anastasiya-ilinichna-manzura",
+      "type": "parent",
+      "status": "confirmed",
+      "origin": "archive",
+      "confidence": "high",
+      "visualDash": false,
+      "label": "Прямо назван отцом невесты в её брачной метрике 1842 года; точное чтение фамилии уточняется.",
+      "evidence": [
+        "zuev-kirik-anastasiya-marriage1842"
       ]
     }
   ],
@@ -44605,7 +45012,7 @@
       "id": "gulyaeva-natalya-birth-1876",
       "kind": "archive",
       "title": "ГАИО 50/9/486 ск257 №82 · Наталья Гуляева",
-      "note": "13.08.1876 ст.ст., крещена15.08. Манзурской слободы крестьянин, сданный в 1876 году в солдаты Тимофей Иванов Гуляев и законная жена Саломонида Иванова.",
+      "note": "13.08.1876 ст.ст., крещена15.08. Манзурской слободы крестьянин, сданный в 1876 году в солдаты Тимофей Иванов Гуляев и законная жена Саломонида Иванова. Восприемница — «Аргунской деревни крестьянская жена Іустина Варѳоломѣева Андрѣева»; степень родства не указана. Оригинал перечитан визуально.",
       "url": "https://ya.ru/archive/catalog/a1ebb125-e786-4c88-9762-cb82e5d6120c/257"
     },
     {
@@ -44757,8 +45164,8 @@
     {
       "id": "family-khomutovo-street-level-20261227",
       "kind": "family",
-      "title": "Семейное свидетельство о проживании в Хомутово · 27.12.2026",
-      "note": "По сообщению Кирилла, Ирина и Анатолий связаны с главной улицей Ленина в Хомутово. На публичной карте допустима только обобщённая привязка к улице, без номера дома и точных координат жилища."
+      "title": "Семейное свидетельство о проживании в Куде · уточнено 27.12.2026",
+      "note": "Кирилл подтвердил: Ирина и Анатолий живут в деревне Куда, на улице Ленина. На публичной карте только обобщённая привязка к улице, без номера дома и точных координат жилища."
     },
     {
       "id": "zuev-alexander-godfather-1903",
@@ -44799,6 +45206,44 @@
       "kind": "family",
       "title": "Семейное уточнение о внучке Ульяны Карцевой · 27.12.2026",
       "note": "Кирилл сообщил, что Ульяна Карцева (в обиходе Нина), сестра Михаила Парфёнова, была бабушкой Натальи Труфановой. Через какого ребёнка проходит связь, пока не установлено."
+    },
+    {
+      "id": "family-zuev-gulyaev-parents-20261228",
+      "kind": "family",
+      "title": "Подтверждение родителей Варвары и Александра · 28.12.2026",
+      "note": "Бабушка Ирина через Кирилла подтвердила родителей Варвары Тимофеевны Гуляевой — Тимофея Ивановича и Соломонию Ивановну — и Александра Васильевича Зуева — Василия Кириаковича и Матрону Яковлевну Корнилову. Это согласуется с браком1910 и с метриками рождения и брака родителей. Более ранние поколения требуют отдельной проверки."
+    },
+    {
+      "id": "family-martyshenko-military-confirmed-20261228",
+      "kind": "family",
+      "title": "Подтверждение личности Константина Дмитриевича по наградам · 28.12.2026",
+      "note": "Бабушка Ирина подтвердила, что Константин Дмитриевич Мартышенко из наградных документов, 1916 года рождения, именно их родственник; по её рассказу прошёл всю войну от начала до конца. Военные документы подтверждают отдельные события; непрерывная служба и послевоенная судьба пока не подтверждены отдельным послужным списком."
+    },
+    {
+      "id": "family-zuev-solovki-20261228",
+      "kind": "family",
+      "title": "Семейное свидетельство о судьбе Александра Зуева · 28.12.2026",
+      "note": "Кирилл сообщил, что Александр Васильевич Зуев был расстрелян на Соловецких островах. Архивный документ, дата, правовое основание и конкретное место пока не установлены."
+    },
+    {
+      "id": "family-litvinov-parents-confirmed-20261227",
+      "kind": "family",
+      "title": "Семейное подтверждение родителей бабушки Галины · 27.12.2026",
+      "note": "Кирилл подтвердил: Литвиновы — родители его бабушки по отцовской линии, жили в Лушниково, Тальменский район Алтайского края. Это подтверждает семейную ветку Прокопия Семёновича и Феоктисы Егоровны; подтверждение не относится ко всем архивным однофамильцам."
+    },
+    {
+      "id": "zuev-kirik-anastasiya-marriage1842",
+      "kind": "archive",
+      "title": "ГАИО 50/9/3 ск87 · брак Кирика Зуева и Анастасии Ильиной, 1842",
+      "url": "https://ya.ru/archive/catalog/814fdab6-3ca0-4264-81d4-d2451d122053/87",
+      "note": "12.07.1842 ст. ст. (24.07 н. ст.), брак Кирика Константинова Зуева из Манзурской слободы, 21 год, и девицы Анастасии Ильиной, 20 лет, дочери крестьянина из поселенцов Ильи Матфеева Паблуцких. Фамилия прочитана предварительно как Паблуцких; возможен вариант Павлуцких. Визуально сверено, номер строки плохо читаем."
+    },
+    {
+      "id": "pavlutskikh-surname1842-variant",
+      "kind": "archive",
+      "title": "ГАИО 50/9/3 ск17 · вариант написания Павлуцких, 1842",
+      "url": "https://ya.ru/archive/catalog/814fdab6-3ca0-4264-81d4-d2451d122053/17",
+      "note": "В этой же метрической книге крестный Лука Артемьев Павлуцких. Подтверждает местное употребление написания Павлуцких; родство Луки с Ильёй не установлено."
     }
   ]
 }
