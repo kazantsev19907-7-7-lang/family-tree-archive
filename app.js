@@ -406,7 +406,19 @@
       for(const l of laneKeys){const d=shift.get(l),rs=byLane(l);bounds.set(l,{lo:Math.min(...rs.map(r=>r.lo))+d,hi:Math.max(...rs.map(r=>r.hi))+d});}
       ww=Math.max(...pos.values())+nw/2+pad;
     }
-    const ordered=rows.map((_,ri)=>laneKeys.flatMap(l=>buckets[ri].get(l).flatMap(idsOf)));
+    // Keep these paternal collateral families below their recorded parents, not beside the root.
+    // Move only isolated units into free space: other cards, links and lineage tones remain unchanged.
+    const locallyPlaced=new Set();
+    if(!detached){
+      const moveBelow=(id,x)=>{const u=unitByID.get(id);if(!u||u.ids.length!==1||!Number.isFinite(x))return false;const row=rows[u.row],free=row.every(p=>p.id===id||Math.abs(pos.get(p.id)-x)>=nw+cardGap-0.01);if(!free)return false;pos.set(id,x);locallyPlaced.add(id);return true;};
+      const alex=pos.get("aleksandr-udartsev"),vlad=pos.get("vladimir-kazantsev"),gal=pos.get("galina");
+      if(Number.isFinite(alex))moveBelow("maxim-udartsev-family",alex);
+      if(Number.isFinite(vlad)||Number.isFinite(gal)){
+        const x=Number.isFinite(vlad)?vlad:gal;
+        if(moveBelow("sergey-uncle",x))moveBelow("sergey-children",x);
+      }
+    }
+    const ordered=rows.map((_,ri)=>laneKeys.flatMap(l=>buckets[ri].get(l).flatMap(idsOf)).sort((a,b)=>pos.get(a)-pos.get(b)));
 
     // Keep household placement unchanged, but never let a possible identity projection
     // share any drawn segment with an ordinary relationship. Each visual class gets its
@@ -542,7 +554,7 @@
     // Keep question marks away from the little crossing gaps.
     for(const e of edgeList.filter(diagramQuestion)){const h=mergedCuts.get([e.routeId,true,e.qy].join("|"))||[];if(h.some(r=>e.qx>=r[0]-8&&e.qx<=r[1]+8))e.qx+=26;}
     edgeList.sort((a,b)=>a.i-b.i);
-    const laneRows=laneKeys.map(l=>[l,rows.map((_,ri)=>{const ids=buckets[ri].get(l).flatMap(idsOf);if(!ids.length)return null;return {row:ri,lo:Math.min(...ids.map(id=>coords.get(id).x)),hi:Math.max(...ids.map(id=>coords.get(id).x+nw)),y:rowY[ri]};}).filter(Boolean)]);
+    const laneRows=laneKeys.map(l=>[l,rows.map((_,ri)=>{const ids=buckets[ri].get(l).flatMap(idsOf).filter(id=>!locallyPlaced.has(id));if(!ids.length)return null;return {row:ri,lo:Math.min(...ids.map(id=>coords.get(id).x)),hi:Math.max(...ids.map(id=>coords.get(id).x+nw)),y:rowY[ri]};}).filter(Boolean)]);
     const householdGroups=allClusters.filter(c=>idsOf(c).length>1).map(c=>{const ids=idsOf(c),first=coords.get(ids[0]),last=coords.get(ids.at(-1)),tones=ids.map(id=>toneOf(people.get(id),detached,lanes)),tone=tones.every(t=>t===tones[0])?tones[0]:"core";return {x:first.x-17,y:first.y-14,w:last.x+nw-first.x+34,h:nh+28,title:"Семейная группа",tone,level:levels[c.row]};});
     const busCrossings=(()=>{let n=0;for(const a of drawingBuses)for(const b of drawingBuses)if(a.id<b.id&&a.row===b.row&&!a.parents.some(p=>b.parents.includes(p))){for(const c of a.children)for(const d of b.children)if(c!==d&&(a.cx-b.cx)*(pos.get(c)-pos.get(d))<0)n++;}return n;})();
     return {ww,height,coords,edges:edgeList,levels,rowY,rowTop,rowEnd,ordered,nw,nh,leftLabel,detached,householdGroups,cost:bestCost,busCrossings,buses:drawingBuses,lanes:[...bounds],laneRows,branchLanes:lanes,crossingGaps:crossings.size,overlapFallbacks:overlaps.length};
