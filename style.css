@@ -377,3 +377,9 @@ body{background:linear-gradient(180deg,#f7f1e7 0,#f2ecdf 100%);color:var(--ink)}
 /* Profile previews from newspaper and memorial images; originals stay intact. */
 .profile-portrait-open .profile-portrait-crop.alexandra-newspaper img{object-view-box:inset(0% 54% 26% 0%);object-position:center top}
 .profile-portrait-open .profile-portrait-crop.konstantin-memorial img{object-view-box:inset(10% 12% 35% 12%);object-position:center top}
+
+/* Prunkin family originals: individual profiles crop only the displayed portrait, never the source. */
+.profile-portrait-open .profile-portrait-crop.prunkina-lyubov img{object-view-box:inset(0% 36% 10% 34%);object-position:center top}
+.profile-portrait-open .profile-portrait-crop.prunkin-alexander img{object-view-box:inset(5% 52% 40% 13%);object-position:center top}
+.profile-portrait-open .profile-portrait-crop.prunkin-yuri img{object-view-box:inset(44% 44% 14% 34%);object-position:center top}
+.profile-portrait-open .profile-portrait-crop.prunkin-vladimir img{object-view-box:inset(55% 78% 6% 2%);object-position:center top}
