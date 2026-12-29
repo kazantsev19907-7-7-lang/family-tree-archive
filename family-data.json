@@ -21017,7 +21017,16 @@
         }
       ],
       "birth": "22.02.1914",
-      "death": "ок. 1992"
+      "death": "ок. 1992",
+      "documents": [
+        {
+          "kind": "portrait",
+          "title": "Валентина Александровна Зуева — семейная фотография",
+          "src": "docs/zueva-valentina-family-portrait.png",
+          "caption": "Семейная фотография из личного архива; личность указана Кириллом.",
+          "crop": "valentina"
+        }
+      ]
     },
     {
       "id": "kozongov-alexandra-1849",

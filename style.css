@@ -370,3 +370,6 @@ body{background:linear-gradient(180deg,#f7f1e7 0,#f2ecdf 100%);color:var(--ink)}
 .profile-portrait-open .profile-portrait-crop img{position:absolute;width:100%;height:100%;object-fit:cover;object-view-box:inset(36% 34% 26% 27%);object-position:center;background:none;border-radius:0}
 @media(max-width:600px){.profile-portrait-crop{height:111px}}
 @media(max-width:350px){.profile-portrait-crop{height:146px}}
+
+/* Valentina: portrait heading frames the face; the full family photograph remains accessible. */
+.profile-portrait-open .profile-portrait-crop.valentina img{object-view-box:inset(0% 12% 48% 10%);object-position:center top}
