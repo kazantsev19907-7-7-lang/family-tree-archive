@@ -348,27 +348,19 @@ body{background:linear-gradient(180deg,#f7f1e7 0,#f2ecdf 100%);color:var(--ink)}
 /* Parents and children in the central household keep neutral connectors. */
 .ped-edge.tone-core.type-parent[data-from="svetlana"],.ped-edge.tone-core.type-parent[data-from="viktor"]{stroke:#827b70}
 
-/* V154: semantic family labels, independent from scaled cards. */
+/* V155: quiet, anchored family text; no plates, leaders or displaced labels. */
 .desktop-chart,.detached-chart{position:relative;}
-.ped-lane-caption{display:flex;flex-direction:column;gap:2px;text-transform:none;letter-spacing:0;padding:4px 9px;border-radius:4px;line-height:1.10;}
-.ped-lane-caption strong{font:650 1.08rem/1.12 var(--serif);white-space:nowrap;}
-.ped-lane-caption small{font:600 .76rem/1.1 var(--sans);color:#75674c;white-space:nowrap;}
+.ped-lane-caption,.ped-village-title,.ped-history-title,.ped-candidate-title{border:0!important;background:none!important;box-shadow:none!important;padding:0!important;display:flex;flex-direction:column;gap:2px;text-transform:none;letter-spacing:0;line-height:1.10;}
+.ped-candidate-title strong,.ped-history-title strong,.ped-village-title strong,.ped-lane-caption strong{font:650 24px/1.13 var(--serif);white-space:nowrap;}
+.ped-candidate-title small,.ped-history-title small,.ped-village-title small,.ped-lane-caption small{font:500 16px/1.15 var(--sans);color:#75674c;white-space:nowrap;}
 .detached-family-place{display:block;color:#71613f;font-size:.78rem;margin-bottom:3px;}
 .semantic-overview .ped-village-title,.semantic-overview .ped-history-title,.semantic-overview .ped-candidate-title,.semantic-overview .ped-lane-caption,.semantic-overview .ped-lane-title{visibility:hidden;}
 .ped-overview-labels{position:absolute;inset:0;pointer-events:none;z-index:4;overflow:hidden;}
 .ped-overview-labels[hidden]{display:none;}
-.ped-overview-leaders{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;pointer-events:none;}
-.ped-overview-leaders path{fill:none;stroke:#91784b;stroke-width:1.15;stroke-opacity:.72;stroke-dasharray:3 2;}
-.ped-overview-leaders circle{fill:#91784b;stroke:#fbf6ea;stroke-width:1;}
-.ped-overview-label{position:absolute;pointer-events:auto;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:2px;min-width:0;overflow:hidden;padding:5px 9px;background:#fff9edee;color:#4b4030;border:1px solid #c7b692;border-left:3px solid #9a8055;border-radius:6px;box-shadow:0 2px 6px #48321324;cursor:pointer;text-align:left;touch-action:manipulation;}
-.ped-overview-label strong,.ped-overview-label small{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;}
-.ped-overview-label strong{font:700 15px/1.12 var(--sans);color:inherit;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow-wrap:anywhere;}
-.ped-overview-label small{font:500 11px/1.15 var(--sans);color:#736143;white-space:nowrap;}
-.ped-overview-label:hover,.ped-overview-label:focus-visible{outline:2px solid currentColor;outline-offset:1px;background:#fffdf6;}
-.ped-overview-label.tone-paternal-gf{border-left-color:#3f6849;color:#3f6849}.ped-overview-label.tone-paternal-gm{border-left-color:#718d51;color:#50683a}.ped-overview-label.tone-maternal-gf{border-left-color:#76513e;color:#76513e}.ped-overview-label.tone-maternal-gm{border-left-color:#aa7448;color:#80502d}.ped-overview-label.tone-paternal-bio{border-left-color:#71848a;color:#506770}.ped-overview-label.tone-history{border-left-color:#71969c;color:#355862;}
-@media(max-width:620px){.ped-overview-label{padding:4px 6px;gap:2px}.ped-overview-label strong{font-size:13px}.ped-overview-label small{font-size:10px;}.ped-overview-labels{z-index:4;}}
+.ped-overview-label{position:absolute;text-align:center;pointer-events:none;color:#4b4030;background:none;border:0;box-shadow:none;white-space:nowrap;}
+.ped-overview-label strong,.ped-overview-label small{display:block;white-space:nowrap;}
+.ped-overview-label strong{font:700 11px/1.12 var(--sans);color:inherit;}
+.ped-overview-label small{font:500 9px/1.13 var(--sans);color:#75674c;}
+.ped-overview-label.tone-paternal-gf{color:#3f6849}.ped-overview-label.tone-paternal-gm{color:#50683a}.ped-overview-label.tone-maternal-gf{color:#76513e}.ped-overview-label.tone-maternal-gm{color:#80502d}.ped-overview-label.tone-paternal-bio{color:#506770}.ped-overview-label.tone-history{color:#355862;}
+@media(max-width:620px){.ped-overview-label strong{font-size:10px}.ped-overview-label small{font-size:8px;}}
 @media print{.ped-overview-labels{display:none!important}.semantic-overview .ped-village-title,.semantic-overview .ped-history-title,.semantic-overview .ped-candidate-title,.semantic-overview .ped-lane-caption{visibility:visible;}}
-
-.ped-overview-label strong,.ped-overview-label small{flex-shrink:0;}
-.ped-candidate-title strong,.ped-history-title strong,.ped-village-title strong,.ped-lane-caption strong{font-size:24px;line-height:1.13;}
-.ped-candidate-title small,.ped-history-title small,.ped-village-title small,.ped-lane-caption small{font-size:16px;line-height:1.15;}
