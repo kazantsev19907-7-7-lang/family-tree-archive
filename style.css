@@ -383,3 +383,10 @@ body{background:linear-gradient(180deg,#f7f1e7 0,#f2ecdf 100%);color:var(--ink)}
 .profile-portrait-open .profile-portrait-crop.prunkin-alexander img{object-view-box:inset(5% 52% 40% 13%);object-position:center top}
 .profile-portrait-open .profile-portrait-crop.prunkin-yuri img{object-view-box:inset(44% 44% 14% 34%);object-position:center top}
 .profile-portrait-open .profile-portrait-crop.prunkin-vladimir img{object-view-box:inset(55% 78% 6% 2%);object-position:center top}
+
+/* Kazantsev–Litvinov–Prunkin group: original preserved; frame only named family members. */
+.profile-portrait-open .profile-portrait-crop.family-sergey img{object-view-box:inset(19% 61% 66% 30%);object-position:center top}
+.profile-portrait-open .profile-portrait-crop.family-viktor img{object-view-box:inset(14% 46% 70% 45%);object-position:center top}
+.profile-portrait-open .profile-portrait-crop.family-vladimir img{object-view-box:inset(38% 72% 44% 17%);object-position:center top}
+.profile-portrait-open .profile-portrait-crop.family-feoktisa img{object-view-box:inset(37% 56% 45% 34%);object-position:center top}
+.profile-portrait-open .profile-portrait-crop.family-galina img{object-view-box:inset(40% 47% 42% 42%);object-position:center top}
