@@ -29990,9 +29990,10 @@
       "role": "Ново-Покровская · архивная семья",
       "branch": "unknown",
       "status": "documented",
-      "bio": "Отец Анны по метрической записи 1916; фамилия вероятнее Мартыненко (н, не подчёркнутая ш), сравнение с другим актом требует осторожности. Родство с Мартышенко из Хогота не доказано.",
+      "bio": "Отец Анны по метрической записи 1916; фамилия вероятнее Мартыненко (н, не подчёркнутая ш), сравнение с другим актом требует осторожности. Родство с Мартышенко из Хогота не доказано. Также отец ребёнка Анны(?) в записи 1914, отдельной от Анны1916.",
       "evidence": [
-        "gano-novopokrovskaya-trofim-martynenko-anna1916"
+        "gano-novopokrovskaya-trofim-martynenko-anna1916",
+        "gano-v143-martynenko-anna1914"
       ],
       "researchGroup": "historical_Ново-Покровская",
       "confidence": "medium",
@@ -30006,9 +30007,10 @@
       "role": "Ново-Покровская · архивная семья",
       "branch": "unknown",
       "status": "documented",
-      "bio": "Законная жена Трофима Павлова, мать Анны; в записи Вирвара/Варвара Яковлева. Девичья фамилия неизвестна. Родство с семьёй Кирилла не установлено.",
+      "bio": "Законная жена Трофима Павлова, мать Анны; в записи Вирвара/Варвара Яковлева. Девичья фамилия неизвестна. Родство с семьёй Кирилла не установлено. Также мать ребёнка Анны(?) в записи 1914. Дети 1914 и 1916 не объединены.",
       "evidence": [
-        "gano-novopokrovskaya-trofim-martynenko-anna1916"
+        "gano-novopokrovskaya-trofim-martynenko-anna1916",
+        "gano-v143-martynenko-anna1914"
       ],
       "researchGroup": "historical_Ново-Покровская",
       "confidence": "high",
@@ -30039,10 +30041,11 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_Ново-Покровская",
-      "bio": "Отец Григория и Дарии по метрическим актам 1915 и 1917. Отчество совпадает с Трофимом Павловым, но родство не доказано. Родство с семьёй Кирилла не установлено.",
+      "bio": "Отец Григория и Дарии по метрическим актам 1915 и 1917. Отчество совпадает с Трофимом Павловым, но родство не доказано. Родство с семьёй Кирилла не установлено. Вероятно также отец Якова по поздней приписке к записи 1913.",
       "evidence": [
         "gano-novopokrovskaya-filipp-martynenko-grigoriy1915",
-        "gano-novopokrovskaya-filipp-martynenko-dariya1917"
+        "gano-novopokrovskaya-filipp-martynenko-dariya1917",
+        "gano-v143-martynenko-yakov1913"
       ]
     },
     {
@@ -30053,10 +30056,11 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_Ново-Покровская",
-      "bio": "Законная жена Филиппа Павлова, мать Григория и Дарии. Девичья фамилия неизвестна. Родство с семьёй Кирилла не установлено.",
+      "bio": "Законная жена Филиппа Павлова, мать Григория и Дарии. Девичья фамилия неизвестна. Родство с семьёй Кирилла не установлено. Вероятно также мать Якова по поздней приписке к записи 1913.",
       "evidence": [
         "gano-novopokrovskaya-filipp-martynenko-grigoriy1915",
-        "gano-novopokrovskaya-filipp-martynenko-dariya1917"
+        "gano-novopokrovskaya-filipp-martynenko-dariya1917",
+        "gano-v143-martynenko-yakov1913"
       ]
     },
     {
@@ -30090,6 +30094,372 @@
       ],
       "birth": "29.03.1917",
       "dateNote": "16.03.1917 ст.ст. = 29.03 н.ст.; крещение 18.03 ст.ст."
+    },
+    {
+      "id": "novotroitskoye-ivan-matveevich-udartsev-1924",
+      "name": "Иван Матвеевич Ударцев",
+      "role": "Ново-Троицкое · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Троицкое",
+      "bio": "30 лет, сельское хозяйство, вступил в четвёртый брак 06.03.1924; предыдущие супруги не установлены. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-udartsev-ivan-marriage1924"
+      ],
+      "birth": "ок. 1893–1894"
+    },
+    {
+      "id": "anisimovo-khristiniya-ivanovna-udartseva-1924",
+      "name": "Христиния Ивановна Ударцева (Ехланова?/Евланова?)",
+      "role": "Анисимово · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_Ново-Троицкое",
+      "bio": "22 года, девица, первый брак с Иваном Матвеевичем Ударцевым; избрана фамилия Ударцевы. Девичья фамилия и чтение населенного пункта предварительные. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-udartsev-ivan-marriage1924"
+      ],
+      "birth": "ок. 1901–1902"
+    },
+    {
+      "id": "kamenevo-darya-vasilyevna-udartseva-1924",
+      "name": "Дарья Васильевна Сотникова (Ударцева)",
+      "role": "Каменево · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Каменево",
+      "bio": "18 лет, первый брак с Трофимом Сотниковым. В 1924 жила в Каменево; кто из Василиев Ударцевых был отцом, не установлено. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-udartseva-darya-marriage1924"
+      ],
+      "birth": "ок. 1905–1906"
+    },
+    {
+      "id": "mostovka-trofim-vasilyevich-sotnikov-1924",
+      "name": "Трофим Васильевич Сотников",
+      "role": "Мостовка (?) · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_Каменево",
+      "bio": "1902 г.р., холост до брака с Дарьей Васильевной Ударцевой; название места предварительное. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-udartseva-darya-marriage1924"
+      ],
+      "birth": "1902"
+    },
+    {
+      "id": "lush-karp-alekseevich-aksenov-1924",
+      "name": "Карп Алексеевич Аксенов",
+      "role": "Лушниково · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Родился в 1903 г., женился 27.02.1924. Подписался за него Литвинов; среди свидетелей Бутарев. Это не доказательство родства; отец не идентифицирован. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-aksenov-karp-marriage1924"
+      ],
+      "birth": "1903"
+    },
+    {
+      "id": "yarki-nadezhda-arkhipovna-aksenova-1924",
+      "name": "Надежда Архиповна Аксенова (Плотникова)",
+      "role": "Ярки · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "18 лет, первый брак с Карпом Алексеевичем Аксеновым; избрана фамилия Аксеновы. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-aksenov-karp-marriage1924"
+      ],
+      "birth": "ок. 1905–1906"
+    },
+    {
+      "id": "lush-ivan-karpovich-butarev-1924",
+      "name": "Иван Карпович Бутарев",
+      "role": "Лушниково · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Житель Лушниково, заявил о смерти ребёнка 17.09.1924; не назван его отцом. Возможная связь с Карпом Дмитриевичем Бутаревым ~1879 по имени отца не доказана. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-butarev-ivan-death-informant1924"
+      ]
+    },
+    {
+      "id": "kamenevo-vera-udartseva-1924",
+      "name": "Вера Ударцева",
+      "role": "Каменево · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Каменево",
+      "bio": "Умерла в 6 месяцев от тифа; имя отца не названо. Не считать родственницей Дарьи Васильевны лишь по селу. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-udartseva-vera-death1924"
+      ],
+      "birth": "ок. октябрь 1923",
+      "death": "23.04.1924"
+    },
+    {
+      "id": "lush-paraskovya-litvinova-death1924",
+      "name": "Парасковья Литвинова",
+      "role": "Лушниково · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Вдова, 70 лет, умерла в Лушниково; сын Михаил Захарьев прямо указан. Имя мужа неизвестно. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-litvinova-paraskovya-death1924"
+      ],
+      "birth": "ок. 1853–1854",
+      "death": "01.08.1924"
+    },
+    {
+      "id": "lush-mikhail-zakharyev-litvinov-1924",
+      "name": "Михаил Захарьевич Литвинов",
+      "role": "Лушниково · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Сын умершей Парасковьи по акту 1924, житель Лушниково, неграмотный. Не объединён с Михаилом Захариевичем ~1861: его мать Евдокия Ивановна, возраст Парасковьи несовместим с биологическим материнством. Возможна мачеха/разговорное «сын», либо одноимённый человек. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-litvinova-paraskovya-death1924"
+      ]
+    },
+    {
+      "id": "lush-ivan-semenovich-litvinov-1924",
+      "name": "Иван Семёнович Литвинов",
+      "role": "Лушниково · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "22 года в акте рождения сына Василия. Отчество сокращено «Сем.». Возможно тот же Иван 15 лет из хозяйства Семёна Егоровича 1917; связь пока не установлена. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-litvinov-vasiliy-birth1924"
+      ],
+      "birth": "ок. 1901–1902"
+    },
+    {
+      "id": "lush-aleksandra-m-litvinova-1924",
+      "name": "Александра М. Литвинова",
+      "role": "Лушниково · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "18 лет, супруга Ивана Семёновича, мать Василия. Отчество лишь «М.», девичья фамилия неизвестна. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-litvinov-vasiliy-birth1924"
+      ],
+      "birth": "ок. 1905–1906"
+    },
+    {
+      "id": "lush-vasiliy-ivanovich-litvinov-1924",
+      "name": "Василий Иванович Литвинов",
+      "role": "Лушниково · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Родился 20.04.1924; третий ребенок у родителей, второй из живых. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-litvinov-vasiliy-birth1924"
+      ],
+      "birth": "20.04.1924"
+    },
+    {
+      "id": "bezmen-aleksey-grigorievich-aksenov-1924",
+      "name": "Алексей Григорьевич Аксенов",
+      "role": "Безменово · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Безменова",
+      "bio": "25 лет, с/х; отец Ивана по акту 1924, отчество сокращено «Гр.». Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-aksenov-ivan-birth1924"
+      ],
+      "birth": "ок. 1898–1899"
+    },
+    {
+      "id": "bezmen-elisaveta-m-aksenova-1924",
+      "name": "Елисавета М. Аксенова",
+      "role": "Безменово · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Безменова",
+      "bio": "26 лет, домохозяйка, супруга Алексея, мать Ивана; отчество сокращено, девичья фамилия неизвестна. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-aksenov-ivan-birth1924"
+      ],
+      "birth": "ок. 1897–1898"
+    },
+    {
+      "id": "bezmen-ivan-alekseevich-aksenov-1924",
+      "name": "Иван Алексеевич Аксенов",
+      "role": "Безменово · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Безменова",
+      "bio": "Род. 29.05.1924; пятый ребенок, второй из живых. Независимой информации о тождестве с родственником Кирилла нет. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-aksenov-ivan-birth1924"
+      ],
+      "birth": "29.05.1924"
+    },
+    {
+      "id": "novopokrovskaya-nikolay-grigorievich-martyshin",
+      "name": "Николай Григорьевич Мартышин",
+      "role": "Ново-Покровская · архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Покровская",
+      "bio": "Крестьянин Ново-Покровской. В 1910, 1913, 1915 и 1917 отец детей с супругой Параскевой Фроловой; смерть двоих детей в марте 1914. Фамилия Мартышин (не Мартыненко). Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-martyshin-twins1910",
+        "gano-v143-martyshin-afanasiy1913",
+        "gano-v143-martyshin-afanasiy-lyubov-death1914",
+        "gano-v143-martyshin-mikhail1915",
+        "gano-v143-martyshin-natalia1917"
+      ]
+    },
+    {
+      "id": "novopokrovskaya-paraskeva-frolovna-martyshina",
+      "name": "Параскева Фроловна Мартышина",
+      "role": "Ново-Покровская · архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Покровская",
+      "bio": "Законная жена Николая Григорьева; мать близнецов Веры и Любови, Афанасия, Михаила и Наталии. Девичья фамилия неизвестна. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-martyshin-twins1910",
+        "gano-v143-martyshin-afanasiy1913",
+        "gano-v143-martyshin-mikhail1915",
+        "gano-v143-martyshin-natalia1917"
+      ]
+    },
+    {
+      "id": "novopokrovskaya-martyshin-vera1910",
+      "name": "Вера Николаевна Мартышина",
+      "role": "Ново-Покровская · архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Покровская",
+      "bio": "Близнец Любови. Дальнейшая судьба неизвестна. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-martyshin-twins1910"
+      ],
+      "birth": "31.08.1910",
+      "dateNote": "18.08.1910 ст.ст.; крещение 22.08."
+    },
+    {
+      "id": "novopokrovskaya-martyshin-lyubov1910",
+      "name": "Любовь Николаевна Мартышина",
+      "role": "Ново-Покровская · архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Покровская",
+      "bio": "Близнец Веры. Умерла от коклюша, по акту смерти 4 года; совпадают имя, отец, деревня, возраст близок. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-martyshin-twins1910",
+        "gano-v143-martyshin-afanasiy-lyubov-death1914"
+      ],
+      "birth": "31.08.1910",
+      "death": "08.04.1914",
+      "dateNote": "18.08.1910 и 26.03.1914 ст.ст.; погребение 29.03.1914 ст.ст."
+    },
+    {
+      "id": "novopokrovskaya-martyshin-afanasiy1913",
+      "name": "Афанасий Николаевич Мартышин",
+      "role": "Ново-Покровская · архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Покровская",
+      "bio": "Сын Николая и Параскевы. Умер от коклюша; в акте смерти 1½ года, отдельный ребёнок (не Любовь). Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-martyshin-afanasiy1913",
+        "gano-v143-martyshin-afanasiy-lyubov-death1914"
+      ],
+      "birth": "30.01.1913",
+      "death": "10.04.1914",
+      "dateNote": "17.01.1913 и 28.03.1914 ст.ст.; погребение 29.03.1914 ст.ст."
+    },
+    {
+      "id": "novopokrovskaya-martyshin-mikhail1915",
+      "name": "Михаил Николаевич Мартышин",
+      "role": "Ново-Покровская · архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Покровская",
+      "bio": "Сын Николая и Параскевы по записи 1915. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-martyshin-mikhail1915"
+      ],
+      "birth": "24.02.1915",
+      "dateNote": "11.02.1915 ст.ст., крещение 15.02."
+    },
+    {
+      "id": "novopokrovskaya-martyshin-natalia1917",
+      "name": "Наталия Николаевна Мартышина",
+      "role": "Ново-Покровская · архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Покровская",
+      "bio": "Дочь Николая и Параскевы по записи 1917. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-martyshin-natalia1917"
+      ],
+      "birth": "25.08.1917",
+      "dateNote": "12.08.1917 ст.ст., крещение 03.09."
+    },
+    {
+      "id": "novopokrovskaya-anna-trofimovna-martynenko-1914",
+      "name": "Анна(?) Трофимовна Мартыненко",
+      "role": "Ново-Покровская · архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_Ново-Покровская",
+      "bio": "Дочь Трофима Павлова и Варвары Яковлевой; имя в оригинале частично залито чернилами. Отдельная запись, рождение в 1914, не объединять с Анной1916. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-martynenko-anna1914"
+      ],
+      "birth": "21.09.1914",
+      "dateNote": "08.09.1914 ст.ст."
+    },
+    {
+      "id": "novopokrovskaya-yakov-filippovich-martynenko-1912",
+      "name": "Яков Филиппович Мартыненко",
+      "role": "Ново-Покровская · архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_Ново-Покровская",
+      "bio": "Крещён 16.01.1913 ст.ст., родители вписаны позднее синими чернилами. Вероятно сын той же пары, что Григорий1915 и Дария1917. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v143-martynenko-yakov1913"
+      ],
+      "birth": "декабрь 1912 (ст.ст.)",
+      "dateNote": "День рождения неясен; не назначен точный день. Крещение 29.01.1913 н.ст."
     }
   ],
   "relationships": [
@@ -43652,6 +44022,311 @@
         "gano-novopokrovskaya-filipp-martynenko-dariya1917"
       ],
       "label": "Родитель по метрической записи."
+    },
+    {
+      "from": "novotroitskoye-ivan-matveevich-udartsev-1924",
+      "to": "anisimovo-khristiniya-ivanovna-udartseva-1924",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-udartsev-ivan-marriage1924"
+      ],
+      "label": "Брак 06.03.1924: четвёртый у жениха, первый у невесты."
+    },
+    {
+      "from": "kamenevo-darya-vasilyevna-udartseva-1924",
+      "to": "mostovka-trofim-vasilyevich-sotnikov-1924",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-udartseva-darya-marriage1924"
+      ],
+      "label": "Брак №185, вероятно 24.02.1924, оба впервые."
+    },
+    {
+      "from": "lush-karp-alekseevich-aksenov-1924",
+      "to": "yarki-nadezhda-arkhipovna-aksenova-1924",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-aksenov-karp-marriage1924"
+      ],
+      "label": "Брак 27.02.1924, оба впервые."
+    },
+    {
+      "from": "lush-paraskovya-litvinova-death1924",
+      "to": "lush-mikhail-zakharyev-litvinov-1924",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-litvinova-paraskovya-death1924"
+      ],
+      "label": "В акте прямо назван сыном умершей; биологическое родство не проверено."
+    },
+    {
+      "from": "lush-ivan-semenovich-litvinov-1924",
+      "to": "lush-aleksandra-m-litvinova-1924",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-litvinov-vasiliy-birth1924"
+      ],
+      "label": "Родители состоят в браке."
+    },
+    {
+      "from": "lush-ivan-semenovich-litvinov-1924",
+      "to": "lush-vasiliy-ivanovich-litvinov-1924",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-litvinov-vasiliy-birth1924"
+      ],
+      "label": "Отец по записи о рождении."
+    },
+    {
+      "from": "lush-aleksandra-m-litvinova-1924",
+      "to": "lush-vasiliy-ivanovich-litvinov-1924",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-litvinov-vasiliy-birth1924"
+      ],
+      "label": "Мать по записи о рождении."
+    },
+    {
+      "from": "bezmen-aleksey-grigorievich-aksenov-1924",
+      "to": "bezmen-elisaveta-m-aksenova-1924",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-aksenov-ivan-birth1924"
+      ],
+      "label": "Родители состоят в браке."
+    },
+    {
+      "from": "bezmen-aleksey-grigorievich-aksenov-1924",
+      "to": "bezmen-ivan-alekseevich-aksenov-1924",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-aksenov-ivan-birth1924"
+      ],
+      "label": "Отец по записи о рождении."
+    },
+    {
+      "from": "bezmen-elisaveta-m-aksenova-1924",
+      "to": "bezmen-ivan-alekseevich-aksenov-1924",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-aksenov-ivan-birth1924"
+      ],
+      "label": "Мать по записи о рождении."
+    },
+    {
+      "from": "novopokrovskaya-nikolay-grigorievich-martyshin",
+      "to": "novopokrovskaya-paraskeva-frolovna-martyshina",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-martyshin-twins1910",
+        "gano-v143-martyshin-afanasiy1913",
+        "gano-v143-martyshin-mikhail1915",
+        "gano-v143-martyshin-natalia1917"
+      ],
+      "label": "Законные супруги по метрическим книгам."
+    },
+    {
+      "from": "novopokrovskaya-nikolay-grigorievich-martyshin",
+      "to": "novopokrovskaya-martyshin-vera1910",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-martyshin-twins1910"
+      ],
+      "label": "Отец по записи."
+    },
+    {
+      "from": "novopokrovskaya-paraskeva-frolovna-martyshina",
+      "to": "novopokrovskaya-martyshin-vera1910",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-martyshin-twins1910"
+      ],
+      "label": "Мать по записи о рождении."
+    },
+    {
+      "from": "novopokrovskaya-nikolay-grigorievich-martyshin",
+      "to": "novopokrovskaya-martyshin-lyubov1910",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-martyshin-twins1910",
+        "gano-v143-martyshin-afanasiy-lyubov-death1914"
+      ],
+      "label": "Отец по записи."
+    },
+    {
+      "from": "novopokrovskaya-paraskeva-frolovna-martyshina",
+      "to": "novopokrovskaya-martyshin-lyubov1910",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-martyshin-twins1910"
+      ],
+      "label": "Мать по записи о рождении."
+    },
+    {
+      "from": "novopokrovskaya-nikolay-grigorievich-martyshin",
+      "to": "novopokrovskaya-martyshin-afanasiy1913",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-martyshin-afanasiy1913",
+        "gano-v143-martyshin-afanasiy-lyubov-death1914"
+      ],
+      "label": "Отец по записи."
+    },
+    {
+      "from": "novopokrovskaya-paraskeva-frolovna-martyshina",
+      "to": "novopokrovskaya-martyshin-afanasiy1913",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-martyshin-afanasiy1913"
+      ],
+      "label": "Мать по записи о рождении."
+    },
+    {
+      "from": "novopokrovskaya-nikolay-grigorievich-martyshin",
+      "to": "novopokrovskaya-martyshin-mikhail1915",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-martyshin-mikhail1915"
+      ],
+      "label": "Отец по записи."
+    },
+    {
+      "from": "novopokrovskaya-paraskeva-frolovna-martyshina",
+      "to": "novopokrovskaya-martyshin-mikhail1915",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-martyshin-mikhail1915"
+      ],
+      "label": "Мать по записи о рождении."
+    },
+    {
+      "from": "novopokrovskaya-nikolay-grigorievich-martyshin",
+      "to": "novopokrovskaya-martyshin-natalia1917",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-martyshin-natalia1917"
+      ],
+      "label": "Отец по записи."
+    },
+    {
+      "from": "novopokrovskaya-paraskeva-frolovna-martyshina",
+      "to": "novopokrovskaya-martyshin-natalia1917",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-martyshin-natalia1917"
+      ],
+      "label": "Мать по записи о рождении."
+    },
+    {
+      "from": "novo-pokrovskaya-trofim-pavlovich-martynenko",
+      "to": "novopokrovskaya-anna-trofimovna-martynenko-1914",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-martynenko-anna1914"
+      ],
+      "label": "Отец по записи; имя ребёнка читается неуверенно."
+    },
+    {
+      "from": "novo-pokrovskaya-varvara-yakovlevna-martynenko",
+      "to": "novopokrovskaya-anna-trofimovna-martynenko-1914",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-martynenko-anna1914"
+      ],
+      "label": "Мать по записи; имя ребёнка читается неуверенно."
+    },
+    {
+      "from": "novo-pokrovskaya-filipp-martynenko",
+      "to": "novopokrovskaya-yakov-filippovich-martynenko-1912",
+      "type": "parent",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-martynenko-yakov1913"
+      ],
+      "label": "Поздняя приписка прямо называет Филиппа; тождество с семьёй 1915–17 вероятно."
+    },
+    {
+      "from": "novo-pokrovskaya-filipp-martynenko-evdokiya",
+      "to": "novopokrovskaya-yakov-filippovich-martynenko-1912",
+      "type": "parent",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v143-martynenko-yakov1913"
+      ],
+      "label": "Поздняя приписка прямо называет Евдокию; тождество с семьёй 1915–17 вероятно."
     }
   ],
   "evidence": [
@@ -49966,6 +50641,111 @@
       "title": "ГАНО Д156/1/4589б, ск12, л10об–11, ж №25 · рождение Дарии Мартыненко 1917",
       "note": "Ново-Покровская, Дария родилась 16.03.1917, крещена 18.03.1917 ст.ст.; родители Филипп Павлов Мартыненко и Евдокия Симеонова. Совпадает пара родителей с актом 1915. Фамилия проверена по оригиналу; родство с Трофимом и Константином не установлено.",
       "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418622657&attributeId=3596&serial=180&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v143-udartsev-ivan-marriage1924",
+      "kind": "archive",
+      "title": "ГАНО Р2189/1/848, ск412–413, л205–205об, №205 · брак Ивана Ударцева",
+      "note": "06.03.1924 Иван Матвеевич Ударцев30, Н. Троицкое Тальменской в., с/х, вдов третьего брака, вступает в четвертый. Христиния Ивановна [Ехланова?/Евланова?]22, Анисимово(?) Боровлянской в., девица, первый брак. Фамилия Ударцевы; неясные чтения не окончательны. Оригинал проверен независимо; локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418493902&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v143-udartseva-darya-marriage1924",
+      "kind": "archive",
+      "title": "ГАНО Р2189/1/848, ск372–373, л185–185об, №185 · брак Дарьи Ударцевой",
+      "note": "Вероятно 24.02.1924 (акты 184 и186 от 24 и27 февраля). Трофим Васильевич Сотников1902, Мостовка(?), холост; Дарья Васильевна Ударцева18, Каменево. Оба первый брак, фамилия Сотниковы. Боровлянская волость. Оригинал проверен независимо; локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418493902&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v143-aksenov-karp-marriage1924",
+      "kind": "archive",
+      "title": "ГАНО Р2189/1/848, ск380–381, л189–189об, №189 · брак Карпа Аксёнова",
+      "note": "27.02.1924 Карп Алексеевич Аксенов1903, Лушниково, и Надежда Архиповна Плотникова18, Ярки, оба первый брак, фамилия Аксеновы. За неграмотного жениха расписался Литвинов; свидетель Бутарев, без имени; другой автограф К. Литвинов(?) неуверенный. Родство свидетелей не указано. Оригинал проверен независимо; локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418493902&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v143-butarev-ivan-death-informant1924",
+      "kind": "archive",
+      "title": "ГАНО Р2189/1/904, ск1284–1285, л642–642об, №644 · заявитель Иван Бутарев",
+      "note": "Смерть мальчика Михаила [Кипитин?] 1 г. 17.09.1924, запись18.09.1924, Лушниково. Заявитель прямо назван «гражданин с. Лушниково Бутарев Иван Карпович»; родство не указано. Оригинал проверен независимо; локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418493959&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v143-udartseva-vera-death1924",
+      "kind": "archive",
+      "title": "ГАНО Р2189/1/904, ск438–439, л219–219об, №221 · смерть Веры Ударцевой",
+      "note": "Вера Ударцева, 6 месяцев, умерла 23.04.1924 в Каменево Боровлянской в., причина тиф; записано 24.04, заявил отец, подпись Ударцев, имя не названо. Оригинал проверен независимо; локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418493959&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v143-litvinova-paraskovya-death1924",
+      "kind": "archive",
+      "title": "ГАНО Р2189/1/904, ск884–885, л442–442об, №444 · смерть Парасковьи Литвиновой",
+      "note": "Парасковья Литвинова70, вдова, умерла 01.08.1924, запись02.08, Лушниково, причина старость; заявил «сыном умершей Литвиновым Михаилом Захаров.», неграмотным. Тождество с Михаилом Захариевичем ~1861 не доказано: у того в росписи 1867 мать Евдокия Ивановна, а Парасковья ~1854 слишком молода. Оригинал проверен независимо; локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418493959&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v143-litvinov-vasiliy-birth1924",
+      "kind": "archive",
+      "title": "ГАНО Р2189/1/722, ск295–296, л147–147об, №450 · рождение Василия Литвинова",
+      "note": "Род.20.04.1924, запись23.04, Лушниково; родители в браке Иваном Сем.22 и Александра М.18, с/х и домохозяйка, 3-й ребенок, 2 живых, заявил отец. Возможен Иван, 15-летний сын Семёна Егоровича из переписи 1917 (к 1924 22), но тождество не доказано; в хозяйстве Семёна Спиридоновича Ивана нет. Оригинал проверен независимо; локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418493775&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v143-aksenov-ivan-birth1924",
+      "kind": "archive",
+      "title": "ГАНО Р2189/1/722, ск559–560, л279–279об, №582 · рождение Ивана Аксёнова",
+      "note": "Иван Аксенов родился 29.05.1924, запись31.05, д. Безменово; родители Алексей Гр.25 и Елисавета М.26, в браке, 5-й ребенок и 2 живых. Заявитель гражданин д. Безменово Павел [фамилия неясна]. Совпадений с карточками V142 нет. Оригинал проверен независимо; локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418493775&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v143-martyshin-twins1910",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4587, ск86, л84об–85, ж №207–208 · близнецы Вера и Любовь",
+      "note": "Рождены 18.08.1910 и крещены 22.08 ст.ст., д. Ново-Покровская. Родители Николай Григорьев Мартышин и законная жена Параскева Фролова. Любовь 1914 умерла (см. отдельный акт). Оригинал проверен независимо; локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418622653&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v143-martyshin-afanasiy1913",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4588, ск7, л4об–5, м №10 · рождение Афанасия",
+      "note": "Родился 17.01.1913, крещён 20.01 ст.ст., д. Ново-Покровская, Николай Григорьев Мартышин и Параскева Фролова. Восприемники Алексей Антониев Хромов и Евдокия Петрова Новикова. Оригинал проверен независимо; локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418622654&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v143-martyshin-afanasiy-lyubov-death1914",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4588, ск246, л234об–235, м №37 и ж №16 · смерти Афанасия и Любови",
+      "note": "Крестьянина д.Ново-Покровской Николая Григорьева Мартышина сын Афанасий 1½ года, умер 28.03.1914, и дочь Любовь 4 года, умерла 26.03.1914. Оба от коклюша, погребены 29.03.1914 ст.ст. на местном кладбище. Имена, отец, место и возраст согласуются с отдельными актами рождения 1913 и 1910. Оригинал проверен независимо; локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418622654&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v143-martyshin-mikhail1915",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4589, ск14, л12об–13, м №31 · рождение Михаила",
+      "note": "11.02.1915 рождён, 15.02 крещён ст.ст., Ново-Покровская, родители Николай Григорьев Мартышин (перенос «Марты-шинъ») и Параскева Фролова. Не Мартыненко. Оригинал проверен независимо; локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418622655&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v143-martyshin-natalia1917",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4589б, ск32, л30об–31, ж №75 · рождение Наталии",
+      "note": "12.08.1917 родилась, 03.09 крещена ст.ст., Ново-Покровская, Николай Григорьев Мартышин и Параскева Фролова. Фамилия слабо читается, та же пара установлена по многократным записям. Оригинал проверен независимо; локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418622657&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v143-martynenko-anna1914",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4588, ск201, л192об–193, ж №116 · рождение Анны(?)",
+      "note": "Родилась 08.09.1914 ст.ст., имя Анна вероятное (чернильное пятно). Родители Трофим Павлов Мартыненко и Варвара Яковлева, Ново-Покровская. Не сливать с дочерью Анной1916; факт смерти первой не найден. Оригинал проверен независимо; локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418622654&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v143-martynenko-yakov1913",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4588, ск6, л3об–4, м №7 · крещение Якова",
+      "note": "Яков, крещён 16.01.1913 ст.ст.; рождение в декабре 1912 по записи на полях, день неясен. В основной строке родители отсутствуют, синяя поздняя приписка называет д. Покровская, Филиппа Павловича Мартыненко и Евдокию Семеновну. Те же имя и отчество родителей в 1915/1917; отмечена вероятная идентификация. Оригинал проверен независимо; локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418622654&attributeId=3596&serial=1&group=2966&ext=.jpg"
     }
   ]
 }
