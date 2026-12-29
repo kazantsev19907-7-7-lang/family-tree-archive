@@ -1152,7 +1152,7 @@
  function portraitHeader(p,portrait){
    if(!portrait)return "";
    const src=docLocalPath(portrait.src),title=portrait.title||"Семейная фотография";
-   return `<figure class="profile-portrait"><button type="button" class="profile-portrait-open" data-doc-src="${esc(src)}" data-doc-title="${esc(title)}" data-doc-kind="portrait" aria-label="Открыть фотографию крупно: ${esc(title)}"><img src="${esc(src)}" alt="${esc(title)}" decoding="async"><span>Открыть фото ↗</span></button></figure>`;
+   return `<figure class="profile-portrait"><button type="button" class="profile-portrait-open" data-doc-src="${esc(src)}" data-doc-title="${esc(title)}" data-doc-kind="portrait" aria-label="Открыть фотографию крупно: ${esc(title)}">${portrait.crop==="anatoliy"?`<div class="profile-portrait-crop"><img src="${esc(src)}" alt="${esc(title)}" decoding="async"></div>`:`<img src="${esc(src)}" alt="${esc(title)}" decoding="async">`}<span>Открыть фото ↗</span></button></figure>`;
  }
  const preview=$("#document-preview"),previewImage=$("#preview-image"),previewViewport=$("#preview-viewport");
  let previewTrigger=null;
