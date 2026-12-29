@@ -30491,9 +30491,11 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_Троицкая",
-      "bio": "Крестьянская жена, восприемница Гавриила в 1913. Возможно та же Екатерина Митрофановна, супруга Дмитрия Ивановича по выписке 1924, но муж здесь не назван и связи с Константином Мартышенко нет. Варианты для поиска: Мартышенко, Мартыщенко, Мартищенко, Мартишенко; в оригинале Мартыненко. Родство с семьёй Кирилла не установлено.",
+      "bio": "Крестьянская жена, восприемница Гавриила в 1913. Родство с семьёй Кирилла не установлено. В оригинале 1914 №33 подтвержден её муж Дмитрий Иоаннов Мартыненко и сын Алексей. Совпадающие имя, отчество и деревня делают тождество с Екатериной из акта1924 высоковероятным, но оригинал акта пока не проверен. Вариант поиска также Мартюшенко.",
       "evidence": [
-        "gano-v144-ekaterina-mitrofanova-sponsor1913"
+        "gano-v144-ekaterina-mitrofanova-sponsor1913",
+        "gano-v146-dmitriy-ekaterina-aleksey1914",
+        "yudinskaya-martynenko-marya1924-candidate"
       ]
     },
     {
@@ -31333,9 +31335,10 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_Троицкая",
-      "bio": "Крестьянин, супруг Марфы Степановой, умершей в 1916. Связь с Гордеем и Екатериной Митрофановой не доказана. Родство с семьёй Кирилла не установлено.",
+      "bio": "Крестьянин, супруг Марфы Степановой, умершей в 1916. Связь с Гордеем и Екатериной Митрофановой не доказана. Родство с семьёй Кирилла не установлено. В 1913 выступал поручителем жениха Ивана Ивановича Мартыненко; совпадают имя, отчество, фамилия и деревня.",
       "evidence": [
-        "gano-v145-semirenko-marfa-death1916"
+        "gano-v145-semirenko-marfa-death1916",
+        "gano-v146-ivan-ivanov-marriage1913"
       ]
     },
     {
@@ -31382,6 +31385,295 @@
       "birth": "ок. 1915",
       "death": "01.08.1916",
       "dateNote": "19.07.1916 ст.ст. = 01.08.1916 н.ст."
+    },
+    {
+      "id": "troitskaya-dmitriy-ivanovich-martynenko-1914",
+      "name": "Дмитрий Иванович Мартыненко",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "Крестьянин д. Троицкой, поручитель на браке Марфы Кириковой 1913, муж Екатерины Митрофановой и отец Алексея по оригиналу 1914. Вероятно, тот же человек, что в форумной выписке 1924: оба имени родителей и деревня совпадают; там 34 года и пятый ребёнок Марья. Связь с раненым Дмитрием Ивановичем 1915 и отцовство Константина1916/Петра в Хоготе остаются гипотезами. Варианты поиска: Мартышенко, Мартыщенко, Мартищенко, Мартишенко, Мартюшенко; буквальное написание в метрике Мартыненко. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v146-marfa-daniil-marriage1913",
+        "gano-v146-dmitriy-ekaterina-aleksey1914",
+        "yudinskaya-martynenko-marya1924-candidate"
+      ],
+      "birth": "ок. 1889–1890 (по выписке 1924)"
+    },
+    {
+      "id": "troitskaya-aleksey-dmitrievich-martynenko-1914",
+      "name": "Алексей Дмитриевич Мартыненко",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "Сын Дмитрия Иоаннова и Екатерины Митрофановой, р.6.03/кр.9.03.1914 ст.ст. Восприемник Феодор Митрофанов Семиренко; это не устанавливает кровное родство. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v146-dmitriy-ekaterina-aleksey1914"
+      ],
+      "birth": "19.03.1914",
+      "dateNote": "06.03.1914 ст.ст. = 19.03.1914 н.ст."
+    },
+    {
+      "id": "troitskaya-marya-dmitrievna-martynenko-1924",
+      "name": "Марья Дмитриевна Мартыненко",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "researchGroup": "historical_Троицкая",
+      "bio": "По опубликованной форумной выписке ГАНО Р2189/2/910 акт399 р.27.02.1924, пятый ребёнок; родители Дмитрий Иванович и Екатерина Митрофановна, обоим34, Троицкая. Родители совпадают с оригиналом 1914; первичный акт 1924 еще не проверен. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "yudinskaya-martynenko-marya1924-candidate"
+      ],
+      "birth": "27.02.1924"
+    },
+    {
+      "id": "troitskaya-daniil-georgievich-makarenko-1913",
+      "name": "Даниил Георгиевич Макаренко",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "21 год, первый брак с Марфой Кириковой. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v146-marfa-daniil-marriage1913"
+      ],
+      "birth": "ок. 1891–1892"
+    },
+    {
+      "id": "troitskaya-marfa-kirikovna-makarenko-1913",
+      "name": "Марфа Кириковна Макаренко (Мартыненко)",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "17 лет, девица из Троицкой, 20.01.1913 ст.ст. вышла за Даниила. Дмитрий Иоаннов Мартыненко поручитель по невесте, родство не установлено. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v146-marfa-daniil-marriage1913"
+      ],
+      "birth": "ок. 1895–1896"
+    },
+    {
+      "id": "troitskaya-ivan-ivanovich-martynenko-1913",
+      "name": "Иван Иванович Мартыненко",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "43 года, второй брак. Вероятно тот же поручитель Иоанн Иоаннов в 1917. Теоретически мог быть отцом Дмитрия Ивановича и Ефима Ивановича по возрасту/отчеству/селу, прямой документ отсутствует. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v146-ivan-ivanov-marriage1913",
+        "gano-v146-ivan-ivanov-witness1917"
+      ],
+      "birth": "ок. 1869–1870"
+    },
+    {
+      "id": "troitskaya-pelageya-sidorovna-martynenko-1913",
+      "name": "Пелагея Сидоровна Мартыненко (Середа)",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "44 года, крестьянская вдова, второй брак с Иваном Ивановым. Середа — фамилия в акте, девичья ли — не известно. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v146-ivan-ivanov-marriage1913"
+      ],
+      "birth": "ок. 1868–1869"
+    },
+    {
+      "id": "troitskaya-efim-ivanovich-martynenko-1918",
+      "name": "Ефим (?) Иванович Мартыненко",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_Троицкая",
+      "bio": "22 года при браке; чтение имени предварительное, отчество Иоаннов уверенно. Не доказано родство с Дмитрием Ивановичем. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v146-efim-ivanov-marriage1918"
+      ],
+      "birth": "ок. 1895–1896"
+    },
+    {
+      "id": "troitskaya-kseniya-prokopievna-martynenko-1918",
+      "name": "Ксения Прокопьевна Мартыненко (Колесова)",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "18 лет, первый брак. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v146-efim-ivanov-marriage1918"
+      ],
+      "birth": "ок. 1899–1900"
+    },
+    {
+      "id": "troitskaya-dmitriy-kirillovich-martynenko-1918",
+      "name": "Дмитрий Кириллович Мартыненко",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "18 лет, первый брак. В 1919 назван восприемником Симеона Соловьева; вероятно тот же человек. НЕ Дмитрий Иванович. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v146-dmitriy-kirillov-marriage1918",
+        "gano-v146-dmitriy-kirillov-sponsor1919"
+      ],
+      "birth": "ок. 1899–1900"
+    },
+    {
+      "id": "troitskaya-stefanida-arsenyevna-martynenko-1918",
+      "name": "Стефанида Арсеньевна Мартыненко (Козырева)",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "20 лет, первый брак с Дмитрием Кирилловым. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v146-dmitriy-kirillov-marriage1918"
+      ],
+      "birth": "ок. 1897–1898"
+    },
+    {
+      "id": "troitskaya-ekaterina-leontievna-martynenko-1913",
+      "name": "Екатерина Леонтьевна Мартыненко",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "Крестьянская вдова, умерла 82 лет, от старости; погребена на Троицком кладбище. Не смешивать с Екатериной Митрофановой. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v146-ekaterina-leontieva-death1913"
+      ],
+      "birth": "ок. 1830–1831",
+      "death": "07.08.1913",
+      "dateNote": "25.07.1913 ст.ст. = 07.08.1913 н.ст."
+    },
+    {
+      "id": "troitskaya-simeon-ivanovich-martynenko-1919",
+      "name": "Симеон Иванович Мартыненко",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "Восприемник Агриппины Дворник в Троицкой, вместе со Стефанидой Николаевой Семиренко. Не считать братом Дмитрия только по отчеству. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v146-simeon-ivanov-sponsor1919"
+      ]
+    },
+    {
+      "id": "troitskaya-fedor-mitrofanov-semirenko-1917",
+      "name": "Феодор Митрофанович Семиренко",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "18 лет в 1917; женился на Фекле Гаенко, сын Василий 1918. Есть тёзка в роли восприемника 1913 и 1914, но в 1913 возраст данного жениха был бы около14 лет, поэтому тождество требует проверки. Связь с Екатериной Митрофановой не доказана. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v146-fedor-semirenko-fekla-marriage1917",
+        "gano-v146-fedor-semirenko-vasiliy-birth1918",
+        "gano-v146-dmitriy-ekaterina-aleksey1914",
+        "gano-v144-ekaterina-mitrofanova-sponsor1913"
+      ],
+      "birth": "ок. 1898–1899"
+    },
+    {
+      "id": "troitskaya-fekla-ioannovna-semirenko-1917",
+      "name": "Фекла Ивановна Семиренко (Гаенко)",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "17 лет в 1917, первый брак; мать Василия 1918. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v146-fedor-semirenko-fekla-marriage1917",
+        "gano-v146-fedor-semirenko-vasiliy-birth1918"
+      ],
+      "birth": "ок. 1899–1900"
+    },
+    {
+      "id": "troitskaya-vasiliy-fedorovich-semirenko-1918",
+      "name": "Василий Фёдорович Семиренко",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "Сын Феодора Митрофанова и Феклы Иоанновой, род.18.03.1918 по книге. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v146-fedor-semirenko-vasiliy-birth1918"
+      ],
+      "birth": "18.03.1918 (по записи)"
+    },
+    {
+      "id": "troitskaya-stefan-mitrofanov-semirenko-1919",
+      "name": "Стефан Митрофанович Семиренко",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "Отец Анны в 1919; вероятный поручитель при браке Ивана Иванова 1913, то же ФИО и деревня. Родство с Гордеем, Космой и Екатериной не доказано. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v146-stefan-semirenko-anna1919",
+        "gano-v146-ivan-ivanov-marriage1913"
+      ]
+    },
+    {
+      "id": "troitskaya-daria-semenovna-semirenko-1919",
+      "name": "Дария Семёновна Семиренко",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "Законная жена Стефана Митрофанова и мать Анны. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v146-stefan-semirenko-anna1919"
+      ]
+    },
+    {
+      "id": "troitskaya-anna-stefanovna-semirenko-1919",
+      "name": "Анна Степановна Семиренко",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "Родилась24.05.1919 по метрической записи; крестные Досифей (?) Митрофанов Семиренко и Мария Митрофанова Подойма. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v146-stefan-semirenko-anna1919"
+      ],
+      "birth": "24.05.1919 (по записи)"
+    },
+    {
+      "id": "troitskaya-maria-mitrofanovna-podoyma-1919",
+      "name": "Мария Митрофановна Подойма",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "Жена гражданина, восприемница Анны Семиренко1919. Возможно та же Мария Митрофанова, жена Петра Васильева Подоймы, по метрике Гавриила1913 — совпадают имя, отчество и деревня, фамилия Петра в 1913 прежде читалась предварительно. Связь с Екатериной Митрофановой не доказана. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v146-stefan-semirenko-anna1919",
+        "gano-v144-ekaterina-mitrofanova-sponsor1913"
+      ]
     }
   ],
   "relationships": [
@@ -46018,6 +46310,187 @@
         "gano-v145-semirenko-vasiliy-death1916"
       ],
       "label": "Отец по записи смерти."
+    },
+    {
+      "from": "troitskaya-dmitriy-ivanovich-martynenko-1914",
+      "to": "troitskaya-ekaterina-mitrofanovna-martynenko-1913",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v146-dmitriy-ekaterina-aleksey1914"
+      ],
+      "label": "Законная жена Дмитрия Иоаннова по метрике 1914."
+    },
+    {
+      "from": "troitskaya-dmitriy-ivanovich-martynenko-1914",
+      "to": "troitskaya-aleksey-dmitrievich-martynenko-1914",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v146-dmitriy-ekaterina-aleksey1914"
+      ],
+      "label": "Отец по оригиналу."
+    },
+    {
+      "from": "troitskaya-ekaterina-mitrofanovna-martynenko-1913",
+      "to": "troitskaya-aleksey-dmitrievich-martynenko-1914",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v146-dmitriy-ekaterina-aleksey1914"
+      ],
+      "label": "Мать по оригиналу."
+    },
+    {
+      "from": "troitskaya-dmitriy-ivanovich-martynenko-1914",
+      "to": "troitskaya-marya-dmitrievna-martynenko-1924",
+      "type": "parent",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "origin": "archive_candidate",
+      "evidence": [
+        "yudinskaya-martynenko-marya1924-candidate"
+      ],
+      "label": "Вероятная дочь по вторичной выписке 1924."
+    },
+    {
+      "from": "troitskaya-ekaterina-mitrofanovna-martynenko-1913",
+      "to": "troitskaya-marya-dmitrievna-martynenko-1924",
+      "type": "parent",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "origin": "archive_candidate",
+      "evidence": [
+        "yudinskaya-martynenko-marya1924-candidate"
+      ],
+      "label": "Вероятная дочь по вторичной выписке 1924."
+    },
+    {
+      "from": "troitskaya-daniil-georgievich-makarenko-1913",
+      "to": "troitskaya-marfa-kirikovna-makarenko-1913",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v146-marfa-daniil-marriage1913"
+      ],
+      "label": "Брак №10 20.01.1913 ст.ст."
+    },
+    {
+      "from": "troitskaya-ivan-ivanovich-martynenko-1913",
+      "to": "troitskaya-pelageya-sidorovna-martynenko-1913",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v146-ivan-ivanov-marriage1913"
+      ],
+      "label": "Брак №35 08.02.1913 ст.ст., оба вторым."
+    },
+    {
+      "from": "troitskaya-efim-ivanovich-martynenko-1918",
+      "to": "troitskaya-kseniya-prokopievna-martynenko-1918",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v146-efim-ivanov-marriage1918"
+      ],
+      "label": "Брак №10 14.01.1918, первые браки."
+    },
+    {
+      "from": "troitskaya-dmitriy-kirillovich-martynenko-1918",
+      "to": "troitskaya-stefanida-arsenyevna-martynenko-1918",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v146-dmitriy-kirillov-marriage1918"
+      ],
+      "label": "Брак №33 04.02.1918 по записи."
+    },
+    {
+      "from": "troitskaya-fedor-mitrofanov-semirenko-1917",
+      "to": "troitskaya-fekla-ioannovna-semirenko-1917",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v146-fedor-semirenko-fekla-marriage1917",
+        "gano-v146-fedor-semirenko-vasiliy-birth1918"
+      ],
+      "label": "Брак №41 и запись рождения сына."
+    },
+    {
+      "from": "troitskaya-fedor-mitrofanov-semirenko-1917",
+      "to": "troitskaya-vasiliy-fedorovich-semirenko-1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v146-fedor-semirenko-vasiliy-birth1918"
+      ],
+      "label": "Отец по метрике."
+    },
+    {
+      "from": "troitskaya-fekla-ioannovna-semirenko-1917",
+      "to": "troitskaya-vasiliy-fedorovich-semirenko-1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v146-fedor-semirenko-vasiliy-birth1918"
+      ],
+      "label": "Мать по метрике."
+    },
+    {
+      "from": "troitskaya-stefan-mitrofanov-semirenko-1919",
+      "to": "troitskaya-daria-semenovna-semirenko-1919",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v146-stefan-semirenko-anna1919"
+      ],
+      "label": "Законная жена по метрике."
+    },
+    {
+      "from": "troitskaya-stefan-mitrofanov-semirenko-1919",
+      "to": "troitskaya-anna-stefanovna-semirenko-1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v146-stefan-semirenko-anna1919"
+      ],
+      "label": "Отец по метрике."
+    },
+    {
+      "from": "troitskaya-daria-semenovna-semirenko-1919",
+      "to": "troitskaya-anna-stefanovna-semirenko-1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v146-stefan-semirenko-anna1919"
+      ],
+      "label": "Мать по метрике."
     }
   ],
   "evidence": [
@@ -52442,7 +52915,7 @@
       "id": "gano-v144-ekaterina-mitrofanova-sponsor1913",
       "kind": "archive",
       "title": "ГАНО Д156/1/4570, ск22, л20об–21, м №46 · Екатерина Мартыненко",
-      "note": "Д. Троицкая, Гавриил 22/25.03.1913 ст.ст., родители Петр Васильев Подойма(?) и Мария Митрофаниева. Восприемники Феодор Митрофаниев Симченко(?) и крестьянская жена Екатерина Митрофаниева Мартыненко. Муж не указан. Супруга Дмитрия Ивановича из форумной выписки 1924 имеет совпадающее ФИО и местность, но тождество не доказано. Искать также Мартышенко, Мартыщенко, Мартищенко, Мартишенко; буквальное написание в данной записи Мартыненко. Возможное родство с другими Митрофаниевыми не доказано. Оригинал проверен независимо, локальная копия сохранена.",
+      "note": "Д. Троицкая, Гавриил 22/25.03.1913 ст.ст., родители Петр Васильев Подойма(?) и Мария Митрофаниева. Восприемники Феодор Митрофаниев Симченко(?) и крестьянская жена Екатерина Митрофаниева Мартыненко. Муж не указан. Супруга Дмитрия Ивановича из форумной выписки 1924 имеет совпадающее ФИО и местность, но тождество не доказано. Искать также Мартышенко, Мартыщенко, Мартищенко, Мартишенко; буквальное написание в данной записи Мартыненко. Возможное родство с другими Митрофаниевыми не доказано. Оригинал проверен независимо, локальная копия сохранена. Повторная сверка: /4570 ск162 в 1914 тот же Феодор Митрофанов имеет ясно написанную фамилию Семиренко; чтение «Симченко» в 1913 прежнее, вероятнее Семиренко. /4571 ск323 1919 Мария Митрофанова Подойма — подтверждение фамилии Подойма. В 1914 подтверждён муж Екатерины — Дмитрий Иоаннов. Вариант поиска также Мартюшенко.",
       "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418621978&attributeId=3596&serial=1&group=2966&ext=.jpg"
     },
     {
@@ -52695,6 +53168,90 @@
       "kind": "archive",
       "title": "ГАНО Д156/1/4571, ск81, л76об–77, м64 · смерть Василия Семиренко",
       "note": "19.07.1916 ст.ст., погребён 20.07, 9 мес., сын крестьянина д. Троицкой Василия Дмитриева Семиренко; от поноса.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418621979&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v146-dmitriy-ekaterina-aleksey1914",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4570, ск162, л155об–156, м33 · рождение Алексея Мартыненко",
+      "note": "Д. Троицкая, 6/9.03.1914 ст.ст. Алексей; родители крестьянин Димитрий Иоаннов Мартыненко и законная жена Екатерина Митрофанова, православные. Восприемники Феодор Митрофанов Семиренко и девица Мелания Миронова Герман (последняя фамилия предварительно). Оригинал проверен. Не путать с Дмитрием Кирилловым.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418621978&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v146-marfa-daniil-marriage1913",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4570, ск84, л80об–81, брак №10 · Марфа Кирикова Мартыненко",
+      "note": "20.01.1913 ст.ст., д. Троицкая, Даниил Георгиев Макаренко21 первый брак и девица Марфа Кирикова Мартыненко17. Поручители по невесте Димитрий Иоаннов Мартыненко и Косьма Петров Снегирев (?) — родство с поручителем не указано.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418621978&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v146-ivan-ivanov-marriage1913",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4570, ск91, л87об–88, брак №35 · Иоанн Иоаннов Мартыненко",
+      "note": "08.02.1913 ст.ст., д. Троицкая, Иоанн Иоаннов Мартыненко43, вторым браком + вдова Пелагея Сидорова Середа44, вторым. Поручители Косьма Митрофанов Семиренко (по жениху), Стефан Митрофанов Семиренко (по невесте). Возможное отцовство Дмитрия Ивановича не доказано.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418621978&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v146-ivan-ivanov-witness1917",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4571, ск156, л148об–149, брак №34 · Иоанн Иоаннов Мартыненко",
+      "note": "15.09.1917 ст.ст., Троицкая, Иоанн Иоаннов Мартыненко — поручитель жениха, повтор ФИО и местности записи 1913.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418621979&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v146-efim-ivanov-marriage1918",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4571, ск265, л249об–250, брак №10 · Ефим (?) Иоаннов Мартыненко",
+      "note": "14.01.1918, д. Троицкая, Ефим (имя читается предположительно) Иоаннов Мартыненко22 и Ксения Прокопиева Колесова18; первые браки. Отчество и фамилия уверенные. Родство с Дмитрием Ивановичем не указано.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418621979&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v146-dmitriy-kirillov-marriage1918",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4571, ск271, л255об–256, брак №33 · Дмитрий Кириллов Мартыненко",
+      "note": "04.02.1918 по записи, оба д. Троицкая; Дмитрий Кириллов Мартыненко18 и Стефанида Арсеньева Козырева20, первые браки. Отчество Кириллов, не Иоаннов.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418621979&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v146-dmitriy-kirillov-sponsor1919",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4571, ск333, л318об–319, м107 · восприемник Дмитрий Кириллов Мартыненко",
+      "note": "01.09.1919 по книге, родился и крещён Симеон, родители Никита Сергиев Соловьев и Мария Карпова; крестный Дмитрий Кириллов Мартыненко, все д. Троицкая.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418621979&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v146-ekaterina-leontieva-death1913",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4570, ск131, л126об–127, ж74 · смерть Екатерины Леонтиевой Мартыненко",
+      "note": "25.07.1913 ст.ст., погребена27.07, 82 года, вдова из Троицкой, от старости. НЕ Екатерина Митрофанова.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418621978&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v146-simeon-ivanov-sponsor1919",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4571, ск325, л309об–310, ж53 · Симеон Иоаннов Мартыненко",
+      "note": "16/23.06.1919 по книге, Агриппина дочь Михаила Георгиева Дворника и Татьяны Родионовой; восприемники Симеон Иоаннов Мартыненко и Стефанида Николаева Семиренко, д. Троицкая. Родства не указано.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418621979&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v146-fedor-semirenko-fekla-marriage1917",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4571, ск159, л151об, брак №41 · Феодор Семиренко и Фекла Гаенко",
+      "note": "05.11.1917 ст.ст., д. Троицкая, Феодор Митрофанов Семиренко18 + Фекла Иоаннова Гаенко17, первые браки. Возможное тождество с крестным Феодором Митрофановым Семиренко 1913/1914; в 1913 ему было бы около14 лет, поэтому не считать доказанным.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418621979&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v146-fedor-semirenko-vasiliy-birth1918",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4571, ск202, л188об–189, м35 · рождение Василия Семиренко",
+      "note": "18.03.1918, крещение25.03, приписка «крест.26 марта»; д. Троицкая. Родители Феодор Митрофанов Семиренко и законная жена Фекла Иоаннова; крестные Михаил Савельев Семиренко и Ульяна Иоаннова Казанцева (фамилия последней предварительно).",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418621979&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v146-stefan-semirenko-anna1919",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4571, ск323, л307об–308, ж47 · рождение Анны Семиренко",
+      "note": "24/26.05.1919 по книге. Троицкая, Стефан Митрофанов Семиренко и законная жена Дария Семенова. Восприемники Досифей (?) Митрофанов Семиренко и жена Мария Митрофанова Подойма; фамилия Подойма подтверждается оригиналом. Родства не указано.",
       "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418621979&attributeId=3596&serial=1&group=2966&ext=.jpg"
     }
   ]
