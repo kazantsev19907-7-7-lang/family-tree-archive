@@ -373,3 +373,7 @@ body{background:linear-gradient(180deg,#f7f1e7 0,#f2ecdf 100%);color:var(--ink)}
 
 /* Valentina: portrait heading frames the face; the full family photograph remains accessible. */
 .profile-portrait-open .profile-portrait-crop.valentina img{object-view-box:inset(0% 12% 48% 10%);object-position:center top}
+
+/* Profile previews from newspaper and memorial images; originals stay intact. */
+.profile-portrait-open .profile-portrait-crop.alexandra-newspaper img{object-view-box:inset(0% 54% 26% 0%);object-position:center top}
+.profile-portrait-open .profile-portrait-crop.konstantin-memorial img{object-view-box:inset(10% 12% 35% 12%);object-position:center top}

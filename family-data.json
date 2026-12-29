@@ -1748,7 +1748,8 @@
         "martyshenko-martynenko-variant-1904",
         "gano-v149-marya-martynenko-birth1924",
         "family-irina-testimony-20261229-martyshenko",
-        "martyshenko-front-letter-1944"
+        "martyshenko-front-letter-1944",
+        "family-konstantin-memorial-photo-20261229"
       ],
       "facts": [
         {
@@ -1991,6 +1992,13 @@
           "evidence": [
             "martyshenko-front-letter-1944"
           ]
+        },
+        {
+          "label": "Год смерти по семейным сведениям",
+          "value": "1952 — указан на мемориальном портрете, согласуется с воспоминанием о возрасте 36–37 лет. Акт смерти не найден.",
+          "evidence": [
+            "family-konstantin-memorial-photo-20261229"
+          ]
         }
       ],
       "documents": [
@@ -2028,10 +2036,18 @@
           "sourceUrl": "https://i.irklib.ru/s/HRONP/?I=%D0%970015/1944/75",
           "caption": "Подпись К. Мартышенко; по месту и службе с высокой вероятностью Константин Дмитриевич.",
           "kind": "scan"
+        },
+        {
+          "kind": "portrait",
+          "title": "Константин Дмитриевич Мартышенко — мемориальный портрет",
+          "src": "docs/martyshenko-konstantin-family-portrait.png",
+          "caption": "Семейный мемориальный снимок, 1916–1952. По словам Ирины, нижняя часть лица восстановлена фотографом.",
+          "crop": "konstantin-memorial"
         }
       ],
       "confidence": "medium",
-      "role": "Отец Людмилы"
+      "role": "Отец Людмилы",
+      "death": "1952"
     },
     {
       "id": "vgd-23",
@@ -2323,7 +2339,8 @@
         "khogot-household-index-1938",
         "khogot-full-inventory",
         "khogot-dmitry-tax-lists-1917",
-        "family-irina-testimony-20261229-martyshenko"
+        "family-irina-testimony-20261229-martyshenko",
+        "family-irina-martyshenko-descendants-20261229"
       ],
       "role": "Отец Константина"
     },
@@ -27238,7 +27255,8 @@
         "martyshenko-maria-article-1955-newspaper",
         "martyshenko-alexandra-1959-newspaper",
         "martyshenko-alexandra-1961-newspaper",
-        "martyshenko-liza-1960-newspaper"
+        "martyshenko-liza-1960-newspaper",
+        "family-irina-martyshenko-descendants-20261229"
       ],
       "aliases": [
         "Маруся Никонова",
@@ -27488,7 +27506,8 @@
         "family-martyshenko-brother-20261227",
         "family-irina-voice-transcripts-20261227",
         "family-martyshenko-military-confirmed-20261228",
-        "family-irina-testimony-20261229-martyshenko"
+        "family-irina-testimony-20261229-martyshenko",
+        "family-irina-martyshenko-descendants-20261229"
       ],
       "facts": [
         {
@@ -33730,6 +33749,149 @@
         "gano-v156-r2189-596-nikolay1923"
       ],
       "birth": "17.12.1923"
+    },
+    {
+      "id": "alexandra-martyshenko-family",
+      "name": "Александра Мартышенко",
+      "role": "Дочь Петра и Марии",
+      "branch": "maternal",
+      "status": "family",
+      "bio": "Тётя Шура, дочь Петра Дмитриевича и Марии Михайловны, по воспоминаниям Ирины. У Александры было много детей; в поздние годы отец Пётр вернулся из Мирного и жил у неё. Умерла примерно за два года до рассказа в декабре 2026 года. В газетах 1959–1961 встречается доярка Александра Мартышенко из Хогота; совпадение вероятное, но пока не удостоверено отдельным документом.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229",
+        "martyshenko-alexandra-1959-newspaper",
+        "martyshenko-alexandra-1961-newspaper"
+      ],
+      "death": "ок. 2024",
+      "aliases": [
+        "Тётя Шура",
+        "Александра Петровна Мартышенко (вероятное отчество)"
+      ],
+      "documents": [
+        {
+          "kind": "portrait",
+          "title": "Александра Мартышенко — газетное фото, 1959",
+          "src": "docs/martyshenko-alexandra-newspaper-1959.jpg",
+          "caption": "Фото подписано Александра Мартышенко, «Ленинская правда», 13.12.1959, с.2; совпадение с тётей Шурой вероятное.",
+          "sourceUrl": "https://i.irklib.ru/hronp",
+          "crop": "alexandra-newspaper"
+        },
+        {
+          "kind": "scan",
+          "title": "Хоготская ферма, «Ленинская правда», 25.05.1961, с.2",
+          "src": "docs/martyshenko-alexandra-khogot-1961.jpg",
+          "caption": "Александра Мартышенко работала дояркой на Хоготской ферме.",
+          "sourceUrl": "https://i.irklib.ru/hronp"
+        }
+      ]
+    },
+    {
+      "id": "elizaveta-petrovna-martyshenko-family",
+      "name": "Елизавета Петровна Мартышенко",
+      "role": "Дочь Петра и Марии",
+      "branch": "maternal",
+      "status": "family",
+      "bio": "Двоюродная сестра Людмилы Константиновны Мартышенко; мать Олега. По воспоминанию Ирины, у Елизаветы было много детей, а Олега воспитывала бабушка Мария. Умерла приблизительно в 2025 году, точная дата неизвестна.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229"
+      ],
+      "death": "ок. 2025"
+    },
+    {
+      "id": "yuriy-martyshenko-family",
+      "name": "Юрий Мартышенко",
+      "role": "Сын Петра и Марии",
+      "branch": "maternal",
+      "status": "family",
+      "bio": "Сын Петра Дмитриевича и Марии Михайловны по рассказу Ирины; к декабрю 2026 года уже умер. Точные даты неизвестны.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229"
+      ]
+    },
+    {
+      "id": "evgeniy-martyshenko-family",
+      "name": "Евгений Мартышенко",
+      "role": "Сын Петра и Марии",
+      "branch": "maternal",
+      "status": "family",
+      "bio": "Сын Петра Дмитриевича и Марии Михайловны по рассказу Ирины; к декабрю 2026 года уже умер. Точные даты неизвестны.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229"
+      ]
+    },
+    {
+      "id": "gennadiy-martyshenko-family",
+      "name": "Геннадий Мартышенко",
+      "role": "Сын Марии, отец не установлен",
+      "branch": "maternal",
+      "status": "family",
+      "bio": "По словам Ирины, младший ребёнок Марии, родился после войны, примерно в 1951 году. Бабушка называла отчество Михайлович, но затем сомневалась; Пётр не указан отцом, так как отцовство не установлено. К декабрю 2026 года умер.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229"
+      ],
+      "birth": "ок. 1951",
+      "aliases": [
+        "Геннадий Михайлович Мартышенко (отчество требует уточнения)"
+      ]
+    },
+    {
+      "id": "oleg-martyshenko-family",
+      "name": "Олег Мартышенко",
+      "role": "Сын Елизаветы, внук Петра",
+      "branch": "maternal",
+      "status": "family",
+      "bio": "Сын Елизаветы Петровны Мартышенко; как вспоминает Ирина, его воспитывала бабушка Мария Михайловна. Среди детей Елизаветы были и другие братья и сёстры Олега.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229"
+      ]
+    },
+    {
+      "id": "elizaveta-other-children-family",
+      "name": "Другие дети Елизаветы",
+      "role": "Братья и сёстры Олега",
+      "branch": "maternal",
+      "status": "family",
+      "bio": "Ирина рассказывала о многочисленных братьях и сёстрах Олега. Карточка обозначает группу до появления отдельных имён и дат.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229"
+      ],
+      "group": true
+    },
+    {
+      "id": "alexandra-children-family",
+      "name": "Дети Александры",
+      "role": "Потомки Петра и Марии",
+      "branch": "maternal",
+      "status": "family",
+      "bio": "По воспоминанию Ирины, у Александры было много детей. Имена и точное число не установлены; карточка обозначает группу.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229"
+      ],
+      "group": true
+    },
+    {
+      "id": "leonid-dmitrievich-martyshenko-family",
+      "name": "Леонид Дмитриевич Мартышенко",
+      "role": "Возможный брат Константина и Петра",
+      "branch": "maternal",
+      "status": "hypothesis",
+      "bio": "По семейному рассказу Ирины, переселился вместе с родственниками, затем вернулся в Андреевку Пензенской области. Возможный родной брат Константина и Петра; документальные подтверждения не найдены.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "raisa-martyshenko-family",
+      "name": "Раиса (фамилия неизвестна)",
+      "role": "Возможная сестра Константина и Петра",
+      "branch": "maternal",
+      "status": "hypothesis",
+      "bio": "По словам Ирины, Галина назвала возможное имя сестры — Раиса. Вероятно, после замужества у неё могла быть другая фамилия; связь и имя не установлены документально.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229"
+      ],
+      "confidence": "low"
     }
   ],
   "relationships": [
@@ -50070,6 +50232,201 @@
         "gano-v156-r2189-596-nikolay1923"
       ],
       "label": "Связь прямо указана в архивном акте."
+    },
+    {
+      "from": "pyotr-dmitrievich-martyshenko-family",
+      "to": "alexandra-martyshenko-family",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "family",
+      "label": "Родственная связь по семейному свидетельству Ирины.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229"
+      ]
+    },
+    {
+      "from": "maria-nikonova-martyshenko-family",
+      "to": "alexandra-martyshenko-family",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "family",
+      "label": "Родственная связь по семейному свидетельству Ирины.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229"
+      ]
+    },
+    {
+      "from": "pyotr-dmitrievich-martyshenko-family",
+      "to": "elizaveta-petrovna-martyshenko-family",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "family",
+      "label": "Родственная связь по семейному свидетельству Ирины.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229"
+      ]
+    },
+    {
+      "from": "maria-nikonova-martyshenko-family",
+      "to": "elizaveta-petrovna-martyshenko-family",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "family",
+      "label": "Родственная связь по семейному свидетельству Ирины.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229"
+      ]
+    },
+    {
+      "from": "pyotr-dmitrievich-martyshenko-family",
+      "to": "yuriy-martyshenko-family",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "family",
+      "label": "Родственная связь по семейному свидетельству Ирины.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229"
+      ]
+    },
+    {
+      "from": "maria-nikonova-martyshenko-family",
+      "to": "yuriy-martyshenko-family",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "family",
+      "label": "Родственная связь по семейному свидетельству Ирины.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229"
+      ]
+    },
+    {
+      "from": "pyotr-dmitrievich-martyshenko-family",
+      "to": "evgeniy-martyshenko-family",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "family",
+      "label": "Родственная связь по семейному свидетельству Ирины.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229"
+      ]
+    },
+    {
+      "from": "maria-nikonova-martyshenko-family",
+      "to": "evgeniy-martyshenko-family",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "family",
+      "label": "Родственная связь по семейному свидетельству Ирины.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229"
+      ]
+    },
+    {
+      "from": "maria-nikonova-martyshenko-family",
+      "to": "gennadiy-martyshenko-family",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "family",
+      "label": "Мать по семейному рассказу; отцовство не установлено.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229"
+      ]
+    },
+    {
+      "from": "elizaveta-petrovna-martyshenko-family",
+      "to": "oleg-martyshenko-family",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "family",
+      "label": "Родственная связь по семейному свидетельству Ирины.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229"
+      ]
+    },
+    {
+      "from": "elizaveta-petrovna-martyshenko-family",
+      "to": "elizaveta-other-children-family",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "family",
+      "label": "Родственная связь по семейному свидетельству Ирины.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229"
+      ]
+    },
+    {
+      "from": "alexandra-martyshenko-family",
+      "to": "alexandra-children-family",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "family",
+      "label": "Родственная связь по семейному свидетельству Ирины.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229"
+      ]
+    },
+    {
+      "from": "vgd-40",
+      "to": "pyotr-dmitrievich-martyshenko-family",
+      "type": "parent",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "visualDash": true,
+      "origin": "family",
+      "label": "Общий отец предполагается по отчества́м и рассказу о родных братьях.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229"
+      ]
+    },
+    {
+      "from": "vgd-40",
+      "to": "leonid-dmitrievich-martyshenko-family",
+      "type": "parent",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "visualDash": true,
+      "origin": "family",
+      "label": "Предполагаемая связь с общей семьёй по рассказу Ирины.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229"
+      ]
+    },
+    {
+      "from": "vgd-40",
+      "to": "raisa-martyshenko-family",
+      "type": "parent",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "visualDash": true,
+      "origin": "family",
+      "label": "Возможная дочь Дмитрия, имя и родство требуют уточнения.",
+      "evidence": [
+        "family-irina-martyshenko-descendants-20261229"
+      ]
     }
   ],
   "evidence": [
@@ -57600,6 +57957,18 @@
       "title": "Ленинская правда №105, 01.09.1960, с.2 · Лиза Мартышенко",
       "url": "https://i.irklib.ru/hronp",
       "note": "Визуально проверено: пионерка Хоготской средней школы Лиза Мартышенко помогала в заготовке силоса. Полное имя и родство газета не указывает; возможная дочь Марии, не доказано."
+    },
+    {
+      "id": "family-irina-martyshenko-descendants-20261229",
+      "kind": "family",
+      "title": "Потомки Петра и Марии — рассказ бабушки Ирины, 29.12.2026",
+      "note": "Ирина назвала детей Марии и Петра: Юрий, Евгений, Александра и Елизавета. Геннадий родился после войны, примерно 1951; его отцовство и отчество спорны, Ирина уточнила, что он мог быть сыном другого мужчины. Елизавета Петровна — мать Олега; у Олега много братьев и сестёр, у Александры тоже много детей. Александра и Елизавета умерли примерно в 2024 и 2025 по памяти Ирины; точные даты неизвестны. Леонид Дмитриевич вернулся в Пензенскую область, возможный брат Петра и Константина; сестру, возможно, звали Раиса. Имена и связи не являются архивными актами."
+    },
+    {
+      "id": "family-konstantin-memorial-photo-20261229",
+      "kind": "family",
+      "title": "Семейный мемориальный портрет Константина Дмитриевича Мартышенко",
+      "note": "Фотография предоставлена Кириллом; подпись 1916–1952, совпадает с семейной оценкой возраста смерти 36–37 лет. По уточнению бабушки Ирины нижняя часть лица на мемориальном снимке была ретуширована фотографом. Акт смерти не найден."
     }
   ]
 }
