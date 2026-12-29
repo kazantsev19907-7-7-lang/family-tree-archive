@@ -16254,7 +16254,7 @@
       "branch": "unknown",
       "researchGroup": "historical_dranishnikovo_candidates",
       "role": "Дранишникова · 1859 и 1867",
-      "bio": "Супруга Василия Тарасова по метрике рождения Варвары 1859, отчество Савельева (ранее ошибочно Васильева). В 1867 — Ирина Савельева47, жена Василия старшего, дети Дмитрий19, Авраамий/Афанасий12, Варвара8, Татьяна4. Тождество Василия старшего с Василием Тарасовым пока вероятно; не переносить отцовство всех детей без проверки.",
+      "bio": "Супруга Василия Тарасова по метрике рождения Варвары 1859, отчество Савельева (ранее ошибочно Васильева). В 1867 — Ирина Савельева47, жена Василия старшего, дети Дмитрий19, Авраамий/Афанасий12, Варвара8, Татьяна4. Тождество Василия старшего с Василием Тарасовым пока вероятно; не переносить отцовство всех детей без проверки. Мать Ирины1857 с Василием Тарасовым, отчество Савельева подтверждено.",
       "status": "documented",
       "confidence": "high",
       "evidence": [
@@ -16263,7 +16263,8 @@
         "dranish-varvara-1859",
         "dranish-vasiliy-irina-kseniya-birth-1846",
         "udarcev-leontiy-savelyev-birth-1846-candidate",
-        "udarcev-yakov-tarasov-birth-1846-candidate"
+        "udarcev-yakov-tarasov-birth-1846-candidate",
+        "gano-v144-vasiliy-tarasov-irina1857"
       ],
       "facts": [
         {
@@ -16497,7 +16498,7 @@
       "branch": "unknown",
       "researchGroup": "historical_dranishnikovo_candidates",
       "role": "Дранишникова, 1867 · двор 378",
-      "bio": "Житель(ница) деревни Дранишникова, приход с. Тальменского, исповедная роспись 1867 года. Возраст: 47. Муж. номера1515–1534 на листе. Алексий Константинов25 в том же дворе, но отношение к Моисею не указано.",
+      "bio": "Житель(ница) деревни Дранишникова, приход с. Тальменского, исповедная роспись 1867 года. Возраст: 47. Муж. номера1515–1534 на листе. Алексий Константинов25 в том же дворе, но отношение к Моисею не указано. В метрических актах 1849 и1857 эта же семья в Дранишниковой, сыновья Димитрий1849 и Иоанн1857. Дмитрий26 лет 1867 имеет иной возраст и не отождествлён.",
       "status": "documented",
       "confidence": "high",
       "evidence": [
@@ -16505,7 +16506,9 @@
         "dranishnikovo-sofroniy-original-1862",
         "dranish-ananiy-evdokia-marriage-1859",
         "dranish-mavra-birth-1839",
-        "dranish-agafia-birth-1845"
+        "dranish-agafia-birth-1845",
+        "gano-v144-moisey-evtiheev-dimitry1849",
+        "gano-v144-moisey-evtiheev-ioann1857"
       ],
       "facts": [
         {
@@ -16591,11 +16594,13 @@
       "branch": "unknown",
       "researchGroup": "historical_dranishnikovo_candidates",
       "role": "Дранишникова, 1867 · двор 378",
-      "bio": "Житель(ница) деревни Дранишникова, приход с. Тальменского, исповедная роспись 1867 года. Возраст: 42.",
+      "bio": "Житель(ница) деревни Дранишникова, приход с. Тальменского, исповедная роспись 1867 года. Возраст: 42. В метрических актах 1849 и1857 законная жена Моисея, мать Димитрия и Иоанна.",
       "status": "documented",
       "confidence": "high",
       "evidence": [
-        "dranishnikovo-original-1867-472"
+        "dranishnikovo-original-1867-472",
+        "gano-v144-moisey-evtiheev-dimitry1849",
+        "gano-v144-moisey-evtiheev-ioann1857"
       ],
       "facts": [
         {
@@ -17061,7 +17066,7 @@
       "branch": "unknown",
       "researchGroup": "historical_dranishnikovo_candidates",
       "role": "Дранишникова, 1867 · двор 379",
-      "bio": "Житель(ница) деревни Дранишникова, приход с. Тальменского, исповедная роспись 1867 года. Возраст: 37. Рождение 22 февраля 1830 по метрической записи, родители Харитон Ударцов и Параскева Александрова.",
+      "bio": "Житель(ница) деревни Дранишникова, приход с. Тальменского, исповедная роспись 1867 года. Возраст: 37. Рождение 22 февраля 1830 по метрической записи, родители Харитон Ударцов и Параскева Александрова. В акте рождения Иоанна1857 отец записан Феодор Харитонов, мать Ксения Антипова. Вероятно Феодот из 1867 (имя отца различается), совпадают жена, отчество, деревня и год сына.",
       "status": "documented",
       "confidence": "high",
       "evidence": [
@@ -17073,7 +17078,8 @@
         "udartsev-sarapion-1934",
         "udartsev-sergey-fedotov-1934",
         "udartsev-1897-dranishnikovo-feodot-original",
-        "udartsev-1904-dranishnikovo-vasiliy-original"
+        "udartsev-1904-dranishnikovo-vasiliy-original",
+        "gano-v144-feodor-kharitonov-ivan1857"
       ],
       "facts": [
         {
@@ -17220,14 +17226,15 @@
       "branch": "unknown",
       "researchGroup": "historical_dranishnikovo_candidates",
       "role": "Дранишникова, 1867 · двор 379",
-      "bio": "Житель(ница) деревни Дранишникова, приход с. Тальменского, исповедная роспись 1867 года. Возраст: 28. Жен.1672 «Жена Феодота Ксения Антипова»28. Непосредственно после этой строки «Дети их», 1523–1527: Елисей11, Иван10, Григорий8, Михей6, Степан3. Грамматическое и порядковое чтение подтверждено тремя агентами; вероятность высокой родственной связи с последней парой, но не абсолютно бесспорной при общей записи двух супружеских пар. На сайте оформить как сильное чтение с оговоркой, не скрывать предположение.",
+      "bio": "Житель(ница) деревни Дранишникова, приход с. Тальменского, исповедная роспись 1867 года. Возраст: 28. Жен.1672 «Жена Феодота Ксения Антипова»28. Непосредственно после этой строки «Дети их», 1523–1527: Елисей11, Иван10, Григорий8, Михей6, Степан3. Грамматическое и порядковое чтение подтверждено тремя агентами; вероятность высокой родственной связи с последней парой, но не абсолютно бесспорной при общей записи двух супружеских пар. На сайте оформить как сильное чтение с оговоркой, не скрывать предположение. В акте рождения Иоанна1857 мать прямо названа Ксения Антипова; отец Феодор Харитонов, вероятно Феодот из росписи1867.",
       "status": "documented",
       "confidence": "high",
       "evidence": [
         "dranishnikovo-original-1867-472",
         "dranishnikovo-nikon-birth-1862",
         "dranishnikovo-nikon-original-1862",
-        "dranishnikovo-grigory-original-1860"
+        "dranishnikovo-grigory-original-1860",
+        "gano-v144-feodor-kharitonov-ivan1857"
       ],
       "facts": [
         {
@@ -17412,11 +17419,12 @@
       "branch": "unknown",
       "researchGroup": "historical_dranishnikovo_candidates",
       "role": "Дранишникова, 1867 · двор 379",
-      "bio": "Житель(ница) деревни Дранишникова, приход с. Тальменского, исповедная роспись 1867 года. Возраст: 10.",
+      "bio": "Житель(ница) деревни Дранишникова, приход с. Тальменского, исповедная роспись 1867 года. Возраст: 10. Вероятное отождествление с Иоанном, родившимся 25.09.1857 ст.ст. (07.10 н.ст.), той же деревни, мать Ксения Антипова; отец Феодор Харитонов в акте. Различие Феодор/Феодот не устраняется.",
       "status": "documented",
       "confidence": "high",
       "evidence": [
-        "dranishnikovo-original-1867-472"
+        "dranishnikovo-original-1867-472",
+        "gano-v144-feodor-kharitonov-ivan1857"
       ],
       "facts": [
         {
@@ -17427,7 +17435,7 @@
           ]
         }
       ],
-      "birth": "ок. 1857",
+      "birth": "ок. 1857 (вероятно 07.10.1857)",
       "documents": [
         {
           "title": "Дранишникова 1867, дворы 378–379",
@@ -17436,7 +17444,8 @@
           "caption": "Оригинал ГААК ф.26 оп.1 д.766, 8_0472; рукописный перечень членов семей. Двор 379 — Харитон, его сыновья и дети в семье Феодота.",
           "kind": "scan"
         }
-      ]
+      ],
+      "dateNote": "Точная дата 25.09.1857 ст.ст. относится к вероятному отождествлению, а не бесспорной идентификации."
     },
     {
       "id": "dranish1867-472-19",
@@ -17744,13 +17753,15 @@
       "branch": "unknown",
       "researchGroup": "historical_dranishnikovo_candidates",
       "role": "Дранишникова, 1867 · двор 380",
-      "bio": "Житель(ница) деревни Дранишникова, приход с. Тальменского, исповедная роспись 1867 года. Возраст: 36. В метрике 1830 родился 12 февраля в Дранишниковой у Тараса Ударцова и жены с отчеством Алексеевна. Возраст 36 в 1867 отличается примерно на год.",
+      "bio": "Житель(ница) деревни Дранишникова, приход с. Тальменского, исповедная роспись 1867 года. Возраст: 36. В метрике 1830 родился 12 февраля в Дранишниковой у Тараса Ударцова и жены с отчеством Алексеевна. Возраст 36 в 1867 отличается примерно на год. Брак 23.09.1849 ст.ст. с Прасковьей Леонтьевой18, первый. Дочь Евфимия 1857, тогда Феодор указан рудовозом Барнаульского завода.",
       "status": "documented",
       "confidence": "high",
       "evidence": [
         "dranishnikovo-original-1867-472",
         "dranishnikovo-feodot-fedor-1830-original",
-        "dranish-emelyan-1861"
+        "dranish-emelyan-1861",
+        "gano-v144-fedor-tarasov-marriage1849",
+        "gano-v144-fedor-tarasov-evfimiya-birth1857"
       ],
       "facts": [
         {
@@ -17815,12 +17826,14 @@
       "branch": "unknown",
       "researchGroup": "historical_dranishnikovo_candidates",
       "role": "Дранишникова, 1867 · двор 380",
-      "bio": "Житель(ница) деревни Дранишникова, приход с. Тальменского, исповедная роспись 1867 года. Возраст: 36.",
+      "bio": "Житель(ница) деревни Дранишникова, приход с. Тальменского, исповедная роспись 1867 года. Возраст: 36. В браке 1849 названа дочерью Леонтия Ударцова из Гусевой, возраст18; дочь Евфимия1857.",
       "status": "documented",
       "confidence": "high",
       "evidence": [
         "dranishnikovo-original-1867-472",
-        "dranish-emelyan-1861"
+        "dranish-emelyan-1861",
+        "gano-v144-fedor-tarasov-marriage1849",
+        "gano-v144-fedor-tarasov-evfimiya-birth1857"
       ],
       "facts": [
         {
@@ -19667,7 +19680,7 @@
       "aliases": [],
       "branch": "unknown",
       "role": "Дранишникова, 1859",
-      "bio": "Отец Варвары, крестьянин Дранишниковой. Возможно одноимённый Василий из двора 377 в 1867, но не доказано.",
+      "bio": "Отец Варвары, крестьянин Дранишниковой. Возможно одноимённый Василий из двора 377 в 1867, но не доказано. В рождении Ирины1857 вновь прямо назван Василий Тарасов, жена Ирина Савельева.",
       "status": "documented",
       "evidence": [
         "dranish-varvara-1859",
@@ -19676,7 +19689,8 @@
         "dranishnikovo-original-1867-472",
         "dranish-vasiliy-irina-kseniya-birth-1846",
         "udarcev-leontiy-savelyev-birth-1846-candidate",
-        "udarcev-yakov-tarasov-birth-1846-candidate"
+        "udarcev-yakov-tarasov-birth-1846-candidate",
+        "gano-v144-vasiliy-tarasov-irina1857"
       ],
       "researchGroup": "historical_dranishnikovo_candidates",
       "documents": [
@@ -30460,6 +30474,633 @@
       ],
       "birth": "декабрь 1912 (ст.ст.)",
       "dateNote": "День рождения неясен; не назначен точный день. Крещение 29.01.1913 н.ст."
+    },
+    {
+      "id": "troitskaya-ekaterina-mitrofanovna-martynenko-1913",
+      "name": "Екатерина Митрофановна Мартыненко",
+      "role": "Троицкая · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "Крестьянская жена, восприемница Гавриила в 1913. Возможно та же Екатерина Митрофановна, супруга Дмитрия Ивановича по выписке 1924, но муж здесь не назван и связи с Константином Мартышенко нет. Варианты для поиска: Мартышенко, Мартыщенко, Мартищенко, Мартишенко; в оригинале Мартыненко. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-ekaterina-mitrofanova-sponsor1913"
+      ]
+    },
+    {
+      "id": "bezbozhnaya-emelyan-udartsov-1762",
+      "name": "Емельян Ударцов",
+      "role": "Безбожная · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Крестьянин, отец Анны по записи 1762. Отчество неизвестно. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-1762-emelyan-anna"
+      ]
+    },
+    {
+      "id": "bezbozhnaya-anna-emelyanova-udartsova-1762",
+      "name": "Анна Емельяновна Ударцова",
+      "role": "Безбожная · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Дочь Емельяна, указана 03.02.1762 ст.ст. Смерть Анны в июле 1762 не приписана: другое имя отца. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-1762-emelyan-anna"
+      ],
+      "birth": "1762",
+      "dateNote": "03.02.1762 ст.ст. (дата метрической записи; отдельно дата рождения не указана)."
+    },
+    {
+      "id": "mityushovo-fedor-dmitrievich-udartsov-death1784",
+      "name": "Фёдор Дмитриевич Ударцов",
+      "role": "Митюшова · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Митюшова",
+      "bio": "Умер в 59 лет, возраст дает около1725 г.р.; иные родственные связи не установлены. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-1784-fedor-dmitriev-death"
+      ],
+      "birth": "ок. 1725",
+      "death": "09.04.1784",
+      "dateNote": "29.03.1784 ст.ст. = 09.04.1784 н.ст."
+    },
+    {
+      "id": "anisimovo-afinogen-timofeevich-aksenov-1924",
+      "name": "Афиногентий Тимофеевич Аксенов",
+      "role": "Анисимово · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Анисимово",
+      "bio": "23 года, отец близнецов; ФИО полностью удостоверено актами их смерти. Хлебопашец. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-aksenov-twins-birth1924",
+        "gano-v144-aksenova-vera-death1924",
+        "gano-v144-aksenov-afinogen-death1924"
+      ],
+      "birth": "ок. 1900–1901"
+    },
+    {
+      "id": "anisimovo-vera-vasilyevna-aksenova-1924",
+      "name": "Вера Васильевна Аксенова",
+      "role": "Анисимово · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Анисимово",
+      "bio": "19 лет, законная жена Афиногентия, мать близнецов. Девичья фамилия неизвестна. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-aksenov-twins-birth1924"
+      ],
+      "birth": "ок. 1904–1905"
+    },
+    {
+      "id": "anisimovo-aksenov-twin-vera1924",
+      "name": "Вера Афиногентиевна Аксенова",
+      "role": "Анисимово · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Анисимово",
+      "bio": "Один из близнецов, рождённых 16.09.1924. Умер(ла) через сутки, причина неизвестна. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-aksenov-twins-birth1924",
+        "gano-v144-aksenova-vera-death1924"
+      ],
+      "birth": "16.09.1924",
+      "death": "17.09.1924"
+    },
+    {
+      "id": "anisimovo-aksenov-twin-afinogen1924",
+      "name": "Афиногентий Афиногентиевич Аксенов",
+      "role": "Анисимово · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Анисимово",
+      "bio": "Один из близнецов, рождённых 16.09.1924. Умер(ла) через трое суток, причина неизвестна. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-aksenov-twins-birth1924",
+        "gano-v144-aksenov-afinogen-death1924"
+      ],
+      "birth": "16.09.1924",
+      "death": "19.09.1924"
+    },
+    {
+      "id": "lush-zinoviy-prokopievich-litvinov-1924",
+      "name": "Зиновий Прокопьевич Литвинов",
+      "role": "Лушниково · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "29 лет, хлебопашец, отец Автонома; Прокопьевич подтвержден оборотом акта рождения. Кто его отец Прокопий, не установлено. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-litvinov-avtonom-birth1924"
+      ],
+      "birth": "ок. 1894–1895"
+    },
+    {
+      "id": "lush-maria-arsen-litvinova-1924",
+      "name": "Мария Арсен. Литвинова",
+      "role": "Лушниково · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "30 лет, супруга Зиновия, мать Автонома. Отчество сокращено «Арсен.»; не раскрыто без отдельного подтверждения. Заявила о смерти младенца. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-litvinov-avtonom-birth1924",
+        "gano-v144-litvinov-avtonom-death1924"
+      ],
+      "birth": "ок. 1893–1894"
+    },
+    {
+      "id": "lush-avtonom-zinovievich-litvinov-1924",
+      "name": "Автоном Зиновьевич Литвинов",
+      "role": "Лушниково · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Восьмой ребенок, единственный живой на момент рождения. Род.19 сентября по прямому акту, 20 сентября в акте смерти. Умер12.10.1924. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-litvinov-avtonom-birth1924",
+        "gano-v144-litvinov-avtonom-death1924"
+      ],
+      "birth": "19.09.1924",
+      "death": "12.10.1924",
+      "dateNote": "В акте смерти дата рождения 20.09.1924, предпочтение первичному акту."
+    },
+    {
+      "id": "dranish-fedor-tarasov-evfimiya-1857",
+      "name": "Евфимия Феодоровна Ударцова",
+      "role": "Барнаульский завод · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Дочь рудовоза Феодора Тарасова и Праскевьи Леонтьевой. Не названа в росписи семьи1867; судьба неизвестна. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-fedor-tarasov-evfimiya-birth1857"
+      ],
+      "birth": "22.07.1857",
+      "dateNote": "10.07.1857 ст.ст., крещение 25.08 ст.ст."
+    },
+    {
+      "id": "guseva-leontiy-udartsov-1849",
+      "name": "Леонтий Ударцов",
+      "role": "Гусева · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Отец Прасковьи Леонтьевой, назван в браке 1849. Отчество неизвестно. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-fedor-tarasov-marriage1849"
+      ]
+    },
+    {
+      "id": "dranish-moisey-dimitriy-1849",
+      "name": "Димитрий Моисеевич Ударцов",
+      "role": "Дранишникова · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Родился у Моисея Евтихеева и Гликерии Ивановой. В росписи 1867 другой(?) Дмитрий 26 лет, на 8 лет старше; тождество не установлено. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-moisey-evtiheev-dimitry1849"
+      ],
+      "birth": "07.11.1849",
+      "dateNote": "26.10.1849 ст.ст., крещение 03.11."
+    },
+    {
+      "id": "dranish-moisey-ioann-1857",
+      "name": "Иоанн Моисеевич Ударцов",
+      "role": "Дранишникова · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Родился у Моисея Евтихиева и Гликерии Ивановой; дальнейшая судьба неизвестна. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-moisey-evtiheev-ioann1857"
+      ],
+      "birth": "17.05.1857",
+      "dateNote": "05.05.1857 ст.ст., крещение 12.05."
+    },
+    {
+      "id": "dranish-vasiliy-tarasov-irina1857",
+      "name": "Ирина Васильевна Ударцова",
+      "role": "Дранишникова · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Дочь Василия Тарасова и Ирины Савельевой по акту1857, не Ирина Еремеевна1861 и не мать Ирина. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-vasiliy-tarasov-irina1857"
+      ],
+      "birth": "16.05.1857",
+      "dateNote": "04.05.1857 ст.ст., крещение 12.05."
+    },
+    {
+      "id": "dranish-erofey-pavlov-udartsov-1849",
+      "name": "Ерофей Павлович Ударцов (?)",
+      "role": "Дранишникова · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Заводский крестьянин,49 лет в браке 1849, третий брак. Прежние супруги неизвестны. Имя читается предварительно. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-erofey-pavlov-marriage1849"
+      ],
+      "birth": "ок. 1799–1800"
+    },
+    {
+      "id": "dranish-glikeriya-egorova-kolpakova-1849",
+      "name": "Гликерия Егоровна Ударцова (Колпакова)",
+      "role": "Дранишникова · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Дочь умершего Егора Колпакова,43 года, первый брак с Ерофеем Павловым Ударцовым. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-erofey-pavlov-marriage1849"
+      ],
+      "birth": "ок. 1805–1806"
+    },
+    {
+      "id": "dranish-ilya-karpitonov-udartsov-1849",
+      "name": "Илья Карпитонович Ударцов",
+      "role": "Дранишникова · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Крестьянин, отец Ирины в 1849. Возможное совпадение с восприемником Ильёй Карпитоновым в 1857, родство с Феодотом не доказано. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-ilya-karpitonov-irina1849"
+      ]
+    },
+    {
+      "id": "dranish-aleksandra-iustinova-1849",
+      "name": "Александра Иустиновна Ударцова",
+      "role": "Дранишникова · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Законная жена Ильи Карпитонова, мать Ирины. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-ilya-karpitonov-irina1849"
+      ]
+    },
+    {
+      "id": "dranish-irina-ilyinichna-udartsova1849",
+      "name": "Ирина Ильинична Ударцова",
+      "role": "Дранишникова · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Дочь Ильи Карпитонова и Александры Иустиновой. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-ilya-karpitonov-irina1849"
+      ],
+      "birth": "1849",
+      "dateNote": "Дата рождения 13.03(?) ст.ст., крещение 05.05, месяц рождения неокончательный."
+    },
+    {
+      "id": "bezbozhnaya-ksenofont-sav-father",
+      "name": "Ксенофонт Савелович Ударцов",
+      "role": "Безбожная · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Отец по метрическому акту 1849. Не смешивать отца с Ксенофонтом Феодоровым. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-ksenofont-sav-birth1849"
+      ]
+    },
+    {
+      "id": "bezbozhnaya-ksenofont-sav-mother",
+      "name": "Александра Матвеевна Ударцова",
+      "role": "Безбожная · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Законная жена, мать ребенка по акту1849. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-ksenofont-sav-birth1849"
+      ]
+    },
+    {
+      "id": "bezbozhnaya-ksenofont-sav-child",
+      "name": "Николай Ксенофонтович Ударцов",
+      "role": "Безбожная · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Родительская пара прямо указана в акте1849. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-ksenofont-sav-birth1849"
+      ],
+      "birth": "20.05.1849",
+      "dateNote": "08/17.05.1849 ст.ст."
+    },
+    {
+      "id": "bezbozhnaya-feodosiy-mitrofan-father",
+      "name": "Феодосий Митрофанович Ударцов",
+      "role": "Безбожная · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Отец по метрическому акту 1849. Не смешивать с Дионисием Митрофановичем или Карпом из Дранишниковой. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-feodosiy-mitrofan-birth1849"
+      ]
+    },
+    {
+      "id": "bezbozhnaya-feodosiy-mitrofan-mother",
+      "name": "Анастасия Ивановна Ударцова",
+      "role": "Безбожная · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Законная жена, мать ребенка по акту1849. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-feodosiy-mitrofan-birth1849"
+      ]
+    },
+    {
+      "id": "bezbozhnaya-feodosiy-mitrofan-child",
+      "name": "Карп Феодосиевич Ударцов",
+      "role": "Безбожная · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Родительская пара прямо указана в акте1849. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-feodosiy-mitrofan-birth1849"
+      ],
+      "birth": "03.06.1849",
+      "dateNote": "22/25.05.1849 ст.ст."
+    },
+    {
+      "id": "bezbozhnaya-dionisiy-nikolay-father",
+      "name": "Дионисий Николаевич Ударцов",
+      "role": "Безбожная · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Отец по метрическому акту 1849. Не смешивать с Дионисием Митрофановичем. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-dionisiy-nikolay-birth1849"
+      ]
+    },
+    {
+      "id": "bezbozhnaya-dionisiy-nikolay-mother",
+      "name": "Феодосия Кондратьевна Ударцова",
+      "role": "Безбожная · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Законная жена, мать ребенка по акту1849. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-dionisiy-nikolay-birth1849"
+      ]
+    },
+    {
+      "id": "bezbozhnaya-dionisiy-nikolay-child",
+      "name": "Феврония Дионисиевна Ударцова",
+      "role": "Безбожная · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Родительская пара прямо указана в акте1849. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-dionisiy-nikolay-birth1849"
+      ],
+      "birth": "08.07.1849",
+      "dateNote": "26.06/03.07.1849 ст.ст."
+    },
+    {
+      "id": "bezbozhnaya-aleksandr-kondrat-father",
+      "name": "Александр Кондратьевич Ударцов",
+      "role": "Безбожная · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Отец по метрическому акту 1849.  Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-aleksandr-kondrat-birth1849"
+      ]
+    },
+    {
+      "id": "bezbozhnaya-aleksandr-kondrat-mother",
+      "name": "Мария Семёновна Ударцова",
+      "role": "Безбожная · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Законная жена, мать ребенка по акту1849. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-aleksandr-kondrat-birth1849"
+      ]
+    },
+    {
+      "id": "bezbozhnaya-aleksandr-kondrat-child",
+      "name": "Илья Александрович Ударцов",
+      "role": "Безбожная · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Родительская пара прямо указана в акте1849. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-aleksandr-kondrat-birth1849"
+      ],
+      "birth": "27.07.1849",
+      "dateNote": "15/21.07.1849 ст.ст."
+    },
+    {
+      "id": "guseva-yakov-fedorovich-udartsov-1855",
+      "name": "Яков Фёдорович Ударцов",
+      "role": "Гусева · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Гусева",
+      "bio": "Отец Екатерины1855 и Иосифа1857 у одной законной супруги. Свой отец Фёдор не идентифицирован. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-yakov-fedorov-ekaterina1855",
+        "gano-v144-yakov-fedorov-iosif1857"
+      ]
+    },
+    {
+      "id": "guseva-anna-nikiforovna-udartsova-1855",
+      "name": "Анна Никифоровна Ударцова",
+      "role": "Гусева · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Гусева",
+      "bio": "Законная жена Якова Фёдорова, мать двух детей. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-yakov-fedorov-ekaterina1855",
+        "gano-v144-yakov-fedorov-iosif1857"
+      ]
+    },
+    {
+      "id": "guseva-yakov-fedorov-ekaterina1855",
+      "name": "Екатерина Яковлевна Ударцова",
+      "role": "Гусева · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Гусева",
+      "bio": "Родители Яков Федоров и Анна Никифорова. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-yakov-fedorov-ekaterina1855"
+      ],
+      "birth": "05.12.1855",
+      "dateNote": "23.11.1855 ст.ст., крещение24.11."
+    },
+    {
+      "id": "guseva-yakov-fedorov-iosif1857",
+      "name": "Иосиф Яковлевич Ударцов",
+      "role": "Гусева · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Гусева",
+      "bio": "Родители Яков Федоров и Анна Никифорова. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-yakov-fedorov-iosif1857"
+      ],
+      "birth": "13.04.1857",
+      "dateNote": "01.04.1857 ст.ст., крещение04.04."
+    },
+    {
+      "id": "dranish-anton-danilovich-udartsov-1857",
+      "name": "Антон Данилович Ударцов",
+      "role": "Дранишникова · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Заводский крестьянин,18 лет, первый брак 1857. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-anton-danilov-marriage1857"
+      ],
+      "birth": "ок. 1838–1839"
+    },
+    {
+      "id": "guseva-maria-nikiforovna-udartsova-1857",
+      "name": "Мария Никифоровна(?) Ударцова",
+      "role": "Гусева · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "21 год, первый брак. Отчество предварительное; жених и невеста однофамильцы, кровное родство не установлено. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-anton-danilov-marriage1857"
+      ],
+      "birth": "ок. 1835–1836"
+    },
+    {
+      "id": "talmen-avvakum-artemyevich-udartsov-1857",
+      "name": "Аввакум Артемьевич Ударцов",
+      "role": "Тальменский приход · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Тальменский приход",
+      "bio": "37 лет, лесовщик мастеровой 3-й статьи, второй брак. Прежняя супруга не названа. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-avvakum-artemyev-marriage1857"
+      ],
+      "birth": "ок. 1819–1820"
+    },
+    {
+      "id": "talmen-evdokia-lukina-kolesnikova-1857",
+      "name": "Евдокия Лукинична Ударцова (Колесникова)",
+      "role": "Кашкарагаиха · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Тальменский приход",
+      "bio": "23 года, служительская дочь, первый брак с Аввакумом Артемьевым. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-avvakum-artemyev-marriage1857"
+      ],
+      "birth": "ок. 1833–1834"
+    },
+    {
+      "id": "kamenevo-mikhail-ivanovich-udartsev-1919",
+      "name": "Михаил Иванович Ударцев",
+      "role": "Каменевское · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Каменевское_Ударцевы",
+      "bio": "Родитель Феодора, родившегося в Каменевском в 1919. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-5382-fedor-birth"
+      ]
+    },
+    {
+      "id": "kamenevo-anna-timofeevna-udartseva-1919",
+      "name": "Анна Тимофеевна Ударцева",
+      "role": "Каменевское · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Каменевское_Ударцевы",
+      "bio": "Родитель Феодора, родившегося в Каменевском в 1919. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-5382-fedor-birth"
+      ]
+    },
+    {
+      "id": "kamenevo-fedor-mikhailovich-udartsev-1919",
+      "name": "Феодор Михайлович Ударцев",
+      "role": "Каменевское · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Каменевское_Ударцевы",
+      "bio": "Родился 25.10.1919; умер 17.12.1919, в возрасте 2 мес. Родители по записи: Михаил Иванович и Анна Тимофеевна. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v144-5382-fedor-birth",
+        "gano-v144-5382-fedor-death"
+      ],
+      "birth": "25.10.1919",
+      "death": "17.12.1919"
     }
   ],
   "relationships": [
@@ -36500,8 +37141,11 @@
       "confidence": "high",
       "origin": "archive_record",
       "evidence": [
-        "dranishnikovo-original-1867-472"
-      ]
+        "dranishnikovo-original-1867-472",
+        "gano-v144-moisey-evtiheev-dimitry1849",
+        "gano-v144-moisey-evtiheev-ioann1857"
+      ],
+      "label": "Законная жена по двум метрическим актам и росписи1867."
     },
     {
       "from": "dranish1867-472-5",
@@ -36652,9 +37296,10 @@
       "confidence": "high",
       "origin": "archive_record",
       "evidence": [
-        "dranishnikovo-original-1867-472"
+        "dranishnikovo-original-1867-472",
+        "gano-v144-feodor-kharitonov-ivan1857"
       ],
-      "label": "По непосредственному порядку формулы «дети их» после жены Феодота; высокая вероятность.",
+      "label": "Сильное вероятное отождествление по актам 1857/1867; Феодор/Феодот различаются.",
       "visualDash": false
     },
     {
@@ -36665,9 +37310,10 @@
       "confidence": "high",
       "origin": "archive_record",
       "evidence": [
-        "dranishnikovo-original-1867-472"
+        "dranishnikovo-original-1867-472",
+        "gano-v144-feodor-kharitonov-ivan1857"
       ],
-      "label": "По непосредственному порядку формулы «дети их» после жены Феодота; высокая вероятность.",
+      "label": "Сильное вероятное отождествление по актам 1857/1867; отец Феодор/Феодот различается.",
       "visualDash": false
     },
     {
@@ -36762,8 +37408,11 @@
       "confidence": "high",
       "origin": "archive_record",
       "evidence": [
-        "dranishnikovo-original-1867-472"
-      ]
+        "dranishnikovo-original-1867-472",
+        "gano-v144-fedor-tarasov-marriage1849",
+        "gano-v144-fedor-tarasov-evfimiya-birth1857"
+      ],
+      "label": "Первый брак 23.09.1849 ст.ст.; в 1857 родители Евфимии."
     },
     {
       "from": "dranish1867-472-22",
@@ -44327,6 +44976,538 @@
         "gano-v143-martynenko-yakov1913"
       ],
       "label": "Поздняя приписка прямо называет Евдокию; тождество с семьёй 1915–17 вероятно."
+    },
+    {
+      "from": "bezbozhnaya-emelyan-udartsov-1762",
+      "to": "bezbozhnaya-anna-emelyanova-udartsova-1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-1762-emelyan-anna"
+      ],
+      "label": "Отец прямо назван в записи рождения."
+    },
+    {
+      "from": "anisimovo-afinogen-timofeevich-aksenov-1924",
+      "to": "anisimovo-vera-vasilyevna-aksenova-1924",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-aksenov-twins-birth1924"
+      ],
+      "label": "Родители состоят в браке."
+    },
+    {
+      "from": "anisimovo-afinogen-timofeevich-aksenov-1924",
+      "to": "anisimovo-aksenov-twin-vera1924",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-aksenov-twins-birth1924",
+        "gano-v144-aksenova-vera-death1924"
+      ],
+      "label": "Отец по рождению и смерти."
+    },
+    {
+      "from": "anisimovo-vera-vasilyevna-aksenova-1924",
+      "to": "anisimovo-aksenov-twin-vera1924",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-aksenov-twins-birth1924"
+      ],
+      "label": "Мать по записи о рождении."
+    },
+    {
+      "from": "anisimovo-afinogen-timofeevich-aksenov-1924",
+      "to": "anisimovo-aksenov-twin-afinogen1924",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-aksenov-twins-birth1924",
+        "gano-v144-aksenov-afinogen-death1924"
+      ],
+      "label": "Отец по рождению и смерти."
+    },
+    {
+      "from": "anisimovo-vera-vasilyevna-aksenova-1924",
+      "to": "anisimovo-aksenov-twin-afinogen1924",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-aksenov-twins-birth1924"
+      ],
+      "label": "Мать по записи о рождении."
+    },
+    {
+      "from": "lush-zinoviy-prokopievich-litvinov-1924",
+      "to": "lush-maria-arsen-litvinova-1924",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-litvinov-avtonom-birth1924"
+      ],
+      "label": "Родители состоят в браке."
+    },
+    {
+      "from": "lush-zinoviy-prokopievich-litvinov-1924",
+      "to": "lush-avtonom-zinovievich-litvinov-1924",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-litvinov-avtonom-birth1924"
+      ],
+      "label": "Отец по записи о рождении."
+    },
+    {
+      "from": "lush-maria-arsen-litvinova-1924",
+      "to": "lush-avtonom-zinovievich-litvinov-1924",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-litvinov-avtonom-birth1924",
+        "gano-v144-litvinov-avtonom-death1924"
+      ],
+      "label": "Мать по записи рождения и смерти."
+    },
+    {
+      "from": "dranish1867-472-22",
+      "to": "dranish-fedor-tarasov-evfimiya-1857",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-fedor-tarasov-evfimiya-birth1857"
+      ],
+      "label": "Отец по метрическому акту."
+    },
+    {
+      "from": "dranish1867-472-23",
+      "to": "dranish-fedor-tarasov-evfimiya-1857",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-fedor-tarasov-evfimiya-birth1857"
+      ],
+      "label": "Мать по метрическому акту."
+    },
+    {
+      "from": "guseva-leontiy-udartsov-1849",
+      "to": "dranish1867-472-23",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-fedor-tarasov-marriage1849"
+      ],
+      "label": "Отец невесты по акту венчания."
+    },
+    {
+      "from": "dranish1867-472-5",
+      "to": "dranish-moisey-dimitriy-1849",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-moisey-evtiheev-dimitry1849"
+      ],
+      "label": "Отец по метрике."
+    },
+    {
+      "from": "dranish1867-472-6",
+      "to": "dranish-moisey-dimitriy-1849",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-moisey-evtiheev-dimitry1849"
+      ],
+      "label": "Мать по метрике."
+    },
+    {
+      "from": "dranish1867-472-5",
+      "to": "dranish-moisey-ioann-1857",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-moisey-evtiheev-ioann1857"
+      ],
+      "label": "Отец по метрике."
+    },
+    {
+      "from": "dranish1867-472-6",
+      "to": "dranish-moisey-ioann-1857",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-moisey-evtiheev-ioann1857"
+      ],
+      "label": "Мать по метрике."
+    },
+    {
+      "from": "dranish1859-vasiliy-tarasov",
+      "to": "dranish-vasiliy-tarasov-irina1857",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-vasiliy-tarasov-irina1857"
+      ],
+      "label": "Отец по метрике."
+    },
+    {
+      "from": "dranish1867-471-34",
+      "to": "dranish-vasiliy-tarasov-irina1857",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-vasiliy-tarasov-irina1857"
+      ],
+      "label": "Мать по метрике."
+    },
+    {
+      "from": "dranish-erofey-pavlov-udartsov-1849",
+      "to": "dranish-glikeriya-egorova-kolpakova-1849",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-erofey-pavlov-marriage1849"
+      ],
+      "label": "Венчание 10.07.1849 ст.ст., третий/первый."
+    },
+    {
+      "from": "dranish-ilya-karpitonov-udartsov-1849",
+      "to": "dranish-aleksandra-iustinova-1849",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-ilya-karpitonov-irina1849"
+      ],
+      "label": "Законные супруги."
+    },
+    {
+      "from": "dranish-ilya-karpitonov-udartsov-1849",
+      "to": "dranish-irina-ilyinichna-udartsova1849",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-ilya-karpitonov-irina1849"
+      ],
+      "label": "Отец по метрике."
+    },
+    {
+      "from": "dranish-aleksandra-iustinova-1849",
+      "to": "dranish-irina-ilyinichna-udartsova1849",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-ilya-karpitonov-irina1849"
+      ],
+      "label": "Мать по метрике."
+    },
+    {
+      "from": "bezbozhnaya-ksenofont-sav-father",
+      "to": "bezbozhnaya-ksenofont-sav-mother",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-ksenofont-sav-birth1849"
+      ],
+      "label": "Законные супруги."
+    },
+    {
+      "from": "bezbozhnaya-ksenofont-sav-father",
+      "to": "bezbozhnaya-ksenofont-sav-child",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-ksenofont-sav-birth1849"
+      ],
+      "label": "Отец по метрике."
+    },
+    {
+      "from": "bezbozhnaya-ksenofont-sav-mother",
+      "to": "bezbozhnaya-ksenofont-sav-child",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-ksenofont-sav-birth1849"
+      ],
+      "label": "Мать по метрике."
+    },
+    {
+      "from": "bezbozhnaya-feodosiy-mitrofan-father",
+      "to": "bezbozhnaya-feodosiy-mitrofan-mother",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-feodosiy-mitrofan-birth1849"
+      ],
+      "label": "Законные супруги."
+    },
+    {
+      "from": "bezbozhnaya-feodosiy-mitrofan-father",
+      "to": "bezbozhnaya-feodosiy-mitrofan-child",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-feodosiy-mitrofan-birth1849"
+      ],
+      "label": "Отец по метрике."
+    },
+    {
+      "from": "bezbozhnaya-feodosiy-mitrofan-mother",
+      "to": "bezbozhnaya-feodosiy-mitrofan-child",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-feodosiy-mitrofan-birth1849"
+      ],
+      "label": "Мать по метрике."
+    },
+    {
+      "from": "bezbozhnaya-dionisiy-nikolay-father",
+      "to": "bezbozhnaya-dionisiy-nikolay-mother",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-dionisiy-nikolay-birth1849"
+      ],
+      "label": "Законные супруги."
+    },
+    {
+      "from": "bezbozhnaya-dionisiy-nikolay-father",
+      "to": "bezbozhnaya-dionisiy-nikolay-child",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-dionisiy-nikolay-birth1849"
+      ],
+      "label": "Отец по метрике."
+    },
+    {
+      "from": "bezbozhnaya-dionisiy-nikolay-mother",
+      "to": "bezbozhnaya-dionisiy-nikolay-child",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-dionisiy-nikolay-birth1849"
+      ],
+      "label": "Мать по метрике."
+    },
+    {
+      "from": "bezbozhnaya-aleksandr-kondrat-father",
+      "to": "bezbozhnaya-aleksandr-kondrat-mother",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-aleksandr-kondrat-birth1849"
+      ],
+      "label": "Законные супруги."
+    },
+    {
+      "from": "bezbozhnaya-aleksandr-kondrat-father",
+      "to": "bezbozhnaya-aleksandr-kondrat-child",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-aleksandr-kondrat-birth1849"
+      ],
+      "label": "Отец по метрике."
+    },
+    {
+      "from": "bezbozhnaya-aleksandr-kondrat-mother",
+      "to": "bezbozhnaya-aleksandr-kondrat-child",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-aleksandr-kondrat-birth1849"
+      ],
+      "label": "Мать по метрике."
+    },
+    {
+      "from": "guseva-yakov-fedorovich-udartsov-1855",
+      "to": "guseva-anna-nikiforovna-udartsova-1855",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-yakov-fedorov-ekaterina1855",
+        "gano-v144-yakov-fedorov-iosif1857"
+      ],
+      "label": "Законные супруги по двум актам."
+    },
+    {
+      "from": "guseva-yakov-fedorovich-udartsov-1855",
+      "to": "guseva-yakov-fedorov-ekaterina1855",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-yakov-fedorov-ekaterina1855"
+      ],
+      "label": "Отец по акту."
+    },
+    {
+      "from": "guseva-anna-nikiforovna-udartsova-1855",
+      "to": "guseva-yakov-fedorov-ekaterina1855",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-yakov-fedorov-ekaterina1855"
+      ],
+      "label": "Мать по акту."
+    },
+    {
+      "from": "guseva-yakov-fedorovich-udartsov-1855",
+      "to": "guseva-yakov-fedorov-iosif1857",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-yakov-fedorov-iosif1857"
+      ],
+      "label": "Отец по акту."
+    },
+    {
+      "from": "guseva-anna-nikiforovna-udartsova-1855",
+      "to": "guseva-yakov-fedorov-iosif1857",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-yakov-fedorov-iosif1857"
+      ],
+      "label": "Мать по акту."
+    },
+    {
+      "from": "dranish-anton-danilovich-udartsov-1857",
+      "to": "guseva-maria-nikiforovna-udartsova-1857",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-anton-danilov-marriage1857"
+      ],
+      "label": "Венчание 17.04.1857 ст.ст., оба впервые."
+    },
+    {
+      "from": "talmen-avvakum-artemyevich-udartsov-1857",
+      "to": "talmen-evdokia-lukina-kolesnikova-1857",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-avvakum-artemyev-marriage1857"
+      ],
+      "label": "Венчание 17.04.1857 ст.ст., второй/первый."
+    },
+    {
+      "from": "kamenevo-mikhail-ivanovich-udartsev-1919",
+      "to": "kamenevo-fedor-mikhailovich-udartsev-1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-5382-fedor-birth"
+      ],
+      "label": "Родитель по акту рождения №230."
+    },
+    {
+      "from": "kamenevo-anna-timofeevna-udartseva-1919",
+      "to": "kamenevo-fedor-mikhailovich-udartsev-1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-5382-fedor-birth"
+      ],
+      "label": "Родитель по акту рождения №230."
+    },
+    {
+      "from": "kamenevo-mikhail-ivanovich-udartsev-1919",
+      "to": "kamenevo-anna-timofeevna-udartseva-1919",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v144-5382-fedor-birth"
+      ],
+      "label": "Супруги по записи о рождении Феодора."
     }
   ],
   "evidence": [
@@ -50746,6 +51927,188 @@
       "title": "ГАНО Д156/1/4588, ск6, л3об–4, м №7 · крещение Якова",
       "note": "Яков, крещён 16.01.1913 ст.ст.; рождение в декабре 1912 по записи на полях, день неясен. В основной строке родители отсутствуют, синяя поздняя приписка называет д. Покровская, Филиппа Павловича Мартыненко и Евдокию Семеновну. Те же имя и отчество родителей в 1915/1917; отмечена вероятная идентификация. Оригинал проверен независимо; локальная копия сохранена.",
       "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418622654&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-ekaterina-mitrofanova-sponsor1913",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4570, ск22, л20об–21, м №46 · Екатерина Мартыненко",
+      "note": "Д. Троицкая, Гавриил 22/25.03.1913 ст.ст., родители Петр Васильев Подойма(?) и Мария Митрофаниева. Восприемники Феодор Митрофаниев Симченко(?) и крестьянская жена Екатерина Митрофаниева Мартыненко. Муж не указан. Супруга Дмитрия Ивановича из форумной выписки 1924 имеет совпадающее ФИО и местность, но тождество не доказано. Искать также Мартышенко, Мартыщенко, Мартищенко, Мартишенко; буквальное написание в данной записи Мартыненко. Возможное родство с другими Митрофаниевыми не доказано. Оригинал проверен независимо, локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418621978&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-1762-emelyan-anna",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4905а, ск2, л1, №12 · дочь Анна Ударцова",
+      "note": "03.02.1762 ст.ст., Безбожная, у крестьянина Емельяна Ударцова дочь Анна. Отчества и матери нет. Смерть 23.07.1762 другой Анны с отцом Георгием(?) не отождествлена. Оригинал проверен независимо, локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929537&attributeId=3596&serial=136&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-1784-fedor-dmitriev-death",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4905а, ск21, л11, м №7 · смерть Фёдора Ударцова",
+      "note": "29.03.1784 ст.ст., д. Митюшова, Фёдор Дмитриев Ударцов, 59 лет. Оригинал проверен независимо, локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929537&attributeId=3596&serial=136&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-aksenov-twins-birth1924",
+      "kind": "archive",
+      "title": "ГАНО Р2189/1/725, ск136–139, л68–69об, №987–988 · рождение близнецов Аксёновых",
+      "note": "Вера и Афиногентий, родились и зарегистрированы 16.09.1924, Анисимово; родители Афиногентий Тимофеевич23 (полностью по актам смерти) и Вера Васильевна19, состоят в браке. В обоих актах 2-й ребёнок, 2 живых; не считать двух ранее родившихся детей. Оригинал проверен независимо, локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418493778&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-aksenova-vera-death1924",
+      "kind": "archive",
+      "title": "ГАНО Р2189/1/904, ск1248–1249, л624–624об, №626 · смерть Веры",
+      "note": "Род.16.09.1924, умерла17.09, запись17.09, Анисимово; заявил отец Афиногентий Тимофеевич Аксенов; причина неизвестная. Оригинал проверен независимо, локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418493959&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-aksenov-afinogen-death1924",
+      "kind": "archive",
+      "title": "ГАНО Р2189/1/904, ск1322–1323, л661–661об, №663 · смерть Афиногентия",
+      "note": "Род.16.09.1924, умер19.09, запись19.09, Анисимово; заявил отец Афиногентий Тимофеевич Аксенов; причина неизвестная. Оригинал проверен независимо, локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418493959&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-litvinov-avtonom-birth1924",
+      "kind": "archive",
+      "title": "ГАНО Р2189/1/725, ск176–177, л88–88об, №1007 · рождение Автонома Литвинова",
+      "note": "Автоном род.19.09.1924, запись20.09, Лушниково, родители Зиновий Прокопьевич29 и Мария Арсен.30, состоят в браке, 8-й ребенок, 1 живой. Заявил отец (полное отчество в обороте). Оригинал проверен независимо, локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418493778&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-litvinov-avtonom-death1924",
+      "kind": "archive",
+      "title": "ГАНО Р2189/1/904, ск1440–1441, л720–720об, №718 · смерть Автонома Литвинова",
+      "note": "Умер12.10.1924, запись13.10, Лушниково, дата рождения записана20.09.1924 (на день позднее акта рождения), мать заявила как Мария Арсен. Литвинова, причина неизвестна. Оригинал проверен независимо, локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418493959&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-fedor-tarasov-marriage1849",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4905, ск118, л117об–118, №95 · венчание Феодора Ударцова",
+      "note": "23.09.1849 ст.ст., Феодор Тарасов Ударцов19, Дранишникова, и Прасковья Леонтьева18, дочь Леонтия Ударцова из д. Гусевой, оба первые браки. Сходится с Феодором 1830 и супругой 1867, год рождения и имена родителей/супругов согласуются. Оригинал проверен независимо, локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417928987&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-fedor-tarasov-evfimiya-birth1857",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4905б, ск91, ж №87 · рождение Евфимии Ударцовой",
+      "note": "10.07.1857 рожд., 25.08 крещ. ст.ст., Барнаульский завод, рудовоз Феодор Тарасов Ударцов и Праскевья Леонтьева. Восприемница вдова Татьяна Симеонова Ударцова, Дранишникова. Пара совпадает с браком1849 и росписью1867; ребенок не назван в росписи. Оригинал проверен независимо, локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929680&attributeId=3596&serial=174&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-moisey-evtiheev-dimitry1849",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4905, ск74, л72об–73, м №200 · рождение Димитрия Ударцова",
+      "note": "Дранишникова, 26.10/03.11.1849 ст.ст., Моисей Евтихеев Ударцов и Гликерия Иванова. Дмитрий в росписи1867 26 лет, возраст отличается на 8 лет от акта1849; не объединять без подтверждения. Оригинал проверен независимо, локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417928987&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-moisey-evtiheev-ioann1857",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4905б, ск82, м №50 · рождение Иоанна Ударцова",
+      "note": "Дранишникова, 05/12.05.1857 ст.ст., Моисей Евтихиев Ударцов и Гликерия Иванова. Восприемник Ефим Моисеев Ударцов; степень родства не указана. Оригинал проверен независимо, локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929680&attributeId=3596&serial=174&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-feodor-kharitonov-ivan1857",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4905б, ск94, м №104 · рождение Иоанна Ударцова",
+      "note": "25.09.1857 рождён, 20.10 крещён ст.ст., Дранишникова, отец Феодор Харитонов Ударцов, мать Ксения Антипова. Восприемница девица Евдокия, дочь Василия Тарасова. В 1867 Иван10 лет в семье Феодота Харитонова и Ксении Антиповой. Совпадают жена, место, отчество отца, имя и год сына; буквальное Феодор против Феодот не скрывается. Сильное вероятное тождество, не безусловное. Оригинал проверен независимо, локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929680&attributeId=3596&serial=174&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-vasiliy-tarasov-irina1857",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4905б, ск82, ж №59 · рождение Ирины Ударцовой",
+      "note": "04/12.05.1857 ст.ст., Дранишникова, Василий Тарасов Ударцов и Ирина Савельева; восприемники Илья Карпитонов Ударцов и девица Евгения Якова Тарасова Ударцова. Та же пара родителей Варвары1859. Оригинал проверен независимо, локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929680&attributeId=3596&serial=174&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-erofey-pavlov-marriage1849",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4905, ск112, л111об–112, №78 · венчание Ерофея Ударцова",
+      "note": "10.07.1849 ст.ст., Ерофей(?) Павлов Ударцов49, заводский крестьянин Дранишниковой, третий брак; Гликерия Егорова43, дочь умершего Егора Колпакова (Илюшева), первый брак. Поручитель Моисей Евтихеев(?) Ударцов. Оригинал проверен независимо, локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417928987&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-ilya-karpitonov-irina1849",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4905, ск33, л31об–32, ж №84 · рождение Ирины Ударцовой",
+      "note": "Дранишникова, 13.03(?)/05.05.1849 ст.ст., Илья Карпитонов Ударцов и Александра Иустинова. Восприемники Феодот Карпитонов Ударцов и вдова Евдокия Герасимова Ударцова. Одинаковое отчество Ильи и Феодота не доказывает братство. Оригинал проверен независимо, локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417928987&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-ksenofont-sav-birth1849",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4905, ск36, л34об–35, м №97 · метрическая запись",
+      "note": "Д. Безбожная, 08/17.05.1849 ст.ст.; родители Ксенофонт Савелович Ударцов и Александра Матвеевна Ударцова, ребенок Николай Ксенофонтович Ударцов. Не смешивать отца с Ксенофонтом Феодоровым. Оригинал проверен независимо, локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417928987&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-feodosiy-mitrofan-birth1849",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4905, ск38, л36об–37, м №105 · метрическая запись",
+      "note": "Д. Безбожная, 22/25.05.1849 ст.ст.; родители Феодосий Митрофанович Ударцов и Анастасия Ивановна Ударцова, ребенок Карп Феодосиевич Ударцов. Не смешивать с Дионисием Митрофановичем или Карпом из Дранишниковой. Оригинал проверен независимо, локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417928987&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-dionisiy-nikolay-birth1849",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4905, ск53, л51об–52, ж №131 · метрическая запись",
+      "note": "Д. Безбожная, 26.06/03.07.1849 ст.ст.; родители Дионисий Николаевич Ударцов и Феодосия Кондратьевна Ударцова, ребенок Феврония Дионисиевна Ударцова. Не смешивать с Дионисием Митрофановичем. Оригинал проверен независимо, локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417928987&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-aleksandr-kondrat-birth1849",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4905, ск55, л53об–54, м №139 · метрическая запись",
+      "note": "Д. Безбожная, 15/21.07.1849 ст.ст.; родители Александр Кондратьевич Ударцов и Мария Семёновна Ударцова, ребенок Илья Александрович Ударцов.  Оригинал проверен независимо, локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417928987&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-yakov-fedorov-ekaterina1855",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4905б, ск37, ж №140 · рождение Екатерины",
+      "note": "Д. Гусева/Губина (чтение в 1855 предварительное), 23/24.11.1855 ст.ст., Яков Федоров Ударцов и Анна Никифорова. Совпадает с парой в акте1857. Оригинал проверен независимо, локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929680&attributeId=3596&serial=174&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-yakov-fedorov-iosif1857",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4905б, ск79, м №37 · рождение Иосифа",
+      "note": "Д. Гусева Боровлянской волости, 01/04.04.1857 ст.ст., Яков Федоров Ударцов и Анна Никифорова. Восприемница девица Анна Федорова Ударцова, родство не указано. Оригинал проверен независимо, локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929680&attributeId=3596&serial=174&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-anton-danilov-marriage1857",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4905б, ск105, №30 · венчание Антона Ударцова",
+      "note": "17.04.1857 ст.ст., Антон Данилов Ударцов18, Дранишникова, и Мария Никифорова(?) Ударцова21, Гусева, оба первые браки. Поручители Еремей Павлов и Яков Егоров Ударцовы из Безбожной. Родства супругов и поручителей запись не устанавливает. Оригинал проверен независимо, локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929680&attributeId=3596&serial=174&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-avvakum-artemyev-marriage1857",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4905б, ск105, №33 · венчание Аввакума Ударцова",
+      "note": "17.04.1857 ст.ст., лесовщик мастеровой 3-й статьи Аввакум Артемьев Ударцов37, вторым браком; Евдокия Лукина Колесникова23, служительская дочь из д. Кашкарагаихи, первым. Оригинал проверен независимо, локальная копия сохранена.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417929680&attributeId=3596&serial=174&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v144-5382-fedor-birth",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/5382, ск26, №230 · рождение Феодора Ударцева",
+      "note": "25.10.1919, Каменевское, Феодор, отец Михаил Иванович Ударцев, мать Анна Тимофеевна. №230 (муж.115).",
+      "url": "https://gisarchive.nso.ru/private/documents"
+    },
+    {
+      "id": "gano-v144-5382-fedor-death",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/5382, ск53, №183 · смерть Феодора Ударцева",
+      "note": "17.12.1919, Каменевское, Феодор Михайлович Ударцев, 2 мес.",
+      "url": "https://gisarchive.nso.ru/private/documents"
     }
   ]
 }
