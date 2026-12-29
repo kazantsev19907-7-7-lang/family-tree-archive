@@ -1,7 +1,7 @@
 {
   "version": 1,
   "rootId": "kirill",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "persons": [
     {
       "id": "kristina",
@@ -2634,7 +2634,8 @@
         "litvinov-spiridon-local-1845-47-1850-coverage",
         "lushnikovo-1867-akilina-verified-crop",
         "v121-litvinov-1897-288",
-        "v121-litvinov-1917-364"
+        "v121-litvinov-1917-364",
+        "gano-lush-nikolay-litvinov-marriage1924"
       ],
       "facts": [
         {
@@ -2838,6 +2839,15 @@
           "evidence": [
             "v121-litvinov-1917-364",
             "marriage1916"
+          ]
+        },
+        {
+          "label": "Николай из хозяйства 1917 — вероятная идентификация",
+          "value": "В акте брака №196 29.02.1924 Николай Семёнович Литвинов, 18, род. 03.03.1906; Прасковья Калашникова17. Оба Лушниково. В хозяйстве Семёна Спиридоновича 1917 указан Николай12; у Семёна Егоровича его нет. Возраст расходится примерно на год. Не устанавливать материнство Анастасии.",
+          "evidence": [
+            "v121-litvinov-1917-364",
+            "v121-litvinov-1917-362",
+            "gano-lush-nikolay-litvinov-marriage1924"
           ]
         }
       ],
@@ -10156,7 +10166,9 @@
       "confidence": "high",
       "evidence": [
         "lushnikovo-original-1867-158",
-        "lush1867-prokopiy-titovich-1917"
+        "lush1867-prokopiy-titovich-1917",
+        "gano-lush-prokopiy-litvinov-death1924",
+        "v121-lushnikovo-heads1907-f29"
       ],
       "facts": [
         {
@@ -10172,6 +10184,23 @@
           "value": "Идентичные имя, отчество и деревня в переписи 1917. Возраст и состав семьи пока не видны, поэтому тождество не утверждается.",
           "evidence": [
             "lush1867-prokopiy-titovich-1917"
+          ]
+        },
+        {
+          "label": "1907 — глава хозяйства",
+          "value": "ГААК32/1/872 ск29 л28 №20: Прокопий Титов Литвинов (отчество повторяется из строки №18), Лушниково; 4 наличных мужских души, 1 работник, 4 десятины пшеницы, 1 ржи, 3 овса; 7 лошадей, 11 КРС, 14 мелких голов. По соседним строкам Иван и Никанор Титовы, как в росписи 1867.",
+          "evidence": [
+            "v121-lushnikovo-heads1907-f29",
+            "lushnikovo-original-1867-158"
+          ]
+        },
+        {
+          "label": "Возможная смерть 14.03.1924 (не установлена)",
+          "value": "Акт №128, Лушниково: Прокопий Литвинов67, женат, сообщил сын. Отчество не названо; рождение около 1856–1857 расходится с возрастом шесть лет в 1867 (ок. 1861) на 4–5 лет. Вероятный кандидат, не подтверждённое тождество; не доказано родство с Анастасией Прокопьевной.",
+          "evidence": [
+            "gano-lush-prokopiy-litvinov-death1924",
+            "lush1867-prokopiy-titovich-1917",
+            "v121-lushnikovo-heads1907-f29"
           ]
         }
       ],
@@ -29897,6 +29926,170 @@
       ],
       "birth": "1922",
       "dateNote": "Точные день и место рождения не уточнены в текущей выписке."
+    },
+    {
+      "id": "lush1917-nikolay-semyonovich-litvinov",
+      "name": "Николай Семёнович Литвинов",
+      "role": "Вероятный старший брат Прокопия",
+      "branch": "paternal",
+      "status": "hypothesis",
+      "bio": "В хозяйстве Семёна Спиридоновича в Лушниково в 1917 указан Николай 12 лет. Вероятная идентификация с Николаем Семёновичем Литвиновым, род. 03.03.1906, в браке 29.02.1924. Совпадают имя, отчество (по имени хозяина), место и возраст (расхождение около года). У другого Семёна Егоровича Николая в хозяйстве нет. Материнство Анастасии не установлено: Николай родился до брака 1916. Свидетель Литвинов М. в браке мог быть Михаилом 1917, но не установлено.",
+      "evidence": [
+        "v121-litvinov-1917-364",
+        "v121-litvinov-1917-362",
+        "gano-lush-nikolay-litvinov-marriage1924"
+      ],
+      "birth": "03.03.1906",
+      "dateNote": "Дата из акта 1924 относится к вероятному отождествлению. В переписи 1917 указан возраст 12 лет, расхождение около одного года.",
+      "confidence": "medium",
+      "aliases": [
+        "Николай (хозяйство 120, 1917)"
+      ],
+      "documents": [
+        {
+          "title": "Семён Спиридонович, 1917, хозяйство120",
+          "src": "docs/v121-litvinov-1917-f364-crop.jpg",
+          "sourceUrl": "https://altarchives.ru/case/533633139",
+          "caption": "Николай 12 лет; брак 1924 даёт дату 03.03.1906 (расхождение около года).",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "lush1924-praskovya-kallistratovna-kalashnikova",
+      "name": "Прасковья Каллистр(атовна) Калашникова",
+      "role": "Супруга Николая по акту 1924",
+      "branch": "paternal",
+      "status": "documented",
+      "bio": "17 лет, д. Лушниково, первый брак с Николаем Семёновичем Литвиновым 29.02.1924. Отчество сокращено в оригинале «Каллистр.». Связь с основной ветвью зависит от отождествления Николая.",
+      "evidence": [
+        "gano-lush-nikolay-litvinov-marriage1924"
+      ],
+      "birth": "ок. 1906–1907",
+      "confidence": "high"
+    },
+    {
+      "id": "novo-pokrovskaya-maria-mikhailovna-martyshenko",
+      "name": "Мария Михайловна Мартышенко",
+      "role": "Ново-Покровская · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "bio": "Крестьянская жена деревни Ново-Покровской, восприемница Стефана Фролова (23–24 декабря 1915), фамилия Мартышенко с подчёркнутой ш. Не мать ребёнка. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-novopokrovskaya-maria-martyshenko-sponsor1915"
+      ],
+      "researchGroup": "historical_Ново-Покровская",
+      "confidence": "high",
+      "aliases": [
+        "Мария Михайлова Мартышенко"
+      ]
+    },
+    {
+      "id": "novo-pokrovskaya-trofim-pavlovich-martynenko",
+      "name": "Трофим Павлович Мартыненко",
+      "role": "Ново-Покровская · архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "bio": "Отец Анны по метрической записи 1916; фамилия вероятнее Мартыненко (н, не подчёркнутая ш), сравнение с другим актом требует осторожности. Родство с Мартышенко из Хогота не доказано.",
+      "evidence": [
+        "gano-novopokrovskaya-trofim-martynenko-anna1916"
+      ],
+      "researchGroup": "historical_Ново-Покровская",
+      "confidence": "medium",
+      "aliases": [
+        "Трофим Павлов Мартыненко"
+      ]
+    },
+    {
+      "id": "novo-pokrovskaya-varvara-yakovlevna-martynenko",
+      "name": "Варвара Яковлевна Мартыненко",
+      "role": "Ново-Покровская · архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "bio": "Законная жена Трофима Павлова, мать Анны; в записи Вирвара/Варвара Яковлева. Девичья фамилия неизвестна. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-novopokrovskaya-trofim-martynenko-anna1916"
+      ],
+      "researchGroup": "historical_Ново-Покровская",
+      "confidence": "high",
+      "aliases": [
+        "Вирвара Яковлева"
+      ]
+    },
+    {
+      "id": "novo-pokrovskaya-anna-trofimovna-martynenko-1916",
+      "name": "Анна Трофимовна Мартыненко",
+      "role": "Ново-Покровская · архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "bio": "Дочь Трофима Павлова Мартыненко и законной жены Варвары Яковлевой. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-novopokrovskaya-trofim-martynenko-anna1916"
+      ],
+      "researchGroup": "historical_Ново-Покровская",
+      "confidence": "high",
+      "birth": "09.10.1916",
+      "dateNote": "26 сентября 1916 ст.ст. = 9 октября н.ст.; крещение 30 сентября ст.ст."
+    },
+    {
+      "id": "novo-pokrovskaya-filipp-martynenko",
+      "name": "Филипп Павлович Мартыненко",
+      "role": "Ново-Покровская · архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Покровская",
+      "bio": "Отец Григория и Дарии по метрическим актам 1915 и 1917. Отчество совпадает с Трофимом Павловым, но родство не доказано. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-novopokrovskaya-filipp-martynenko-grigoriy1915",
+        "gano-novopokrovskaya-filipp-martynenko-dariya1917"
+      ]
+    },
+    {
+      "id": "novo-pokrovskaya-filipp-martynenko-evdokiya",
+      "name": "Евдокия Семёновна Мартыненко",
+      "role": "Ново-Покровская · архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Покровская",
+      "bio": "Законная жена Филиппа Павлова, мать Григория и Дарии. Девичья фамилия неизвестна. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-novopokrovskaya-filipp-martynenko-grigoriy1915",
+        "gano-novopokrovskaya-filipp-martynenko-dariya1917"
+      ]
+    },
+    {
+      "id": "novo-pokrovskaya-filipp-martynenko-grigoriy1915",
+      "name": "Григорий Филиппович Мартыненко",
+      "role": "Ново-Покровская · архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Покровская",
+      "bio": "Сын Филиппа Павлова и Евдокии Симеоновой по метрической записи 1915. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-novopokrovskaya-filipp-martynenko-grigoriy1915",
+        "gano-novopokrovskaya-filipp-martynenko-dariya1917"
+      ],
+      "birth": "11.02.1915",
+      "dateNote": "29.01.1915 ст.ст. = 11.02 н.ст.; крещение 01.02 ст.ст."
+    },
+    {
+      "id": "novo-pokrovskaya-filipp-martynenko-dariya1917",
+      "name": "Дария Филипповна Мартыненко",
+      "role": "Ново-Покровская · архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Покровская",
+      "bio": "Дочь Филиппа Павлова и Евдокии Симеоновой по метрической записи 1917. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-novopokrovskaya-filipp-martynenko-grigoriy1915",
+        "gano-novopokrovskaya-filipp-martynenko-dariya1917"
+      ],
+      "birth": "29.03.1917",
+      "dateNote": "16.03.1917 ст.ст. = 29.03 н.ст.; крещение 18.03 ст.ст."
     }
   ],
   "relationships": [
@@ -43336,6 +43529,129 @@
       "evidence": [
         "gano-kazantsev-osip-maria-birth1922"
       ]
+    },
+    {
+      "from": "semyon-litvinov",
+      "to": "lush1917-nikolay-semyonovich-litvinov",
+      "type": "parent",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "origin": "archive_record",
+      "evidence": [
+        "v121-litvinov-1917-364",
+        "v121-litvinov-1917-362",
+        "gano-lush-nikolay-litvinov-marriage1924"
+      ],
+      "label": "Вероятная идентификация: Николай 12 в хозяйстве 1917; в 1924 18 лет, место и имя совпадают, возраст ±1 год."
+    },
+    {
+      "from": "lush1917-nikolay-semyonovich-litvinov",
+      "to": "lush1924-praskovya-kallistratovna-kalashnikova",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-lush-nikolay-litvinov-marriage1924"
+      ],
+      "label": "Брак 29.02.1924, №196, оба впервые; идентификация Николая с ребёнком 1917 вероятна."
+    },
+    {
+      "from": "novo-pokrovskaya-trofim-pavlovich-martynenko",
+      "to": "novo-pokrovskaya-varvara-yakovlevna-martynenko",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-novopokrovskaya-trofim-martynenko-anna1916"
+      ],
+      "label": "Законные супруги по записи о рождении дочери."
+    },
+    {
+      "from": "novo-pokrovskaya-trofim-pavlovich-martynenko",
+      "to": "novo-pokrovskaya-anna-trofimovna-martynenko-1916",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-novopokrovskaya-trofim-martynenko-anna1916"
+      ],
+      "label": "Отец по метрической записи."
+    },
+    {
+      "from": "novo-pokrovskaya-varvara-yakovlevna-martynenko",
+      "to": "novo-pokrovskaya-anna-trofimovna-martynenko-1916",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-novopokrovskaya-trofim-martynenko-anna1916"
+      ],
+      "label": "Мать по метрической записи."
+    },
+    {
+      "from": "novo-pokrovskaya-filipp-martynenko",
+      "to": "novo-pokrovskaya-filipp-martynenko-evdokiya",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-novopokrovskaya-filipp-martynenko-grigoriy1915",
+        "gano-novopokrovskaya-filipp-martynenko-dariya1917"
+      ],
+      "label": "Законные супруги по двум метрическим записям."
+    },
+    {
+      "from": "novo-pokrovskaya-filipp-martynenko",
+      "to": "novo-pokrovskaya-filipp-martynenko-grigoriy1915",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-novopokrovskaya-filipp-martynenko-grigoriy1915"
+      ],
+      "label": "Родитель по метрической записи."
+    },
+    {
+      "from": "novo-pokrovskaya-filipp-martynenko-evdokiya",
+      "to": "novo-pokrovskaya-filipp-martynenko-grigoriy1915",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-novopokrovskaya-filipp-martynenko-grigoriy1915"
+      ],
+      "label": "Родитель по метрической записи."
+    },
+    {
+      "from": "novo-pokrovskaya-filipp-martynenko",
+      "to": "novo-pokrovskaya-filipp-martynenko-dariya1917",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-novopokrovskaya-filipp-martynenko-dariya1917"
+      ],
+      "label": "Родитель по метрической записи."
+    },
+    {
+      "from": "novo-pokrovskaya-filipp-martynenko-evdokiya",
+      "to": "novo-pokrovskaya-filipp-martynenko-dariya1917",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-novopokrovskaya-filipp-martynenko-dariya1917"
+      ],
+      "label": "Родитель по метрической записи."
     }
   ],
   "evidence": [
@@ -49608,6 +49924,48 @@
       "title": "ГАНО Р2189/2/877, ск68, №48 · рождение Марии Казанцевой 1922",
       "note": "Мария, запись рождения1922 №48, отец Осип Дмитриевич Казанцев45, мать Анна Сидоровна45. Возможное тождество отца с Иосифом Дмитриевичем из смерти Гавриила1912, не доказано. День и место рождения в текущей выписке отдельно не уточнены. Оригинал прочитан визуально; скан хранится локально. Родство с семьёй Кирилла не установлено.",
       "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417909020&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-lush-nikolay-litvinov-marriage1924",
+      "kind": "archive",
+      "title": "ГАНО Р2189/1/848, ск394–395, л196–196об, №196 · брак Николая Литвинова 1924",
+      "note": "Акт 29.02.1924. Николай Семенович Литвинов, 18 лет, родился 03.03.1906, и Прасковья Каллистр(атовна) Калашникова, 17 лет, оба Лушниково Боровлянской волости Черепановского уезда, впервые вступили в брак. Свидетель Литвинов М.; возможно Михаил, личность не установлена. Вероятное отождествление Николая с ребёнком 12 лет в хозяйстве Семёна Спиридоновича 1917: совпадают имя, отчество (по имени хозяина), место и возраст с расхождением около года; у альтернативного Семёна Егоровича Николая нет. Оригинал проверен независимо, локальные сканы сохранены.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418493902&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-lush-prokopiy-litvinov-death1924",
+      "kind": "archive",
+      "title": "ГАНО Р2189/1/904, ск252–253, л126–126об, №128 · смерть Прокопия Литвинова 1924",
+      "note": "Прокопий Литвинов, 67 лет, умер 14.03.1924 в с. Лушниково Боровлянской волости Черепановского уезда; женат, занятие с/х, причина воспаление лёгких, сообщил сын (без имени), погребён там же. Отчества нет. Возможен Прокопий Титович из росписи 1867, списка 1907 и переписи 1917, но возраст расходится примерно на 4–5 лет. Не доказано отцовство Анастасии Прокопьевны. Оригинал проверен независимо, локальные сканы сохранены.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418493959&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-novopokrovskaya-maria-martyshenko-sponsor1915",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4589а, ск5 · восприемница Марья Михайлова Мартышенко",
+      "note": "Метрическая книга на 1916 год; запись муж. №5 о младенце Стефане Фролове, рождённом 23 декабря (помета 1915), крещённом 24 декабря. Восприемница «крестьянская жена Мария Михайлова Мартышенко», деревня Ново-Покровская. Ш в фамилии отчётлива и подчёркнута. Это не мать ребёнка. Родство с семьёй Кирилла не установлено. Локальный оригинал проверен независимо.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418622656&attributeId=3596&serial=78&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-novopokrovskaya-trofim-martynenko-anna1916",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4589а, ск46, л44об–45, ж №81 · рождение Анны Мартыненко 1916",
+      "note": "Ново-Покровская: Анна родилась 26.09.1916 ст.ст., крещена 30.09 ст.ст.; отец Трофим Павлов Мартыненко, мать Вирвара/Варвара Яковлева, законная жена. Сравнение почерка с записью ск5: вероятнее Мартыненко (н), не Мартышенко (ш); варианты написания не исключены, родство с Марьей и Константином Мартышенко не доказано. Локальный оригинал проверен независимо.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418622656&attributeId=3596&serial=78&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-novopokrovskaya-filipp-martynenko-grigoriy1915",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4589, ск12, л10об–11, м №26 · рождение Григория Мартыненко 1915",
+      "note": "Ново-Покровская, Григорий родился 29.01.1915, крещён 01.02.1915 ст.ст.; родители Филипп Павлов Мартыненко и Евдокия Симеонова. Совпадает пара родителей с актом 1917. Фамилия проверена по оригиналу; родство с Трофимом и Константином не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418622655&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-novopokrovskaya-filipp-martynenko-dariya1917",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4589б, ск12, л10об–11, ж №25 · рождение Дарии Мартыненко 1917",
+      "note": "Ново-Покровская, Дария родилась 16.03.1917, крещена 18.03.1917 ст.ст.; родители Филипп Павлов Мартыненко и Евдокия Симеонова. Совпадает пара родителей с актом 1915. Фамилия проверена по оригиналу; родство с Трофимом и Константином не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418622657&attributeId=3596&serial=180&group=2966&ext=.jpg"
     }
   ]
 }
