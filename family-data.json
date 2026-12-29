@@ -33365,6 +33365,248 @@
         "gano-v153-afanasy-pavlov-marriage1857"
       ],
       "birth": "ок. 1837"
+    },
+    {
+      "id": "v156-stepan-ipatov-novo-shmakova-father",
+      "name": "Стефан Ипатович Литвинов",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Шмакова",
+      "bio": "Крестьянин Ново-Шмаковой, отец по метрике 1862. Не тождественен Степану Игнатовичу Литвинкову из Ганюшкиной Зимовья только по сходству. Родство с основной семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v156-medved-4510-tatyana1862"
+      ]
+    },
+    {
+      "id": "v156-stepan-ipatov-novo-shmakova-mother",
+      "name": "Марина Максимовна",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Шмакова",
+      "bio": "Законная жена, мать по метрике; девичья фамилия неизвестна. Родство с основной семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v156-medved-4510-tatyana1862"
+      ]
+    },
+    {
+      "id": "v156-stepan-ipatov-novo-shmakova-child-1",
+      "name": "Татьяна Стефановна Литвинова",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Шмакова",
+      "bio": "Родилась 03.01, крещена 25.01.1862 ст.ст. Родство с основной семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v156-medved-4510-tatyana1862"
+      ],
+      "birth": "03.01.1862 (ст. ст.)"
+    },
+    {
+      "id": "v156-kirill-maksimov-novo-shmakova-father",
+      "name": "Кирилл Максимович Литвинов",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Шмакова",
+      "bio": "Крестьянин, отец близнецов в 1864. Не тот Кирилл из Лушникова, которому в 1867 было 12 лет. Родство с основной семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v156-medved-4510b-twins1864"
+      ]
+    },
+    {
+      "id": "v156-kirill-maksimov-novo-shmakova-mother",
+      "name": "Пелагея Климентьевна",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Шмакова",
+      "bio": "Законная жена, мать близнецов. Родство с основной семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v156-medved-4510b-twins1864"
+      ]
+    },
+    {
+      "id": "v156-kirill-maksimov-novo-shmakova-child-1",
+      "name": "Мамонт Кириллович Литвинов",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_Ново-Шмакова",
+      "bio": "Близнец, имя предварительное по оригиналу; точная дата не установлена. Родство с основной семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v156-medved-4510b-twins1864"
+      ],
+      "birth": "1864"
+    },
+    {
+      "id": "v156-kirill-maksimov-novo-shmakova-child-2",
+      "name": "Мелетий Кириллович Литвинов",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_Ново-Шмакова",
+      "bio": "Близнец, имя предварительное по оригиналу; точная дата не установлена. Родство с основной семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v156-medved-4510b-twins1864"
+      ],
+      "birth": "1864"
+    },
+    {
+      "id": "v156-ustinya-ignatievna-litvinova",
+      "name": "Устинья Игнатьевна Литвинова",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Шмакова",
+      "bio": "Крестьянская дочь, девица, восприемница 1864. Родители не названы, родство со Степаном Игнатовичем не доказано. Родство с основной семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v156-medved-4510b-ustinya1864"
+      ]
+    },
+    {
+      "id": "v156-kondratiy-vasiliev-novo-pyatkova-father",
+      "name": "Кондратий Васильевич Литвинов",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Пяткова",
+      "bio": "Солдат, отец Матрёны; отдельная документальная семья. Родство с основной семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v156-medved-4511-matrona1893"
+      ]
+    },
+    {
+      "id": "v156-kondratiy-vasiliev-novo-pyatkova-mother",
+      "name": "Агриппина Андреевна",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Пяткова",
+      "bio": "Законная жена, мать по метрике. Родство с основной семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v156-medved-4511-matrona1893"
+      ]
+    },
+    {
+      "id": "v156-kondratiy-vasiliev-novo-pyatkova-child-1",
+      "name": "Матрёна Кондратьевна Литвинова",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Пяткова",
+      "bio": "Крещена 09.05.1893 ст.ст. Родство с основной семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v156-medved-4511-matrona1893"
+      ],
+      "birth": "21.04.1893 (ст. ст.)"
+    },
+    {
+      "id": "v156-feodosiy-afanasiev-novo-pyatkova-father",
+      "name": "Феодосий Афанасьевич Литвинов",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Пяткова",
+      "bio": "Крестьянин Ново-Пятковой, отец Евтихия 1894. Не объединён с Феодотом Афанасьевичем Литвинковым или Евдокимом Афанасьевичем при отсутствии документа. Родство с основной семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v156-medved-4512-evtikhiy1894"
+      ]
+    },
+    {
+      "id": "v156-feodosiy-afanasiev-novo-pyatkova-mother",
+      "name": "Фёкла Филатовна",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_Ново-Пяткова",
+      "bio": "Законная жена; отчество Фи-/латова в оригинале, чтение предварительное. Возможно разговорная форма Феофилакт, но не доказано тождество с Фёклой Феофилактовной 1904. Родство с основной семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v156-medved-4512-evtikhiy1894"
+      ]
+    },
+    {
+      "id": "v156-feodosiy-afanasiev-novo-pyatkova-child-1",
+      "name": "Евтихий Феодосиевич Литвинов",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Пяткова",
+      "bio": "Крещён 21.08.1894 ст.ст. Родство с основной семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v156-medved-4512-evtikhiy1894"
+      ],
+      "birth": "13.08.1894 (ст. ст.)"
+    },
+    {
+      "id": "v156-anna-dementievna-litvinova",
+      "name": "Анна Дементьевна Литвинова",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_место_уточняется",
+      "bio": "Крестьянская жена, восприемница 1895. Муж не назван, место в Боровлянской волости читается неуверенно. Родство с основной семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v156-medved-4514-anna1895"
+      ]
+    },
+    {
+      "id": "v156-efim-semenovich-dorogino-zaimnoe-father",
+      "name": "Ефим Семёнович Литвинов",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Дорогино-Заимное",
+      "bio": "Хлебопашец 23 лет, отец Николая. Не назван в домохозяйствах Семёна Спиридоновича или Семёна Егоровича из Лушникова по данным 1917. Не отождествлять. Родство с основной семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v156-r2189-596-nikolay1923"
+      ],
+      "birth": "ок. 1900"
+    },
+    {
+      "id": "v156-efim-semenovich-dorogino-zaimnoe-mother",
+      "name": "Елена Яковлевна Литвинова",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Дорогино-Заимное",
+      "bio": "21 год, домохозяйство, законная жена; девичья фамилия неизвестна. Родство с основной семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v156-r2189-596-nikolay1923"
+      ],
+      "birth": "ок. 1902"
+    },
+    {
+      "id": "v156-efim-semenovich-dorogino-zaimnoe-child-1",
+      "name": "Николай Ефимович Литвинов",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Дорогино-Заимное",
+      "bio": "Второй ребёнок, первый из оставшихся живыми; зарегистрирован 18 декабря. Родство с основной семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v156-r2189-596-nikolay1923"
+      ],
+      "birth": "17.12.1923"
     }
   ],
   "relationships": [
@@ -49483,6 +49725,227 @@
         "gano-v153-afanasy-pavlov-marriage1857"
       ],
       "label": "Связь прямо указана в архивном акте."
+    },
+    {
+      "from": "v156-stepan-ipatov-novo-shmakova-father",
+      "to": "v156-stepan-ipatov-novo-shmakova-mother",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "gano-v156-medved-4510-tatyana1862"
+      ],
+      "label": "Связь прямо указана в архивном акте."
+    },
+    {
+      "from": "v156-stepan-ipatov-novo-shmakova-father",
+      "to": "v156-stepan-ipatov-novo-shmakova-child-1",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "gano-v156-medved-4510-tatyana1862"
+      ],
+      "label": "Связь прямо указана в архивном акте."
+    },
+    {
+      "from": "v156-stepan-ipatov-novo-shmakova-mother",
+      "to": "v156-stepan-ipatov-novo-shmakova-child-1",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "gano-v156-medved-4510-tatyana1862"
+      ],
+      "label": "Связь прямо указана в архивном акте."
+    },
+    {
+      "from": "v156-kirill-maksimov-novo-shmakova-father",
+      "to": "v156-kirill-maksimov-novo-shmakova-mother",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "gano-v156-medved-4510b-twins1864"
+      ],
+      "label": "Связь прямо указана в архивном акте."
+    },
+    {
+      "from": "v156-kirill-maksimov-novo-shmakova-father",
+      "to": "v156-kirill-maksimov-novo-shmakova-child-1",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "gano-v156-medved-4510b-twins1864"
+      ],
+      "label": "Связь прямо указана в архивном акте."
+    },
+    {
+      "from": "v156-kirill-maksimov-novo-shmakova-mother",
+      "to": "v156-kirill-maksimov-novo-shmakova-child-1",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "gano-v156-medved-4510b-twins1864"
+      ],
+      "label": "Связь прямо указана в архивном акте."
+    },
+    {
+      "from": "v156-kirill-maksimov-novo-shmakova-father",
+      "to": "v156-kirill-maksimov-novo-shmakova-child-2",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "gano-v156-medved-4510b-twins1864"
+      ],
+      "label": "Связь прямо указана в архивном акте."
+    },
+    {
+      "from": "v156-kirill-maksimov-novo-shmakova-mother",
+      "to": "v156-kirill-maksimov-novo-shmakova-child-2",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "gano-v156-medved-4510b-twins1864"
+      ],
+      "label": "Связь прямо указана в архивном акте."
+    },
+    {
+      "from": "v156-kondratiy-vasiliev-novo-pyatkova-father",
+      "to": "v156-kondratiy-vasiliev-novo-pyatkova-mother",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "gano-v156-medved-4511-matrona1893"
+      ],
+      "label": "Связь прямо указана в архивном акте."
+    },
+    {
+      "from": "v156-kondratiy-vasiliev-novo-pyatkova-father",
+      "to": "v156-kondratiy-vasiliev-novo-pyatkova-child-1",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "gano-v156-medved-4511-matrona1893"
+      ],
+      "label": "Связь прямо указана в архивном акте."
+    },
+    {
+      "from": "v156-kondratiy-vasiliev-novo-pyatkova-mother",
+      "to": "v156-kondratiy-vasiliev-novo-pyatkova-child-1",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "gano-v156-medved-4511-matrona1893"
+      ],
+      "label": "Связь прямо указана в архивном акте."
+    },
+    {
+      "from": "v156-feodosiy-afanasiev-novo-pyatkova-father",
+      "to": "v156-feodosiy-afanasiev-novo-pyatkova-mother",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "gano-v156-medved-4512-evtikhiy1894"
+      ],
+      "label": "Связь прямо указана в архивном акте."
+    },
+    {
+      "from": "v156-feodosiy-afanasiev-novo-pyatkova-father",
+      "to": "v156-feodosiy-afanasiev-novo-pyatkova-child-1",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "gano-v156-medved-4512-evtikhiy1894"
+      ],
+      "label": "Связь прямо указана в архивном акте."
+    },
+    {
+      "from": "v156-feodosiy-afanasiev-novo-pyatkova-mother",
+      "to": "v156-feodosiy-afanasiev-novo-pyatkova-child-1",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "gano-v156-medved-4512-evtikhiy1894"
+      ],
+      "label": "Связь прямо указана в архивном акте."
+    },
+    {
+      "from": "v156-efim-semenovich-dorogino-zaimnoe-father",
+      "to": "v156-efim-semenovich-dorogino-zaimnoe-mother",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "gano-v156-r2189-596-nikolay1923"
+      ],
+      "label": "Связь прямо указана в архивном акте."
+    },
+    {
+      "from": "v156-efim-semenovich-dorogino-zaimnoe-father",
+      "to": "v156-efim-semenovich-dorogino-zaimnoe-child-1",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "gano-v156-r2189-596-nikolay1923"
+      ],
+      "label": "Связь прямо указана в архивном акте."
+    },
+    {
+      "from": "v156-efim-semenovich-dorogino-zaimnoe-mother",
+      "to": "v156-efim-semenovich-dorogino-zaimnoe-child-1",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "gano-v156-r2189-596-nikolay1923"
+      ],
+      "label": "Связь прямо указана в архивном акте."
     }
   ],
   "evidence": [
@@ -56923,6 +57386,54 @@
       "title": "ГААК Р677/1 · опубликованный алфавит лишённых избирательных прав, 1929–1936",
       "note": "В опубликованной выборке названы Зиновий Прокопьевич и Никанор Титович Литвиновы; степень родства не установлена, архивные оригиналы не открыты.",
       "url": "https://forum.vgd.ru/post/17/91812/p3025644.htm"
+    },
+    {
+      "id": "gano-v156-medved-4510-tatyana1862",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4510, ск5, л3об–4, жен.№6 · Татьяна",
+      "note": "03/25.01.1862 ст.ст., д.Ново-Шмакова Боровлянской волости, Стефан Ипатов Литвинов и законная жена Марина Максимова, оба православные. Оригинал сохранён локально. Родство с основной семьёй Кирилла не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418569239&attributeId=3596&serial=5&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v156-medved-4510b-twins1864",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4510б, ск17, л15об–16, муж.№43–44 · двойня",
+      "note": "1864, д.Ново-Шмакова Боровлянской волости. Родители Кирилл Максимов Литвинов и Пелагея Климентьева. Имена близнецов предварительно Мамонт и Мелетий, неясный день/месяц не фиксируется. Оригинал сохранён локально. Родство с основной семьёй Кирилла не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418605587&attributeId=3596&serial=17&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v156-medved-4510b-ustinya1864",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4510б, ск15, л13об–14, жен.№35 · восприемница",
+      "note": "1864, Акилина; восприемница, крестьянская дочь девица из Ново-Шмаковой Устинья Игнатьева Литвинова. Родство с ребёнком не записано. Оригинал сохранён локально. Родство с основной семьёй Кирилла не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418605587&attributeId=3596&serial=15&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v156-medved-4511-matrona1893",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4511, ск24, л21об–22, жен.№46 · Матрёна",
+      "note": "21.04/09.05.1893 ст.ст., д.Ново-Пяткова Боровлянской волости. Солдат Кондратий Васильев Литвинов и законная жена Агриппина Андреева. Восприемница — вдова Евдокия Прокопьева из Анисимовского, фамилия неуверенная. Оригинал сохранён локально. Родство с основной семьёй Кирилла не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418605588&attributeId=3596&serial=24&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v156-medved-4512-evtikhiy1894",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4512, ск43, л40об–41, муж.№122 · Евтихий",
+      "note": "13/21.08.1894 ст.ст. д.Ново-Пяткова. Крестьянин Феодосий Афанасьев Литвинов и законная жена Фекла Фи-/латова (чтение отчества по увеличению; на границе строки). Не доказано тождество с Феодотом Афанасьевичем и Фёклой Феофилактовной в акте 1904. Оригинал сохранён локально. Родство с основной семьёй Кирилла не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418605589&attributeId=3596&serial=43&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v156-medved-4514-anna1895",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4514, ск58, л55об–56, муж.№133 · восприемница",
+      "note": "02/18.10.1895 ст.ст., Андрей; восприемница Анна Дементьева Литвинова, крестьянская жена. Боровлянская волость; название заимки читается предварительно Тамошкиной. Родство с ребёнком не указано. Оригинал сохранён локально. Родство с основной семьёй Кирилла не установлено.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418605591&attributeId=3596&serial=58&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v156-r2189-596-nikolay1923",
+      "kind": "archive",
+      "title": "ГАНО Р2189/1/596, ск495–496, л247–247об, №682 · Николай",
+      "note": "17.12.1923 р., 18.12 рег. Новониколаевская губерния, Черепановский уезд, Новолоктевская волость, с.Д-Заимное (Дорогино-Заимное). Ефим Семёнов Литвинов23 и Елена Яковлевна21 состоят в браке. Отец хлебопашество, мать домохозяйство; второй родившийся, первый живой. Ведомость Д-Заимского сельсовета от17.12.1923 №233. Оригинал сохранён локально. Родство с основной семьёй Кирилла не установлено."
     }
   ]
 }
