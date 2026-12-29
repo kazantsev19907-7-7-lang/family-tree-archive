@@ -29724,15 +29724,19 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_Ново-Пяткова",
-      "bio": "Отец Анфизы1911 и Анастасии1912. Совпадает редкое сочетание ФИО обоих родителей и деревня; в акте1912 фамилия возможно Литвинников/Литвинков. Родство с семьёй Кирилла не установлено.",
+      "bio": "Отец Анфизы1911 и Анастасии1912. Совпадает редкое сочетание ФИО обоих родителей и деревня; в акте1912 фамилия возможно Литвинников/Литвинков. Родство с семьёй Кирилла не установлено. В акте брака №14 от 23.01.1909 ст.ст. Яков18 — крестьянин Ново-Пятковой Зимовской волости; женился первым браком на однофамилице Мариамне18 из Лушникова. В 1914 семья записана в д. Романова; у них родился Михаил. Восприемница Михаила — девица Олимпиада Евдокимова Литвинова, возможная сестра, но родство не доказано.",
       "evidence": [
         "gano-novo-pyatkova-litvinov-yakov-anfiza-birth1911",
-        "gano-novo-pyatkova-litvinov-yakov-anastasiya-birth1912"
+        "gano-novo-pyatkova-litvinov-yakov-anastasiya-birth1912",
+        "gano-v145-mariamna-conversion1909",
+        "gano-v145-yakov-mariamna-marriage1909",
+        "gano-v145-yakov-mariamna-mikhail-birth1914"
       ],
       "aliases": [
         "Яков Евдокимович Литвинников (?)",
         "Яков Евдокимович Литвинков (?)"
-      ]
+      ],
+      "birth": "ок. 1890–1891"
     },
     {
       "id": "novo-pyatkova-litvinov-yakov-mariamna-mother",
@@ -29742,11 +29746,15 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_Ново-Пяткова",
-      "bio": "Мать Анфизы1911 и Анастасии1912, девичья фамилия неизвестна. Совпадает редкое сочетание имени/отчества матери и отца, место записи. Родство с семьёй Кирилла не установлено.",
+      "bio": "Мать Анфизы1911 и Анастасии1912, по двум метрическим актам. Родство с семьёй Кирилла не установлено. Уточнение по оригиналу 1909: её родная фамилия тоже Литвинова, до брака крестьянская дочь из Лушникова Боровлянской волости, 18 лет, крещена бабкой, присоединена к православию миропомазанием по случаю брака 23.01.1909 ст.ст. В 1914 семья в д. Романова, родился Михаил. Родители Мариамны пока не идентифицированы.",
       "evidence": [
         "gano-novo-pyatkova-litvinov-yakov-anfiza-birth1911",
-        "gano-novo-pyatkova-litvinov-yakov-anastasiya-birth1912"
-      ]
+        "gano-novo-pyatkova-litvinov-yakov-anastasiya-birth1912",
+        "gano-v145-mariamna-conversion1909",
+        "gano-v145-yakov-mariamna-marriage1909",
+        "gano-v145-yakov-mariamna-mikhail-birth1914"
+      ],
+      "birth": "ок. 1890–1891"
     },
     {
       "id": "novo-pyatkova-litvinov-yakov-mariamna-anfiza-1911",
@@ -31101,6 +31109,279 @@
       ],
       "birth": "25.10.1919",
       "death": "17.12.1919"
+    },
+    {
+      "id": "novo-pyatkova-litvinov-yakov-mariamna-mikhail-1914",
+      "name": "Михаил Яковлевич Литвинов",
+      "role": "Ново-Пяткова · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Ново-Пяткова",
+      "bio": "Родился в д. Романова, отец Яков Евдокимов, мать Мариамна Феодорова; крещён 14.09.1914 ст.ст. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v145-yakov-mariamna-mikhail-birth1914"
+      ],
+      "birth": "19.09.1914",
+      "dateNote": "06.09.1914 ст.ст. = 19.09.1914 н.ст."
+    },
+    {
+      "id": "lush-kravtsov-mikhail-rodionovich-1924",
+      "name": "Михаил Родионович Кравцов",
+      "role": "Лушниково · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Лушниково",
+      "bio": "Хлебопашец, 57 лет в июле 1924, отец близнецов Ивана и Варвары. По актам рождения 14 детей, 11 живых после рождения Варвары; оба умерли в августе. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v145-kravtsov-twins-birth1924",
+        "gano-v145-kravtsov-twins-death1924"
+      ],
+      "birth": "ок. 1866–1867"
+    },
+    {
+      "id": "lush-kravtsova-nastasya-trofimovna-1924",
+      "name": "Настасья Трофимовна Кравцова",
+      "role": "Лушниково · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Лушниково",
+      "bio": "Хлебопашка, 45 лет, мать близнецов Ивана и Варвары; девичья фамилия неизвестна. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v145-kravtsov-twins-birth1924"
+      ],
+      "birth": "ок. 1878–1879"
+    },
+    {
+      "id": "lush-kravtsov-twin-ivan-1924",
+      "name": "Иван Михайлович Кравцов",
+      "role": "Лушниково · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Лушниково",
+      "bio": "Близнец, родился 16.07.1924. Вероятно, умер 19.08.1924; совпадают имена обоих близнецов, отец и село, в обоих наборах актов взаимные пометы; возраст смерти записан 3 недели, фактически 33–34 дня. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v145-kravtsov-twins-birth1924",
+        "gano-v145-kravtsov-twins-death1924"
+      ],
+      "birth": "16.07.1924",
+      "death": "19.08.1924",
+      "dateNote": "Тождество записи рождения и смерти высоковероятно; возраст в акте смерти отличается на 12–13 дней."
+    },
+    {
+      "id": "lush-kravtsov-twin-varvara-1924",
+      "name": "Варвара Михайловна Кравцова",
+      "role": "Лушниково · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Лушниково",
+      "bio": "Близнец, родился 16.07.1924. Вероятно, умер 18.08.1924; совпадают имена обоих близнецов, отец и село, в обоих наборах актов взаимные пометы; возраст смерти записан 3 недели, фактически 33–34 дня. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v145-kravtsov-twins-birth1924",
+        "gano-v145-kravtsov-twins-death1924"
+      ],
+      "birth": "16.07.1924",
+      "death": "18.08.1924",
+      "dateNote": "Тождество записи рождения и смерти высоковероятно; возраст в акте смерти отличается на 12–13 дней."
+    },
+    {
+      "id": "bezbozhnaya-ivan-mikhailov-udartsev-1909",
+      "name": "Иван Михайлович Ударцев",
+      "role": "Безбожная · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Безбожная",
+      "bio": "Отец Варвары, род. 20.11.1909 ст.ст. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v145-ivan-mikhailov-varvara1909"
+      ]
+    },
+    {
+      "id": "bezbozhnaya-dina-mikheeva-udartseva-1909",
+      "name": "Дина (?) Михеевна Ударцева",
+      "role": "Безбожная · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_Безбожная",
+      "bio": "Законная жена Ивана Михайлова; имя читается неуверенно, отчество Михеева. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v145-ivan-mikhailov-varvara1909"
+      ]
+    },
+    {
+      "id": "bezbozhnaya-varvara-ivanovna-udartseva-1909",
+      "name": "Варвара Ивановна Ударцева",
+      "role": "Безбожная · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Безбожная",
+      "bio": "Родилась 20.11.1909 ст.ст., крещена 03.12.1909 ст.ст.; восприемница Мавра Никитична Ударцева. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v145-ivan-mikhailov-varvara1909"
+      ],
+      "birth": "03.12.1909",
+      "dateNote": "20.11.1909 ст.ст. = 03.12.1909 н.ст."
+    },
+    {
+      "id": "bezbozhnaya-aleksey-maksimov-udartsev-1909",
+      "name": "Алексей Максимович Ударцев",
+      "role": "Безбожная · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Безбожная",
+      "bio": "Отец Николая, род. 02.12.1909 ст.ст. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v145-aleksey-maksimov-nikolay1909"
+      ]
+    },
+    {
+      "id": "bezbozhnaya-anna-andrianova-udartseva-1909",
+      "name": "Анна Андриановна Ударцева",
+      "role": "Безбожная · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Безбожная",
+      "bio": "Законная жена Алексея Максимова. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v145-aleksey-maksimov-nikolay1909"
+      ]
+    },
+    {
+      "id": "bezbozhnaya-nikolay-alekseevich-udartsev-1909",
+      "name": "Николай Алексеевич Ударцев",
+      "role": "Безбожная · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Безбожная",
+      "bio": "Род. 02.12.1909 ст.ст., крещён 06.12.1909. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v145-aleksey-maksimov-nikolay1909"
+      ],
+      "birth": "15.12.1909",
+      "dateNote": "02.12.1909 ст.ст. = 15.12.1909 н.ст."
+    },
+    {
+      "id": "troitskaya-ivan-dmitriev-semirenko-1916",
+      "name": "Иван Дмитриевич Семиренко",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "Отец Елисаветы по записи 1916. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v145-semirenko-elisaveta-birth1916"
+      ]
+    },
+    {
+      "id": "troitskaya-agrafena-pavlova-semirenko-1916",
+      "name": "Аграфена Павловна Семиренко",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "Законная жена Ивана Дмитриева. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v145-semirenko-elisaveta-birth1916"
+      ]
+    },
+    {
+      "id": "troitskaya-elisaveta-ivanovna-semirenko-1916",
+      "name": "Елисавета Ивановна Семиренко",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "Крещена 04.09.1916 ст.ст.; восприемник Гордей Митрофанов Семиренко. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v145-semirenko-elisaveta-birth1916"
+      ],
+      "birth": "12.09.1916",
+      "dateNote": "30.08.1916 ст.ст. = 12.09.1916 н.ст."
+    },
+    {
+      "id": "troitskaya-gordey-mitrofanov-semirenko-1916",
+      "name": "Гордей Митрофанович Семиренко",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "В 1916 дважды упомянут в метрике: поручитель брака и восприемник Елисаветы. Одно отчество с Космой и Екатериной Митрофановой не доказывает родство. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v145-semirenko-elisaveta-birth1916",
+        "gano-v145-semirenko-gordey-witness1916"
+      ]
+    },
+    {
+      "id": "troitskaya-kosma-mitrofanov-semirenko-1916",
+      "name": "Косма Митрофанович Семиренко",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "Крестьянин, супруг Марфы Степановой, умершей в 1916. Связь с Гордеем и Екатериной Митрофановой не доказана. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v145-semirenko-marfa-death1916"
+      ]
+    },
+    {
+      "id": "troitskaya-marfa-stepanova-semirenko-1916",
+      "name": "Марфа Степановна Семиренко",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "Жена Космы Митрофанова, 40 лет, умерла от простуды. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v145-semirenko-marfa-death1916"
+      ],
+      "birth": "ок. 1875–1876",
+      "death": "02.02.1916",
+      "dateNote": "20.01.1916 ст.ст. = 02.02.1916 н.ст."
+    },
+    {
+      "id": "troitskaya-vasiliy-dmitriev-semirenko-1916",
+      "name": "Василий Дмитриевич Семиренко",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "Крестьянин, отец младенца Василия. Связь с Иваном Дмитриевым не доказана. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v145-semirenko-vasiliy-death1916"
+      ]
+    },
+    {
+      "id": "troitskaya-vasiliy-vasilievich-semirenko-1916",
+      "name": "Василий Васильевич Семиренко",
+      "role": "Троицкая · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Троицкая",
+      "bio": "Умер в 9 месяцев от поноса. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "gano-v145-semirenko-vasiliy-death1916"
+      ],
+      "birth": "ок. 1915",
+      "death": "01.08.1916",
+      "dateNote": "19.07.1916 ст.ст. = 01.08.1916 н.ст."
     }
   ],
   "relationships": [
@@ -45508,6 +45789,235 @@
         "gano-v144-5382-fedor-birth"
       ],
       "label": "Супруги по записи о рождении Феодора."
+    },
+    {
+      "from": "novo-pyatkova-litvinov-yakov-mariamna-father",
+      "to": "novo-pyatkova-litvinov-yakov-mariamna-mother",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v145-mariamna-conversion1909",
+        "gano-v145-yakov-mariamna-marriage1909"
+      ],
+      "label": "Венчание 23.01.1909 ст.ст.; обоим 18 лет; однофамильцы."
+    },
+    {
+      "from": "novo-pyatkova-litvinov-yakov-mariamna-father",
+      "to": "novo-pyatkova-litvinov-yakov-mariamna-mikhail-1914",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v145-yakov-mariamna-mikhail-birth1914"
+      ],
+      "label": "Отец по метрике."
+    },
+    {
+      "from": "novo-pyatkova-litvinov-yakov-mariamna-mother",
+      "to": "novo-pyatkova-litvinov-yakov-mariamna-mikhail-1914",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v145-yakov-mariamna-mikhail-birth1914"
+      ],
+      "label": "Мать по метрике."
+    },
+    {
+      "from": "lush-kravtsov-mikhail-rodionovich-1924",
+      "to": "lush-kravtsova-nastasya-trofimovna-1924",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v145-kravtsov-twins-birth1924"
+      ],
+      "label": "Брак указан в актах о рождении."
+    },
+    {
+      "from": "lush-kravtsov-mikhail-rodionovich-1924",
+      "to": "lush-kravtsov-twin-ivan-1924",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v145-kravtsov-twins-birth1924"
+      ],
+      "label": "Отец по записи рождения."
+    },
+    {
+      "from": "lush-kravtsova-nastasya-trofimovna-1924",
+      "to": "lush-kravtsov-twin-ivan-1924",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v145-kravtsov-twins-birth1924"
+      ],
+      "label": "Мать по записи рождения."
+    },
+    {
+      "from": "lush-kravtsov-mikhail-rodionovich-1924",
+      "to": "lush-kravtsov-twin-varvara-1924",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v145-kravtsov-twins-birth1924"
+      ],
+      "label": "Отец по записи рождения."
+    },
+    {
+      "from": "lush-kravtsova-nastasya-trofimovna-1924",
+      "to": "lush-kravtsov-twin-varvara-1924",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v145-kravtsov-twins-birth1924"
+      ],
+      "label": "Мать по записи рождения."
+    },
+    {
+      "from": "bezbozhnaya-ivan-mikhailov-udartsev-1909",
+      "to": "bezbozhnaya-dina-mikheeva-udartseva-1909",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v145-ivan-mikhailov-varvara1909"
+      ],
+      "label": "Законная жена по метрике, имя неуверенно."
+    },
+    {
+      "from": "bezbozhnaya-ivan-mikhailov-udartsev-1909",
+      "to": "bezbozhnaya-varvara-ivanovna-udartseva-1909",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v145-ivan-mikhailov-varvara1909"
+      ],
+      "label": "Отец по метрике."
+    },
+    {
+      "from": "bezbozhnaya-dina-mikheeva-udartseva-1909",
+      "to": "bezbozhnaya-varvara-ivanovna-udartseva-1909",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v145-ivan-mikhailov-varvara1909"
+      ],
+      "label": "Мать по метрике, имя неуверенно."
+    },
+    {
+      "from": "bezbozhnaya-aleksey-maksimov-udartsev-1909",
+      "to": "bezbozhnaya-anna-andrianova-udartseva-1909",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v145-aleksey-maksimov-nikolay1909"
+      ],
+      "label": "Законная жена по метрике."
+    },
+    {
+      "from": "bezbozhnaya-aleksey-maksimov-udartsev-1909",
+      "to": "bezbozhnaya-nikolay-alekseevich-udartsev-1909",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v145-aleksey-maksimov-nikolay1909"
+      ],
+      "label": "Отец по метрике."
+    },
+    {
+      "from": "bezbozhnaya-anna-andrianova-udartseva-1909",
+      "to": "bezbozhnaya-nikolay-alekseevich-udartsev-1909",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v145-aleksey-maksimov-nikolay1909"
+      ],
+      "label": "Мать по метрике."
+    },
+    {
+      "from": "troitskaya-ivan-dmitriev-semirenko-1916",
+      "to": "troitskaya-agrafena-pavlova-semirenko-1916",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v145-semirenko-elisaveta-birth1916"
+      ],
+      "label": "Законная жена по метрике."
+    },
+    {
+      "from": "troitskaya-ivan-dmitriev-semirenko-1916",
+      "to": "troitskaya-elisaveta-ivanovna-semirenko-1916",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v145-semirenko-elisaveta-birth1916"
+      ],
+      "label": "Отец по метрике."
+    },
+    {
+      "from": "troitskaya-agrafena-pavlova-semirenko-1916",
+      "to": "troitskaya-elisaveta-ivanovna-semirenko-1916",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v145-semirenko-elisaveta-birth1916"
+      ],
+      "label": "Мать по метрике."
+    },
+    {
+      "from": "troitskaya-kosma-mitrofanov-semirenko-1916",
+      "to": "troitskaya-marfa-stepanova-semirenko-1916",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v145-semirenko-marfa-death1916"
+      ],
+      "label": "Жена по записи смерти."
+    },
+    {
+      "from": "troitskaya-vasiliy-dmitriev-semirenko-1916",
+      "to": "troitskaya-vasiliy-vasilievich-semirenko-1916",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "gano-v145-semirenko-vasiliy-death1916"
+      ],
+      "label": "Отец по записи смерти."
     }
   ],
   "evidence": [
@@ -52109,6 +52619,83 @@
       "title": "ГАНО Д156/1/5382, ск53, №183 · смерть Феодора Ударцева",
       "note": "17.12.1919, Каменевское, Феодор Михайлович Ударцев, 2 мес.",
       "url": "https://gisarchive.nso.ru/private/documents"
+    },
+    {
+      "id": "gano-v145-mariamna-conversion1909",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4428, ск5, л3об–4, ж7 · присоединение Мариамны Феодоровой Литвиновой",
+      "note": "23.01.1909 ст.ст. — «Барнаульского уезда, Боровлянской волости, деревни Лушниковой крестьянской дочь девица Маріамна Феодорова Литвинова 18 лет». Крещена прежде бабкой; по случаю бракосочетания миропомазана, присоединена к православию с оставлением прежнего имени.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417928934&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v145-yakov-mariamna-marriage1909",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4428, ск51, л50об–51, №14 · брак Якова и Мариамны Литвиновых",
+      "note": "23.01.1909 ст.ст. (=05.02.1909), Яков Евдокимов Литвинов18, Ново-Пяткова Зимовской волости, первым браком; девица Мариамна Феодорова Литвинова18, Лушниково Боровлянской волости, православная. Имена, возраст, места совпадают со ск5. Поручители из Ново-Пятковой, родство не указано.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417928934&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v145-yakov-mariamna-mikhail-birth1914",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4436, ск55, л52об–53, м164 · рождение Михаила",
+      "note": "Родился 06.09.1914 ст.ст., крещён 14.09.1914, деревня Романова (обе стороны записи); Яков Евдокимов Литвинов и законная жена Мариамна Феодорова. Восприемница девица Олимпиада Евдокимова Литвинова, возможная сестра отца, документ этого родства не устанавливает. Совпадает редкая пара имён и отчеств.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417928942&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v145-kravtsov-twins-birth1924",
+      "kind": "archive",
+      "title": "ГАНО Р2189/1/724, ск282–285, л140–141об, №734–735 · рождение близнецов Кравцовых",
+      "note": "Иван и Варвара р. 16.07.1924, оба зарегистрированы в тот же день в Лушникове. Отец Михаил Родионович57, мать Настасья Трофимовна45, хлебопашцы, состоят в браке. Иван 13-й/10 живых, Варвара 14-я/11 живых; отец заявил оба рождения; взаимная помета «близнец с №735/734».",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418493777&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v145-kravtsov-twins-death1924",
+      "kind": "archive",
+      "title": "ГАНО Р2189/1/904, ск964–967, л482–483об, №484–485 · смерть близнецов Кравцовых",
+      "note": "Иван умер 19.08.1924, Варвара 18.08.1924, оба зарегистрированы 19 августа; с. Лушниково, заявления от отца Михаила, погребение там же. Возраст 3 недели, против 33–34 дней с даты рождения; тождество высоковероятное, взаимные ссылки на близнецов №485/484. Причина неизвестна.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418493959&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v145-ivan-mikhailov-varvara1909",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4415, ск45, л43об–44, ж414 · рождение Варвары Ударцевой",
+      "note": "20.11.1909 ст.ст., крещена 03.12.1909, деревня Безбожная. Отец Иван Михайлов Ударцев, законная жена Дина (?) Михеева (имя читается неуверенно). Восприемница Мавра Никитична Ударцева.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417891351&attributeId=3596&serial=2&group=2966&ext=.png"
+    },
+    {
+      "id": "gano-v145-aleksey-maksimov-nikolay1909",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4415, ск46, л44об–45, м442 · рождение Николая Ударцева",
+      "note": "02.12.1909 ст.ст., крещён 06.12.1909, Безбожная. Алексей Максимов Ударцев, жена Анна Андрианова, православные. Восприемник Иван Исаев (?) Дранишников.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=417891351&attributeId=3596&serial=2&group=2966&ext=.png"
+    },
+    {
+      "id": "gano-v145-semirenko-elisaveta-birth1916",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4571, ск38, л35об–36, ж86 · рождение Елисаветы Семиренко",
+      "note": "30.08.1916 ст.ст., крещена 04.09.1916, д. Троицкая. Родители Иван Дмитриев Семиренко и законная жена Аграфена Павлова. Восприемник Гордей Митрофанов Семиренко, той же деревни; родства с родителями акт не устанавливает.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418621979&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v145-semirenko-gordey-witness1916",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4571, ск58, л53об–54, брак №4 · поручитель Гордей Митрофанов Семиренко",
+      "note": "24.01.1916 ст.ст., д. Троицкая. Гордей Митрофанов Семиренко — поручитель по невесте Матрёне Михайловой Новиковой, родства не указано.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418621979&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v145-semirenko-marfa-death1916",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4571, ск71, л66об–67, ж14 · смерть Марфы Семиренко",
+      "note": "20.01.1916 ст.ст., погребена 22.01, 40 лет, от простуды, жена крестьянина д. Троицкой Космы Митрофанова Семиренко.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418621979&attributeId=3596&serial=1&group=2966&ext=.jpg"
+    },
+    {
+      "id": "gano-v145-semirenko-vasiliy-death1916",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4571, ск81, л76об–77, м64 · смерть Василия Семиренко",
+      "note": "19.07.1916 ст.ст., погребён 20.07, 9 мес., сын крестьянина д. Троицкой Василия Дмитриева Семиренко; от поноса.",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418621979&attributeId=3596&serial=1&group=2966&ext=.jpg"
     }
   ]
 }
