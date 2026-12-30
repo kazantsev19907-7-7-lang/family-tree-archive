@@ -20392,23 +20392,27 @@
     {
       "id": "latyshev-anastasiya-1915",
       "name": "Анастасия Егоровна Латышева",
-      "aliases": [],
+      "aliases": [
+        "Надя Латышева (семейное имя)"
+      ],
       "branch": "maternal",
       "role": "Старшая сестра Марии",
-      "bio": "В подлинной метрической записи ГАИО 50/9/1896, скан94 №28: ребёнок Егора Александровича и Ольги Михайловны. Связь с семьёй Марии 1928 подтверждена совокупностью семейных сведений и метрик; её собственная запись рождения пока не найдена. ",
+      "bio": "В метрической записи ГАИО 50/9/1896, скан94 №28: ребёнок Егора Александровича и Ольги Михайловны. Связь со старшей сестрой Марии Латышевой по семейным сведениям и метрикам. Семья сперва отдельно называла Надю и предполагала, что это Анастасия; 30.12.2026 Кирилл прямо подтвердил, что Анастасия и Надя — одна женщина. Основное имя Анастасия Егоровна Латышева, Надя — семейное имя, не установленное паспортное имя Надежда.",
       "status": "documented",
       "birth": "19.03.1915",
       "dateNote": "06.03.1915 ст. ст. = 19.03.1915 н. ст.",
       "evidence": [
         "latyshev-anastasiya-1915-original",
-        "family-latyshev-siblings-confirmed"
+        "family-latyshev-siblings-confirmed",
+        "family-latysheva-anastasiya-nadya-identity-20261230"
       ],
       "facts": [
         {
-          "label": "Семейная версия",
-          "value": "В семье предполагают, что Надя могла быть Анастасией. Обычные имена разные, поэтому пока не отождествлять.",
+          "label": "Надя — та же женщина",
+          "value": "Прежняя версия о возможном тождестве Анастасии и Нади подтверждена Кириллом 30.12.2026: «Анастасия и Надя это одна и та же женщина». Объединение семейных карточек не означает, что паспортное имя было Надежда.",
           "evidence": [
-            "family-latyshev-siblings-confirmed"
+            "family-latyshev-siblings-confirmed",
+            "family-latysheva-anastasiya-nadya-identity-20261230"
           ]
         }
       ]
@@ -20624,18 +20628,6 @@
             "khomutovo-latyshev-prokopiy-birth-1902"
           ]
         }
-      ]
-    },
-    {
-      "id": "latyshev-nadya-family",
-      "name": "Надя Латышева",
-      "aliases": [],
-      "branch": "maternal",
-      "role": "Сестра Марии",
-      "bio": "Сестра Марии Егоровны по семейным сведениям; даты и точная актовая запись неизвестны. Мама Кирилла допускает, что это Анастасия 1915 года, но отождествление не доказано; возможен дубль.",
-      "status": "family",
-      "evidence": [
-        "family-latyshev-siblings-confirmed"
       ]
     },
     {
@@ -48136,28 +48128,6 @@
     },
     {
       "from": "egor-latyshev-inferred",
-      "to": "latyshev-nadya-family",
-      "type": "parent",
-      "status": "confirmed",
-      "confidence": "high",
-      "origin": "family",
-      "evidence": [
-        "family-latyshev-siblings-confirmed"
-      ]
-    },
-    {
-      "from": "olga-latysheva-maria-mother",
-      "to": "latyshev-nadya-family",
-      "type": "parent",
-      "status": "confirmed",
-      "confidence": "high",
-      "origin": "family",
-      "evidence": [
-        "family-latyshev-siblings-confirmed"
-      ]
-    },
-    {
-      "from": "egor-latyshev-inferred",
       "to": "latyshev-lyuba-family",
       "type": "parent",
       "status": "confirmed",
@@ -50610,20 +50580,6 @@
       "confidence": "high",
       "visualDash": false,
       "label": "Супруги по семейным сведениям и старому дереву Кристины; архивный акт брака не найден."
-    },
-    {
-      "from": "latyshev-nadya-family",
-      "to": "latyshev-anastasiya-1915",
-      "type": "possible_identity",
-      "status": "hypothesis",
-      "origin": "family",
-      "evidence": [
-        "family-latyshev-siblings-confirmed",
-        "latyshev-anastasiya-1915-original"
-      ],
-      "confidence": "low",
-      "visualDash": true,
-      "label": "Мама допускает тождество, однако Надя обычно означает Надежду, а не Анастасию. Не сливать без прямого документа."
     },
     {
       "from": "dranish1859-vasiliy-tarasov",
@@ -73047,6 +73003,12 @@
       "kind": "family",
       "title": "Уточнение семьи об одной сестре Михаила · 30.12.2026",
       "note": "Семья уточнила: у Михаила Егоровича была одна сестра, мама знала её под именем Анисия Егоровна или баба Нина, бабушка называла Ульяной. Речь об одной женщине по явному подтверждению Кирилла. Официальное имя и документы родительства пока не установлены."
+    },
+    {
+      "id": "family-latysheva-anastasiya-nadya-identity-20261230",
+      "kind": "family",
+      "title": "Уточнение семьи об Анастасии/Наде Латышевой · 30.12.2026",
+      "note": "Кирилл подтвердил: «Анастасия и Надя это одна и та же женщина». Ранее это было только предположение; сохраняется основная документальная карточка Анастасии Егоровны Латышевой; Надя — семейное имя."
     }
   ]
 }
