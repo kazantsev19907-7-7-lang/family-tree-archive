@@ -28600,7 +28600,8 @@
         "v170-kornilov-stefanida-1845",
         "v170-kornilov-agafiya-1851",
         "v170-kornilov-gavriil-1856",
-        "v170-kornilov-akilina-1878-death"
+        "v170-kornilov-akilina-1878-death",
+        "v171-kornilov-avtonom-b1832"
       ]
     },
     {
@@ -29411,7 +29412,9 @@
         "kornilov-filipp-birth1834",
         "kornilova-anna-marriage1854",
         "kornilov-luka-death1842-candidate-date",
-        "v170-kornilov-luka-1841-death-copy"
+        "v170-kornilov-luka-1841-death-copy",
+        "v171-kornilova-anisia-m1832",
+        "v171-kornilov-avtonom-b1832"
       ],
       "facts": [
         {
@@ -37054,17 +37057,24 @@
     },
     {
       "id": "v170-kornilov-vasily-lukich-brother",
-      "name": "Василий Корнилов",
+      "name": "Василий Лукич Корнилов",
       "aliases": [
-        "Василий Лукин Корнилов (вероятно)"
+        "Василий Лукин Корнилов"
       ],
       "role": "Брат Якова Корнилова",
       "branch": "maternal",
       "status": "documented",
-      "bio": "В акте рождения второй дочери-близнеца Параскевы №76 от 11.10.1844 ст.ст. назван восприемником «Братъ того же Корнилова Василий». Родители этой девочки Яков Лукин Корнилов и Акилина Алексеева. В иных метрических результатах Аргунской деревни встречается Василий Лукин Корнилов, но отдельное тождество и его собственные родители пока не установлены.",
+      "bio": "Брат Якова Корнилова прямо назван в метрике близнецов 1844 года. В 1848–1854 крестьянин Аргунской деревни Василий Лукин Корнилов и законная жена Евфимия Яковлева записали четырёх детей; в двух метриках восприемницей была Анна Лукина Корнилова. Совокупность места, полного имени и окружения убедительно связывает эти записи с братом Якова; отдельный акт рождения/брака не найден. Умер 18 августа 1856 ст.ст. от горячки, 28 лет; около 1828 года рождения — расчёт.",
       "evidence": [
-        "v170-kornilov-twin-paraskevas-1844"
-      ]
+        "v170-kornilov-twin-paraskevas-1844",
+        "v171-kornilov-timofey-b1848",
+        "v171-kornilova-paraskeva-b1849",
+        "v171-kornilov-vasily-son-b1851",
+        "v171-kornilov-andrey-b1854",
+        "v171-kornilov-vasily-d1856"
+      ],
+      "birth": "ок. 1828",
+      "death": "30.08.1856"
     },
     {
       "id": "v170-kornilov-yakov-lukin-karluk-1841",
@@ -37203,6 +37213,539 @@
       "facts": [],
       "archiveCandidateGroup": "karluk_belyaev",
       "displayAsMainFamily": true
+    },
+    {
+      "id": "kopylov-sedovo-fedor-gavrilovich-1862",
+      "name": "Фёдор Гаврилович Копылов",
+      "birth": "ок. 1861–1862",
+      "dateNote": "",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_sedovo_fedor_archive",
+      "bio": "Крестьянин Копыловского селения, 21 год на первом браке 06.02.1883. Жена Татьяна Дионисова Серебренникова. Связь с Борисом и Прокопием Фёдоровичами не установлена.",
+      "evidence": [
+        "manzura-1883-94-kopylov",
+        "sedovo-1884-305-kopylov",
+        "sedovo-1885-319-kopylov"
+      ]
+    },
+    {
+      "id": "kopylov-sedovo-tatiana-dionisovna-serebrennikova-1865",
+      "name": "Татьяна Дионисовна Копылова (Серебренникова)",
+      "birth": "ок. 1864–1865",
+      "dateNote": "",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_sedovo_fedor_archive",
+      "bio": "Из Самодуровского селения; 18 лет на первом браке с Фёдором Копыловым 06.02.1883.",
+      "evidence": [
+        "manzura-1883-94-kopylov",
+        "sedovo-1884-305-kopylov",
+        "sedovo-1885-319-kopylov"
+      ]
+    },
+    {
+      "id": "kopylov-sedovo-yakov-fedorovich-1884",
+      "name": "Яков Фёдорович Копылов",
+      "birth": "25.04.1884",
+      "dateNote": "Старый стиль, крещение 26.04.1884.",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_sedovo_fedor_archive",
+      "bio": "Копыловское селение, сын Фёдора Гавриловича Копылова и Татьяны Дионисовны.",
+      "evidence": [
+        "sedovo-1884-305-kopylov"
+      ]
+    },
+    {
+      "id": "kopylov-sedovo-mavra-fedorovna-1885",
+      "name": "Мавра Фёдоровна Копылова",
+      "birth": "01.05.1885",
+      "dateNote": "Старый стиль, крещение 02.05.1885.",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_sedovo_fedor_archive",
+      "bio": "Дочь Фёдора Гавриловича Копылова и Татьяны Дионисовны. Восприемник — Иннокентий Гаврилович Копылов; родство не указано.",
+      "evidence": [
+        "sedovo-1885-319-kopylov"
+      ]
+    },
+    {
+      "id": "kopylov-sedovo-gavrila-alexeevich-father-of-1869",
+      "name": "Гаврила Алексеевич Копылов",
+      "birth": "",
+      "dateNote": "",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_adyk-innokenty_archive",
+      "bio": "Назван отцом Иннокентия в записи рождения 1869 года; связь с другими Копыловыми не установлена.",
+      "evidence": [
+        "sedovo-1869-52"
+      ]
+    },
+    {
+      "id": "kopylova-sedovo-matrona-stepanovna-mother-of-1869",
+      "name": "Матрёна Степановна Копылова",
+      "birth": "",
+      "dateNote": "",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_adyk-innokenty_archive",
+      "bio": "Названа матерью Иннокентия в записи рождения 1869 года; девичья фамилия неизвестна.",
+      "evidence": [
+        "sedovo-1869-52"
+      ]
+    },
+    {
+      "id": "v171-kornilova-evfimia-yakovlevna",
+      "name": "Евфимия Яковлевна Корнилова",
+      "role": "Жена Василия Лукина Корнилова",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "В 1848–1854 годах записана законной женой Василия Лукина Корнилова, крестьянина деревни Аргунской. Девичья фамилия и акт брака не установлены.",
+      "evidence": [
+        "v171-kornilov-timofey-b1848",
+        "v171-kornilova-paraskeva-b1849",
+        "v171-kornilov-vasily-son-b1851",
+        "v171-kornilov-andrey-b1854"
+      ]
+    },
+    {
+      "id": "v171-kornilov-timofey-vasilyevich",
+      "name": "Тимофей Васильевич Корнилов",
+      "role": "Сын Василия и Евфимии",
+      "branch": "maternal",
+      "status": "documented",
+      "birth": "20.06.1848",
+      "death": "22.07.1848",
+      "bio": "Родился 8 июня ст.ст. в Аргунской, умер младенцем 10 июля ст.ст.",
+      "evidence": [
+        "v171-kornilov-timofey-b1848",
+        "v171-kornilov-timofey-d1848"
+      ]
+    },
+    {
+      "id": "v171-kornilova-paraskeva-vasilyevna",
+      "name": "Параскева Васильевна Корнилова",
+      "role": "Дочь Василия и Евфимии",
+      "branch": "maternal",
+      "status": "documented",
+      "birth": "28.10.1849",
+      "bio": "Родилась 16 октября ст.ст. в Аргунской.",
+      "evidence": [
+        "v171-kornilova-paraskeva-b1849"
+      ]
+    },
+    {
+      "id": "v171-kornilov-vasily-vasilyevich",
+      "name": "Василий Васильевич Корнилов",
+      "role": "Сын Василия и Евфимии",
+      "branch": "maternal",
+      "status": "documented",
+      "birth": "05.05.1851",
+      "bio": "Родился 23 апреля ст.ст. в Аргунской.",
+      "evidence": [
+        "v171-kornilov-vasily-son-b1851"
+      ]
+    },
+    {
+      "id": "v171-kornilov-andrey-vasilyevich",
+      "name": "Андрей Васильевич Корнилов",
+      "role": "Сын Василия и Евфимии",
+      "branch": "maternal",
+      "status": "documented",
+      "birth": "28.10.1854",
+      "bio": "Родился 16 октября ст.ст. в Аргунской.",
+      "evidence": [
+        "v171-kornilov-andrey-b1854"
+      ]
+    },
+    {
+      "id": "v171-kornilova-anisia-lukichna",
+      "name": "Анисия Лукинична Корнилова (Подпругина)",
+      "role": "Дочь Луки Никитина Корнилова",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "31 января 1832 г. ст.ст. вступила в брак с Саввой Матфеевым Подпругиным; в записи прямо указано отцовство Луки Никитина Корнилова. В сентябре того же года была восприемницей Автонома.",
+      "evidence": [
+        "v171-kornilova-anisia-m1832",
+        "v171-kornilov-avtonom-b1832"
+      ]
+    },
+    {
+      "id": "v171-podprugin-savva-matveyevich",
+      "name": "Савва Матвеевич Подпругин",
+      "role": "Супруг Анисии Лукиной Корниловой",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "Крестьянин, первый брак 31 января 1832 г. ст.ст. в Манзурской Введенской церкви.",
+      "evidence": [
+        "v171-kornilova-anisia-m1832",
+        "v171-kornilov-avtonom-b1832"
+      ]
+    },
+    {
+      "id": "v171-kornilov-avtonom-lukich",
+      "name": "Автоном Лукич Корнилов",
+      "role": "Сын Луки и Матроны",
+      "branch": "maternal",
+      "status": "documented",
+      "birth": "17.09.1832",
+      "bio": "Родился 5 сентября ст.ст., крещён 11 сентября в Манзурской Введенской церкви. Восприемники: брат по отцу Яков и жена Саввы Подпругина Анисия Лукина.",
+      "evidence": [
+        "v171-kornilov-avtonom-b1832"
+      ]
+    },
+    {
+      "id": "v171-lush-anisya-spiridonovna-1897",
+      "name": "Анисья Спиридоновна Литвинова",
+      "birth": "ок. 1882",
+      "branch": "paternal",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Дочь Спиридона по переписи 1897",
+      "bio": "В переписи 1897 Лушниково указана в строке 4 как дочь главы Спиридона Никитина Литвинова, 15 лет, девица. Сестра Семёна Спиридоновича по отцу. Материнство супруги Спиридона в записи не устанавливается.",
+      "evidence": [
+        "v121-litvinov-1897-288"
+      ],
+      "documents": [
+        {
+          "title": "ГААК 32/1/810 · Лушниково 1897, кадр 288",
+          "src": "docs/v121-litvinov-1897-f288.jpg",
+          "sourceUrl": "https://altarchives.ru/case/533925999",
+          "caption": "Скан первичного листа переписи с отдельной графой родства.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v171-lush-anisya-vasilyevna-filipp-wife-1897",
+      "name": "Анисья Васильевна Литвинова",
+      "birth": "ок. 1862",
+      "branch": "paternal",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Супруга Филиппа по переписи 1897",
+      "bio": "Жена главы Филиппа Никитича Литвинова, 35 лет, в 1897 в Лушниково. Её дочери Анастасия и Татьяна Хребтовы прямо обозначены как дочери женщины №2 и падчерицы главы. Материнство сыновей Филиппа Михаила и Андрея не установлено.",
+      "evidence": [
+        "v121-litvinov-filip-1897-289"
+      ],
+      "documents": [
+        {
+          "title": "ГААК 32/1/810 · Лушниково 1897, кадр 289",
+          "src": "docs/v121-litvinov-1897-f289.jpg",
+          "sourceUrl": "https://altarchives.ru/case/533925999",
+          "caption": "Скан первичного листа переписи с отдельной графой родства.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v171-lush-mikhail-filippovich-1897",
+      "name": "Михаил Филиппович Литвинов",
+      "birth": "ок. 1885",
+      "branch": "paternal",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Сын Филиппа по переписи 1897",
+      "bio": "В переписи 1897 Лушниково назван сыном Филиппа Никитича, 12 лет. Мать не установлена. Вероятно, тот же одноимённый домохозяин 1907/1917, но первичные акты преемственности пока не найдены.",
+      "evidence": [
+        "v121-litvinov-filip-1897-289"
+      ],
+      "documents": [
+        {
+          "title": "ГААК 32/1/810 · Лушниково 1897, кадр 289",
+          "src": "docs/v121-litvinov-1897-f289.jpg",
+          "sourceUrl": "https://altarchives.ru/case/533925999",
+          "caption": "Скан первичного листа переписи с отдельной графой родства.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v171-lush-andrey-filippovich-1897",
+      "name": "Андрей Филиппович Литвинов",
+      "birth": "ок. 1893",
+      "branch": "paternal",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Сын Филиппа по переписи 1897",
+      "bio": "В переписи 1897 назван сыном Филиппа Никитича, 4 лет, Лушниково. Мать не установлена. Не смешивать с Андреем Филипповичем из исповеди 1867 (ок.1841), другим человеком.",
+      "evidence": [
+        "v121-litvinov-filip-1897-289"
+      ],
+      "documents": [
+        {
+          "title": "ГААК 32/1/810 · Лушниково 1897, кадр 289",
+          "src": "docs/v121-litvinov-1897-f289.jpg",
+          "sourceUrl": "https://altarchives.ru/case/533925999",
+          "caption": "Скан первичного листа переписи с отдельной графой родства.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v171-lush-anastasiya-konstantinovna-khrebtova-1897",
+      "name": "Анастасия Константиновна Хребтова",
+      "birth": "ок. 1885",
+      "branch": "paternal",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Дочь Анисьи, падчерица Филиппа",
+      "bio": "В переписи 1897 Лушниково, 12 лет; графа родства «падчерица, дочь №2». №2 — Анисья Васильевна, жена Филиппа Никитича. Падчерица Филиппа, биологическое родство с ним не утверждается. Отец отдельно не назван.",
+      "evidence": [
+        "v121-litvinov-filip-1897-289"
+      ],
+      "documents": [
+        {
+          "title": "ГААК 32/1/810 · Лушниково 1897, кадр 289",
+          "src": "docs/v121-litvinov-1897-f289.jpg",
+          "sourceUrl": "https://altarchives.ru/case/533925999",
+          "caption": "Скан первичного листа переписи с отдельной графой родства.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v171-lush-tatyana-konstantinovna-khrebtova-1897",
+      "name": "Татьяна Константиновна Хребтова",
+      "birth": "ок. 1893",
+      "branch": "paternal",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Дочь Анисьи, падчерица Филиппа",
+      "bio": "В переписи 1897 Лушниково, 4 лет; графа родства «падчерица, дочь №2». №2 — Анисья Васильевна, жена Филиппа Никитича. Падчерица Филиппа, биологическое родство с ним не утверждается. Отец отдельно не назван.",
+      "evidence": [
+        "v121-litvinov-filip-1897-289"
+      ],
+      "documents": [
+        {
+          "title": "ГААК 32/1/810 · Лушниково 1897, кадр 289",
+          "src": "docs/v121-litvinov-1897-f289.jpg",
+          "sourceUrl": "https://altarchives.ru/case/533925999",
+          "caption": "Скан первичного листа переписи с отдельной графой родства.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v171-lush-elena-sidorovna-aleksey-wife",
+      "name": "Елена Сидоровна Литвинова",
+      "birth": "ок. 1874–1875",
+      "branch": "paternal",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Супруга Алексея Спиридоновича",
+      "bio": "В графе родства переписи Лушниково 1897 прямо названа женой Алексея Спиридонова Литвинова, 22 года. В хозяйстве №138 в 1917 вместе с Алексеем43 и Иваном22 указана Елена44. Девичья фамилия и материнство детей не устанавливаются.",
+      "evidence": [
+        "v121-litvinov-1897-289",
+        "v121-litvinov-1917-372"
+      ],
+      "documents": [
+        {
+          "title": "ГААК 32/1/810 · Лушниково 1897, кадр 289",
+          "src": "docs/v121-litvinov-1897-f289.jpg",
+          "sourceUrl": "https://altarchives.ru/case/533925999",
+          "caption": "Переписной лист, левая половина; явная графа родства.",
+          "kind": "scan"
+        },
+        {
+          "title": "ГААК 233/5/71 · Лушниково 1917, кадр 372",
+          "src": "docs/v121-litvinov-1917-f372.jpg",
+          "sourceUrl": "https://altarchives.ru/case/533633139",
+          "caption": "Хозяйство №138; повторяемость состава, без отдельной графы родства.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v171-lush-ivan-alekseevich-1897",
+      "name": "Иван Алексеевич Литвинов",
+      "birth": "ок. 1896",
+      "branch": "paternal",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Сын Алексея Спиридоновича",
+      "bio": "В переписи 1897 Лушниково прямо назван сыном Алексея Спиридонова Литвинова, 8 месяцев. В 1917 в хозяйстве №138 с Алексеем43 и Еленой44 указан Иван22; возраст и место согласуются. Материнство Елены не подтверждено отдельной записью.",
+      "evidence": [
+        "v121-litvinov-1897-289",
+        "v121-litvinov-1917-372"
+      ],
+      "documents": [
+        {
+          "title": "ГААК 32/1/810 · Лушниково 1897, кадр 289",
+          "src": "docs/v121-litvinov-1897-f289.jpg",
+          "sourceUrl": "https://altarchives.ru/case/533925999",
+          "caption": "Переписной лист, левая половина; явная графа родства.",
+          "kind": "scan"
+        },
+        {
+          "title": "ГААК 233/5/71 · Лушниково 1917, кадр 372",
+          "src": "docs/v121-litvinov-1917-f372.jpg",
+          "sourceUrl": "https://altarchives.ru/case/533633139",
+          "caption": "Хозяйство №138; повторяемость состава, без отдельной графы родства.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "karluk-vlas-borisov-1882",
+      "name": "Власий Фёдорович Борисов",
+      "branch": "unknown",
+      "birth": "ок. 1882",
+      "role": "Архивная семья Карлука",
+      "bio": "Крестьянин Карлука; в 1905 вступил первым браком с Матрёной Степановной Беляевой. В 1908 — рядовой, уволенный в запас, 1909 — временно-отпускной рядовой, 1910 — старший унтер-офицер запаса. В 1913 в другой запись назван Василий, не объединяется автоматически; точное имя Влас подтверждено и в 1920.",
+      "status": "documented",
+      "confidence": "high",
+      "evidence": [
+        "karluk-vlas-marriage-1905",
+        "karluk-vlas-maria-1906",
+        "karluk-vlas-irina-1908",
+        "karluk-vlas-boris-1909",
+        "karluk-vlas-boris-death-1910",
+        "karluk-vlas-zoya-1910",
+        "karluk-vasily-anna-1913",
+        "karluk-vlas-makariy-1915",
+        "karluk-vlas-fedor-1920"
+      ],
+      "facts": [],
+      "archiveCandidateGroup": "karluk_vlas_borisov",
+      "researchGroup": "karluk_vlas_borisov"
+    },
+    {
+      "id": "karluk-matrona-stepanova-borisova-1886",
+      "name": "Матрёна Степановна Борисова (Беляева)",
+      "branch": "unknown",
+      "birth": "ок. 1886",
+      "role": "Архивная семья Карлука",
+      "bio": "Уроженка/жительница Карлука, в браке 1905 названа Матроной Стефановой Беляевой, 19 лет; возможное тождество с 16-летней Матрёной двора 820 в 1903, но родительство не фиксируется как доказанное. Супруга Власия подтверждена шестью рождениями; в 1913 имя отца другой записи Василий, связь не установлена.",
+      "status": "documented",
+      "confidence": "high",
+      "evidence": [
+        "karluk-vlas-marriage-1905",
+        "karluk-vlas-maria-1906",
+        "karluk-vlas-irina-1908",
+        "karluk-vlas-boris-1909",
+        "karluk-vlas-zoya-1910",
+        "karluk-vasily-anna-1913",
+        "karluk-vlas-makariy-1915",
+        "karluk-vlas-fedor-1920"
+      ],
+      "facts": [],
+      "archiveCandidateGroup": "karluk_vlas_borisov",
+      "researchGroup": "karluk_vlas_borisov"
+    },
+    {
+      "id": "karluk-vlas-child-maria-1906",
+      "name": "Мария Власьевна Борисова",
+      "branch": "unknown",
+      "birth": "5 (18) октября 1906",
+      "role": "Архивная семья Карлука",
+      "bio": "Родилась в Карлуке у Власия Фёдоровича и Матрёны Степановны.",
+      "status": "documented",
+      "confidence": "high",
+      "evidence": [
+        "karluk-vlas-maria-1906"
+      ],
+      "facts": [],
+      "archiveCandidateGroup": "karluk_vlas_borisov",
+      "researchGroup": "karluk_vlas_borisov"
+    },
+    {
+      "id": "karluk-vlas-child-irina-1908",
+      "name": "Ирина Власьевна Борисова",
+      "branch": "unknown",
+      "birth": "16 (29) апреля 1908",
+      "role": "Архивная семья Карлука",
+      "bio": "Крещена 20 апреля ст.ст. в Карлуке. Отец уволен в запас армии рядовым.",
+      "status": "documented",
+      "confidence": "high",
+      "evidence": [
+        "karluk-vlas-irina-1908"
+      ],
+      "facts": [],
+      "archiveCandidateGroup": "karluk_vlas_borisov",
+      "researchGroup": "karluk_vlas_borisov"
+    },
+    {
+      "id": "karluk-vlas-child-boris-1909",
+      "name": "Борис Власьевич Борисов",
+      "branch": "unknown",
+      "birth": "17 (30) июля 1909",
+      "death": "18 (31) августа 1910",
+      "role": "Архивная семья Карлука",
+      "bio": "Родился в Карлуке; умер младенцем от кишечного заболевания, возраст 1 год 1 месяц.",
+      "status": "documented",
+      "confidence": "high",
+      "evidence": [
+        "karluk-vlas-boris-1909",
+        "karluk-vlas-boris-death-1910"
+      ],
+      "facts": [],
+      "archiveCandidateGroup": "karluk_vlas_borisov",
+      "researchGroup": "karluk_vlas_borisov"
+    },
+    {
+      "id": "karluk-vlas-child-zoya-1910",
+      "name": "Зоя Власьевна Борисова",
+      "branch": "unknown",
+      "birth": "18 (31) декабря 1910",
+      "role": "Архивная семья Карлука",
+      "bio": "Родилась у Власия и Матрёны в Карлуке; восприемники Иван Ильин Беляев и Александра Стефанова Беляева.",
+      "status": "documented",
+      "confidence": "high",
+      "evidence": [
+        "karluk-vlas-zoya-1910"
+      ],
+      "facts": [],
+      "archiveCandidateGroup": "karluk_vlas_borisov",
+      "researchGroup": "karluk_vlas_borisov"
+    },
+    {
+      "id": "karluk-vlas-child-makariy-1915",
+      "name": "Макарий Власьевич Борисов",
+      "branch": "unknown",
+      "birth": "февраль 1915",
+      "role": "Архивная семья Карлука",
+      "bio": "Родился у Власия и Матрёны в Карлуке; восприемники Василий Стефанов и Агафия Стефанова Беляевы.",
+      "status": "documented",
+      "confidence": "high",
+      "evidence": [
+        "karluk-vlas-makariy-1915"
+      ],
+      "facts": [],
+      "archiveCandidateGroup": "karluk_vlas_borisov",
+      "researchGroup": "karluk_vlas_borisov"
+    },
+    {
+      "id": "karluk-vlas-child-fedor-1920",
+      "name": "Фёдор Власьевич Борисов",
+      "branch": "unknown",
+      "birth": "февраль 1920",
+      "role": "Архивная семья Карлука",
+      "bio": "Родился у Власа и Матрёны в Карлуке. Свидетельство выдано в 1936.",
+      "status": "documented",
+      "confidence": "high",
+      "evidence": [
+        "karluk-vlas-fedor-1920"
+      ],
+      "facts": [],
+      "archiveCandidateGroup": "karluk_vlas_borisov",
+      "researchGroup": "karluk_vlas_borisov"
     }
   ],
   "relationships": [
@@ -55936,6 +56479,568 @@
         "karluk-natalia-godmother-1902-love"
       ],
       "label": "Родитель в метрической записи"
+    },
+    {
+      "from": "kopylov-sedovo-fedor-gavrilovich-1862",
+      "to": "kopylov-sedovo-tatiana-dionisovna-serebrennikova-1865",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "manzura-1883-94-kopylov"
+      ]
+    },
+    {
+      "from": "kopylov-sedovo-fedor-gavrilovich-1862",
+      "to": "kopylov-sedovo-yakov-fedorovich-1884",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "sedovo-1884-305-kopylov"
+      ]
+    },
+    {
+      "from": "kopylov-sedovo-tatiana-dionisovna-serebrennikova-1865",
+      "to": "kopylov-sedovo-yakov-fedorovich-1884",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "sedovo-1884-305-kopylov"
+      ]
+    },
+    {
+      "from": "kopylov-sedovo-fedor-gavrilovich-1862",
+      "to": "kopylov-sedovo-mavra-fedorovna-1885",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "sedovo-1885-319-kopylov"
+      ]
+    },
+    {
+      "from": "kopylov-sedovo-tatiana-dionisovna-serebrennikova-1865",
+      "to": "kopylov-sedovo-mavra-fedorovna-1885",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "sedovo-1885-319-kopylov"
+      ]
+    },
+    {
+      "from": "kopylov-sedovo-gavrila-alexeevich-father-of-1869",
+      "to": "kopylova-sedovo-matrona-stepanovna-mother-of-1869",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "sedovo-1869-52"
+      ]
+    },
+    {
+      "from": "kopylov-sedovo-gavrila-alexeevich-father-of-1869",
+      "to": "kopylov-sedovo-innokenty-gavrilovich-1869",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "sedovo-1869-52"
+      ]
+    },
+    {
+      "from": "kopylova-sedovo-matrona-stepanovna-mother-of-1869",
+      "to": "kopylov-sedovo-innokenty-gavrilovich-1869",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "sedovo-1869-52"
+      ]
+    },
+    {
+      "from": "v170-kornilov-vasily-lukich-brother",
+      "to": "v171-kornilova-evfimia-yakovlevna",
+      "type": "spouse",
+      "evidence": [
+        "v171-kornilov-timofey-b1848",
+        "v171-kornilova-paraskeva-b1849",
+        "v171-kornilov-vasily-son-b1851",
+        "v171-kornilov-andrey-b1854"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "Законные супруги в метриках детей",
+      "visualDash": false
+    },
+    {
+      "from": "v170-kornilov-vasily-lukich-brother",
+      "to": "v171-kornilov-timofey-vasilyevich",
+      "type": "parent",
+      "evidence": [
+        "v171-kornilov-timofey-b1848"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "Отец по метрике",
+      "visualDash": false
+    },
+    {
+      "from": "v171-kornilova-evfimia-yakovlevna",
+      "to": "v171-kornilov-timofey-vasilyevich",
+      "type": "parent",
+      "evidence": [
+        "v171-kornilov-timofey-b1848"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "Мать по метрике",
+      "visualDash": false
+    },
+    {
+      "from": "v170-kornilov-vasily-lukich-brother",
+      "to": "v171-kornilova-paraskeva-vasilyevna",
+      "type": "parent",
+      "evidence": [
+        "v171-kornilova-paraskeva-b1849"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "Отец по метрике",
+      "visualDash": false
+    },
+    {
+      "from": "v171-kornilova-evfimia-yakovlevna",
+      "to": "v171-kornilova-paraskeva-vasilyevna",
+      "type": "parent",
+      "evidence": [
+        "v171-kornilova-paraskeva-b1849"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "Мать по метрике",
+      "visualDash": false
+    },
+    {
+      "from": "v170-kornilov-vasily-lukich-brother",
+      "to": "v171-kornilov-vasily-vasilyevich",
+      "type": "parent",
+      "evidence": [
+        "v171-kornilov-vasily-son-b1851"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "Отец по метрике",
+      "visualDash": false
+    },
+    {
+      "from": "v171-kornilova-evfimia-yakovlevna",
+      "to": "v171-kornilov-vasily-vasilyevich",
+      "type": "parent",
+      "evidence": [
+        "v171-kornilov-vasily-son-b1851"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "Мать по метрике",
+      "visualDash": false
+    },
+    {
+      "from": "v170-kornilov-vasily-lukich-brother",
+      "to": "v171-kornilov-andrey-vasilyevich",
+      "type": "parent",
+      "evidence": [
+        "v171-kornilov-andrey-b1854"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "Отец по метрике",
+      "visualDash": false
+    },
+    {
+      "from": "v171-kornilova-evfimia-yakovlevna",
+      "to": "v171-kornilov-andrey-vasilyevich",
+      "type": "parent",
+      "evidence": [
+        "v171-kornilov-andrey-b1854"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "Мать по метрике",
+      "visualDash": false
+    },
+    {
+      "from": "kornilov-luka-nikitich-argunskaya",
+      "to": "v171-kornilova-anisia-lukichna",
+      "type": "parent",
+      "evidence": [
+        "v171-kornilova-anisia-m1832"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "Отец невесты указан прямо",
+      "visualDash": false
+    },
+    {
+      "from": "v171-kornilova-anisia-lukichna",
+      "to": "v171-podprugin-savva-matveyevich",
+      "type": "spouse",
+      "evidence": [
+        "v171-kornilova-anisia-m1832"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "Брак 31.01.1832 ст.ст.",
+      "visualDash": false
+    },
+    {
+      "from": "kornilov-luka-nikitich-argunskaya",
+      "to": "v171-kornilov-avtonom-lukich",
+      "type": "parent",
+      "evidence": [
+        "v171-kornilov-avtonom-b1832"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "Отец по метрике",
+      "visualDash": false
+    },
+    {
+      "from": "kornilova-matrona-savvina-argunskaya",
+      "to": "v171-kornilov-avtonom-lukich",
+      "type": "parent",
+      "evidence": [
+        "v171-kornilov-avtonom-b1832"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "Мать по метрике",
+      "visualDash": false
+    },
+    {
+      "from": "spiridon-litvinov",
+      "to": "v171-lush-anisya-spiridonovna-1897",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive_record",
+      "evidence": [
+        "v121-litvinov-1897-288"
+      ],
+      "label": "В графе родства непосредственно названа дочерью главы."
+    },
+    {
+      "from": "lush1867-159-2",
+      "to": "v171-lush-anisya-vasilyevna-filipp-wife-1897",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive_record",
+      "evidence": [
+        "v121-litvinov-filip-1897-289"
+      ],
+      "label": "В графе родства прямо указана жена главы."
+    },
+    {
+      "from": "lush1867-159-2",
+      "to": "v171-lush-mikhail-filippovich-1897",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive_record",
+      "evidence": [
+        "v121-litvinov-filip-1897-289"
+      ],
+      "label": "В графе родства прямо указан сын главы."
+    },
+    {
+      "from": "lush1867-159-2",
+      "to": "v171-lush-andrey-filippovich-1897",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive_record",
+      "evidence": [
+        "v121-litvinov-filip-1897-289"
+      ],
+      "label": "В графе родства прямо указан сын главы."
+    },
+    {
+      "from": "v171-lush-anisya-vasilyevna-filipp-wife-1897",
+      "to": "v171-lush-anastasiya-konstantinovna-khrebtova-1897",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive_record",
+      "evidence": [
+        "v121-litvinov-filip-1897-289"
+      ],
+      "label": "Прямо названа дочерью женщины №2 — Анисьи Васильевны."
+    },
+    {
+      "from": "v171-lush-anisya-vasilyevna-filipp-wife-1897",
+      "to": "v171-lush-tatyana-konstantinovna-khrebtova-1897",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive_record",
+      "evidence": [
+        "v121-litvinov-filip-1897-289"
+      ],
+      "label": "Прямо названа дочерью женщины №2 — Анисьи Васильевны."
+    },
+    {
+      "from": "lush1867-159-2",
+      "to": "v171-lush-anastasiya-konstantinovna-khrebtova-1897",
+      "type": "step_parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive_record",
+      "evidence": [
+        "v121-litvinov-filip-1897-289"
+      ],
+      "label": "Падчерица главы двора, некровная связь; отец отдельно не назван."
+    },
+    {
+      "from": "lush1867-159-2",
+      "to": "v171-lush-tatyana-konstantinovna-khrebtova-1897",
+      "type": "step_parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive_record",
+      "evidence": [
+        "v121-litvinov-filip-1897-289"
+      ],
+      "label": "Падчерица главы двора, некровная связь; отец отдельно не назван."
+    },
+    {
+      "from": "aleksey-spiridonovich-litvinov",
+      "to": "v171-lush-elena-sidorovna-aleksey-wife",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive_record",
+      "evidence": [
+        "v121-litvinov-1897-289",
+        "v121-litvinov-1917-372"
+      ],
+      "label": "В 1897 прямо названа женой главы."
+    },
+    {
+      "from": "aleksey-spiridonovich-litvinov",
+      "to": "v171-lush-ivan-alekseevich-1897",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive_record",
+      "evidence": [
+        "v121-litvinov-1897-289",
+        "v121-litvinov-1917-372"
+      ],
+      "label": "В 1897 прямо назван сыном главы."
+    },
+    {
+      "from": "karluk-vlas-borisov-1882",
+      "to": "karluk-matrona-stepanova-borisova-1886",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "karluk-vlas-marriage-1905"
+      ]
+    },
+    {
+      "from": "karluk-vlas-borisov-1882",
+      "to": "karluk-vlas-child-maria-1906",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "karluk-vlas-maria-1906"
+      ]
+    },
+    {
+      "from": "karluk-matrona-stepanova-borisova-1886",
+      "to": "karluk-vlas-child-maria-1906",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "karluk-vlas-maria-1906"
+      ]
+    },
+    {
+      "from": "karluk-vlas-borisov-1882",
+      "to": "karluk-vlas-child-irina-1908",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "karluk-vlas-irina-1908"
+      ]
+    },
+    {
+      "from": "karluk-matrona-stepanova-borisova-1886",
+      "to": "karluk-vlas-child-irina-1908",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "karluk-vlas-irina-1908"
+      ]
+    },
+    {
+      "from": "karluk-vlas-borisov-1882",
+      "to": "karluk-vlas-child-boris-1909",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "karluk-vlas-boris-1909",
+        "karluk-vlas-boris-death-1910"
+      ]
+    },
+    {
+      "from": "karluk-matrona-stepanova-borisova-1886",
+      "to": "karluk-vlas-child-boris-1909",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "karluk-vlas-boris-1909",
+        "karluk-vlas-boris-death-1910"
+      ]
+    },
+    {
+      "from": "karluk-vlas-borisov-1882",
+      "to": "karluk-vlas-child-zoya-1910",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "karluk-vlas-zoya-1910"
+      ]
+    },
+    {
+      "from": "karluk-matrona-stepanova-borisova-1886",
+      "to": "karluk-vlas-child-zoya-1910",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "karluk-vlas-zoya-1910"
+      ]
+    },
+    {
+      "from": "karluk-vlas-borisov-1882",
+      "to": "karluk-vlas-child-makariy-1915",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "karluk-vlas-makariy-1915"
+      ]
+    },
+    {
+      "from": "karluk-matrona-stepanova-borisova-1886",
+      "to": "karluk-vlas-child-makariy-1915",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "karluk-vlas-makariy-1915"
+      ]
+    },
+    {
+      "from": "karluk-vlas-borisov-1882",
+      "to": "karluk-vlas-child-fedor-1920",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "karluk-vlas-fedor-1920"
+      ]
+    },
+    {
+      "from": "karluk-matrona-stepanova-borisova-1886",
+      "to": "karluk-vlas-child-fedor-1920",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "karluk-vlas-fedor-1920"
+      ]
+    },
+    {
+      "from": "karluk-matrona-stepanova-d820",
+      "to": "karluk-matrona-stepanova-borisova-1886",
+      "type": "possible_identity",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "visualDash": true,
+      "label": "В 1903 Матрёне 16 лет в дворе820, в 1905 невесте 19, Карлук; восприемники Пётр, Василий, Агафья и Александра Степановы Беляевы. Вероятно, но не прямое доказательство тождества.",
+      "evidence": [
+        "karluk-belyaev-household-820-1903",
+        "karluk-vlas-marriage-1905",
+        "karluk-vlas-maria-1906",
+        "karluk-vlas-irina-1908",
+        "karluk-vlas-zoya-1910",
+        "karluk-vlas-makariy-1915"
+      ]
     }
   ],
   "evidence": [
@@ -64399,6 +65504,146 @@
       "title": "ГАИО 50/9/1902, ск.22 л.21, №25 — Павел Беляев, 1907",
       "url": "https://ya.ru/archive/catalog/42a40c7b-84ab-45a0-a226-aaa565199c62/22",
       "note": "Родился 26 февраля 1907 ст.ст., крестился 1 марта. Отец карлукский крестьянин Иван Ильин Беляев, жена Евдокия Иустинова. Восприемники Филипп Георгиев Кашников из деревни Беркут Иванишевской волости Шадринского уезда Пермской губернии и карлукская крестьянская жена Фёкла Ильина Борисова (рукопись ясно читается). Родство восприемницы не указано. Не отождествлять с женой Петра Степановича в 1919."
+    },
+    {
+      "id": "manzura-1883-94-kopylov",
+      "kind": "archive",
+      "title": "ГАИО 50/9/490, скан 94, брак №14",
+      "url": "https://ya.ru/archive/catalog/1c30f437-4e1f-4dd8-80a7-d6556b951f5a/94",
+      "note": "06.02.1883 (ст. ст.), Феодор Гавриилов Копылов, 21 год, Копыловское селение, и Татиана Дионисова Серебренникова, 18 лет, Самодуровское. Первые браки. Оригинал просмотрен."
+    },
+    {
+      "id": "sedovo-1884-305-kopylov",
+      "kind": "archive",
+      "title": "ГАИО 50/9/516, скан 305",
+      "url": "https://ya.ru/archive/catalog/a5fa4a32-dc1d-4c3a-8d1f-b3e8ea756af1/305",
+      "note": "Яков, 25/26.04.1884 (ст. ст.), Копыловское селение, родители Феодор Гавриилов Копылов и Татьяна Дионисова. Оригинал просмотрен."
+    },
+    {
+      "id": "sedovo-1885-319-kopylov",
+      "kind": "archive",
+      "title": "ГАИО 50/9/516, скан 319",
+      "url": "https://ya.ru/archive/catalog/a5fa4a32-dc1d-4c3a-8d1f-b3e8ea756af1/319",
+      "note": "Мавра, 01/02.05.1885 (ст. ст.), родители Феодор Гавриилов Копылов и Татьяна Дионисова. Восприемник Иннокентий Гавриилов Копылов. Оригинал просмотрен."
+    },
+    {
+      "id": "v171-kornilov-timofey-b1848",
+      "title": "ГАИО 50/3/674 ск.96, рождение Тимофея Корнилова №45",
+      "url": "https://ya.ru/archive/catalog/5c465d5a-883d-4021-b483-5cabdd0190b8/96",
+      "note": "08.06.1848 ст.ст. (20.06 нов.), крещён 9.06. Аргунская, крестьянин Василий Лукин Корнилов и законная жена Евфимия Яковлева; восприемница Анна Лукина Корнилова. Визуально проверено.",
+      "kind": "archive"
+    },
+    {
+      "id": "v171-kornilov-timofey-d1848",
+      "title": "ГАИО 50/3/674 ск.142, смерть Тимофея Корнилова №43",
+      "url": "https://ya.ru/archive/catalog/5c465d5a-883d-4021-b483-5cabdd0190b8/142",
+      "note": "10.07.1848 ст.ст. (22.07 нов.), погребён 11.07. Аргунская, сын Василия Лукина Корнилова, 5 недель, от родимца. Визуально проверено.",
+      "kind": "archive"
+    },
+    {
+      "id": "v171-kornilova-paraskeva-b1849",
+      "title": "ГАИО 50/3/680 ск.489, рождение Параскевы Корниловой №53",
+      "url": "https://ya.ru/archive/catalog/79cb7152-ca32-488a-a865-d3300fbd9722/489",
+      "note": "16.10.1849 ст.ст. (28.10 нов.), крещена 17.10. Аргунская, родители Василий Лукин Корнилов и Евфимия Яковлева; восприемница Анна Лукина Корнилова. Визуально проверено.",
+      "kind": "archive"
+    },
+    {
+      "id": "v171-kornilov-vasily-son-b1851",
+      "title": "ГАИО 50/3/704 ск.185, рождение Василия Корнилова №39",
+      "url": "https://ya.ru/archive/catalog/78afb606-b6d4-410e-9e95-2759eedb1eda/185",
+      "note": "23.04.1851 ст.ст. (05.05 нов.), крещён 26.04. Аргунская, родители Василий Лукин Корнилов и Евфимия Яковлева. Визуально проверено.",
+      "kind": "archive"
+    },
+    {
+      "id": "v171-kornilov-andrey-b1854",
+      "title": "ГАИО 50/3/743 ск.174, рождение Андрея Корнилова №81",
+      "url": "https://ya.ru/archive/catalog/0d936eb5-a257-401c-9fd8-a9e18312bd54/174",
+      "note": "16.10.1854 ст.ст. (28.10 нов.), крещён 17.10. Аргунская, Василий Лукин Корнилов и Евфимья Яковлева. Визуально проверено; месяц установлен по ск.172: https://ya.ru/archive/catalog/0d936eb5-a257-401c-9fd8-a9e18312bd54/172",
+      "kind": "archive"
+    },
+    {
+      "id": "v171-kornilov-vasily-d1856",
+      "title": "ГАИО 50/3/773 ск.219, смерть Василия Лукина Корнилова №63",
+      "url": "https://ya.ru/archive/catalog/74af7d63-c53f-461e-a3a2-90a79c8038ee/219",
+      "note": "18.08.1856 ст.ст. (30.08 нов.), погребён 20.08. Аргунская, возраст 28, горячка; вычисленный год рождения около 1828 (нет отдельного акта рождения). Месяц по ск.218: https://ya.ru/archive/catalog/74af7d63-c53f-461e-a3a2-90a79c8038ee/218",
+      "kind": "archive"
+    },
+    {
+      "id": "v171-kornilova-anisia-m1832",
+      "title": "ГАИО 50/3/413 ск.606, брак Анисии Лукиной Корниловой №10",
+      "url": "https://ya.ru/archive/catalog/024535f1-33eb-4ffe-9614-523b91c7d795/606",
+      "note": "31.01.1832 ст.ст. (12.02 нов.): крестьянин Савва Матфеев Подпругин, холостой, первым браком, с девицей Анисией Лукиной, дочерью крестьянина Луки Никитина Корнилова. Визуально проверено. Титул Манзурской Введенской церкви на 1832 г. ск.588: https://ya.ru/archive/catalog/024535f1-33eb-4ffe-9614-523b91c7d795/588; заголовок января ск.605: https://ya.ru/archive/catalog/024535f1-33eb-4ffe-9614-523b91c7d795/605",
+      "kind": "archive"
+    },
+    {
+      "id": "v171-kornilov-avtonom-b1832",
+      "title": "ГАИО 50/3/413 ск.599, рождение Автонома Корнилова №78",
+      "url": "https://ya.ru/archive/catalog/024535f1-33eb-4ffe-9614-523b91c7d795/599",
+      "note": "05.09.1832 ст.ст. (17.09 нов.), крещён 11.09. Сын Луки Никитина Корнилова и законной супруги Матроны Савиной; восприемники «сын того Корнилова Иаков» и жена Саввы Матфеева Подпругина Анисия Лукина. Визуально проверено. Год по титулу ск.588: https://ya.ru/archive/catalog/024535f1-33eb-4ffe-9614-523b91c7d795/588",
+      "kind": "archive"
+    },
+    {
+      "id": "karluk-vlas-marriage-1905",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1901, скан 293 — брак Власия Борисова и Матроны Беляевой, 1905",
+      "url": "https://ya.ru/archive/catalog/f62631ac-e487-4473-b53f-3aab4e2fa928/293",
+      "note": "Карлук, Кудинская Троицкая церковь. Жених Власий Феодоров Борисов, 23 года; невеста Матрона Стефанова Беляева, 19 лет; оба первым браком. Поручители: Павел Михайлов Борисов, Иоанн Андреев Дерявин; Иван Феодоров Борисов, Иван Ильин Беляев. Ноябрь 1905, точный день требует сверки."
+    },
+    {
+      "id": "karluk-vlas-maria-1906",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1889, скан 319 — рождение Марии Борисовой, 1906",
+      "url": "https://ya.ru/archive/catalog/c4a85db6-7a38-4bca-bb95-d54ae9377231/319",
+      "note": "Жен. №92. 5 октября рождение, 15 октября крещение (старый стиль); Карлук, родители Власий Феодоров Борисов и законная жена Матрона Стефанова. Восприемники Петр Стефанов Беляев и Анна Феодорова Борисова."
+    },
+    {
+      "id": "karluk-vlas-irina-1908",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1903, скан 204 — рождение Ирины Борисовой, 1908",
+      "url": "https://ya.ru/archive/catalog/2def957f-d74b-4d49-8932-73c3a298ccdb/204",
+      "note": "Жен. №58, 16 апреля рождение, 20 апреля крещение (старый стиль). Карлук, уволенный в запас армии рядовой Власий Феодоров Борисов и законная жена Матрона Стефанова. Восприемники Алексей Петров Беляев, девица Агафия Стефанова Беляева. Год по описанию дела 1908; машинная расшифровка заглавия ошибочно 1906."
+    },
+    {
+      "id": "karluk-vlas-boris-1909",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1904, скан 119 — рождение Бориса Борисова, 1909",
+      "url": "https://ya.ru/archive/catalog/b0a04591-7a88-418e-9e97-843fb4578109/119",
+      "note": "Муж. №71, род. 17 июля, кр. 20 июля (ст.ст.). Временно-отпускной рядовой Власий Феодоров Борисов и законная жена Матрона Стефанова, Карлук. Восприемники Кирилл Стефанов Бахматов, Евдокия Павлова Борисова."
+    },
+    {
+      "id": "karluk-vlas-boris-death-1910",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1905, скан 391 — смерть Бориса Борисова, 1910",
+      "url": "https://ya.ru/archive/catalog/d697890e-5429-4d95-adad-d3d54a58d1e3/391",
+      "note": "Муж. №78, 18 августа смерть, 19 погребение (ст.ст.). Сын уволенного в запас армии старшего унтер-офицера Власия Феодорова Борисова, Борис, 1 год 1 месяц, умер от поноса."
+    },
+    {
+      "id": "karluk-vlas-zoya-1910",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1905, скан 312 — рождение Зои Борисовой, 1910",
+      "url": "https://ya.ru/archive/catalog/d697890e-5429-4d95-adad-d3d54a58d1e3/312",
+      "note": "Жен. №153, 18 декабря рождение, 26 декабря крещение (ст.ст.). Карлук, уволенный в запас армии унтер-офицер Власий Феодоров Борисов и законная жена Матрона Стефанова; восприемники Иван Ильин Беляев и девица Александра Стефанова Беляева."
+    },
+    {
+      "id": "karluk-vasily-anna-1913",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1907, скан 40 — рождение Анны Борисовой, 1913 (кандидат)",
+      "url": "https://ya.ru/archive/catalog/454a46a6-b6fa-4b64-b1c2-17b3c9b96ae1/40",
+      "note": "Жен. №12, род. 3 февраля, кр. 9 февраля (ст.ст.). Карлук, в оригинале отец Василий Феодоров Борисов, мать Матрона Стефанова. Восприемник Петр Стефанов Беляев. Возможная ошибка имени отца или другая семья; не объединять с Власием автоматически."
+    },
+    {
+      "id": "karluk-vlas-makariy-1915",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1896, скан 85 — рождение Макария Борисова, 1915",
+      "url": "https://ya.ru/archive/catalog/f054ef48-70f5-4547-aa7b-1bee339d0d30/85",
+      "note": "Муж. №19, февраль 1915, цифры вероятно 7/8 (не фиксируются как точные). Карлук, Власий Феодоров Борисов и законная жена Матрона Стефанова; восприемники Василий Стефанов Беляев и Агафия Стефанова Беляева."
+    },
+    {
+      "id": "karluk-vlas-fedor-1920",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1835, скан 142 — рождение Фёдора Борисова, 1920",
+      "url": "https://ya.ru/archive/catalog/ecb66c6b-09af-4d95-96be-c1eb78aa09ff/142",
+      "note": "Муж. №18, февраль 1920; родители Влас Феодоров Борисов и жена Матрона Стефанова, Карлук. Восприемники Прокопий Иванов Борисов и девица Иулиания Михайлова Борисова. Помета: выдано свидетельство №82119 20/VII 1936."
     }
   ]
 }
