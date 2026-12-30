@@ -6312,7 +6312,9 @@
         "karluk-gavriil-godfather-1908",
         "karluk-confession-1903",
         "karluk-gavriil-adopted-1908",
-        "karluk-confession-1902-catalog"
+        "karluk-confession-1902-catalog",
+        "karluk-gavriil-godfather-1909",
+        "karluk-gavriil-godfather-1919"
       ],
       "facts": [
         {
@@ -6330,6 +6332,14 @@
           "evidence": [
             "karluk-confession-1903",
             "karluk-confession-1902-catalog"
+          ]
+        },
+        {
+          "label": "Крёстничество в 1909 и 1919",
+          "value": "В Карлуке Гавриил Симеонов Казанцев назван восприемником Константина Дядькина в 1909, вместе с Александрой Петровой Беляевой, и Елизаветы Борисовой в 1919, вместе с Александрой Игнатьевой Малых. Совпадение имени/места с Гавриилом 1894 убедительное, но эти записи не называют его родителей и не доказывают родство с семьями крещёных.",
+          "evidence": [
+            "karluk-gavriil-godfather-1909",
+            "karluk-gavriil-godfather-1919"
           ]
         }
       ],
@@ -37746,6 +37756,176 @@
       "facts": [],
       "archiveCandidateGroup": "karluk_vlas_borisov",
       "researchGroup": "karluk_vlas_borisov"
+    },
+    {
+      "id": "nikonov-litvinovsky-denis-ivanovich",
+      "name": "Дионис (Денис) Иванович Никонов",
+      "birth": "ок. 1872–1873",
+      "dateNote": "",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "nikonov_litvinovsky_denis_archive",
+      "bio": "Крестьянин Литвиновского участка (Летвиновской деревни) Манзурской волости. Варианты имени: Деонис, Дионисий, Денис. Жена Наталия Максимовна. Связь с основной семьёй не установлена. На первом браке 09.10.1894 указан возраст 21 год; невеста Наталия Максимовна Титова.",
+      "evidence": [
+        "khogot-nikonov-1907-11",
+        "khogot-nikonov-1911-3",
+        "khogot-nikonov-1911-38",
+        "khogot-nikonov-1912-3",
+        "khogot-nikonov-1914-11",
+        "khogot-nikonov-1908-25",
+        "manzura-nikonov-marriage-1894-411"
+      ]
+    },
+    {
+      "id": "nikonova-litvinovsky-natalia-maksimovna",
+      "name": "Наталия Максимовна Никонова (Титова)",
+      "birth": "ок. 1875–1876",
+      "dateNote": "",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "nikonov_litvinovsky_denis_archive",
+      "bio": "Наталия Максимовна Титова, 18 лет на первом браке с Денисом Ивановичем Никоновым 09.10.1894. Возможная метрика рождения 11.09.1876 у Максима Яковлевича Титова и Василисы Матфеевны; тождество не доказано, родители не установлены.",
+      "evidence": [
+        "khogot-nikonov-1907-11",
+        "khogot-nikonov-1911-3",
+        "khogot-nikonov-1911-38",
+        "khogot-nikonov-1912-3",
+        "khogot-nikonov-1914-11",
+        "manzura-nikonov-marriage-1894-411",
+        "manzura-titova-candidate-1876-266"
+      ]
+    },
+    {
+      "id": "nikonova-litvinovsky-agrippina-1907",
+      "name": "Агриппина Дионисовна Никонова",
+      "birth": "13.06.1907",
+      "dateNote": "Старый стиль, крещение 16.06.1907.",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "nikonov_litvinovsky_denis_archive",
+      "bio": "Летвиновская деревня. Родители Дионис Иванович Никонов и Наталия Максимовна.",
+      "evidence": [
+        "khogot-nikonov-1907-11"
+      ]
+    },
+    {
+      "id": "nikonova-litvinovsky-ksenia-1911",
+      "name": "Ксения Дионисовна Никонова",
+      "birth": "09.01.1911",
+      "dateNote": "Старый стиль, крещение 15.01.1911.",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "nikonov_litvinovsky_denis_archive",
+      "bio": "Литвиновский участок. Дочь Дениса Ивановича Никонова и Наталии Максимовны. Умерла в возрасте шести месяцев, погребена 15.07.1911.",
+      "evidence": [
+        "khogot-nikonov-1911-3",
+        "khogot-nikonov-1911-38"
+      ],
+      "death": "14.07.1911"
+    },
+    {
+      "id": "nikonov-litvinovsky-mikhail-1912",
+      "name": "Михаил Дионисович Никонов",
+      "birth": "11.01.1912",
+      "dateNote": "Старый стиль, крещение 15.01.1912.",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "nikonov_litvinovsky_denis_archive",
+      "bio": "Село Литвиновское, родители Дионис Иванович Никонов и Наталия Максимовна. Отношение к основной семье не установлено.",
+      "evidence": [
+        "khogot-nikonov-1912-3"
+      ]
+    },
+    {
+      "id": "nikonov-litvinovsky-georgy-1914",
+      "name": "Георгий Дионисович Никонов",
+      "birth": "06.04.1914",
+      "dateNote": "Старый стиль, крещение 09.04.1914.",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "nikonov_litvinovsky_denis_archive",
+      "bio": "Манзурская волость. Родители Дионисий Иванович Никонов и Наталия Максимовна. Вероятно, именно этот Георгий умер 08.04.1917, возраст 3 года, имя отца совпадает; погребён 10.04.",
+      "evidence": [
+        "khogot-nikonov-1914-11",
+        "khogot-nikonov-1917-23"
+      ],
+      "death": "08.04.1917"
+    },
+    {
+      "id": "nikonov-litvinovsky-dmitry-1894",
+      "name": "Дмитрий Дионисович Никонов",
+      "birth": "ок. 1894",
+      "dateNote": "Старый стиль.",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "nikonov_litvinovsky_denis_archive",
+      "bio": "Отрок, сын Диониса Ивановича. Умер от дифтерита в 14 лет, похоронен 09.12.1908. Мать в записи не названа.",
+      "evidence": [
+        "khogot-nikonov-1908-25"
+      ],
+      "death": "07.12.1908"
+    },
+    {
+      "id": "nikonov-litvinovsky-mikhail-1915",
+      "name": "Михаил Дионисович Никонов",
+      "birth": "ок. 1915",
+      "death": "08.04.1917",
+      "dateNote": "Старый стиль; погребён 10.04.1917.",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "nikonov_litvinovsky_denis_archive",
+      "bio": "Назван сыном Дениса Ивановича Никонова; умер в 2 года, причина горловая болезнь. Мать в записи не названа. Возраст не совпадает с Михаилом 1912 года рождения; отдельный человек.",
+      "evidence": [
+        "khogot-nikonov-1917-24"
+      ]
+    },
+    {
+      "id": "martinenko-vasilievsky-arseny-ivanovich",
+      "name": "Арсений Иванович Мартиненко",
+      "birth": "",
+      "bio": "Крестьянин Васильевского участка Баяндаевской волости. В 1916 назван отцом Матроны, женат на Татьяне Феодотовне. Связь с основной семьёй Мартышенко не установлена.",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "martinenko_vasilievsky_archive",
+      "evidence": [
+        "bayanday-1916-18-martinenko"
+      ]
+    },
+    {
+      "id": "martinenko-vasilievsky-tatiana-feodotovna",
+      "name": "Татьяна Феодотовна Мартиненко",
+      "birth": "",
+      "bio": "Законная жена Арсения Ивановича Мартиненко, Васильевский участок. Девичья фамилия неизвестна.",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "martinenko_vasilievsky_archive",
+      "evidence": [
+        "bayanday-1916-18-martinenko"
+      ]
+    },
+    {
+      "id": "martinenko-vasilievsky-matrona1916",
+      "name": "Матрона Арсеньевна Мартиненко",
+      "birth": "18.05.1916",
+      "dateNote": "Старый стиль, крещение 22.05.1916.",
+      "bio": "Родилась в Васильевском участке Баяндаевской волости, дочь Арсения Ивановича Мартиненко и Татьяны Феодотовны. Связь с основной семьёй Мартышенко не установлена.",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "martinenko_vasilievsky_archive",
+      "evidence": [
+        "bayanday-1916-18-martinenko"
+      ]
     }
   ],
   "relationships": [
@@ -57041,6 +57221,179 @@
         "karluk-vlas-zoya-1910",
         "karluk-vlas-makariy-1915"
       ]
+    },
+    {
+      "from": "nikonov-litvinovsky-denis-ivanovich",
+      "to": "nikonova-litvinovsky-natalia-maksimovna",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-nikonov-1907-11",
+        "khogot-nikonov-1911-3",
+        "khogot-nikonov-1912-3",
+        "khogot-nikonov-1914-11",
+        "manzura-nikonov-marriage-1894-411"
+      ]
+    },
+    {
+      "from": "nikonov-litvinovsky-denis-ivanovich",
+      "to": "nikonova-litvinovsky-agrippina-1907",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-nikonov-1907-11"
+      ]
+    },
+    {
+      "from": "nikonova-litvinovsky-natalia-maksimovna",
+      "to": "nikonova-litvinovsky-agrippina-1907",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-nikonov-1907-11"
+      ]
+    },
+    {
+      "from": "nikonov-litvinovsky-denis-ivanovich",
+      "to": "nikonova-litvinovsky-ksenia-1911",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-nikonov-1911-3",
+        "khogot-nikonov-1911-38"
+      ]
+    },
+    {
+      "from": "nikonova-litvinovsky-natalia-maksimovna",
+      "to": "nikonova-litvinovsky-ksenia-1911",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-nikonov-1911-3"
+      ]
+    },
+    {
+      "from": "nikonov-litvinovsky-denis-ivanovich",
+      "to": "nikonov-litvinovsky-mikhail-1912",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-nikonov-1912-3"
+      ]
+    },
+    {
+      "from": "nikonova-litvinovsky-natalia-maksimovna",
+      "to": "nikonov-litvinovsky-mikhail-1912",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-nikonov-1912-3"
+      ]
+    },
+    {
+      "from": "nikonov-litvinovsky-denis-ivanovich",
+      "to": "nikonov-litvinovsky-georgy-1914",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-nikonov-1914-11"
+      ]
+    },
+    {
+      "from": "nikonova-litvinovsky-natalia-maksimovna",
+      "to": "nikonov-litvinovsky-georgy-1914",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-nikonov-1914-11"
+      ]
+    },
+    {
+      "from": "nikonov-litvinovsky-denis-ivanovich",
+      "to": "nikonov-litvinovsky-dmitry-1894",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-nikonov-1908-25"
+      ]
+    },
+    {
+      "from": "nikonov-litvinovsky-denis-ivanovich",
+      "to": "nikonov-litvinovsky-mikhail-1915",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-nikonov-1917-24"
+      ]
+    },
+    {
+      "from": "martinenko-vasilievsky-arseny-ivanovich",
+      "to": "martinenko-vasilievsky-tatiana-feodotovna",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "bayanday-1916-18-martinenko"
+      ]
+    },
+    {
+      "from": "martinenko-vasilievsky-arseny-ivanovich",
+      "to": "martinenko-vasilievsky-matrona1916",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "bayanday-1916-18-martinenko"
+      ]
+    },
+    {
+      "from": "martinenko-vasilievsky-tatiana-feodotovna",
+      "to": "martinenko-vasilievsky-matrona1916",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "bayanday-1916-18-martinenko"
+      ]
     }
   ],
   "evidence": [
@@ -65644,6 +65997,97 @@
       "title": "ГАИО 50/9/1835, скан 142 — рождение Фёдора Борисова, 1920",
       "url": "https://ya.ru/archive/catalog/ecb66c6b-09af-4d95-96be-c1eb78aa09ff/142",
       "note": "Муж. №18, февраль 1920; родители Влас Феодоров Борисов и жена Матрона Стефанова, Карлук. Восприемники Прокопий Иванов Борисов и девица Иулиания Михайлова Борисова. Помета: выдано свидетельство №82119 20/VII 1936."
+    },
+    {
+      "id": "khogot-nikonov-1907-11",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1120, скан 11",
+      "url": "https://ya.ru/archive/catalog/f7515a7e-76f4-47d2-a32c-92fd66074444/11",
+      "note": "Агриппина, 13/16.06.1907, Деонис Иоаннов Никонов и Наталия Максимова, Летвиновская деревня. Крёстный Дмитрий Денисов Никонов. Оригинал просмотрен."
+    },
+    {
+      "id": "khogot-nikonov-1911-3",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1196, скан 3",
+      "url": "https://ya.ru/archive/catalog/5555c340-d5d3-4e62-bb86-ce2484bec449/3",
+      "note": "Ксения, 09/15.01.1911, Денис Иванов Никонов и Наталия Максимова, Литвиновский участок. Оригинал просмотрен."
+    },
+    {
+      "id": "khogot-nikonov-1911-38",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1196, скан 38",
+      "url": "https://ya.ru/archive/catalog/5555c340-d5d3-4e62-bb86-ce2484bec449/38",
+      "note": "Ксения, дочь Дениса Иванова Никонова, умерла 14.07.1911, 6 месяцев, погребена 15.07; причина понос. Оригинал просмотрен."
+    },
+    {
+      "id": "khogot-nikonov-1912-3",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1213, скан 3",
+      "url": "https://ya.ru/archive/catalog/72554f21-5b52-45b8-b26c-fee18ba45070/3",
+      "note": "Михаил, 11/15.01.1912, Дионис Иванов Никонов и Наталия Максимова, село Литвиновское. Оригинал просмотрен."
+    },
+    {
+      "id": "khogot-nikonov-1914-11",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1261, скан 11",
+      "url": "https://ya.ru/archive/catalog/36a3a4bf-454c-422a-a0c5-93adca88163b/11",
+      "note": "Георгий, 06/09.04.1914, Дионисий Иванов Никонов и Наталия Максимова, Манзурская волость. Оригинал просмотрен."
+    },
+    {
+      "id": "khogot-nikonov-1908-25",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1146, скан 25",
+      "url": "https://ya.ru/archive/catalog/f8844f97-0abe-4587-9c71-1813ec0e7d48/25",
+      "note": "Дмитрий, сын Деониса Иванова Никонова, 14 лет, умер 07.12.1908, погребён 09.12; дифтерит. Мать не названа. Оригинал просмотрен."
+    },
+    {
+      "id": "manzura-nikonov-marriage-1894-411",
+      "kind": "archive",
+      "title": "ГАИО 50/9/720, скан 411, брак №26",
+      "url": "https://ya.ru/archive/catalog/86db8edd-71b1-481f-8209-e162815a83ab/411",
+      "note": "09.10.1894 (ст. ст.), Денис Иванов Никонов, 21 год, и Наталия Максимовна Титова, 18 лет, оба первым браком. Оригинал просмотрен."
+    },
+    {
+      "id": "manzura-titova-candidate-1876-266",
+      "kind": "archive",
+      "title": "ГАИО 50/9/486, скан 266, рождение №100",
+      "url": "https://ya.ru/archive/catalog/a1ebb125-e786-4c88-9762-cb82e5d6120c/266",
+      "note": "Кандидат на идентификацию: Наталия родилась 11.09.1876, крещена 12.09, родители Максим Яковлев Титов и Василиса Матфеева, деревня по OCR «Бамаевская». Совпадают ФИО, возраст18 на браке 09.10.1894 и приход, но тождество не доказано. Оригинал просмотрен."
+    },
+    {
+      "id": "khogot-nikonov-1917-23",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1300, скан 23, смерть №6",
+      "url": "https://ya.ru/archive/catalog/5c8cc3a0-4d12-49cc-861c-b087818b4468/23",
+      "note": "Георгий, сын крестьянина Дениса Иванова Никонова, умер 08.04.1917 в 3 года, погребён 10.04, от горловой болезни. Возраст совпадает с метрикой 06.04.1914. Оригинал просмотрен."
+    },
+    {
+      "id": "khogot-nikonov-1917-24",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1300, скан 24, смерть №7",
+      "url": "https://ya.ru/archive/catalog/5c8cc3a0-4d12-49cc-861c-b087818b4468/24",
+      "note": "Михаил, сын крестьянина Дениса Иванова Никонова, умер 08.04.1917 в 2 года, погребён 10.04, от горловой болезни. Не совпадает по возрасту с Михаилом 1912. Мать не названа. Оригинал просмотрен."
+    },
+    {
+      "id": "karluk-gavriil-godfather-1909",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1904, скан 136 — Гавриил Семёнов Казанцев, восприемник, 1909",
+      "url": "https://ya.ru/archive/catalog/b0a04591-7a88-418e-9e97-843fb4578109/136",
+      "note": "Кудинская метрическая книга, сентябрь 1909, муж. №99. Константин, рождён 17 сентября, крещён 27 сентября (ст.ст.), мать солдатская жена Параскева Димитриева Дядькина, Карлук. Восприемники: Карлукской деревни крестьянин Гавриил Симеонов Казанцев и крестьянская дочь девица Александра Петрова Беляева. Родство не указано."
+    },
+    {
+      "id": "karluk-gavriil-godfather-1919",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1862, скан 376 — Гавриил Семёнов Казанцев, восприемник, 1919",
+      "url": "https://ya.ru/archive/catalog/bb70be1e-3553-4a66-8e5f-f2c85e2c3a3f/376",
+      "note": "Метрическая книга, октябрь 1919 (год сверён по соседним сканам 386 и 390 с окончанием раздела). Жен. №87: Елизавета, род. 6 октября, кр. 13 октября; родители крестьянин Карлука Павел Петров Борисов и законная жена Параскева Игнатьева. Восприемники гражданин Гавриил Симеонов Казанцев и крестьянская девица Александра Игнатьева Малых. Родство не указано."
+    },
+    {
+      "id": "bayanday-1916-18-martinenko",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1286, скан 18, рождение №13",
+      "url": "https://ya.ru/archive/catalog/830f17f5-de67-41c2-96ea-3cbe25bc0f6c/18",
+      "note": "Матрона, 18/22.05.1916, родители Арсений Иванов Мартиненко и Татиана Феодотова, Васильевский участок Баяндаевской волости; оригинал просмотрен. Связь с основной семьёй не доказана."
     }
   ]
 }
