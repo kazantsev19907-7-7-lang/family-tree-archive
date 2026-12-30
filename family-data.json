@@ -35204,6 +35204,142 @@
           "kind": "scan"
         }
       ]
+    },
+    {
+      "id": "v167-gulyaev-ivan-timofeevich",
+      "name": "Иван Тимофеевич Гуляев",
+      "aliases": [
+        "Иоанн Тимофеев Гуляев",
+        "Иван Тимофеев Гуляев"
+      ],
+      "birth": "ок. 1874–1875",
+      "role": "Крестьянин Манзурки",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "19.01.1896 ст.ст. (31.01 н.ст.) вступил в первый брак с Наталией Ивановной Седых, обоим 21 и 19 лет соответственно. Семь детей подтверждены метриками 1899–1921. Возможно, он Иоанн, родившийся 29.08.1874 ст.ст. (10.09 н.ст.) у Василия Иванова Гуляева и Соломонии Ивановой по двум экземплярам метрики. Две копии брака 1872 также называют Василия, тогда как с 1876 отец Наталии/Варвары записан Тимофеем Ивановым. Братство с Марфой и Варварой вероятно (восприемники Марфа Тимофеева, Наталия Тимофеева; Александр Васильев Зуев, а Иван Тимофеев Гуляев — восприемник Варвары 1886 и ребёнка Марфы 1915), но не доказано. Отцовство и идентичность не соединять автоматически; младенец Василий 1851 умер в четыре месяца.",
+      "evidence": [
+        "v167-manzura-ivan-sedykh-marriage-1896",
+        "v167-manzura-ioann-1874-birth-copy1",
+        "v167-manzura-ioann-1874-birth-copy2",
+        "v167-manzura-vasily-solomonida-marriage-1872-copy1",
+        "v167-manzura-vasily-solomonida-marriage-1872-copy2",
+        "v167-manzura-vasily-1851-birth",
+        "v167-manzura-vasily-1851-death",
+        "v167-manzura-pavel-1899-birth",
+        "v167-manzura-nataliya-1901-birth",
+        "v167-manzura-kseniya-1904-birth",
+        "v167-manzura-petr-1912-birth",
+        "v167-manzura-vasily-1915-birth",
+        "v167-manzura-anastasiya-1918-birth",
+        "v167-manzura-grigory-1921-birth"
+      ]
+    },
+    {
+      "id": "v167-gulyaeva-nataliya-ivanovna-sedykh",
+      "name": "Наталия Ивановна Гуляева (Седых)",
+      "aliases": [
+        "Наталия Иванова Седых",
+        "Наталия Иоаннова"
+      ],
+      "birth": "ок. 1876–1877",
+      "role": "Супруга Ивана Гуляева",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "Из Седовой деревни. Крестьянская дочь, 19 лет при первом браке с Иваном Тимофеевым Гуляевым 19.01.1896 ст.ст. (31.01 н.ст.). Семь детей документально подтверждены.",
+      "evidence": [
+        "v167-manzura-ivan-sedykh-marriage-1896",
+        "v167-manzura-pavel-1899-birth",
+        "v167-manzura-nataliya-1901-birth",
+        "v167-manzura-kseniya-1904-birth",
+        "v167-manzura-petr-1912-birth",
+        "v167-manzura-vasily-1915-birth",
+        "v167-manzura-anastasiya-1918-birth",
+        "v167-manzura-grigory-1921-birth"
+      ]
+    },
+    {
+      "id": "v167-gulyaev-pavel-1899",
+      "name": "Павел Иванович Гуляев",
+      "birth": "11.07.1899",
+      "role": "Сын Ивана и Наталии Гуляевых",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "Манзурка. 29.06.1899 ст.ст. (11.07 н.ст.), крещ.30.06. Восприемники Арсений Федоров Антонин и девица Марфа Тимофеева Гуляева. Родители Иван Тимофеевич Гуляев и Наталия Ивановна, урождённая Седых.",
+      "evidence": [
+        "v167-manzura-pavel-1899-birth"
+      ]
+    },
+    {
+      "id": "v167-gulyaev-nataliya-1901",
+      "name": "Наталия Ивановна Гуляева",
+      "birth": "07.09.1901",
+      "role": "Дочь Ивана и Наталии Гуляевых",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "Манзурка. 25.08.1901 ст.ст. (07.09 н.ст.), крещ.26.08. Восприемники Тимофей Миронов Гуляев и девица Наталия Тимофеева Гуляева. Родители Иван Тимофеевич Гуляев и Наталия Ивановна, урождённая Седых.",
+      "evidence": [
+        "v167-manzura-nataliya-1901-birth"
+      ]
+    },
+    {
+      "id": "v167-gulyaev-kseniya-1904",
+      "name": "Ксения Ивановна Гуляева",
+      "birth": "06.02.1904",
+      "role": "Дочь Ивана и Наталии Гуляевых",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "Манзурка. 24.01.1904 ст.ст. (06.02 н.ст.), крещ.26.01. Месяц января отмечен в строке. Восприемники Павел Иустинов Малиновский и Евдокия Ксенофонтова Суханова. Родители Иван Тимофеевич Гуляев и Наталия Ивановна, урождённая Седых.",
+      "evidence": [
+        "v167-manzura-kseniya-1904-birth"
+      ]
+    },
+    {
+      "id": "v167-gulyaev-petr-1912",
+      "name": "Пётр Иванович Гуляев",
+      "birth": "10.06.1912",
+      "role": "Сын Ивана и Наталии Гуляевых",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "Манзурка. 28.05.1912 ст.ст. (10.06 н.ст.), крещ.31.05. Восприемники Александр Васильев Зуев и девица Иустина Иоаннова Рогалева. Личность крёстного Зуева относительно нашей ветви не установлена. Родители Иван Тимофеевич Гуляев и Наталия Ивановна, урождённая Седых.",
+      "evidence": [
+        "v167-manzura-petr-1912-birth"
+      ]
+    },
+    {
+      "id": "v167-gulyaev-vasily-1915",
+      "name": "Василий Иванович Гуляев",
+      "birth": "08.03.1915",
+      "role": "Сын Ивана и Наталии Гуляевых",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "Манзурка. 23.02.1915 ст.ст. (08.03 н.ст.), крещ.24.02. Родители Иван Тимофеевич Гуляев и Наталия Ивановна, урождённая Седых.",
+      "evidence": [
+        "v167-manzura-vasily-1915-birth"
+      ]
+    },
+    {
+      "id": "v167-gulyaev-anastasiya-1918",
+      "name": "Анастасия Ивановна Гуляева",
+      "birth": "11.04.1918",
+      "role": "Дочь Ивана и Наталии Гуляевых",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "Манзурка. 11.04.1918 как в документе; дата крещения частично закрыта поздней отметкой, календарный стиль не установлен. Родители Иван Тимофеевич Гуляев и Наталия Ивановна, урождённая Седых.",
+      "evidence": [
+        "v167-manzura-anastasiya-1918-birth"
+      ]
+    },
+    {
+      "id": "v167-gulyaev-grigory-1921",
+      "name": "Григорий Иванович Гуляев",
+      "birth": "27.01.1921",
+      "role": "Сын Ивана и Наталии Гуляевых",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "Манзурка. 27.01.1921, крещ.30.01, даты как в документе, без календарного пересчёта; восприемники Яков Осипов Першин и Ксения Иванова Гуляева. Родители Иван Тимофеевич Гуляев и Наталия Ивановна, урождённая Седых.",
+      "evidence": [
+        "v167-manzura-grigory-1921-birth"
+      ]
     }
   ],
   "relationships": [
@@ -52191,6 +52327,201 @@
       "label": "По метрическому акту.",
       "from": "v165-zhidov-dmitry-timofeevich-manzura",
       "status": "confirmed"
+    },
+    {
+      "from": "v167-gulyaev-ivan-timofeevich",
+      "to": "v167-gulyaeva-nataliya-ivanovna-sedykh",
+      "type": "spouse",
+      "evidence": [
+        "v167-manzura-ivan-sedykh-marriage-1896"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "v167-gulyaev-ivan-timofeevich",
+      "to": "v167-gulyaev-pavel-1899",
+      "type": "parent",
+      "evidence": [
+        "v167-manzura-pavel-1899-birth"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "v167-gulyaeva-nataliya-ivanovna-sedykh",
+      "to": "v167-gulyaev-pavel-1899",
+      "type": "parent",
+      "evidence": [
+        "v167-manzura-pavel-1899-birth"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "v167-gulyaev-ivan-timofeevich",
+      "to": "v167-gulyaev-nataliya-1901",
+      "type": "parent",
+      "evidence": [
+        "v167-manzura-nataliya-1901-birth"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "v167-gulyaeva-nataliya-ivanovna-sedykh",
+      "to": "v167-gulyaev-nataliya-1901",
+      "type": "parent",
+      "evidence": [
+        "v167-manzura-nataliya-1901-birth"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "v167-gulyaev-ivan-timofeevich",
+      "to": "v167-gulyaev-kseniya-1904",
+      "type": "parent",
+      "evidence": [
+        "v167-manzura-kseniya-1904-birth"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "v167-gulyaeva-nataliya-ivanovna-sedykh",
+      "to": "v167-gulyaev-kseniya-1904",
+      "type": "parent",
+      "evidence": [
+        "v167-manzura-kseniya-1904-birth"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "v167-gulyaev-ivan-timofeevich",
+      "to": "v167-gulyaev-petr-1912",
+      "type": "parent",
+      "evidence": [
+        "v167-manzura-petr-1912-birth"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "v167-gulyaeva-nataliya-ivanovna-sedykh",
+      "to": "v167-gulyaev-petr-1912",
+      "type": "parent",
+      "evidence": [
+        "v167-manzura-petr-1912-birth"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "v167-gulyaev-ivan-timofeevich",
+      "to": "v167-gulyaev-vasily-1915",
+      "type": "parent",
+      "evidence": [
+        "v167-manzura-vasily-1915-birth"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "v167-gulyaeva-nataliya-ivanovna-sedykh",
+      "to": "v167-gulyaev-vasily-1915",
+      "type": "parent",
+      "evidence": [
+        "v167-manzura-vasily-1915-birth"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "v167-gulyaev-ivan-timofeevich",
+      "to": "v167-gulyaev-anastasiya-1918",
+      "type": "parent",
+      "evidence": [
+        "v167-manzura-anastasiya-1918-birth"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "v167-gulyaeva-nataliya-ivanovna-sedykh",
+      "to": "v167-gulyaev-anastasiya-1918",
+      "type": "parent",
+      "evidence": [
+        "v167-manzura-anastasiya-1918-birth"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "v167-gulyaev-ivan-timofeevich",
+      "to": "v167-gulyaev-grigory-1921",
+      "type": "parent",
+      "evidence": [
+        "v167-manzura-grigory-1921-birth"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "v167-gulyaeva-nataliya-ivanovna-sedykh",
+      "to": "v167-gulyaev-grigory-1921",
+      "type": "parent",
+      "evidence": [
+        "v167-manzura-grigory-1921-birth"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -60090,6 +60421,104 @@
       "title": "Восточно-Сибирская правда, №182, 03.08.1941, с.2 «Активная общественница»",
       "url": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Cj%5Cvsibpr%5C1941%5Cvsibpr%5F1941%5F182%2Epdf&Image_file_mfn=1600973&IMAGE_FILE_DOWNLOAD=1#page=2",
       "note": "Учитель Карлукской школы Клавдия Фёдоровна Гончарова и ученики Василий Беляев (60 трудодней), Пётр Беляев (32 трудодня). Отчества не указаны."
+    },
+    {
+      "id": "v167-manzura-ivan-sedykh-marriage-1896",
+      "title": "ГАИО 50/9/724 с.134, брак №13 Ивана Гуляева и Наталии Седых",
+      "url": "https://ya.ru/archive/catalog/8dbb4861-6540-440d-a44d-807e4c55c85e/134",
+      "note": "19.01.1896 ст.ст. (31.01 н.ст.). Жених Иван Тимофеев Гуляев, крестьянин Манзурской волости и селения, 21 год. Невеста Наталия Иванова Седых из Седовой деревни, крестьянская дочь, 19 лет. Оба православные, первым браком. Поручители по жениху Мирон Иванов Гуляев и Стефан Чернаков; по невесте Михаил Кондратов Андреев и Тимофей Гуляев (отцовство не указано). Оригинал визуально сверён.",
+      "kind": "archive"
+    },
+    {
+      "id": "v167-manzura-ioann-1874-birth-copy1",
+      "title": "ГАИО 50/9/486 с.46, запись №85 рождения Иоанна",
+      "url": "https://ya.ru/archive/catalog/a1ebb125-e786-4c88-9762-cb82e5d6120c/46",
+      "note": "29.08.1874 ст.ст. (10.09 н.ст.), крещ.31.08. Родители Манзурской слободы крестьянин Василий Иванов Гуляев и законная жена Соломония Иванова. Восприемники Прокопий Васильев Домодедов и Степанида Иванова Непомнящая. Возраст совпадает с Иваном Тимофеевым Гуляевым при браке 1896, но имя отца расходится. Возможная идентичность, не доказанное отцовство. Оригинал визуально сверён.",
+      "kind": "archive"
+    },
+    {
+      "id": "v167-manzura-ioann-1874-birth-copy2",
+      "title": "ГАИО 50/9/566 с.121, независимый экземпляр рождения Иоанна",
+      "url": "https://ya.ru/archive/catalog/3a24899c-a851-42d1-869f-0a448f5bb2a5/121",
+      "note": "Повторяет рождение Иоанна 29.08.1874 ст.ст. и крещение 31.08, родителей Василия Иванова Гуляева и Соломонию Иванову, тех же восприемников. Повторение имени Василия в двух копиях. Оригинал визуально сверён.",
+      "kind": "archive"
+    },
+    {
+      "id": "v167-manzura-vasily-solomonida-marriage-1872-copy1",
+      "title": "ГАИО 50/9/485 с.168, акт брака Василия Гуляева и Соломониды Андреевой",
+      "url": "https://ya.ru/archive/catalog/3f94ed4c-db3a-4a15-85a6-1d4a0affe0c1/168",
+      "note": "10.11.1872 ст.ст. Незаконнорождённый сын поселенческой вдовы Веры Ивановой Гуляевой Василий Иванов Гуляев, 19 лет; крестьянская дочь Аргунской деревни Соломонида Иванова Андреева, 20 лет. Этот акт не называет Тимофея. Учесть конфликт с рождением дочери Наталии 1876 и позднейшими актами с отцом Тимофеем.",
+      "kind": "archive"
+    },
+    {
+      "id": "v167-manzura-vasily-solomonida-marriage-1872-copy2",
+      "title": "ГАИО 50/3/982 с.612, независимая копия брака Василия и Соломониды",
+      "url": "https://ya.ru/archive/catalog/526aa8a6-5963-402a-9212-02a158c85281/612",
+      "note": "№39, 10.11.1872 ст.ст. Тот же незаконнорожденный Василий Иванов Гуляев (19), сын вдовы Веры Ивановой, и Соломонида Иванова Андреева (20). Оригинал визуально сверён.",
+      "kind": "archive"
+    },
+    {
+      "id": "v167-manzura-vasily-1851-birth",
+      "title": "ГАИО 50/3/704 с.183, рождение Василия 1851",
+      "url": "https://ya.ru/archive/catalog/78afb606-b6d4-410e-9e95-2759eedb1eda/183",
+      "note": "Василий, родители поселенец Иван Сидоров Гуляев и его законная жена Вера Иванова. Этот младенец, по акту смерти той же книги, умер в четыре месяца; не отождествлять с женихом 1872. Дополнительный сравнительный источник.",
+      "kind": "archive"
+    },
+    {
+      "id": "v167-manzura-vasily-1851-death",
+      "title": "ГАИО 50/3/704 с.244, смерть младенца Василия",
+      "url": "https://ya.ru/archive/catalog/78afb606-b6d4-410e-9e95-2759eedb1eda/244",
+      "note": "1851, сын поселенца Ивана Гуляева Василий, 4 месяца. Исключает отождествление с Василием, вступившим в брак в 1872. Дополнительный сравнительный источник.",
+      "kind": "archive"
+    },
+    {
+      "id": "v167-manzura-pavel-1899-birth",
+      "title": "ГАИО 50/9/731 с.23, №37, рождение Павел Иванович Гуляев",
+      "url": "https://ya.ru/archive/catalog/0f143b29-cc19-42e7-ae56-b7325f6e6808/23",
+      "note": "29.06.1899 ст.ст. (11.07 н.ст.), крещ.30.06. Восприемники Арсений Федоров Антонин и девица Марфа Тимофеева Гуляева. Родители крестьянин Манзурского селения Иван (Иоанн) Тимофеев Гуляев и законная жена Наталия Иванова. Оригинал визуально сверён.",
+      "kind": "archive"
+    },
+    {
+      "id": "v167-manzura-nataliya-1901-birth",
+      "title": "ГАИО 50/9/520 с.238, №55, рождение Наталия Ивановна Гуляева",
+      "url": "https://ya.ru/archive/catalog/616b38b1-f229-4a5a-82f8-594fd5e5af4b/238",
+      "note": "25.08.1901 ст.ст. (07.09 н.ст.), крещ.26.08. Восприемники Тимофей Миронов Гуляев и девица Наталия Тимофеева Гуляева. Родители крестьянин Манзурского селения Иван (Иоанн) Тимофеев Гуляев и законная жена Наталия Иванова. Оригинал визуально сверён.",
+      "kind": "archive"
+    },
+    {
+      "id": "v167-manzura-kseniya-1904-birth",
+      "title": "ГАИО 50/9/741 с.208, №11, рождение Ксения Ивановна Гуляева",
+      "url": "https://ya.ru/archive/catalog/383ea7b0-f66e-4d10-978a-1e7babefb818/208",
+      "note": "24.01.1904 ст.ст. (06.02 н.ст.), крещ.26.01. Месяц января отмечен в строке. Восприемники Павел Иустинов Малиновский и Евдокия Ксенофонтова Суханова. Родители крестьянин Манзурского селения Иван (Иоанн) Тимофеев Гуляев и законная жена Наталия Иванова. Оригинал визуально сверён.",
+      "kind": "archive"
+    },
+    {
+      "id": "v167-manzura-petr-1912-birth",
+      "title": "ГАИО 50/9/797 с.23, №38, рождение Пётр Иванович Гуляев",
+      "url": "https://ya.ru/archive/catalog/9dcea2ad-e090-46cb-8be6-315bf68c3d08/23",
+      "note": "28.05.1912 ст.ст. (10.06 н.ст.), крещ.31.05. Восприемники Александр Васильев Зуев и девица Иустина Иоаннова Рогалева. Личность крёстного Зуева относительно нашей ветви не установлена. Родители крестьянин Манзурского селения Иван (Иоанн) Тимофеев Гуляев и законная жена Наталия Иванова. Оригинал визуально сверён.",
+      "kind": "archive"
+    },
+    {
+      "id": "v167-manzura-vasily-1915-birth",
+      "title": "ГАИО 50/9/1754 с.127, №12, рождение Василий Иванович Гуляев",
+      "url": "https://ya.ru/archive/catalog/470bdedc-9a9b-4f16-8678-c5d57e2f8eaf/127",
+      "note": "23.02.1915 ст.ст. (08.03 н.ст.), крещ.24.02. Родители крестьянин Манзурского селения Иван (Иоанн) Тимофеев Гуляев и законная жена Наталия Иванова. Оригинал визуально сверён.",
+      "kind": "archive"
+    },
+    {
+      "id": "v167-manzura-anastasiya-1918-birth",
+      "title": "ГАИО 50/9/1755 с.149, №13, рождение Анастасия Ивановна Гуляева",
+      "url": "https://ya.ru/archive/catalog/9159642b-39ce-416f-b5aa-5fddfa2a8cd4/149",
+      "note": "11.04.1918 как в документе; дата крещения частично закрыта поздней отметкой, календарный стиль не установлен. Родители крестьянин Манзурского селения Иван (Иоанн) Тимофеев Гуляев и законная жена Наталия Иванова. Оригинал визуально сверён.",
+      "kind": "archive"
+    },
+    {
+      "id": "v167-manzura-grigory-1921-birth",
+      "title": "ГАИО 50/9/1757 с.7, №18, рождение Григорий Иванович Гуляев",
+      "url": "https://ya.ru/archive/catalog/5ec66bc7-1e25-4118-9177-17cab874eb75/7",
+      "note": "27.01.1921, крещ.30.01, даты как в документе, без календарного пересчёта; восприемники Яков Осипов Першин и Ксения Иванова Гуляева. Родители крестьянин Манзурского селения Иван (Иоанн) Тимофеев Гуляев и законная жена Наталия Иванова. Оригинал визуально сверён.",
+      "kind": "archive"
     }
   ]
 }
