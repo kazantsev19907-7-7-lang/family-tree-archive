@@ -357,7 +357,7 @@ body{background:linear-gradient(180deg,#f7f1e7 0,#f2ecdf 100%);color:var(--ink)}
 .semantic-overview .ped-village-title,.semantic-overview .ped-history-title,.semantic-overview .ped-candidate-title,.semantic-overview .ped-lane-caption,.semantic-overview .ped-lane-title{visibility:hidden;}
 .ped-overview-labels{position:absolute;inset:0;pointer-events:none;z-index:4;overflow:hidden;}
 .ped-overview-labels[hidden]{display:none;}
-.ped-overview-label{position:absolute;text-align:center;pointer-events:none;color:#4b4030;background:none;border:0;box-shadow:none;white-space:nowrap;}
+.ped-overview-label{position:absolute;left:0;top:0;width:max-content;box-sizing:border-box;padding:2px 3px;text-align:center;pointer-events:none;color:#4b4030;background:none;border:0;box-shadow:none;white-space:nowrap;}
 .ped-overview-label strong,.ped-overview-label small{display:block;white-space:nowrap;}
 .ped-overview-label strong{font:700 11px/1.12 var(--sans);color:inherit;}
 .ped-overview-label small{font:500 9px/1.13 var(--sans);color:#75674c;}

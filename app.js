@@ -814,28 +814,40 @@
   function familyLabelGroups(L){if(familyLabelMeta.has(L))return familyLabelMeta.get(L);const all=[...L.coords.keys()],groups=[],make=(id,ids,name,place,part,tone,rank,rect)=>{const b=rect||bFor(L,ids);return b&&{id,ids,name:name||familyNames(ids),place,part,tone,rank,b};};for(const sec of L.sections||[]){const ids=[...sec.L.coords.keys()];if(sec.kind==='main'){const lanes=new Map();for(const id of ids){const n=sec.L.branchLanes.get(id)??3;if(!lanes.has(n))lanes.set(n,[]);lanes.get(n).push(id);}for(const [n,list] of lanes){const meta=familyLanesMeta[n]||[familyNames(list),"Место не установлено"],g=make("lane:"+n,list,meta[0],meta[1],"main",branchToneByLane[n]||"core",100);if(g)groups.push(g);}}else if(sec.kind==='historical'){const g=make("history",ids,familyNames(ids),"Лушниково · историческая роспись","archive","history",90);if(g)groups.push(g);}else{const g=make("candidate:"+ids[0],ids,familyNames(ids),familyPlaceLabel(sec.place),"archive","history",40);if(g)groups.push({...g,placeKey:sec.place});}}if(!L.sections){const g=make("detached",all,familyNames(all),"Место см. в карточках","archive","history",60);if(g)groups.push(g);}const villages=[];for(const r of L.villageRegions||[]){const members=groups.filter(g=>g.placeKey===r.key);if(!members.length)continue;const ids=members.flatMap(g=>g.ids),g=make("village:"+r.key,ids,familyNames(ids),familyPlaceLabel(r.key),"archive","history",70,{x:r.x,y:r.y,w:r.w,h:r.h});if(g)villages.push({...g,count:members.length});}const meta={groups,villages};familyLabelMeta.set(L,meta);return meta;}
   function familyNamesForRegion(L,r){return familyNames([...L.coords.keys()].filter(id=>{const c=L.coords.get(id);return c.x>=r.x&&c.x<r.x+r.w&&c.y>=r.y&&c.y<r.y+r.h}));}
   function familyTitle(name,place){return `<strong>${esc(name)}</strong><small>${esc(place)}</small>`;}
-  function scheduleFamilyLabels(outer,L){if(familyLabelPaint.has(outer))return;familyLabelPaint.set(outer,requestAnimationFrame(()=>{familyLabelPaint.delete(outer);if(outer.isConnected)drawFamilyLabels(outer,L);}));}
+  function scheduleFamilyLabels(outer,L){const layer=$('.ped-overview-labels',outer);if(layer)layer.style.visibility='hidden';if(familyLabelPaint.has(outer))return;familyLabelPaint.set(outer,requestAnimationFrame(()=>{familyLabelPaint.delete(outer);if(outer.isConnected)drawFamilyLabels(outer,L);}));}
   function jumpFamilyLabel(outer,b,grouped){const w=outer.clientWidth,h=outer.clientHeight,fit=Math.min(.96,(w-54)/Math.max(1,b.w),(h-70)/Math.max(1,b.h)),s=grouped?Math.max(.10,Math.min(.48,fit)):Math.max(.56,fit);if(outer.id==='desktop-chart'){state.mapScale=s;state.pathFocus=null;state.branchFocus='all';applyBranchFocus(false);}renderCanvas(outer,s,w/2-(b.x+b.w/2)*s,h/2-(b.y+b.h/2)*s);}
   // At overview scale place quiet text directly above its own group only.
   function drawFamilyLabels(outer,L){
     const v=canvasView(outer);if(!v)return;const use=v.s<.50;outer.classList.toggle('semantic-overview',use);
     let layer=$('.ped-overview-labels',outer);if(!use){if(layer)layer.hidden=true;return;}
     if(!layer){layer=document.createElement('div');layer.className='ped-overview-labels';layer.setAttribute('aria-label','Названия семей и населённых пунктов');outer.append(layer);}layer.hidden=false;
-    const {w,h,s,x,y}=v,mode=outer.id==='desktop-chart'?state.mapMode:'all',labels=[],obstacles=[],or=outer.getBoundingClientRect();
-    for(const el of [$('#ped-minimap'),$('.ped-map-help')]){if(!el||!el.getClientRects().length||outer.id!=='desktop-chart')continue;const r=el.getBoundingClientRect();if(r.width&&r.height)obstacles.push({x:r.left-or.left-3,y:r.top-or.top-3,w:r.width+6,h:r.height+6});}
-    const cards=[];for(const [id,b] of L.coords){if(!modePartVisible(L.historicalIds?.has(id)?'archive':'main',mode))continue;const r={x:x+b.x*s,y:y+b.y*s,w:b.w*s,h:b.h*s};if(r.x+r.w>=0&&r.x<=w&&r.y+r.h>=0&&r.y<=h)cards.push(r);}
-    const intersects=(a,b)=>a.x<b.x+b.w+2&&a.x+a.w+2>b.x&&a.y<b.y+b.h+2&&a.y+a.h+2>b.y;
-    const ctx=document.createElement('canvas').getContext('2d'),fs=w<620?10:11,ss=w<620?8:9;
-    const widthOf=(n,p)=>{ctx.font=`700 ${fs}px sans-serif`;const nw=ctx.measureText(n).width;ctx.font=`400 ${ss}px sans-serif`;return Math.ceil(Math.max(nw,ctx.measureText(p).width))+4;};
+    const mode=outer.id==='desktop-chart'?state.mapMode:'all',labels=[],obstacles=[],or=layer.getBoundingClientRect(),w=or.width,h=or.height;
+    if(!w||!h){layer.replaceChildren();return;}
+    const relative=r=>({x:r.left-or.left,y:r.top-or.top,w:r.width,h:r.height});
+    const onScreen=r=>r.w>0&&r.h>0&&r.x+r.w>=0&&r.x<=w&&r.y+r.h>=0&&r.y<=h;
+    for(const el of [$('#ped-minimap'),$('.ped-map-help')]){if(!el||!el.getClientRects().length||outer.id!=='desktop-chart')continue;const r=relative(el.getBoundingClientRect());if(onScreen(r))obstacles.push(r);}
+    // CSS zoom rounds cards to real device pixels. Use their rendered boxes rather than theoretical layout coordinates.
+    const cards=[...outer.querySelectorAll('.ped-card')].filter(el=>modePartVisible(el.dataset.mapPart,mode)).map(el=>relative(el.getBoundingClientRect())).filter(onScreen);
+    const intersects=(a,b,gap)=>a.x<b.x+b.w+gap&&a.x+a.w+gap>b.x&&a.y<b.y+b.h+gap&&a.y+a.h+gap>b.y;
     const select=[...outer.querySelectorAll('.ped-lane-caption,.ped-candidate-title,.ped-history-title,.ped-village-title')].filter(el=>modePartVisible(el.dataset.mapPart,mode)).map(el=>{
-      const r=el.getBoundingClientRect(),name=el.querySelector('strong')?.textContent||'',place=el.querySelector('small')?.textContent||'',tone=[...el.classList].find(c=>c.startsWith('tone-'))?.slice(5)||'history',rank=el.classList.contains('ped-lane-caption')?100:el.classList.contains('ped-history-title')?90:el.classList.contains('ped-village-title')?60:40;return {el,name,place,tone,rank,x:r.left-or.left,y:r.top-or.top};}).sort((a,b)=>b.rank-a.rank||a.y-b.y||a.x-b.x);
-    for(const g of select){if(!g.name||g.x<0||g.x>w||g.y<0||g.y>h)continue;
-      const name=g.name,place=g.place==='Место не установлено'||g.place==='Отдельные архивные семьи'?'':g.place,tw=widthOf(name,place),th=place?fs+ss+3:fs+2;
-      const top=Math.round(g.y-th-4),left=Math.round(g.x),offsets=g.rank>=90?[0,th+4,2*(th+4)]:[0];let chosen=null;
-      for(const dy of offsets){const r={x:left,y:top-dy,w:tw,h:th};if(r.x>=2&&r.y>=2&&r.x+r.w<=w-2&&![...labels,...obstacles,...cards].some(o=>intersects(r,o))){chosen=r;break;}}
-      if(chosen)labels.push({...chosen,g,name,place});
+      const r=relative(el.getBoundingClientRect()),name=el.querySelector('strong')?.textContent||'',place=el.querySelector('small')?.textContent||'',tone=[...el.classList].find(c=>c.startsWith('tone-'))?.slice(5)||'history',rank=el.classList.contains('ped-lane-caption')?100:el.classList.contains('ped-history-title')?90:el.classList.contains('ped-village-title')?60:40;return {name,place:place==='Место не установлено'||place==='Отдельные архивные семьи'?'':place,tone,rank,x:r.x,y:r.y};}).filter(g=>g.name&&g.x>=0&&g.x<=w&&g.y>=0&&g.y<=h).sort((a,b)=>b.rank-a.rank||a.y-b.y||a.x-b.x);
+    // Measure the actual CSS text at its natural width. Hidden candidates are measured in one pass so reservations use real font metrics.
+    layer.style.visibility='hidden';
+    layer.innerHTML=select.map(g=>`<div class="ped-overview-label tone-${g.tone}" title="${esc(g.name+(g.place?' — '+g.place:''))}"><strong>${esc(g.name)}</strong>${g.place?`<small>${esc(g.place)}</small>`:''}</div>`).join('');
+    const nodes=[...layer.children],sizes=nodes.map(el=>{const r=el.getBoundingClientRect();return {w:Math.ceil(r.width),h:Math.ceil(r.height)};});
+    const margin=6,labelGap=6;
+    for(let i=0;i<select.length;i++){
+      const g=select[i],el=nodes[i],size=sizes[i],tw=size.w,th=size.h;
+      if(tw>w-2*margin){el.remove();continue;}
+      // Keep the text above its own anchor; shift only enough to stay inside the viewport edge.
+      const clampLeft=at=>Math.round(Math.max(margin,Math.min(w-tw-margin,at))),left=clampLeft(g.x),top=Math.floor(g.y-th-4),rows=g.rank>=90?6:g.rank>=60?4:1;let chosen=null;
+      // A slight sideways adjustment is preferable to a distant extra row. Lower-rank labels stay at their own anchor.
+      const offsets=g.rank>=90?[0,-12,12,-24,24,-36,36]:[0];
+      for(let row=0;row<rows&&!chosen;row++)for(const dx of offsets){const r={x:clampLeft(left+dx),y:top-row*(th+labelGap),w:tw,h:th};if(r.y>=margin&&r.y+r.h<=h-margin&&!labels.some(o=>intersects(r,o,labelGap))&&!obstacles.some(o=>intersects(r,o,4))&&!cards.some(o=>intersects(r,o,2))){chosen=r;break;}}
+      if(!chosen){el.remove();continue;}
+      labels.push(chosen);el.style.left=`${chosen.x}px`;el.style.top=`${chosen.y}px`;
     }
-    layer.innerHTML=labels.map(l=>`<div class="ped-overview-label tone-${l.g.tone}" style="left:${l.x}px;top:${l.y}px;width:${l.w}px" title="${esc(l.name+' — '+l.g.place)}"><strong>${esc(l.name)}</strong>${l.place?`<small>${esc(l.place)}</small>`:''}</div>`).join('');
+    layer.style.visibility='';
   }
 
   function drawDesktop(g,outer=$("#desktop-chart"),detached=false,history=null,candidates=[]){
@@ -1278,7 +1290,7 @@
      if(target.hasAttribute("data-minimap")){const mm=$("#ped-minimap");const collapsed=mm.classList.toggle("mini-collapsed");state.miniCollapsed=collapsed;target.textContent=collapsed?"+":"−";target.setAttribute("aria-label",collapsed?"Развернуть обзор":"Свернуть обзор");const el=$("#desktop-chart"),lay=layoutCache.get("desktop-chart");if(el&&lay)buildMiniMap(lay,el);return;}
      if(target.dataset.archiveZoom){changeZoom(target.dataset.archiveZoom,document.getElementById(target.dataset.chart));return;}
      if(target.hasAttribute("data-tree-tools")){const on=$(".pedigree-surface").classList.toggle("ped-tools-open");target.setAttribute("aria-expanded",String(on));return;}
-     if(target.hasAttribute("data-expand-map")){const surf=$(".pedigree-surface"),on=surf.classList.toggle("ped-expanded");target.setAttribute("aria-pressed",String(on));target.setAttribute("aria-label",on?"Свернуть древо":"Развернуть древо");const label=$(".ped-expand-label",target);if(label)label.textContent=on?"Выйти":"На весь экран";if(!on){surf.classList.remove("ped-tools-open");$("[data-tree-tools]")?.setAttribute("aria-expanded","false");}const outer=$("#desktop-chart");requestAnimationFrame(()=>{const v=canvasView(outer);if(v)setMapScale(outer,v.mode==="fit"?"fit":v.s);updateMiniMap(outer);});return;}
+     if(target.hasAttribute("data-expand-map")){const surf=$(".pedigree-surface"),on=surf.classList.toggle("ped-expanded");target.setAttribute("aria-pressed",String(on));target.setAttribute("aria-label",on?"Свернуть древо":"Развернуть древо");const label=$(".ped-expand-label",target);if(label)label.textContent=on?"Выйти":"На весь экран";if(!on){surf.classList.remove("ped-tools-open");$("[data-tree-tools]")?.setAttribute("aria-expanded","false");}const outer=$("#desktop-chart"),layer=$('.ped-overview-labels',outer);if(layer)layer.style.visibility='hidden';requestAnimationFrame(()=>{const v=canvasView(outer);if(v)setMapScale(outer,v.mode==="fit"?"fit":v.s);updateMiniMap(outer);});return;}
      if(target.hasAttribute("data-center-focus")){centerFamilyTarget();return;}
      if(target.hasAttribute("data-fit-path")){fitFamilyPath();return;}
      if(target.hasAttribute("data-clear-path")){clearFamilyFocus();return;}
