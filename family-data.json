@@ -37984,7 +37984,7 @@
       "role": "Участник архивной семьи",
       "status": "documented",
       "branch": "unknown",
-      "researchGroup": "nikonov_litvinovsky_denis_archive",
+      "researchGroup": "historical_litvinovsky_nikonov_denis_archive",
       "bio": "Крестьянин Литвиновского участка (Летвиновской деревни) Манзурской волости. Варианты имени: Деонис, Дионисий, Денис. Жена Наталия Максимовна. Связь с основной семьёй не установлена. На первом браке 09.10.1894 указан возраст 21 год; невеста Наталия Максимовна Титова.",
       "evidence": [
         "khogot-nikonov-1907-11",
@@ -37993,7 +37993,19 @@
         "khogot-nikonov-1912-3",
         "khogot-nikonov-1914-11",
         "khogot-nikonov-1908-25",
-        "manzura-nikonov-marriage-1894-411"
+        "manzura-nikonov-marriage-1894-411",
+        "v181-khogot-nikonov-nikolay-birth1904",
+        "v181-khogot-nikonov-grigory-death1917",
+        "v181-bayanday-nikonova-paraskeva-godmother1916"
+      ],
+      "facts": [
+        {
+          "label": "Вероятная старшая дочь в метрической записи 1916 года",
+          "value": "Параскева Дионисиева Никонова, крестьянская дочь, девица Манзурской волости и села, названа восприемницей в метрической книге Баяндаевской церкви. Полное имя её отца и её мать в записи не названы; возможно дочь именно Диониса Ивановича, но без родственной связи в дереве.",
+          "evidence": [
+            "v181-bayanday-nikonova-paraskeva-godmother1916"
+          ]
+        }
       ]
     },
     {
@@ -38004,7 +38016,7 @@
       "role": "Участник архивной семьи",
       "status": "documented",
       "branch": "unknown",
-      "researchGroup": "nikonov_litvinovsky_denis_archive",
+      "researchGroup": "historical_litvinovsky_nikonov_denis_archive",
       "bio": "Наталия Максимовна Титова, 18 лет на первом браке с Денисом Ивановичем Никоновым 09.10.1894. Возможная метрика рождения 11.09.1876 у Максима Яковлевича Титова и Василисы Матфеевны; тождество не доказано, родители не установлены.",
       "evidence": [
         "khogot-nikonov-1907-11",
@@ -38013,7 +38025,8 @@
         "khogot-nikonov-1912-3",
         "khogot-nikonov-1914-11",
         "manzura-nikonov-marriage-1894-411",
-        "manzura-titova-candidate-1876-266"
+        "manzura-titova-candidate-1876-266",
+        "v181-khogot-nikonov-nikolay-birth1904"
       ]
     },
     {
@@ -38024,7 +38037,7 @@
       "role": "Участник архивной семьи",
       "status": "documented",
       "branch": "unknown",
-      "researchGroup": "nikonov_litvinovsky_denis_archive",
+      "researchGroup": "historical_litvinovsky_nikonov_denis_archive",
       "bio": "Летвиновская деревня. Родители Дионис Иванович Никонов и Наталия Максимовна.",
       "evidence": [
         "khogot-nikonov-1907-11"
@@ -38038,7 +38051,7 @@
       "role": "Участник архивной семьи",
       "status": "documented",
       "branch": "unknown",
-      "researchGroup": "nikonov_litvinovsky_denis_archive",
+      "researchGroup": "historical_litvinovsky_nikonov_denis_archive",
       "bio": "Литвиновский участок. Дочь Дениса Ивановича Никонова и Наталии Максимовны. Умерла в возрасте шести месяцев, погребена 15.07.1911.",
       "evidence": [
         "khogot-nikonov-1911-3",
@@ -38054,7 +38067,7 @@
       "role": "Участник архивной семьи",
       "status": "documented",
       "branch": "unknown",
-      "researchGroup": "nikonov_litvinovsky_denis_archive",
+      "researchGroup": "historical_litvinovsky_nikonov_denis_archive",
       "bio": "Село Литвиновское, родители Дионис Иванович Никонов и Наталия Максимовна. Отношение к основной семье не установлено.",
       "evidence": [
         "khogot-nikonov-1912-3"
@@ -38068,7 +38081,7 @@
       "role": "Участник архивной семьи",
       "status": "documented",
       "branch": "unknown",
-      "researchGroup": "nikonov_litvinovsky_denis_archive",
+      "researchGroup": "historical_litvinovsky_nikonov_denis_archive",
       "bio": "Манзурская волость. Родители Дионисий Иванович Никонов и Наталия Максимовна. Вероятно, именно этот Георгий умер 08.04.1917, возраст 3 года, имя отца совпадает; погребён 10.04.",
       "evidence": [
         "khogot-nikonov-1914-11",
@@ -38084,7 +38097,7 @@
       "role": "Участник архивной семьи",
       "status": "documented",
       "branch": "unknown",
-      "researchGroup": "nikonov_litvinovsky_denis_archive",
+      "researchGroup": "historical_litvinovsky_nikonov_denis_archive",
       "bio": "Отрок, сын Диониса Ивановича. Умер от дифтерита в 14 лет, похоронен 09.12.1908. Мать в записи не названа.",
       "evidence": [
         "khogot-nikonov-1908-25"
@@ -38100,7 +38113,7 @@
       "role": "Участник архивной семьи",
       "status": "documented",
       "branch": "unknown",
-      "researchGroup": "nikonov_litvinovsky_denis_archive",
+      "researchGroup": "historical_litvinovsky_nikonov_denis_archive",
       "bio": "Назван сыном Дениса Ивановича Никонова; умер в 2 года, причина горловая болезнь. Мать в записи не названа. Возраст не совпадает с Михаилом 1912 года рождения; отдельный человек.",
       "evidence": [
         "khogot-nikonov-1917-24"
@@ -38667,11 +38680,36 @@
       "branch": "unknown",
       "status": "documented",
       "confidence": "high",
-      "bio": "Запись рождения крестьянина Никиты Корнилова, сына Киприана; крёстный Василий Глаголев. Годовой титул скана96 повреждён чернилами, точный год не читается. Имя матери не названо.",
+      "bio": "Запись рождения крестьянина Никиты Корнилова, сына Киприана; крёстный Василий Глаголев. Годовой титул скана96 повреждён чернилами, точный год не читается. Имя матери не названо. В последующих первичных записях крестьянин Аргунской деревни Киприан Никитин Корнилов, в 1831 назван мужем Параскевы Ульяновой, в 1832 прямо назван отцом девицы Евдокии. Умер 19 августа 1858 ст.ст. от старости в 78 лет; вероятный год рождения около 1780. Имя, отчество и приход совпадают с ранней метрикой; точный год рождения по-прежнему не установлен. Связь со старым Лукой (ум.1841) не доказана.",
       "researchGroup": "historical_manzurka_candidates",
       "archiveCandidateGroup": "archive_kornilov_nikita_stefanida_manzurka",
       "evidence": [
-        "v180-kornilov-kiprian-act"
+        "v180-kornilov-kiprian-act",
+        "v181-kornilov-kiprian-death1858",
+        "v181-kornilov-kiprian-spouse1831",
+        "v181-kornilov-kiprian-daughter1832",
+        "v181-manzurka-1832-header"
+      ],
+      "birth": "ок. 1780",
+      "death": "31.08.1858",
+      "dateNote": "19.08.1858 ст.ст. =31.08 н.ст., погребение21.08. Возраст78 в акте даёт приблизительный 1780, точный год в ранее найденном рождении не прочитан.",
+      "facts": [
+        {
+          "label": "Смерть",
+          "value": "19.08.1858 ст.ст. =31.08 н.ст. Погребение 21.08, возраст 78 лет, от старости.",
+          "evidence": [
+            "v181-kornilov-kiprian-death1858"
+          ]
+        },
+        {
+          "label": "Семья в метрических документах",
+          "value": "Параскева Ульянова прямо названа женой в 1831, девица Евдокия прямо названа дочерью в 1832. Мать Евдокии не указана.",
+          "evidence": [
+            "v181-kornilov-kiprian-spouse1831",
+            "v181-kornilov-kiprian-daughter1832",
+            "v181-manzurka-1832-header"
+          ]
+        }
       ]
     },
     {
@@ -38951,6 +38989,225 @@
       ],
       "birth": "ок. 1851",
       "dateNote": "Приблизительно по возрасту в исповедной росписи 1867."
+    },
+    {
+      "id": "v181-urik-innokenty-semenovich-shutkin",
+      "name": "Иннокентий Семёнович Шуткин",
+      "role": "Урик · архивная семья Шуткиных",
+      "branch": "unknown",
+      "researchGroup": "historical_urik_shutkin_innokenty_mariamna",
+      "archiveCandidateGroup": "historical_urik_shutkin_innokenty_mariamna",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Уриковский крестьянин, законная жена Мариамна Архипова. Трое документально подтвержденных детей (1879, 1885, 1886).",
+      "evidence": [
+        "v181-urik-shutkin-afanasy-birth1879",
+        "v181-urik-shutkin-anna-birth1885",
+        "v181-urik-shutkin-marfa-birth1886"
+      ]
+    },
+    {
+      "id": "v181-urik-mariamna-arkhipovna-shutkina",
+      "name": "Мариамна Архиповна Шуткина",
+      "role": "Урик · архивная семья Шуткиных",
+      "branch": "unknown",
+      "researchGroup": "historical_urik_shutkin_innokenty_mariamna",
+      "archiveCandidateGroup": "historical_urik_shutkin_innokenty_mariamna",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Законная жена Иннокентия Семёновича, в 1879, 1885 и 1886 названа матерью его детей. Девичья фамилия и рождение не установлены. В 1879 крестьянка из Урика с таким же именем записана восприемницей Агрипины Ильиничны Беляевой из Карлука; родство не указано.",
+      "evidence": [
+        "v181-urik-shutkin-afanasy-birth1879",
+        "v181-urik-shutkin-anna-birth1885",
+        "v181-urik-shutkin-marfa-birth1886",
+        "v181-karluk-agrippina-godmother-mariamna1879"
+      ]
+    },
+    {
+      "id": "v181-urik-afanasy-innokentievich-shutkin1879",
+      "name": "Афанасий Иннокентьевич Шуткин",
+      "role": "Урик · архивная семья Шуткиных",
+      "branch": "unknown",
+      "researchGroup": "historical_urik_shutkin_innokenty_mariamna",
+      "archiveCandidateGroup": "historical_urik_shutkin_innokenty_mariamna",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родился 10 января 1879, крещён 18 января по ст.ст. Родители Иннокентий Симеонов Шуткин и Мариамна Архипова, Урик.",
+      "evidence": [
+        "v181-urik-shutkin-afanasy-birth1879"
+      ],
+      "birth": "22.01.1879",
+      "dateNote": "10.01 ст.ст.; 22.01 н.ст.; крещение 18.01 ст.ст."
+    },
+    {
+      "id": "v181-urik-anna-innokentievna-shutkina1885",
+      "name": "Анна Иннокентьевна Шуткина",
+      "role": "Урик · архивная семья Шуткиных",
+      "branch": "unknown",
+      "researchGroup": "historical_urik_shutkin_innokenty_mariamna",
+      "archiveCandidateGroup": "historical_urik_shutkin_innokenty_mariamna",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родилась 17 августа 1885, крещена 25 августа по ст.ст. Родители Иннокентий Семенов Шуткин и Мариамна Архипова, Урик.",
+      "evidence": [
+        "v181-urik-shutkin-anna-birth1885"
+      ],
+      "birth": "29.08.1885",
+      "dateNote": "17.08 ст.ст.; 29.08 н.ст.; крещение 25.08 ст.ст."
+    },
+    {
+      "id": "v181-urik-marfa-innokentievna-shutkina1886",
+      "name": "Марфа Иннокентьевна Шуткина",
+      "role": "Урик · архивная семья Шуткиных",
+      "branch": "unknown",
+      "researchGroup": "historical_urik_shutkin_innokenty_mariamna",
+      "archiveCandidateGroup": "historical_urik_shutkin_innokenty_mariamna",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родилась 1 сентября 1886, крещена 7 сентября по ст.ст. Родители Иннокентий Семенов Шуткин и Мариамна Архипова, Урик.",
+      "evidence": [
+        "v181-urik-shutkin-marfa-birth1886"
+      ],
+      "birth": "13.09.1886",
+      "dateNote": "01.09 ст.ст.; 13.09 н.ст.; крещение 07.09 ст.ст."
+    },
+    {
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_litvinovsky_nikonov_denis_archive",
+      "id": "nikonov-litvinovsky-nikolay-1904",
+      "name": "Николай Дионисович Никонов",
+      "birth": "28.04.1904",
+      "dateNote": "Старый стиль (11.05.1904 н.ст.), крещение 01.05.1904 ст.ст.",
+      "bio": "Рождён в семье Диониса Иванова Никонова и Наталии Максимовны, крестьянина Литвиновской деревни Манзурской волости; Хоготовская Николаевская церковь. Восприемники Захар Иванов Никонов и Ксения Сисоева Никонова; родство не указано. Связь с основной семьёй Никоновых не установлена.",
+      "evidence": [
+        "v181-khogot-nikonov-nikolay-birth1904"
+      ]
+    },
+    {
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_litvinovsky_nikonov_denis_archive",
+      "id": "nikonov-litvinovsky-grigory-1916",
+      "name": "Григорий Дионисович Никонов",
+      "birth": "ок. декабря 1916",
+      "death": "06.06.1917",
+      "dateNote": "Дата смерти по старому стилю (19.06.1917 н.ст.), погребение 08.06 ст.ст.; примерный месяц рождения вычислен по возрасту 6 месяцев.",
+      "bio": "Сын Диониса Ивановича Никонова из Литвиновского участка Манзурской волости. Умер шестимесячным младенцем от коклюша. В акте смерти мать не указана. Отдельный ребёнок, не Георгий1914, умерший в апреле1917. Связь с основной семьёй Никоновых не установлена.",
+      "evidence": [
+        "v181-khogot-nikonov-grigory-death1917"
+      ]
+    },
+    {
+      "id": "v181-bezbozhnoe-matvei-ivanovich",
+      "name": "Матвей Иванович Ударцев",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Безбожная · отдельная архивная семья",
+      "researchGroup": "historical_bezbozhnoe_matvei_irina_1855",
+      "archiveCandidateGroup": "historical_bezbozhnoe_matvei_irina_1855",
+      "aliases": [],
+      "bio": "Крестьянин д.Безбожной Боровлянской волости, отец Марии по акту 1855. Законная жена Ирина Дементиева. Не Стефан Иванович Ударцев из выписки 1862: имена отцов различаются. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v181-gano-4785-0026-maria-1855"
+      ],
+      "documents": [
+        {
+          "title": "ГАНО Д156/1/4785, к26, №58 · рождение Марии",
+          "src": "docs/v181-gano-4785-0026.jpg",
+          "sourceUrl": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418794918&attributeId=3596&serial=1&group=2966&ext=.jpg",
+          "caption": "Сентябрь 1855, женская №58, Мария. Родители Матвей Иванов Ударцев и Ирина Дементиева. Оригинальный кадр; URL дела, не прямой URL кадра.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v181-bezbozhnoe-irina-dementieva-1855",
+      "name": "Ирина Дементьевна Ударцева",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Безбожная · отдельная архивная семья",
+      "researchGroup": "historical_bezbozhnoe_matvei_irina_1855",
+      "archiveCandidateGroup": "historical_bezbozhnoe_matvei_irina_1855",
+      "aliases": [],
+      "bio": "Законная жена Матвея Иванова Ударцева, мать Марии в 1855. Не объединять с Ириной Дометьевой, вдовой первого брака в 1867 (супруга Стефана Иванова в другом источнике): совпадают имя, отчество и деревня, но мужа и детей связывающего документа нет. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v181-gano-4785-0026-maria-1855"
+      ],
+      "documents": [
+        {
+          "title": "ГАНО Д156/1/4785, к26, №58 · рождение Марии",
+          "src": "docs/v181-gano-4785-0026.jpg",
+          "sourceUrl": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418794918&attributeId=3596&serial=1&group=2966&ext=.jpg",
+          "caption": "Сентябрь 1855, женская №58, Мария. Родители Матвей Иванов Ударцев и Ирина Дементиева. Оригинальный кадр; URL дела, не прямой URL кадра.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v181-bezbozhnoe-maria-matveevna-1855",
+      "name": "Мария Матвеевна Ударцева",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Безбожная · отдельная архивная семья",
+      "researchGroup": "historical_bezbozhnoe_matvei_irina_1855",
+      "archiveCandidateGroup": "historical_bezbozhnoe_matvei_irina_1855",
+      "aliases": [],
+      "bio": "Родилась 1 сентября 1855, крещена 14 сентября (ст. ст.), Безбожная. Родители Матвей Иванов Ударцев и законная жена Ирина Дементиева. Не Марфа из исповедной росписи 1867. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v181-gano-4785-0026-maria-1855"
+      ],
+      "documents": [
+        {
+          "title": "ГАНО Д156/1/4785, к26, №58 · рождение Марии",
+          "src": "docs/v181-gano-4785-0026.jpg",
+          "sourceUrl": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418794918&attributeId=3596&serial=1&group=2966&ext=.jpg",
+          "caption": "Сентябрь 1855, женская №58, Мария. Родители Матвей Иванов Ударцев и Ирина Дементиева. Оригинальный кадр; URL дела, не прямой URL кадра.",
+          "kind": "scan"
+        }
+      ],
+      "birth": "13.09.1855",
+      "dateNote": "01.09.1855 ст. ст. = 13.09.1855 н. ст.; крещение 14.09 ст. ст. (26.09 н. ст.)."
+    },
+    {
+      "id": "v181-kornilova-paraskeva-ulyanovna-kiprian-wife",
+      "name": "Параскева Ульяновна Корнилова",
+      "role": "Аргунская · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "В метрической записи 1831 названа супругой крестьянина Киприана Никитина Корнилова и восприемницей Стефана, сына девицы Пелагеи Гавриловой Корниловой. Девичья фамилия не установлена.",
+      "researchGroup": "historical_manzurka_candidates",
+      "archiveCandidateGroup": "archive_kornilov_nikita_stefanida_manzurka",
+      "evidence": [
+        "v181-kornilov-kiprian-spouse1831"
+      ],
+      "aliases": [
+        "Параскева Ульянова"
+      ]
+    },
+    {
+      "id": "v181-kornilova-evdokia-kiprianovna",
+      "name": "Евдокия Киприановна Корнилова",
+      "role": "Аргунская · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "В мае 1832 незамужняя крестьянская дочь Киприана Никитина Корнилова; восприемница Константина, сына Тимофея Киприанова Корнилова и Ирины Ильиной. Мать Евдокии не названа.",
+      "researchGroup": "historical_manzurka_candidates",
+      "archiveCandidateGroup": "archive_kornilov_nikita_stefanida_manzurka",
+      "evidence": [
+        "v181-kornilov-kiprian-daughter1832",
+        "v181-manzurka-1832-header"
+      ],
+      "aliases": [
+        "Евдокия Киприанова"
+      ]
     }
   ],
   "relationships": [
@@ -59093,6 +59350,188 @@
         "v180-bezbozhnoe-irina-1867-published-extract"
       ],
       "label": "Варвара — падчерица Ирины, не биологическая дочь."
+    },
+    {
+      "from": "v181-urik-innokenty-semenovich-shutkin",
+      "to": "v181-urik-mariamna-arkhipovna-shutkina",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v181-urik-shutkin-afanasy-birth1879",
+        "v181-urik-shutkin-anna-birth1885",
+        "v181-urik-shutkin-marfa-birth1886"
+      ],
+      "label": "Родственная связь прямо указана в метрической записи."
+    },
+    {
+      "from": "v181-urik-innokenty-semenovich-shutkin",
+      "to": "v181-urik-afanasy-innokentievich-shutkin1879",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v181-urik-shutkin-afanasy-birth1879"
+      ],
+      "label": "Родственная связь прямо указана в метрической записи."
+    },
+    {
+      "from": "v181-urik-mariamna-arkhipovna-shutkina",
+      "to": "v181-urik-afanasy-innokentievich-shutkin1879",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v181-urik-shutkin-afanasy-birth1879"
+      ],
+      "label": "Родственная связь прямо указана в метрической записи."
+    },
+    {
+      "from": "v181-urik-innokenty-semenovich-shutkin",
+      "to": "v181-urik-anna-innokentievna-shutkina1885",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v181-urik-shutkin-anna-birth1885"
+      ],
+      "label": "Родственная связь прямо указана в метрической записи."
+    },
+    {
+      "from": "v181-urik-mariamna-arkhipovna-shutkina",
+      "to": "v181-urik-anna-innokentievna-shutkina1885",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v181-urik-shutkin-anna-birth1885"
+      ],
+      "label": "Родственная связь прямо указана в метрической записи."
+    },
+    {
+      "from": "v181-urik-innokenty-semenovich-shutkin",
+      "to": "v181-urik-marfa-innokentievna-shutkina1886",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v181-urik-shutkin-marfa-birth1886"
+      ],
+      "label": "Родственная связь прямо указана в метрической записи."
+    },
+    {
+      "from": "v181-urik-mariamna-arkhipovna-shutkina",
+      "to": "v181-urik-marfa-innokentievna-shutkina1886",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v181-urik-shutkin-marfa-birth1886"
+      ],
+      "label": "Родственная связь прямо указана в метрической записи."
+    },
+    {
+      "from": "nikonov-litvinovsky-denis-ivanovich",
+      "to": "nikonov-litvinovsky-nikolay-1904",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v181-khogot-nikonov-nikolay-birth1904"
+      ]
+    },
+    {
+      "from": "nikonova-litvinovsky-natalia-maksimovna",
+      "to": "nikonov-litvinovsky-nikolay-1904",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v181-khogot-nikonov-nikolay-birth1904"
+      ]
+    },
+    {
+      "from": "nikonov-litvinovsky-denis-ivanovich",
+      "to": "nikonov-litvinovsky-grigory-1916",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v181-khogot-nikonov-grigory-death1917"
+      ]
+    },
+    {
+      "from": "v181-bezbozhnoe-matvei-ivanovich",
+      "to": "v181-bezbozhnoe-irina-dementieva-1855",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v181-gano-4785-0026-maria-1855"
+      ]
+    },
+    {
+      "from": "v181-bezbozhnoe-matvei-ivanovich",
+      "to": "v181-bezbozhnoe-maria-matveevna-1855",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v181-gano-4785-0026-maria-1855"
+      ]
+    },
+    {
+      "from": "v181-bezbozhnoe-irina-dementieva-1855",
+      "to": "v181-bezbozhnoe-maria-matveevna-1855",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v181-gano-4785-0026-maria-1855"
+      ]
+    },
+    {
+      "from": "v180-kornilov-kiprian",
+      "to": "v181-kornilova-paraskeva-ulyanovna-kiprian-wife",
+      "type": "spouse",
+      "evidence": [
+        "v181-kornilov-kiprian-spouse1831"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "visualDash": false,
+      "label": "Супруга прямо названа в метрике 1831"
+    },
+    {
+      "from": "v180-kornilov-kiprian",
+      "to": "v181-kornilova-evdokia-kiprianovna",
+      "type": "parent",
+      "evidence": [
+        "v181-kornilov-kiprian-daughter1832",
+        "v181-manzurka-1832-header"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "visualDash": false,
+      "label": "Отец прямо назван в метрике 1832"
     }
   ],
   "evidence": [
@@ -59777,7 +60216,7 @@
       "kind": "archive",
       "title": "ГАИО ф.50 оп.9 д.70, скан 109 — Илья Петров Беляев и Мария Архипова",
       "url": "https://yandex.ru/archive/catalog/8144a218-f9fc-4ec9-ae18-89c463b92011/109",
-      "note": "В индексируемой метрике названы Илья Петрович Беляев и супруга Мария Архиповна. Состав семьи дополнительно указан в исповедной росписи 1903 года. В оригинале №37 за 1879 год записано рождение дочери Агриппины; восприемница, возможно, Марфа Архипова Шуткина из Урика. Возможное родство с Марией Архиповой только исследовательская зацепка, чтение не окончательное."
+      "note": "В метрике №37, 1879 г., рождение Агрипины у Ильи Петрова Беляева и Марии Архиповой, Карлук. Состав семьи дополнительно указан в ИР1903. Восприемница Мариамна Архипова Шуткина из Урика: уточнено визуально по переносу строки «Марі-амна», подтверждено иными метриками Шуткиных. Родство с Марией Архиповой не указано и не доказано."
     },
     {
       "id": "karluk-fekla",
@@ -60816,7 +61255,7 @@
       "kind": "archive",
       "title": "ГАИО 50/9/70, скан109, №37",
       "url": "https://ya.ru/archive/catalog/8144a218-f9fc-4ec9-ae18-89c463b92011/109",
-      "note": "Агрипина родилась 20 июня 1879 ст.ст., крещена 23 июня; родители Илия Петров Беляев и Мария Архипова (Карлук). Женская запись №37; год подтверждён заголовком скана93. Восприемники: Козьма Васильев Лазарев и уриковская крестьянская жена Марфа(?) Архипова Шуткина(?) — чтение имени и фамилии восприемницы сомнительно. Общее отчество с Марией Архиповой допускает родство, но не доказывает его; фамилия восприемницы могла быть по мужу."
+      "note": "Агрипина родилась 20 июня 1879 ст.ст., крещена 23 июня; родители Илия Петров Беляев и Мария Архипова, Карлук. Женская запись №37; год подтвержден заголовком скана93. Восприемники: Козьма Васильев Лазарев и уриковская крестьянская жена Мариамна Архипова Шуткина («Марі-амна» в оригинале). Общее отчество с Марией допускает возможность родства, но не доказывает его. Фамилия восприемницы по мужу."
     },
     {
       "id": "talmenka-archive-r64",
@@ -68179,6 +68618,90 @@
       "title": "ГААК 26/1/766, л.98, кадр 3_0187 · частичный оригинальный фрагмент, четыре имени",
       "url": "https://cloud.mail.ru/public/aKEp/TtJYFHLje",
       "note": "Оригинальный фрагмент ранее сохранённого кадра, проверен визуально: в самом верху Марфа (частично обрезано)11, Наталья10, Марина7, Екатерина2; ниже начинается соседний двор310 Луки/Дионисия. Заголовок предыдущей семьи, Ирина, Варвара и Федор на имеющемся фрагменте не видны. Не выдавать за полный просмотр оригинала."
+    },
+    {
+      "id": "v181-urik-shutkin-afanasy-birth1879",
+      "kind": "archive",
+      "title": "ГАИО 50/9/70, ск.91 · Афанасий Шуткин, рождение №4, Урик, 1879",
+      "url": "https://ya.ru/archive/catalog/8144a218-f9fc-4ec9-ae18-89c463b92011/91",
+      "note": "10/18 января 1879 ст.ст., родители крестьянин Урика Иннокентий Симеонов Шуткин и его законная жена Мариамна (вариант Мариямна) Архипова. Восприемники Кирилл Васильев Вятченин и девица Агафия Никифорова Шуткина. Оригинал просмотрен."
+    },
+    {
+      "id": "v181-urik-shutkin-anna-birth1885",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1881, ск.105 · Анна Шуткина, рождение №69, Урик, 1885",
+      "url": "https://ya.ru/archive/catalog/7cca2ec5-7db4-42a6-aa76-35e7fea2a0c3/105",
+      "note": "17/25 августа 1885 ст.ст., родители Иннокентий Семенов Шуткин и законная жена Мариамна Архипова, Урик. Восприемники Симеон Никифоров Шуткин и девица Анисия Андреева Шуткина. Оригинал просмотрен."
+    },
+    {
+      "id": "v181-urik-shutkin-marfa-birth1886",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1928, ск.219 · Марфа Шуткина, рождение №60, Урик, 1886",
+      "url": "https://ya.ru/archive/catalog/f71c0441-c0eb-4a57-a8db-56cabf26b9fc/219",
+      "note": "1/7 сентября 1886 ст.ст., родители Иннокентий Семенов Шуткин и законная жена Мариамна Архипова, Урик. Восприемники Василий Андрианов Тюльнов и девица Марья Андреева Малых. Оригинал просмотрен."
+    },
+    {
+      "id": "v181-karluk-agrippina-godmother-mariamna1879",
+      "kind": "archive",
+      "title": "ГАИО 50/9/70, ск.109 · уточнение имени восприемницы Агрипины Беляевой, 1879",
+      "url": "https://ya.ru/archive/catalog/8144a218-f9fc-4ec9-ae18-89c463b92011/109",
+      "note": "Рождение Агрипины 20/23 июня1879, родители Илья Петров Беляев и Мария Архипова из Карлука. Восприемница «Марі-амна Архипова Шут-кина», жена крестьянина из Урика, не Марфа; имя подтверждается тремя другими документами Шуткиных. Родство Марии и Мариамны не указано и не доказано."
+    },
+    {
+      "id": "v181-khogot-nikonov-nikolay-birth1904",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1049, скан7, муж. №10 — рождение Николая Никонова, 1904",
+      "url": "https://ya.ru/archive/catalog/77c68679-55d5-4c43-85b0-42a849e5011a/7",
+      "note": "Хоготовская Николаевская церковь. Николай, 28 апреля 1904 ст.ст. (11 мая н.ст.), крещение 1 мая ст.ст.; крестьянин Литвиновской деревни Манзурской волости Дионис Иванов Никонов и законная жена Наталия Максимова. Восприемники: крестьянин Захар Иванов Никонов и крестьянка Ксения Сисоева Никонова. Родство восприемников не указано. Оригинал визуально прочитан."
+    },
+    {
+      "id": "v181-khogot-nikonov-grigory-death1917",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1300, скан25, муж. №9 — смерть Григория Никонова, 1917",
+      "url": "https://ya.ru/archive/catalog/5c8cc3a0-4d12-49cc-861c-b087818b4468/25",
+      "note": "Хоготовская Николаевская церковь. 6 июня 1917 ст.ст. (19 июня н.ст.) умер от коклюша сын младенец Григорий гражданина Литвиновского участка Манзурской волости Диониса Иванова Никонова, 6 месяцев; погребён 8 июня ст.ст. Мать не названа. Оригинал повторно визуально прочитан. Этот ребёнок отличен от Георгия1914, умершего в апреле1917."
+    },
+    {
+      "id": "v181-bayanday-nikonova-paraskeva-godmother1916",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1286, скан15 — восприемница Параскева Никонова, 1916",
+      "url": "https://ya.ru/archive/catalog/830f17f5-de67-41c2-96ea-3cbe25bc0f6c/15",
+      "note": "Баяндаевская Михаило-Архангельская церковь, запись рождения Александра Мангутова. Восприемники Антоний Васильев Чернаков, Баяндаевская волость, и дочь крестьянина девица Параскева Дионисиева Никонова Манзурской волости и села. Оригинал визуально прочитан. Возможная дочь известного Диониса Ивановича по редкому отчеству, но прямое отцовство или материнство не установлены."
+    },
+    {
+      "id": "v181-gano-4785-0026-maria-1855",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4785, кадр26, №58 · рождение Марии Ударцевой, 1855",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418794918&attributeId=3596&serial=1&group=2966&ext=.jpg",
+      "note": "Ильинская церковь с.Анисимово; 1 сентября родилась, 14 крещена (ст. ст.); Безбожная Боровлянской волости. Родители Матвей Иванов Ударцев и законная жена Ирина Дементиева; оригинальная страница проверена, крупный фрагмент сохранён. Другой отец по сравнению с 1862 Феодором, не объединять."
+    },
+    {
+      "id": "v181-kornilov-kiprian-death1858",
+      "title": "ГАИО 50/3/798, скан306 №97: смерть Киприана Никитина Корнилова 1858",
+      "url": "https://ya.ru/archive/catalog/2c45d8cf-d1f2-4a22-859f-7e74d52b89dd/306",
+      "note": "Аргунской деревни крестьянин Киприан Никитин Корнилов, умер 19.08.1858 ст.ст. = 31.08 н.ст., погребён 21.08 ст.ст., 78 лет, от старости. Оригинал визуально прочитан; заголовок августа расположен на скане303, последовательные листы305–306 относятся к этому месяцу. Возраст даёт приблизительный год рождения 1780, точный год в ранней метрике не читается.",
+      "kind": "archive"
+    },
+    {
+      "id": "v181-kornilov-kiprian-spouse1831",
+      "title": "ГАИО 50/3/407, скан234 №43: супруга Киприана Параскева Ульянова (1831)",
+      "url": "https://ya.ru/archive/catalog/8edfdd56-9b85-45db-8331-a8c47f6cdc1d/234",
+      "note": "В крещении Стефана, незаконнорождённого сына девицы Пелагеи Гавриловой Корниловой (19 число, 1831), восприемница прямо названа «крестьянина Киприяна Никитина Корнилова жена Параскева Ульянова». Оригинал визуально прочитан. Девичья фамилия Параскевы не названа; отец Стефана не указан.",
+      "kind": "archive"
+    },
+    {
+      "id": "v181-kornilov-kiprian-daughter1832",
+      "title": "ГАИО 50/3/413, скан595: Евдокия, дочь Киприана Никитина Корнилова (1832)",
+      "url": "https://ya.ru/archive/catalog/024535f1-33eb-4ffe-9614-523b91c7d795/595",
+      "note": "14.05.1832 ст.ст. родился Константин у Тимофея Киприанова Корнилова и жены Ирины Ильиной, крещён 18.05. Восприемница «крестьянина Киприана Никитина Корнилова дочь девица Евдокия». Оригинал визуально прочитан. Мать Евдокии не названа. Отчество Тимофея и участие Евдокии в его семье — сильное косвенное свидетельство, но прямое отцовство Киприана по Тимофею не указано.",
+      "kind": "archive"
+    },
+    {
+      "id": "v181-manzurka-1832-header",
+      "title": "ГАИО 50/3/413, скан589: титульный раздел 1832 года Манзурской церкви",
+      "url": "https://ya.ru/archive/catalog/024535f1-33eb-4ffe-9614-523b91c7d795/589",
+      "note": "В печатном заголовке визуально читается «на 1832-й год»; OCR ошибочно распознал 1852. Рождения декабря1831 внесены в январь1832, поэтому дата последующего мая относится к 1832.",
+      "kind": "archive"
     }
   ]
 }
