@@ -411,6 +411,32 @@
     const locallyPlaced=new Set();
     if(!detached){
       const moveBelow=(id,x)=>{const u=unitByID.get(id);if(!u||u.ids.length!==1||!Number.isFinite(x))return false;const row=rows[u.row],free=row.every(p=>p.id===id||Math.abs(pos.get(p.id)-x)>=nw+cardGap-0.01);if(!free)return false;pos.set(id,x);locallyPlaced.add(id);return true;};
+      const father=pos.get("viktor"),mother=pos.get("svetlana");
+      const moveHousehold=(id,target)=>{
+        const u=unitByID.get(id);if(!u||!Number.isFinite(target))return;
+        const c=buckets[u.row].get(u.lane).find(c=>c.units.includes(u));
+        // Move only an entire isolated co-parent household and preserve two card widths
+        // of clear space from neighboring family groups on the same row.
+        if(!c||c.units.length!==1)return;const ids=new Set(u.ids),old=avg(u.ids.map(x=>pos.get(x))),dx=target-old,others=rows[u.row].filter(p=>!ids.has(p.id));
+        if(u.ids.every(x=>others.every(p=>Math.abs(pos.get(x)+dx-pos.get(p.id))>=3*nw)))for(const x of u.ids){pos.set(x,pos.get(x)+dx);locallyPlaced.add(x);}
+      };
+      if(Number.isFinite(father)&&Number.isFinite(mother)){
+        moveHousehold("galina",father-660);moveHousehold("anatoliy",mother+660);
+        const moveCoreCluster=(id,target)=>{
+          const u=unitByID.get(id),c=u&&buckets[u.row].get(u.lane).find(c=>c.units.includes(u));
+          if(!c||!Number.isFinite(target))return false;
+          const ids=idsOf(c),members=new Set(ids),dx=target-pos.get(id),others=rows[u.row].filter(p=>!members.has(p.id));
+          if(!ids.every(x=>others.every(p=>Math.abs(pos.get(x)+dx-pos.get(p.id))>=3*nw)))return false;
+          for(const x of ids){pos.set(x,pos.get(x)+dx);locallyPlaced.add(x);}return true;
+        };
+        // Shift the root's sibling household as a whole; keep the children of that
+        // household aligned with their own parents rather than expanding its backdrop.
+        if(moveCoreCluster(D.rootId,(father+mother)/2)){
+          const kids=["vgd-23","vgd-24"],pair=["kristina","vgd-25"];
+          if(kids.every(id=>Number.isFinite(pos.get(id)))&&pair.every(id=>Number.isFinite(pos.get(id))))
+            moveCoreCluster(kids[0],avg(pair.map(id=>pos.get(id)))+(pos.get(kids[0])-avg(kids.map(id=>pos.get(id)))));
+        }else moveBelow(D.rootId,(father+mother)/2);
+      }
       const alex=pos.get("aleksandr-udartsev"),vlad=pos.get("vladimir-kazantsev"),gal=pos.get("galina");
       if(Number.isFinite(alex))moveBelow("maxim-udartsev-family",alex);
       if(Number.isFinite(vlad)||Number.isFinite(gal)){
@@ -472,11 +498,24 @@
       joinTracks[ri]=join.length;
       const contains=(a,x)=>x>a.lo+3&&x<a.hi-3,pre=new Map(bs.map(b=>[b.id,new Map()]));
       for(const a of bs)for(const b of bs)if(a!==b){let v=0;if(contains(b,a.cx))v+=2;for(const x of b.childXs)if(contains(a,x))v+=1;if(v)pre.get(b.id).set(a.id,(pre.get(b.id).get(a.id)||0)+v);}
-      const todo=bs.slice(),order=[];
-      while(todo.length){todo.sort((a,b)=>{const needs=x=>todo.reduce((n,t)=>n+(pre.get(x.id).get(t.id)||0),0),gain=x=>todo.reduce((n,t)=>n+(pre.get(t.id).get(x.id)||0),0);return needs(a)-needs(b)||gain(b)-gain(a)||a.cx-b.cx;});order.push(todo.shift());}
-      const tracks=[];
-      for(const b of order){let track=0;for(const a of order){if(a===b)break;if((pre.get(b.id).get(a.id)||0)>0)track=Math.max(track,a.track+1);}while(tracks[track]?.some(t=>!(b.hi+24<t.lo||b.lo-24>t.hi)))track++;b.track=track;if(!tracks[track])tracks[track]=[];tracks[track].push(b);}
-      return Math.max(tracks.length,0);
+      const orderedBy=(cmp)=>{const todo=bs.slice(),out=[];while(todo.length){todo.sort((a,b)=>{const needs=x=>todo.reduce((n,t)=>n+(pre.get(x.id).get(t.id)||0),0),gain=x=>todo.reduce((n,t)=>n+(pre.get(t.id).get(x.id)||0),0);return cmp(a,b,needs,gain);});out.push(todo.shift());}return out;};
+      const routeTracks=(order)=>{const tracks=[],assigned=new Map();for(const b of order){let track=0;for(const a of order){if(a===b)break;if((pre.get(b.id).get(a.id)||0)>0)track=Math.max(track,assigned.get(a.id)+1);}while(tracks[track]?.some(t=>!(b.hi+24<t.lo||b.lo-24>t.hi)))track++;assigned.set(b.id,track);if(!tracks[track])tracks[track]=[];tracks[track].push(b);}return {tracks,assigned};};
+      // Count geometric intersections between actual independent family buses, including
+      // the parent joining strokes. Select a deterministic channel order, not a new relation.
+      const objective=plan=>{let count=0;const segments=new Map();for(const b of bs){const py=34+b.joinTrack*21,ty=58+join.length*21+plan.assigned.get(b.id)*32,ss=[];const add=(h,f,a,z)=>{if(a!==z)ss.push([h,f,Math.min(a,z),Math.max(a,z)]);};for(const x of b.parentXs){add(false,x,0,py);add(true,py,x,b.cx);}add(false,b.cx,py,ty);for(const x of b.childXs){add(true,ty,b.cx,x);add(false,x,ty,100000);}segments.set(b.id,ss);}
+        for(let i=0;i<bs.length;i++)for(let j=i+1;j<bs.length;j++){const hit=new Set();for(const a of segments.get(bs[i].id))for(const b of segments.get(bs[j].id)){if(a[0]===b[0]){if(a[1]===b[1]&&Math.min(a[3],b[3])-Math.max(a[2],b[2])>1)hit.add("overlap"+a[1]);continue;}const h=a[0]?a:b,v=a[0]?b:a;if(v[1]>=h[2]&&v[1]<=h[3]&&h[1]>=v[2]&&h[1]<=v[3])hit.add(v[1]+","+h[1]);}count+=hit.size;}
+        return count*1000+plan.tracks.length;};
+      const orders=[
+        orderedBy((a,b,n,g)=>n(a)-n(b)||g(b)-g(a)||a.cx-b.cx),
+        orderedBy((a,b,n,g)=>n(a)-n(b)||g(b)-g(a)||b.cx-a.cx),
+        orderedBy((a,b,n,g)=>(n(a)-g(a))-(n(b)-g(b))||a.cx-b.cx),
+        orderedBy((a,b,n,g)=>g(b)-g(a)||n(a)-n(b)||a.cx-b.cx)];
+      let order=orders[0],best=routeTracks(order),score=objective(best);
+      for(const proposal of orders.slice(1)){const p=routeTracks(proposal),s=objective(p);if(s<score){order=proposal;best=p;score=s;}}
+      // Adjacent swaps are bounded and accepted only when the exact crossing objective improves.
+      for(let pass=0;pass<2&&order.length<80;pass++){let changed=false;for(let i=0;i+1<order.length;i++){const proposal=order.slice();[proposal[i],proposal[i+1]]=[proposal[i+1],proposal[i]];const p=routeTracks(proposal),s=objective(p);if(s<score){order=proposal;best=p;score=s;changed=true;}}if(!changed)break;}
+      for(const b of bs)b.track=best.assigned.get(b.id);
+      return best.tracks.length;
     });
     const rowLanes=ordered.map((ids,ri)=>{
       const rs=same.filter(e=>e.a===ri&&!e.direct&&!e.suppressed),tracks=[];
@@ -509,7 +548,19 @@
       const top=y1+16+(i%3)*12,bottom=y2-18-(i%3)*12;
       for(const e of f.edges){const x1=port("b",e.from,f.key);edgeList.push({...e,d:`M${x1} ${y1}V${top}H${side}V${bottom}H${x2}V${y2}`,qx:side,qy:(y1+y2)/2,routeId:f.key});}
     }
-    for(const [i,e] of otherVertical.entries()){if(e.suppressed){edgeList.push({...e,d:"",routeId:"suppressed"+e.i});continue;}if(localEdgeKeys.has(e.i))continue;const a=coords.get(e.from),b=coords.get(e.to),u=a.row<b.row?a:b,l=u===a?b:a,upper=u===a?e.from:e.to,lower=u===a?e.to:e.from,key="v"+e.i,x1=port("b",upper,key),x2=port("t",lower,key),y1=u.y+nh,y2=l.y,side=ww-45-i*14;edgeList.push({...e,d:`M${x1} ${y1}V${y1+17}H${side}V${y2-19}H${x2}V${y2}`,qx:side,qy:(y1+y2)/2,routeId:key});}
+    for(const [i,e] of otherVertical.entries()){
+      if(e.suppressed){edgeList.push({...e,d:"",routeId:"suppressed"+e.i});continue;}if(localEdgeKeys.has(e.i))continue;
+      const a=coords.get(e.from),b=coords.get(e.to),u=a.row<b.row?a:b,l=u===a?b:a,upper=u===a?e.from:e.to,lower=u===a?e.to:e.from,key="v"+e.i,x1=port("b",upper,key),x2=port("t",lower,key),y1=u.y+nh,y2=l.y;
+      const blockers=[...coords.values()].filter(c=>c.row>u.row&&c.row<l.row),aim=(x1+x2)/2,oldSide=ww-45-i*14;
+      const safe=x=>x>14&&x<ww-14&&blockers.every(c=>x<c.x-16||x>c.x+c.w+16)&&usedLocal.every(q=>q.b<=u.row||q.a>=l.row||Math.abs(x-q.x)>14);
+      const sides=[oldSide,Math.round(aim),x1,x2,...blockers.flatMap(c=>[c.x-18,c.x+c.w+18])].filter(safe).sort((a,b)=>Math.abs(a-aim)-Math.abs(b-aim)).slice(0,20);
+      if(!sides.includes(oldSide)&&safe(oldSide))sides.push(oldSide);
+      const existing=edgeList.flatMap(segmentsOf),route=(x,t,z)=>({d:`M${x1} ${y1}V${t}H${x}V${z}H${x2}V${y2}`,qx:x,qy:(t+z)/2});
+      const score=r=>{let distance=0,overlap=0;const hit=new Set();for(const a of segmentsOf({...e,...r})){distance+=a.hi-a.lo;for(const b of existing){if(a.horizontal===b.horizontal){if(a.fixed===b.fixed&&Math.min(a.hi,b.hi)-Math.max(a.lo,b.lo)>1)overlap+=1;continue;}const h=a.horizontal?a:b,v=a.horizontal?b:a;if(v.fixed>=h.lo&&v.fixed<=h.hi&&h.fixed>=v.lo&&h.fixed<=v.hi)hit.add(b.e.routeId+"|"+v.fixed+"|"+h.fixed);}}return overlap*100000+hit.size*1000+distance/10000;};
+      let choice=route(oldSide,y1+17,y2-19),best=score(choice);
+      for(const side of sides)for(const dt of [17,29,41])for(const dz of [19,31,43]){if(y1+dt>=y2-dz)continue;const r=route(side,y1+dt,y2-dz),s=score(r);if(s<best){choice=r;best=s;}}
+      usedLocal.push({a:u.row,b:l.row,x:choice.qx});edgeList.push({...e,...choice,routeId:key});
+    }
 
     // At every independent crossing (including a T-shaped contact), insert a short break in the
     // less certain line. The foreground line is uninterrupted, so no false junction is implied.
