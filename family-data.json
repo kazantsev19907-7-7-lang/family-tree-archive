@@ -38337,7 +38337,24 @@
       "archiveCandidateGroup": "archive_kornilov_nikita_stefanida_manzurka",
       "evidence": [
         "v179-kornilov-luka-birth1793",
-        "v179-kornilova-stefanida-wife-nikita"
+        "v179-kornilova-stefanida-wife-nikita",
+        "v180-kornilov-kiprian-act",
+        "v180-kornilov-marfa1787-act",
+        "v180-kornilov-anisim1788-act",
+        "v180-kornilov-nikita-infant-act",
+        "v180-kornilov-irina-infant-act",
+        "v180-kornilov-pavel-death1800-act",
+        "v180-kornilov-pavel-birth1800-act",
+        "v180-kornilov-petr-crossed-out"
+      ],
+      "facts": [
+        {
+          "label": "Осторожность: зачёркнутая метрика Петра",
+          "value": "Имя сына Петра читается, но строка перечёркнута; он не добавлен как подтверждённый ребёнок.",
+          "evidence": [
+            "v180-kornilov-petr-crossed-out"
+          ]
+        }
       ]
     },
     {
@@ -38411,6 +38428,529 @@
       ],
       "birth": "11.10.1812",
       "dateNote": "29.09.1812 ст.ст. = 11.10 н.ст."
+    },
+    {
+      "id": "v180-anisimovo-tikhon-ivanovich",
+      "name": "Тихон Иванович Воронкин",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Анисимово · отдельная архивная семья",
+      "researchGroup": "historical_anisimovo_voronkin_1919_tikhon-ivanovich",
+      "archiveCandidateGroup": "historical_anisimovo_voronkin_1919_tikhon-ivanovich",
+      "aliases": [],
+      "bio": "В архивной выписке о рождении в 1919 году указан(а) как родитель ребёнка Павел Тихонович Воронкин. Связь с Дранишниковской семьёй Марии Григорьевны Воронкиной 1923 года не установлена.",
+      "evidence": [
+        "v180-gano-5382-003-act16"
+      ],
+      "documents": [
+        {
+          "title": "ГАНО Д156/1/5382, кадр 3, №16",
+          "src": "docs/v180-gano-5382-003.jpg",
+          "sourceUrl": "https://gisarchive.nso.ru/private/documents",
+          "caption": "Метрическая выписка Анисимово, 1919. Запись №16.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v180-anisimovo-ksenia-kuzminichna",
+      "name": "Ксения Кузьминична Воронкина",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Анисимово · отдельная архивная семья",
+      "researchGroup": "historical_anisimovo_voronkin_1919_tikhon-ivanovich",
+      "archiveCandidateGroup": "historical_anisimovo_voronkin_1919_tikhon-ivanovich",
+      "aliases": [],
+      "bio": "В архивной выписке о рождении в 1919 году указан(а) как родитель ребёнка Павел Тихонович Воронкин. Связь с Дранишниковской семьёй Марии Григорьевны Воронкиной 1923 года не установлена.",
+      "evidence": [
+        "v180-gano-5382-003-act16"
+      ],
+      "documents": [
+        {
+          "title": "ГАНО Д156/1/5382, кадр 3, №16",
+          "src": "docs/v180-gano-5382-003.jpg",
+          "sourceUrl": "https://gisarchive.nso.ru/private/documents",
+          "caption": "Метрическая выписка Анисимово, 1919. Запись №16.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v180-anisimovo-pavel-tikhonovich",
+      "name": "Павел Тихонович Воронкин",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Анисимово · отдельная архивная семья",
+      "researchGroup": "historical_anisimovo_voronkin_1919_tikhon-ivanovich",
+      "archiveCandidateGroup": "historical_anisimovo_voronkin_1919_tikhon-ivanovich",
+      "aliases": [],
+      "bio": "Родился(лась) в Анисимово 15.01.1919; родители Тихон Иванович Воронкин и Ксения Кузьминична Воронкина. Умер в возрасте 6 месяцев 06.07.1919. Связь с Дранишниковской семьёй Марии Григорьевны Воронкиной 1923 года не установлена.",
+      "evidence": [
+        "v180-gano-5382-003-act16",
+        "v180-gano-5382-044-act70"
+      ],
+      "documents": [
+        {
+          "title": "ГАНО Д156/1/5382, кадр 3, №16",
+          "src": "docs/v180-gano-5382-003.jpg",
+          "sourceUrl": "https://gisarchive.nso.ru/private/documents",
+          "caption": "Метрическая выписка Анисимово, 1919. Запись №16.",
+          "kind": "scan"
+        },
+        {
+          "title": "ГАНО Д156/1/5382, кадр 44, №70",
+          "src": "docs/v180-gano-5382-044.jpg",
+          "sourceUrl": "https://gisarchive.nso.ru/private/documents",
+          "caption": "Смерть Павла Тихоновича Воронкина, 6 месяцев, 6 июля 1919.",
+          "kind": "scan"
+        }
+      ],
+      "birth": "15.01.1919",
+      "dateNote": "Дата приведена по архивной выписке; календарный стиль не установлен.",
+      "death": "06.07.1919"
+    },
+    {
+      "id": "v180-anisimovo-andrei-grigoryevich",
+      "name": "Андрей Григорьевич Воронкин",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Анисимово · отдельная архивная семья",
+      "researchGroup": "historical_anisimovo_voronkin_1919_andrei-grigoryevich",
+      "archiveCandidateGroup": "historical_anisimovo_voronkin_1919_andrei-grigoryevich",
+      "aliases": [],
+      "bio": "В архивной выписке о рождении в 1919 году указан(а) как родитель ребёнка Мария Андреевна Воронкина. Связь с Дранишниковской семьёй Марии Григорьевны Воронкиной 1923 года не установлена.",
+      "evidence": [
+        "v180-gano-5382-006-act38"
+      ],
+      "documents": [
+        {
+          "title": "ГАНО Д156/1/5382, кадр 6, №38",
+          "src": "docs/v180-gano-5382-006.jpg",
+          "sourceUrl": "https://gisarchive.nso.ru/private/documents",
+          "caption": "Метрическая выписка Анисимово, 1919. Запись №38.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v180-anisimovo-akulina-vasilyevna",
+      "name": "Акулина Васильевна Воронкина",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Анисимово · отдельная архивная семья",
+      "researchGroup": "historical_anisimovo_voronkin_1919_andrei-grigoryevich",
+      "archiveCandidateGroup": "historical_anisimovo_voronkin_1919_andrei-grigoryevich",
+      "aliases": [],
+      "bio": "В архивной выписке о рождении в 1919 году указан(а) как родитель ребёнка Мария Андреевна Воронкина. Связь с Дранишниковской семьёй Марии Григорьевны Воронкиной 1923 года не установлена.",
+      "evidence": [
+        "v180-gano-5382-006-act38"
+      ],
+      "documents": [
+        {
+          "title": "ГАНО Д156/1/5382, кадр 6, №38",
+          "src": "docs/v180-gano-5382-006.jpg",
+          "sourceUrl": "https://gisarchive.nso.ru/private/documents",
+          "caption": "Метрическая выписка Анисимово, 1919. Запись №38.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v180-anisimovo-maria-andreevna",
+      "name": "Мария Андреевна Воронкина",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Анисимово · отдельная архивная семья",
+      "researchGroup": "historical_anisimovo_voronkin_1919_andrei-grigoryevich",
+      "archiveCandidateGroup": "historical_anisimovo_voronkin_1919_andrei-grigoryevich",
+      "aliases": [],
+      "bio": "Родился(лась) в Анисимово 26.01.1919; родители Андрей Григорьевич Воронкин и Акулина Васильевна Воронкина. Связь с Дранишниковской семьёй Марии Григорьевны Воронкиной 1923 года не установлена.",
+      "evidence": [
+        "v180-gano-5382-006-act38"
+      ],
+      "documents": [
+        {
+          "title": "ГАНО Д156/1/5382, кадр 6, №38",
+          "src": "docs/v180-gano-5382-006.jpg",
+          "sourceUrl": "https://gisarchive.nso.ru/private/documents",
+          "caption": "Метрическая выписка Анисимово, 1919. Запись №38.",
+          "kind": "scan"
+        }
+      ],
+      "birth": "26.01.1919",
+      "dateNote": "Дата приведена по архивной выписке; календарный стиль не установлен."
+    },
+    {
+      "id": "v180-anisimovo-ivan-evgenievich",
+      "name": "Иван Евгеньевич Воронкин",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Анисимово · отдельная архивная семья",
+      "researchGroup": "historical_anisimovo_voronkin_1919_ivan-evgenievich",
+      "archiveCandidateGroup": "historical_anisimovo_voronkin_1919_ivan-evgenievich",
+      "aliases": [],
+      "bio": "В архивной выписке о рождении в 1919 году указан(а) как родитель ребёнка Василий Иванович Воронкин. Связь с Дранишниковской семьёй Марии Григорьевны Воронкиной 1923 года не установлена.",
+      "evidence": [
+        "v180-gano-5382-011-act89"
+      ],
+      "documents": [
+        {
+          "title": "ГАНО Д156/1/5382, кадр 11, №89",
+          "src": "docs/v180-gano-5382-011.jpg",
+          "sourceUrl": "https://gisarchive.nso.ru/private/documents",
+          "caption": "Метрическая выписка Анисимово, 1919. Запись №89.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v180-anisimovo-matryona-alexandrovna",
+      "name": "Матрёна Александровна Воронкина",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Анисимово · отдельная архивная семья",
+      "researchGroup": "historical_anisimovo_voronkin_1919_ivan-evgenievich",
+      "archiveCandidateGroup": "historical_anisimovo_voronkin_1919_ivan-evgenievich",
+      "aliases": [],
+      "bio": "В архивной выписке о рождении в 1919 году указан(а) как родитель ребёнка Василий Иванович Воронкин. Связь с Дранишниковской семьёй Марии Григорьевны Воронкиной 1923 года не установлена.",
+      "evidence": [
+        "v180-gano-5382-011-act89"
+      ],
+      "documents": [
+        {
+          "title": "ГАНО Д156/1/5382, кадр 11, №89",
+          "src": "docs/v180-gano-5382-011.jpg",
+          "sourceUrl": "https://gisarchive.nso.ru/private/documents",
+          "caption": "Метрическая выписка Анисимово, 1919. Запись №89.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v180-anisimovo-vasily-ivanovich",
+      "name": "Василий Иванович Воронкин",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Анисимово · отдельная архивная семья",
+      "researchGroup": "historical_anisimovo_voronkin_1919_ivan-evgenievich",
+      "archiveCandidateGroup": "historical_anisimovo_voronkin_1919_ivan-evgenievich",
+      "aliases": [],
+      "bio": "Родился(лась) в Анисимово 07.04.1919; родители Иван Евгеньевич Воронкин и Матрёна Александровна Воронкина. Связь с Дранишниковской семьёй Марии Григорьевны Воронкиной 1923 года не установлена.",
+      "evidence": [
+        "v180-gano-5382-011-act89"
+      ],
+      "documents": [
+        {
+          "title": "ГАНО Д156/1/5382, кадр 11, №89",
+          "src": "docs/v180-gano-5382-011.jpg",
+          "sourceUrl": "https://gisarchive.nso.ru/private/documents",
+          "caption": "Метрическая выписка Анисимово, 1919. Запись №89.",
+          "kind": "scan"
+        }
+      ],
+      "birth": "07.04.1919",
+      "dateNote": "Дата приведена по архивной выписке; календарный стиль не установлен."
+    },
+    {
+      "id": "v180-kornilov-kiprian",
+      "name": "Киприан Никитич Корнилов",
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Запись рождения крестьянина Никиты Корнилова, сына Киприана; крёстный Василий Глаголев. Годовой титул скана96 повреждён чернилами, точный год не читается. Имя матери не названо.",
+      "researchGroup": "historical_manzurka_candidates",
+      "archiveCandidateGroup": "archive_kornilov_nikita_stefanida_manzurka",
+      "evidence": [
+        "v180-kornilov-kiprian-act"
+      ]
+    },
+    {
+      "id": "v180-kornilov-marfa1787",
+      "name": "Марфа Никитична Корнилова",
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Рождение дочери Марфы у крестьянина Никиты Корнилова. Точный 1787 год установлен по титулу годовой книги (скан116). Восприемники крестьянский сын Пётр из Бирюльской слободы и Параскева, дочь Агафона Колодина. День и месяц не внесены из-за прочтения расположения строк; мать не названа.",
+      "researchGroup": "historical_manzurka_candidates",
+      "archiveCandidateGroup": "archive_kornilov_nikita_stefanida_manzurka",
+      "evidence": [
+        "v180-kornilov-marfa1787-act",
+        "v180-kornilov-1787-header"
+      ],
+      "birth": "1787"
+    },
+    {
+      "id": "v180-kornilov-anisim1788",
+      "name": "Анисим Никитич Корнилов",
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Рождение сына Анисима у крестьянина Никиты Корнилова. Год установлен по титулу книги 1788 (скан122). Восприемники Тимофей Алабугин (вариант чтения) и Евфимия, жена Дорофея Шешина. День/месяц не установлен с достаточной точностью, мать не названа.",
+      "researchGroup": "historical_manzurka_candidates",
+      "archiveCandidateGroup": "archive_kornilov_nikita_stefanida_manzurka",
+      "evidence": [
+        "v180-kornilov-anisim1788-act",
+        "v180-kornilov-1788-header"
+      ],
+      "birth": "1788"
+    },
+    {
+      "id": "v180-kornilov-nikita-infant",
+      "name": "Никита Никитич Корнилов (младенец)",
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "В части умерших 9 февраля записан сын крестьянина Никиты Корнилова Никита, возраст 7 месяцев. Год не установлен; не следует подменять им дату рождения или смерти. Мать не названа.",
+      "researchGroup": "historical_manzurka_candidates",
+      "archiveCandidateGroup": "archive_kornilov_nikita_stefanida_manzurka",
+      "evidence": [
+        "v180-kornilov-nikita-infant-act"
+      ]
+    },
+    {
+      "id": "v180-kornilov-irina-infant",
+      "name": "Ирина Никитична Корнилова (младенец)",
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "В части умерших 20 апреля (то же число, что предыдущая запись) у крестьянина Никиты Корнилова дочь Ирина, возраст около одного месяца. Год не удостоверен заголовком. Мать не названа.",
+      "researchGroup": "historical_manzurka_candidates",
+      "archiveCandidateGroup": "archive_kornilov_nikita_stefanida_manzurka",
+      "evidence": [
+        "v180-kornilov-irina-infant-act"
+      ]
+    },
+    {
+      "id": "v180-kornilov-pavel-death1800",
+      "name": "Павел Никитич Корнилов (ум. 1800)",
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "В разделе умерших годового блока 1800 на 17 февраля записан сын крестьянина Никиты Корнилова Павел. Его возраст не прочитан с достаточной уверенностью. Не объединён с Павлом, родившимся 16 декабря этого же года. Мать не названа.",
+      "researchGroup": "historical_manzurka_candidates",
+      "archiveCandidateGroup": "archive_kornilov_nikita_stefanida_manzurka",
+      "evidence": [
+        "v180-kornilov-pavel-death1800-act",
+        "v180-kornilov-1800-header"
+      ],
+      "death": "28.02.1800",
+      "dateNote": "17.02.1800 ст.ст. = 28.02.1800 н.ст.; в феврале 1800 разница календарей ещё 11 дней."
+    },
+    {
+      "id": "v180-kornilov-pavel-birth1800",
+      "name": "Павел Никитич Корнилов (род. 1800)",
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "16 декабря 1800 ст.ст. у крестьянина Никиты Корнилова сын Павел; восприемник крестьянин Киприан Корнилов. Декабрь начинается на скане242, год 1800 удостоверен титулом скана238. Одноимённый сын умер 17 февраля того же годового блока; не объединять. Мать не названа.",
+      "researchGroup": "historical_manzurka_candidates",
+      "archiveCandidateGroup": "archive_kornilov_nikita_stefanida_manzurka",
+      "evidence": [
+        "v180-kornilov-pavel-birth1800-act",
+        "v180-kornilov-1800-header"
+      ],
+      "birth": "28.12.1800"
+    },
+    {
+      "id": "v180-bezbozhnoe-stefan-ivanovich",
+      "name": "Стефан Иванович Ударцев",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Безбожная · отдельная архивная семья",
+      "researchGroup": "historical_bezbozhnoe_stefan_irina_1862_1867",
+      "archiveCandidateGroup": "historical_bezbozhnoe_stefan_irina_1862_1867",
+      "bio": "Крестьянин деревни Безбожной, отец Феодора по выписке 1862; законная супруга Ирина Дементиева; к 1867 Ирина уже вдова первого брака. Подлинник рождения не просмотрен; совпадение семьи подтверждается независимой архивной выпиской исповедной росписи. Родство с семьёй Кирилла не установлено.",
+      "aliases": [
+        "Степан Иванович Ударцев"
+      ],
+      "evidence": [
+        "v180-bezbozhnoe-feodor-birth1862-published-extract",
+        "v180-bezbozhnoe-irina-1867-published-extract"
+      ],
+      "death": "до 1867"
+    },
+    {
+      "id": "v180-bezbozhnoe-irina-dementieva",
+      "name": "Ирина Дементьевна Ударцева",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Безбожная · отдельная архивная семья",
+      "researchGroup": "historical_bezbozhnoe_stefan_irina_1862_1867",
+      "archiveCandidateGroup": "historical_bezbozhnoe_stefan_irina_1862_1867",
+      "bio": "В 1862 законная супруга Стефана Иванова Ударцева; в 1867 вдова первого брака, 37 лет, записана Ирина Дометьева, с детьми и падчерицей. Девичья фамилия неизвестна. Два независимых извлечения архивных документов, не полный оригинал. Родство с семьёй Кирилла не установлено.",
+      "aliases": [
+        "Ирина Дометьева",
+        "Ирина Дементиева"
+      ],
+      "evidence": [
+        "v180-bezbozhnoe-feodor-birth1862-published-extract",
+        "v180-bezbozhnoe-irina-1867-published-extract"
+      ],
+      "birth": "ок. 1830",
+      "dateNote": "Приблизительно по возрасту в исповедной росписи 1867."
+    },
+    {
+      "id": "v180-bezbozhnoe-feodor-stepanovich",
+      "name": "Феодор Степанович Ударцев",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Безбожная · отдельная архивная семья",
+      "researchGroup": "historical_bezbozhnoe_stefan_irina_1862_1867",
+      "archiveCandidateGroup": "historical_bezbozhnoe_stefan_irina_1862_1867",
+      "bio": "Родился 12.02.1862 ст. ст. (24.02 н. ст.), Безбожная; в 1867 Федор Степанов, 5 лет, сын вдовы Ирины. Два независимых опубликованных архивных извлечения; полные первичные листы пока не просмотрены. Родство с семьёй Кирилла не установлено.",
+      "aliases": [
+        "Федор Степанович Ударцев"
+      ],
+      "evidence": [
+        "v180-bezbozhnoe-feodor-birth1862-published-extract",
+        "v180-bezbozhnoe-irina-1867-published-extract"
+      ],
+      "birth": "24.02.1862",
+      "dateNote": "По данным двух архивных выписок."
+    },
+    {
+      "id": "v180-bezbozhnoe-marfa",
+      "name": "Марфа Ударцева",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "role": "Безбожная · отдельная архивная семья",
+      "researchGroup": "historical_bezbozhnoe_stefan_irina_1862_1867",
+      "archiveCandidateGroup": "historical_bezbozhnoe_stefan_irina_1862_1867",
+      "bio": "В 1867 11 лет, дочь вдовы Ирины Ударцевой по опубликованной расшифровке. Имя и возраст видны в частичном фото первоначальной росписи (Марфа частично обрезана). Отчество и отец не названы; фамилия по семейной группе. Родство с семьёй Кирилла не установлено.",
+      "aliases": [],
+      "evidence": [
+        "v180-bezbozhnoe-irina-1867-published-extract",
+        "v180-bezbozhnoe-irina-daughters-1867-partial-original"
+      ],
+      "birth": "ок. 1856",
+      "dateNote": "Приблизительно по возрасту в исповедной росписи 1867.",
+      "documents": [
+        {
+          "title": "ГААК26/1/766, л.98, кадр3_0187, фрагмент",
+          "src": "docs/bezbozhnoe-1867-187-dionisii-mikhail.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/aKEp/TtJYFHLje",
+          "caption": "Верхние четыре строки подтверждают имена и возраст дочерей; заголовок семьи обрезан. Семейное положение дано по опубликованной расшифровке.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v180-bezbozhnoe-natalia",
+      "name": "Наталья Ударцева",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "role": "Безбожная · отдельная архивная семья",
+      "researchGroup": "historical_bezbozhnoe_stefan_irina_1862_1867",
+      "archiveCandidateGroup": "historical_bezbozhnoe_stefan_irina_1862_1867",
+      "bio": "В 1867 10 лет, дочь вдовы Ирины Ударцевой по опубликованной расшифровке. Имя и возраст видны в частичном фото первоначальной росписи (Марфа частично обрезана). Отчество и отец не названы; фамилия по семейной группе. Родство с семьёй Кирилла не установлено.",
+      "aliases": [],
+      "evidence": [
+        "v180-bezbozhnoe-irina-1867-published-extract",
+        "v180-bezbozhnoe-irina-daughters-1867-partial-original"
+      ],
+      "birth": "ок. 1857",
+      "dateNote": "Приблизительно по возрасту в исповедной росписи 1867.",
+      "documents": [
+        {
+          "title": "ГААК26/1/766, л.98, кадр3_0187, фрагмент",
+          "src": "docs/bezbozhnoe-1867-187-dionisii-mikhail.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/aKEp/TtJYFHLje",
+          "caption": "Верхние четыре строки подтверждают имена и возраст дочерей; заголовок семьи обрезан. Семейное положение дано по опубликованной расшифровке.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v180-bezbozhnoe-marina",
+      "name": "Марина Ударцева",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "role": "Безбожная · отдельная архивная семья",
+      "researchGroup": "historical_bezbozhnoe_stefan_irina_1862_1867",
+      "archiveCandidateGroup": "historical_bezbozhnoe_stefan_irina_1862_1867",
+      "bio": "В 1867 7 лет, дочь вдовы Ирины Ударцевой по опубликованной расшифровке. Имя и возраст видны в частичном фото первоначальной росписи (Марфа частично обрезана). Отчество и отец не названы; фамилия по семейной группе. Родство с семьёй Кирилла не установлено.",
+      "aliases": [],
+      "evidence": [
+        "v180-bezbozhnoe-irina-1867-published-extract",
+        "v180-bezbozhnoe-irina-daughters-1867-partial-original"
+      ],
+      "birth": "ок. 1860",
+      "dateNote": "Приблизительно по возрасту в исповедной росписи 1867.",
+      "documents": [
+        {
+          "title": "ГААК26/1/766, л.98, кадр3_0187, фрагмент",
+          "src": "docs/bezbozhnoe-1867-187-dionisii-mikhail.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/aKEp/TtJYFHLje",
+          "caption": "Верхние четыре строки подтверждают имена и возраст дочерей; заголовок семьи обрезан. Семейное положение дано по опубликованной расшифровке.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v180-bezbozhnoe-ekaterina",
+      "name": "Екатерина Ударцева",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "role": "Безбожная · отдельная архивная семья",
+      "researchGroup": "historical_bezbozhnoe_stefan_irina_1862_1867",
+      "archiveCandidateGroup": "historical_bezbozhnoe_stefan_irina_1862_1867",
+      "bio": "В 1867 2 лет, дочь вдовы Ирины Ударцевой по опубликованной расшифровке. Имя и возраст видны в частичном фото первоначальной росписи (Марфа частично обрезана). Отчество и отец не названы; фамилия по семейной группе. Родство с семьёй Кирилла не установлено.",
+      "aliases": [],
+      "evidence": [
+        "v180-bezbozhnoe-irina-1867-published-extract",
+        "v180-bezbozhnoe-irina-daughters-1867-partial-original"
+      ],
+      "birth": "ок. 1865",
+      "dateNote": "Приблизительно по возрасту в исповедной росписи 1867.",
+      "documents": [
+        {
+          "title": "ГААК26/1/766, л.98, кадр3_0187, фрагмент",
+          "src": "docs/bezbozhnoe-1867-187-dionisii-mikhail.jpg",
+          "sourceUrl": "https://cloud.mail.ru/public/aKEp/TtJYFHLje",
+          "caption": "Верхние четыре строки подтверждают имена и возраст дочерей; заголовок семьи обрезан. Семейное положение дано по опубликованной расшифровке.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v180-bezbozhnoe-varvara-stepdaughter",
+      "name": "Варвара (падчерица Ирины Ударцевой)",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "role": "Безбожная · отдельная архивная семья",
+      "researchGroup": "historical_bezbozhnoe_stefan_irina_1862_1867",
+      "archiveCandidateGroup": "historical_bezbozhnoe_stefan_irina_1862_1867",
+      "bio": "В 1867 16 лет, девица, указана как падчерица вдовы Ирины Дометьевой. Фамилия, родители не названы непосредственно; не считать биологической дочерью Ирины или Стефана без отдельного акта. Родство с семьёй Кирилла не установлено.",
+      "aliases": [],
+      "evidence": [
+        "v180-bezbozhnoe-irina-1867-published-extract"
+      ],
+      "birth": "ок. 1851",
+      "dateNote": "Приблизительно по возрасту в исповедной росписи 1867."
     }
   ],
   "relationships": [
@@ -58293,6 +58833,266 @@
       "visualDash": false,
       "label": "Отец прямо назван в метрике 1812",
       "from": "v179-kornilov-gavrila-early"
+    },
+    {
+      "from": "v180-anisimovo-tikhon-ivanovich",
+      "to": "v180-anisimovo-pavel-tikhonovich",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v180-gano-5382-003-act16"
+      ]
+    },
+    {
+      "from": "v180-anisimovo-ksenia-kuzminichna",
+      "to": "v180-anisimovo-pavel-tikhonovich",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v180-gano-5382-003-act16"
+      ]
+    },
+    {
+      "from": "v180-anisimovo-andrei-grigoryevich",
+      "to": "v180-anisimovo-maria-andreevna",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v180-gano-5382-006-act38"
+      ]
+    },
+    {
+      "from": "v180-anisimovo-akulina-vasilyevna",
+      "to": "v180-anisimovo-maria-andreevna",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v180-gano-5382-006-act38"
+      ]
+    },
+    {
+      "from": "v180-anisimovo-ivan-evgenievich",
+      "to": "v180-anisimovo-vasily-ivanovich",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v180-gano-5382-011-act89"
+      ]
+    },
+    {
+      "from": "v180-anisimovo-matryona-alexandrovna",
+      "to": "v180-anisimovo-vasily-ivanovich",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v180-gano-5382-011-act89"
+      ]
+    },
+    {
+      "from": "v179-kornilov-nikita-early",
+      "to": "v180-kornilov-kiprian",
+      "type": "parent",
+      "evidence": [
+        "v180-kornilov-kiprian-act"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "visualDash": false,
+      "label": "Отец Никита Корнилов прямо назван в метрическом акте той же слободы; мать не указана"
+    },
+    {
+      "from": "v179-kornilov-nikita-early",
+      "to": "v180-kornilov-marfa1787",
+      "type": "parent",
+      "evidence": [
+        "v180-kornilov-marfa1787-act"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "visualDash": false,
+      "label": "Отец Никита Корнилов прямо назван в метрическом акте той же слободы; мать не указана"
+    },
+    {
+      "from": "v179-kornilov-nikita-early",
+      "to": "v180-kornilov-anisim1788",
+      "type": "parent",
+      "evidence": [
+        "v180-kornilov-anisim1788-act"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "visualDash": false,
+      "label": "Отец Никита Корнилов прямо назван в метрическом акте той же слободы; мать не указана"
+    },
+    {
+      "from": "v179-kornilov-nikita-early",
+      "to": "v180-kornilov-nikita-infant",
+      "type": "parent",
+      "evidence": [
+        "v180-kornilov-nikita-infant-act"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "visualDash": false,
+      "label": "Отец Никита Корнилов прямо назван в метрическом акте той же слободы; мать не указана"
+    },
+    {
+      "from": "v179-kornilov-nikita-early",
+      "to": "v180-kornilov-irina-infant",
+      "type": "parent",
+      "evidence": [
+        "v180-kornilov-irina-infant-act"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "visualDash": false,
+      "label": "Отец Никита Корнилов прямо назван в метрическом акте той же слободы; мать не указана"
+    },
+    {
+      "from": "v179-kornilov-nikita-early",
+      "to": "v180-kornilov-pavel-death1800",
+      "type": "parent",
+      "evidence": [
+        "v180-kornilov-pavel-death1800-act"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "visualDash": false,
+      "label": "Отец Никита Корнилов прямо назван в метрическом акте той же слободы; мать не указана"
+    },
+    {
+      "from": "v179-kornilov-nikita-early",
+      "to": "v180-kornilov-pavel-birth1800",
+      "type": "parent",
+      "evidence": [
+        "v180-kornilov-pavel-birth1800-act"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "visualDash": false,
+      "label": "Отец Никита Корнилов прямо назван в метрическом акте той же слободы; мать не указана"
+    },
+    {
+      "from": "v180-bezbozhnoe-stefan-ivanovich",
+      "to": "v180-bezbozhnoe-irina-dementieva",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v180-bezbozhnoe-feodor-birth1862-published-extract",
+        "v180-bezbozhnoe-irina-1867-published-extract"
+      ],
+      "label": "Супруги по метрической выписке 1862; к 1867 Ирина вдова первого брака."
+    },
+    {
+      "from": "v180-bezbozhnoe-stefan-ivanovich",
+      "to": "v180-bezbozhnoe-feodor-stepanovich",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v180-bezbozhnoe-feodor-birth1862-published-extract",
+        "v180-bezbozhnoe-irina-1867-published-extract"
+      ],
+      "label": "Отец по выписке рождения 1862 и отчеству ребёнка в 1867."
+    },
+    {
+      "from": "v180-bezbozhnoe-irina-dementieva",
+      "to": "v180-bezbozhnoe-feodor-stepanovich",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v180-bezbozhnoe-feodor-birth1862-published-extract",
+        "v180-bezbozhnoe-irina-1867-published-extract"
+      ],
+      "label": "Мать по двум независимым историческим выпискам."
+    },
+    {
+      "from": "v180-bezbozhnoe-irina-dementieva",
+      "to": "v180-bezbozhnoe-marfa",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "archive_record",
+      "evidence": [
+        "v180-bezbozhnoe-irina-1867-published-extract",
+        "v180-bezbozhnoe-irina-daughters-1867-partial-original"
+      ],
+      "label": "Дочь Ирины по выписке 1867; имя и возраст видны в частичном оригинале. Отец не назван."
+    },
+    {
+      "from": "v180-bezbozhnoe-irina-dementieva",
+      "to": "v180-bezbozhnoe-natalia",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "archive_record",
+      "evidence": [
+        "v180-bezbozhnoe-irina-1867-published-extract",
+        "v180-bezbozhnoe-irina-daughters-1867-partial-original"
+      ],
+      "label": "Дочь Ирины по выписке 1867; имя и возраст видны в частичном оригинале. Отец не назван."
+    },
+    {
+      "from": "v180-bezbozhnoe-irina-dementieva",
+      "to": "v180-bezbozhnoe-marina",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "archive_record",
+      "evidence": [
+        "v180-bezbozhnoe-irina-1867-published-extract",
+        "v180-bezbozhnoe-irina-daughters-1867-partial-original"
+      ],
+      "label": "Дочь Ирины по выписке 1867; имя и возраст видны в частичном оригинале. Отец не назван."
+    },
+    {
+      "from": "v180-bezbozhnoe-irina-dementieva",
+      "to": "v180-bezbozhnoe-ekaterina",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "archive_record",
+      "evidence": [
+        "v180-bezbozhnoe-irina-1867-published-extract",
+        "v180-bezbozhnoe-irina-daughters-1867-partial-original"
+      ],
+      "label": "Дочь Ирины по выписке 1867; имя и возраст видны в частичном оригинале. Отец не назван."
+    },
+    {
+      "from": "v180-bezbozhnoe-irina-dementieva",
+      "to": "v180-bezbozhnoe-varvara-stepdaughter",
+      "type": "step_parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "archive_record",
+      "evidence": [
+        "v180-bezbozhnoe-irina-1867-published-extract"
+      ],
+      "label": "Варвара — падчерица Ирины, не биологическая дочь."
     }
   ],
   "evidence": [
@@ -67253,6 +68053,132 @@
       "title": "ГАИО 50/9/1894, скан291, жен. №29 — смерть Анисии Парфёновой, 1916",
       "url": "https://ya.ru/archive/catalog/48824fd7-ea60-43f7-9976-bfccaa1cc14c/291",
       "note": "Куда. 29.04.1916 ст.ст. (12.05.1916 н.ст.) умерла от простуды дочь младенец Анисия крестьянина Димитрия Иванова Парфёнова; возраст 4 месяца, погребена 01.05.1916 ст.ст. (14.05 н.ст.). Оригинал визуально прочитан. Возраст, имя отца, место согласуются с рождением 17.12.1915 (50/9/1896/156, жен. №134)."
+    },
+    {
+      "id": "v180-gano-5382-003-act16",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/5382, кадр 3, №16 · рождение Павла Воронкина",
+      "url": "https://gisarchive.nso.ru/private/documents",
+      "note": "Анисимовское, Павел родился 15 января 1919. Родители Тихон Иванов и Ксения Кузьмина Воронкины. Официальная выписка из метрической книги за 1919 год, составленная в 1924; локальная копия проверена. Календарный стиль дат не установлен."
+    },
+    {
+      "id": "v180-gano-5382-044-act70",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/5382, кадр 44, №70 · смерть Павла Тихоновича Воронкина",
+      "url": "https://gisarchive.nso.ru/private/documents",
+      "note": "Анисимово, Павел Тихонович Воронкин умер 6 июля 1919, 6 месяцев; возраст, имя, отчество и место соответствуют рождению №16. Официальная выписка из метрической книги за 1919 год, составленная в 1924; локальная копия проверена. Календарный стиль дат не установлен."
+    },
+    {
+      "id": "v180-gano-5382-006-act38",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/5382, кадр 6, №38 · рождение Марии Воронкиной",
+      "url": "https://gisarchive.nso.ru/private/documents",
+      "note": "Анисимово, Мария родилась 26 января 1919. Родители Андрей Григорьев и Акулина Васильева Воронкины. Официальная выписка из метрической книги за 1919 год, составленная в 1924; локальная копия проверена. Календарный стиль дат не установлен."
+    },
+    {
+      "id": "v180-gano-5382-011-act89",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/5382, кадр 11, №89 · рождение Василия Воронкина",
+      "url": "https://gisarchive.nso.ru/private/documents",
+      "note": "Анисимово, Василий родился 7 апреля 1919. Родители Иван Евгеньевич и Матрёна Александровна Воронкины. Официальная выписка из метрической книги за 1919 год, составленная в 1924; локальная копия проверена. Календарный стиль дат не установлен."
+    },
+    {
+      "id": "v180-kornilov-kiprian-act",
+      "title": "ГАИО 50/6/8, скан102: Киприан Никитич Корнилов",
+      "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/102",
+      "note": "Запись рождения крестьянина Никиты Корнилова, сына Киприана; крёстный Василий Глаголев. Годовой титул скана96 повреждён чернилами, точный год не читается. Имя матери не названо. Оригинал визуально прочитан.",
+      "kind": "archive"
+    },
+    {
+      "id": "v180-kornilov-marfa1787-act",
+      "title": "ГАИО 50/6/8, скан119: Марфа Никитична Корнилова",
+      "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/119",
+      "note": "Рождение дочери Марфы у крестьянина Никиты Корнилова. Точный 1787 год установлен по титулу годовой книги (скан116). Восприемники крестьянский сын Пётр из Бирюльской слободы и Параскева, дочь Агафона Колодина. День и месяц не внесены из-за прочтения расположения строк; мать не названа. Оригинал визуально прочитан.",
+      "kind": "archive"
+    },
+    {
+      "id": "v180-kornilov-anisim1788-act",
+      "title": "ГАИО 50/6/8, скан127: Анисим Никитич Корнилов",
+      "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/127",
+      "note": "Рождение сына Анисима у крестьянина Никиты Корнилова. Год установлен по титулу книги 1788 (скан122). Восприемники Тимофей Алабугин (вариант чтения) и Евфимия, жена Дорофея Шешина. День/месяц не установлен с достаточной точностью, мать не названа. Оригинал визуально прочитан.",
+      "kind": "archive"
+    },
+    {
+      "id": "v180-kornilov-nikita-infant-act",
+      "title": "ГАИО 50/6/8, скан215: Никита Никитич Корнилов (младенец)",
+      "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/215",
+      "note": "В части умерших 9 февраля записан сын крестьянина Никиты Корнилова Никита, возраст 7 месяцев. Год не установлен; не следует подменять им дату рождения или смерти. Мать не названа. Оригинал визуально прочитан.",
+      "kind": "archive"
+    },
+    {
+      "id": "v180-kornilov-irina-infant-act",
+      "title": "ГАИО 50/6/8, скан237: Ирина Никитична Корнилова (младенец)",
+      "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/237",
+      "note": "В части умерших 20 апреля (то же число, что предыдущая запись) у крестьянина Никиты Корнилова дочь Ирина, возраст около одного месяца. Год не удостоверен заголовком. Мать не названа. Оригинал визуально прочитан.",
+      "kind": "archive"
+    },
+    {
+      "id": "v180-kornilov-pavel-death1800-act",
+      "title": "ГАИО 50/6/8, скан247: Павел Никитич Корнилов (ум. 1800)",
+      "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/247",
+      "note": "В разделе умерших годового блока 1800 на 17 февраля записан сын крестьянина Никиты Корнилова Павел. Его возраст не прочитан с достаточной уверенностью. Не объединён с Павлом, родившимся 16 декабря этого же года. Мать не названа. Оригинал визуально прочитан.",
+      "kind": "archive"
+    },
+    {
+      "id": "v180-kornilov-pavel-birth1800-act",
+      "title": "ГАИО 50/6/8, скан243: Павел Никитич Корнилов (род. 1800)",
+      "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/243",
+      "note": "16 декабря 1800 ст.ст. у крестьянина Никиты Корнилова сын Павел; восприемник крестьянин Киприан Корнилов. Декабрь начинается на скане242, год 1800 удостоверен титулом скана238. Одноимённый сын умер 17 февраля того же годового блока; не объединять. Мать не названа. Оригинал визуально прочитан.",
+      "kind": "archive"
+    },
+    {
+      "id": "v180-kornilov-1787-header",
+      "kind": "archive",
+      "title": "ГАИО 50/6/8, скан116: титульный раздел 1787 года",
+      "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/116",
+      "note": "Визуально подтверждён календарный год метрической книги Манзурской слободы."
+    },
+    {
+      "id": "v180-kornilov-1788-header",
+      "kind": "archive",
+      "title": "ГАИО 50/6/8, скан122: титульный раздел 1788 года",
+      "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/122",
+      "note": "Визуально подтверждён календарный год метрической книги Манзурской слободы."
+    },
+    {
+      "id": "v180-kornilov-1800-header",
+      "kind": "archive",
+      "title": "ГАИО 50/6/8, скан238: титульный раздел 1800 года",
+      "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/238",
+      "note": "Визуально подтверждён календарный год метрической книги Манзурской слободы."
+    },
+    {
+      "id": "v180-kornilov-petr-crossed-out",
+      "kind": "archive",
+      "title": "ГАИО 50/6/8, скан268: зачёркнутая запись сына Петра",
+      "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/268",
+      "note": "22 августа у крестьянина Никиты Корнилова сын Пётр; крестные Пётр Корноков и Анисья, жена Якова Никитина. Запись визуально читаема, перечёркнута большим X; причина неизвестна. Годовой раздел вероятно 1804 (заголовок /265 в OCR, не проверен визуально). До независимой копии не создавать карточку Петра и не устанавливать родство."
+    },
+    {
+      "id": "v180-bezbozhnoe-feodor-birth1862-published-extract",
+      "kind": "web",
+      "title": "Опубликованная метрическая выписка · Тальменское, 12 февраля 1862 · Феодор Ударцев",
+      "url": "https://altay-rod.ru/bazy-dannykh/metricheskie-knigi/item/194-s-talmenskoe-mikhailo-arkhangelskaya-tserkov",
+      "note": "Выписка рождения Феодора 12.02.1862 (ст. ст.), отец крестьянин деревни Безбожной Стефан Иванов Ударцев, законная жена Ирина Дементиева. Подлинный лист рождения не просмотрен; ГАТО170/9/796, кадр в диапазоне 484–492 (не установлен)."
+    },
+    {
+      "id": "v180-bezbozhnoe-irina-1867-published-extract",
+      "kind": "web",
+      "title": "ГААК 26/1/766, л.98 · опубликованная расшифровка семьи вдовы Ирины Ударцевой, 1867",
+      "url": "https://forum.vgd.ru/2772/100233/",
+      "note": "Деревня Безбожная, Ильинская церковь с.Анисимово. Вдова Ирина Дометьева Ударцева, первым браком, 37; её падчерица Варвара 16; дети её Федор Степанов 5, Марфа 11, Наталья 10, Марина 7, Екатерина 2. Независимая выписка подтверждает мать, ребёнка, имя отца, место и возраст Феодора в другой публикации."
+    },
+    {
+      "id": "v180-bezbozhnoe-irina-daughters-1867-partial-original",
+      "kind": "archive",
+      "title": "ГААК 26/1/766, л.98, кадр 3_0187 · частичный оригинальный фрагмент, четыре имени",
+      "url": "https://cloud.mail.ru/public/aKEp/TtJYFHLje",
+      "note": "Оригинальный фрагмент ранее сохранённого кадра, проверен визуально: в самом верху Марфа (частично обрезано)11, Наталья10, Марина7, Екатерина2; ниже начинается соседний двор310 Луки/Дионисия. Заголовок предыдущей семьи, Ирина, Варвара и Федор на имеющемся фрагменте не видны. Не выдавать за полный просмотр оригинала."
     }
   ]
 }
