@@ -38411,19 +38411,27 @@
     },
     {
       "id": "v179-kornilov-gavrila-early",
-      "name": "Гаврила Корнилов",
+      "name": "Гаврила Никитич Корнилов",
       "role": "Манзурка · отдельная архивная семья",
       "branch": "unknown",
       "status": "documented",
       "confidence": "high",
-      "bio": "Крестьянин; в рождении Якова 29 сентября 1812 назван отцом ребёнка. В той же записи Степанида названа общей матерью Гаврилы и Луки Корниловых. Отчество и отец Гаврилы не указаны.",
+      "bio": "Крестьянин; в рождении Якова 29 сентября 1812 назван отцом ребёнка. В той же записи Степанида названа общей матерью Гаврилы и Луки Корниловых. Отчество и отец Гаврилы не указаны. В 1828 г. в двух записях Пелагея названа дочерью Гаврилы Никитина и Гаврилы Корнилова; отчество подтверждается перекрёстно, личность отца не удостоверена прямой записью. В 1809 супруга Мавра; вероятно, тот же отец Агриппины (ум. 1817) и точно локальная семья Елены (1829). Матерей детей источники не называют.",
       "researchGroup": "historical_manzurka_candidates",
       "archiveCandidateGroup": "archive_kornilov_nikita_stefanida_manzurka",
       "evidence": [
-        "v179-kornilov-yakov1812-mother"
+        "v179-kornilov-yakov1812-mother",
+        "v183-kornilov-gavrila-wife1809",
+        "v183-manzurka-1809-header",
+        "v183-kornilova-agrippina-death1817",
+        "v183-kornilova-pelageya-1828",
+        "v183-kornilova-elena-birth1829",
+        "v183-kornilova-elena-april-header"
       ],
       "aliases": [
-        "Гавриил Корнилов"
+        "Гаврила Корнилов",
+        "Гавриил Корнилов",
+        "Гаврила Никитин"
       ]
     },
     {
@@ -39602,6 +39610,297 @@
       ],
       "birth": "03.03.1849",
       "dateNote": "Даты жизни по новому стилю; исходные даты по старому стилю в описании и источниках."
+    },
+    {
+      "id": "bayanday-kochenkov-semen-isidorovich",
+      "name": "Симеон Исидорович Коченков",
+      "birth": "ок. 1895–1896",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_bayanday_iustiniya_kochenkov_archive",
+      "bio": "Переселенец Васильевского участка Баяндаевской волости. На первом браке 1 октября 1914 ст.ст. с Иустинией Феодотовой Мартиненок — 18 лет, оба православные. В 1918 гражданин того же участка, отец Николая. Родительская семья и исходная губерния не установлены; Платон и Максим Исидоровы Коченковы — поручители на брак, родство не указано.",
+      "evidence": [
+        "bayanday-1914-76-arseny-settler",
+        "v183-bayanday-kochenkov-nikolay-birth1918",
+        "v183-bayanday-kochenkov-nikolay-death1918",
+        "v183-bayanday-semen-kochenkov-godfather1918"
+      ]
+    },
+    {
+      "id": "bayanday-iustiniya-feodotova-martinenok",
+      "name": "Иустиния Феодотовна Коченкова (Мартиненок)",
+      "birth": "ок. 1893–1894",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_bayanday_iustiniya_kochenkov_archive",
+      "bio": "Переселенческая девица Васильевского участка, в первом браке с Симеоном Исидоровым Коченковым 1 октября 1914 ст.ст., 20 лет. В декабре 1914 названа переселенческой женой Иустинией Феодотовой Коченковой, восприемница у Евфимия Платоновича. Мать Николая1918; крестным Николая стал Леонтий Феодотов Мартиненок. Вероятно, они родственники, но родство не указано и отцовская связь с Феодотом Иоанновичем не доказана. Отдельная архивная семья, без связи с основной линией Мартышенко.",
+      "evidence": [
+        "bayanday-1914-76-arseny-settler",
+        "v183-bayanday-kochenkov-nikolay-birth1918",
+        "v183-bayanday-iustiniya-kochenkova-godmother1914"
+      ]
+    },
+    {
+      "id": "bayanday-kochenkov-nikolay-1918",
+      "name": "Николай Симеонович Коченков",
+      "birth": "28.11.1918",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_bayanday_iustiniya_kochenkov_archive",
+      "bio": "Родился в семье гражданина Васильевского участка Симеона Исидорова Коченкова и законной жены Иустинии Феодотовой. Восприемники Леонтий Феодотов Мартиненок и Анастасия Наумова Шайдорова. Умер спустя пять дней от врожденной слабости, погребен на Васильевском кладбище.",
+      "evidence": [
+        "v183-bayanday-kochenkov-nikolay-birth1918",
+        "v183-bayanday-kochenkov-nikolay-death1918"
+      ],
+      "death": "02.12.1918",
+      "dateNote": "Даты по записи метрической книги 1918, без пересчета стиля; крещение 01.12, погребение 03.12."
+    },
+    {
+      "id": "v183-kopylovo-aleksey-pavlovich-kopylov",
+      "name": "Алексей Павлович Копылов",
+      "birth": "",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_kopylov_kopylovo-aleksey_archive",
+      "bio": "Крестьянин деревни Копыловской, законная жена Фёкла Саввина. Документально подтверждены пять детей 1862–1874. Родство с основным деревом не установлено.",
+      "evidence": [
+        "v183-kopylovo-kirill1862",
+        "v183-kopylovo-ioann1866",
+        "v183-kopylovo-petr1869",
+        "v183-kopylovo-elena1874",
+        "v183-kopylovo-mikhail1879",
+        "v183-kopylovo-mikhail1872-duplicate"
+      ]
+    },
+    {
+      "id": "v183-kopylovo-fekla-savvichna-kopylova",
+      "name": "Фёкла Саввична Копылова",
+      "birth": "",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_kopylov_kopylovo-aleksey_archive",
+      "bio": "Законная жена Алексея Павлова Копылова из Копыловской, мать пяти документальных детей; девичья фамилия неизвестна.",
+      "evidence": [
+        "v183-kopylovo-kirill1862",
+        "v183-kopylovo-ioann1866",
+        "v183-kopylovo-petr1869",
+        "v183-kopylovo-elena1874",
+        "v183-kopylovo-mikhail1879",
+        "v183-kopylovo-mikhail1872-duplicate"
+      ]
+    },
+    {
+      "id": "v183-kopylovo-kirill1862-person",
+      "name": "Кирилл Алексеевич Копылов",
+      "birth": "08.04.1862",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_kopylov_kopylovo-aleksey_archive",
+      "bio": "Ребёнок Алексея Павлова Копылова и Фёклы Саввиной, деревня Копыловская. 27.03.1862 ст.ст., крещ.29.03. №37. Восприемники: Кирилл Константинов Зуев из Манзурского села и Марина Гаврилова Копылова.",
+      "evidence": [
+        "v183-kopylovo-kirill1862"
+      ]
+    },
+    {
+      "id": "v183-kopylovo-ioann1866-person",
+      "name": "Иоанн Алексеевич Копылов",
+      "birth": "15.01.1866",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_kopylov_kopylovo-aleksey_archive",
+      "bio": "Ребёнок Алексея Павлова Копылова и Фёклы Саввиной, деревня Копыловская. 03.01.1866 ст.ст., крещ.05.01. Восприемники: Кириак Константинов из Манзурской слободы и Екатерина Тимофеева Корнилова из Аргунской деревни.",
+      "evidence": [
+        "v183-kopylovo-ioann1866"
+      ]
+    },
+    {
+      "id": "v183-kopylovo-petr1869-person",
+      "name": "Пётр Алексеевич Копылов",
+      "birth": "август 1869",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_kopylov_kopylovo-aleksey_archive",
+      "bio": "Ребёнок Алексея Павлова Копылова и Фёклы Саввиной, деревня Копыловская. №80, август 1869; по повторительным знакам вероятно 19/21 августа ст.ст. Восприемники: Кирилл Константинов Зуев из Манзурской слободы и Мария Павлова.",
+      "evidence": [
+        "v183-kopylovo-petr1869"
+      ]
+    },
+    {
+      "id": "v183-kopylovo-elena1874-person",
+      "name": "Елена Алексеевна Копылова",
+      "birth": "май 1874",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_kopylov_kopylovo-aleksey_archive",
+      "bio": "Ребёнок Алексея Павлова Копылова и Фёклы Саввиной, деревня Копыловская. №49, май 1874, вероятно 19/23 мая ст.ст. Восприемники: Дионисий Петров Черкашин и Марфа Николаева Копылова.",
+      "evidence": [
+        "v183-kopylovo-elena1874"
+      ]
+    },
+    {
+      "id": "v183-kopylovo-mikhail1879-person",
+      "name": "Михаил Алексеевич Копылов",
+      "birth": "10.09.1872",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_kopylov_kopylovo-aleksey_archive",
+      "bio": "Ребёнок Алексея Павлова Копылова и Фёклы Саввиной, деревня Копыловская. №101, родился 29.08.1872 ст.ст., крещён 01.09.1872. Подтверждено двумя экземплярами. Восприемники: Яков Артамонов Рыков и Ирина Павлова Копылова. Не отождествлён с хоготовским свидетелем или Куретским Михаилом.",
+      "evidence": [
+        "v183-kopylovo-mikhail1879",
+        "v183-kopylovo-mikhail1872-duplicate"
+      ]
+    },
+    {
+      "id": "v183-kornilova-mavra",
+      "name": "Мавра Корнилова",
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "В 1809 году в Манзурском приходе прямо названа женой крестьянина Гаврилы Корнилова, восприемницей Тимофея. Отчество и девичья фамилия неизвестны; не установлено, мать ли она детей Гаврилы.",
+      "researchGroup": "historical_manzurka_candidates",
+      "archiveCandidateGroup": "archive_kornilov_nikita_stefanida_manzurka",
+      "evidence": [
+        "v183-kornilov-gavrila-wife1809",
+        "v183-manzurka-1809-header"
+      ]
+    },
+    {
+      "id": "v183-kornilova-agrippina-gavrilovna",
+      "name": "Агриппина Гавриловна Корнилова",
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Дочь крестьянина Гаврилы Корнилова, умерла в июле 1817 в возрасте двух недель; мать не названа. Точный день не установлен.",
+      "researchGroup": "historical_manzurka_candidates",
+      "archiveCandidateGroup": "archive_kornilov_nikita_stefanida_manzurka",
+      "evidence": [
+        "v183-kornilova-agrippina-death1817"
+      ],
+      "death": "1817"
+    },
+    {
+      "id": "v183-kornilova-elena-gavrilovna",
+      "name": "Елена Гавриловна Корнилова",
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Дочь крестьянина Гаврилы Корнилова, запись №56, рождена 8 апреля 1829 ст.ст., крещена 9-го; мать не названа.",
+      "researchGroup": "historical_manzurka_candidates",
+      "archiveCandidateGroup": "archive_kornilov_nikita_stefanida_manzurka",
+      "evidence": [
+        "v183-kornilova-elena-birth1829",
+        "v183-kornilova-elena-april-header"
+      ],
+      "birth": "20.04.1829",
+      "dateNote": "8.04.1829 ст.ст. = 20.04.1829 н.ст.; месяц подтверждается последовательностью записей"
+    },
+    {
+      "id": "v183-kornilova-pelageya-gavrilovna",
+      "name": "Пелагея Гавриловна Корнилова",
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Дочь крестьянина Гаврилы Никитина / Корнилова, в 1828 девица, восприемница двух детей. Вероятно, та же Пелагея Гаврилова Корнилова, у которой в 1831 родился незаконнорожденный сын Стефан. Мать и супруг неизвестны.",
+      "researchGroup": "historical_manzurka_candidates",
+      "archiveCandidateGroup": "archive_kornilov_nikita_stefanida_manzurka",
+      "evidence": [
+        "v183-kornilova-pelageya-1828",
+        "v181-kornilov-kiprian-spouse1831"
+      ]
+    },
+    {
+      "id": "v183-kornilov-stefan-pelageya-son",
+      "name": "Стефан Корнилов (1831)",
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Незаконнорожденный сын девицы Пелагеи Гавриловой Корниловой, 19-е число 1831 года, месяц не установлен. Восприемница Параскева Ульянова, жена Киприана Никитина Корнилова. Отец не назван.",
+      "researchGroup": "historical_manzurka_candidates",
+      "archiveCandidateGroup": "archive_kornilov_nikita_stefanida_manzurka",
+      "evidence": [
+        "v181-kornilov-kiprian-spouse1831"
+      ],
+      "birth": "1831"
+    },
+    {
+      "id": "v183-lush-sevastian-ivanovich-litvinov-1924",
+      "name": "Севастиан Иванович Литвинов",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Лушниково · отдельная архивная семья",
+      "researchGroup": "historical_lushnikovo_litvinov_sevastian_1924",
+      "archiveCandidateGroup": "historical_lushnikovo_litvinov_sevastian_1924",
+      "aliases": [],
+      "bio": "Умер 9 сентября 1924 года в возрасте 4 месяцев. Заявитель о смерти — дядя Павел Литвинов. Родители непосредственно не названы; отчество «Иван» сокращено, нормализовано по типичной форме. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v183-gano-904-1136-1137-sevastian1924"
+      ],
+      "documents": [
+        {
+          "title": "ГАНО Р2189/1/904, к1136, №570",
+          "src": "docs/v183-gano-904-1136.jpg",
+          "sourceUrl": "https://gisarchive.nso.ru/private/documents",
+          "caption": "Смерть Севастиана Литвинова, 4 месяца; заявитель дядя Павел, Лушниково.",
+          "kind": "scan"
+        },
+        {
+          "title": "ГАНО Р2189/1/904, к1137, №570",
+          "src": "docs/v183-gano-904-1137.jpg",
+          "sourceUrl": "https://gisarchive.nso.ru/private/documents",
+          "caption": "Смерть Севастиана Литвинова, 4 месяца; заявитель дядя Павел, Лушниково.",
+          "kind": "scan"
+        }
+      ],
+      "birth": "ок. 05.1924",
+      "death": "09.09.1924",
+      "dateNote": "Месяц рождения приблизительно рассчитан из возраста 4 месяца при смерти; отчество в акте сокращено."
+    },
+    {
+      "id": "v183-lush-pavel-litvinov-uncle-1924",
+      "name": "Павел Литвинов",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Лушниково · отдельная архивная семья",
+      "researchGroup": "historical_lushnikovo_litvinov_sevastian_1924",
+      "archiveCandidateGroup": "historical_lushnikovo_litvinov_sevastian_1924",
+      "aliases": [],
+      "bio": "Назван дядей четырёхмесячного Севастиана Литвинова в акте смерти 10.09.1924. Из Лушниково, неграмотный. Отчество и сторона родства не указаны; родство с другими однофамильцами и семьёй Кирилла не установлено.",
+      "evidence": [
+        "v183-gano-904-1136-1137-sevastian1924"
+      ],
+      "documents": [
+        {
+          "title": "ГАНО Р2189/1/904, к1136, №570",
+          "src": "docs/v183-gano-904-1136.jpg",
+          "sourceUrl": "https://gisarchive.nso.ru/private/documents",
+          "caption": "Смерть Севастиана Литвинова, 4 месяца; заявитель дядя Павел, Лушниково.",
+          "kind": "scan"
+        },
+        {
+          "title": "ГАНО Р2189/1/904, к1137, №570",
+          "src": "docs/v183-gano-904-1137.jpg",
+          "sourceUrl": "https://gisarchive.nso.ru/private/documents",
+          "caption": "Смерть Севастиана Литвинова, 4 месяца; заявитель дядя Павел, Лушниково.",
+          "kind": "scan"
+        }
+      ]
     }
   ],
   "relationships": [
@@ -60240,6 +60539,264 @@
         "v182-kazakov-mariamna-birth1849"
       ],
       "label": "Родственная роль прямо указана в метрической записи."
+    },
+    {
+      "from": "bayanday-kochenkov-semen-isidorovich",
+      "to": "bayanday-iustiniya-feodotova-martinenok",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "bayanday-1914-76-arseny-settler",
+        "v183-bayanday-kochenkov-nikolay-birth1918"
+      ]
+    },
+    {
+      "from": "bayanday-kochenkov-semen-isidorovich",
+      "to": "bayanday-kochenkov-nikolay-1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v183-bayanday-kochenkov-nikolay-birth1918",
+        "v183-bayanday-kochenkov-nikolay-death1918"
+      ]
+    },
+    {
+      "from": "bayanday-iustiniya-feodotova-martinenok",
+      "to": "bayanday-kochenkov-nikolay-1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v183-bayanday-kochenkov-nikolay-birth1918"
+      ]
+    },
+    {
+      "from": "v183-kopylovo-aleksey-pavlovich-kopylov",
+      "to": "v183-kopylovo-fekla-savvichna-kopylova",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v183-kopylovo-kirill1862",
+        "v183-kopylovo-ioann1866",
+        "v183-kopylovo-petr1869",
+        "v183-kopylovo-elena1874",
+        "v183-kopylovo-mikhail1879",
+        "v183-kopylovo-mikhail1872-duplicate"
+      ]
+    },
+    {
+      "from": "v183-kopylovo-aleksey-pavlovich-kopylov",
+      "to": "v183-kopylovo-kirill1862-person",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v183-kopylovo-kirill1862"
+      ]
+    },
+    {
+      "from": "v183-kopylovo-fekla-savvichna-kopylova",
+      "to": "v183-kopylovo-kirill1862-person",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v183-kopylovo-kirill1862"
+      ]
+    },
+    {
+      "from": "v183-kopylovo-aleksey-pavlovich-kopylov",
+      "to": "v183-kopylovo-ioann1866-person",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v183-kopylovo-ioann1866"
+      ]
+    },
+    {
+      "from": "v183-kopylovo-fekla-savvichna-kopylova",
+      "to": "v183-kopylovo-ioann1866-person",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v183-kopylovo-ioann1866"
+      ]
+    },
+    {
+      "from": "v183-kopylovo-aleksey-pavlovich-kopylov",
+      "to": "v183-kopylovo-petr1869-person",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v183-kopylovo-petr1869"
+      ]
+    },
+    {
+      "from": "v183-kopylovo-fekla-savvichna-kopylova",
+      "to": "v183-kopylovo-petr1869-person",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v183-kopylovo-petr1869"
+      ]
+    },
+    {
+      "from": "v183-kopylovo-aleksey-pavlovich-kopylov",
+      "to": "v183-kopylovo-elena1874-person",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v183-kopylovo-elena1874"
+      ]
+    },
+    {
+      "from": "v183-kopylovo-fekla-savvichna-kopylova",
+      "to": "v183-kopylovo-elena1874-person",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v183-kopylovo-elena1874"
+      ]
+    },
+    {
+      "from": "v183-kopylovo-aleksey-pavlovich-kopylov",
+      "to": "v183-kopylovo-mikhail1879-person",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v183-kopylovo-mikhail1879",
+        "v183-kopylovo-mikhail1872-duplicate"
+      ]
+    },
+    {
+      "from": "v183-kopylovo-fekla-savvichna-kopylova",
+      "to": "v183-kopylovo-mikhail1879-person",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v183-kopylovo-mikhail1879",
+        "v183-kopylovo-mikhail1872-duplicate"
+      ]
+    },
+    {
+      "from": "v179-kornilov-gavrila-early",
+      "to": "v183-kornilova-mavra",
+      "type": "spouse",
+      "evidence": [
+        "v183-kornilov-gavrila-wife1809",
+        "v183-manzurka-1809-header"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "visualDash": false,
+      "label": "Жена прямо названа; имя мужа и приход совпадают"
+    },
+    {
+      "from": "v179-kornilov-gavrila-early",
+      "to": "v183-kornilova-agrippina-gavrilovna",
+      "type": "parent",
+      "evidence": [
+        "v183-kornilova-agrippina-death1817"
+      ],
+      "origin": "archive",
+      "confidence": "medium",
+      "status": "hypothesis",
+      "visualDash": true,
+      "label": "Отец непосредственно назван; тождество с Гаврилой 1812 вероятно"
+    },
+    {
+      "from": "v179-kornilov-gavrila-early",
+      "to": "v183-kornilova-elena-gavrilovna",
+      "type": "parent",
+      "evidence": [
+        "v183-kornilova-elena-birth1829",
+        "v183-kornilova-elena-april-header"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "visualDash": false,
+      "label": "Отец прямо назван, тот же Манзурский приход"
+    },
+    {
+      "from": "v179-kornilov-gavrila-early",
+      "to": "v183-kornilova-pelageya-gavrilovna",
+      "type": "parent",
+      "evidence": [
+        "v183-kornilova-pelageya-1828"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "visualDash": false,
+      "label": "Отец прямо назван в двух записях 1828"
+    },
+    {
+      "from": "v183-kornilova-pelageya-gavrilovna",
+      "to": "v183-kornilov-stefan-pelageya-son",
+      "type": "parent",
+      "evidence": [
+        "v181-kornilov-kiprian-spouse1831",
+        "v183-kornilova-pelageya-1828"
+      ],
+      "origin": "archive",
+      "confidence": "medium",
+      "status": "hypothesis",
+      "visualDash": true,
+      "label": "Мать названа; тождество с девицей 1828 высоковероятно"
+    },
+    {
+      "from": "v183-lush-pavel-litvinov-uncle-1924",
+      "to": "v183-lush-sevastian-ivanovich-litvinov-1924",
+      "type": "family_link",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive_record",
+      "label": "Дядя — племянник; родители ребёнка и сторона родства дяди в акте не указаны.",
+      "evidence": [
+        "v183-gano-904-1136-1137-sevastian1924"
+      ]
     }
   ],
   "evidence": [
@@ -69529,6 +70086,125 @@
       "title": "ГАИО 50/3/682, скан 944 — рождение Мариамны Казаковой, 1849",
       "url": "https://ya.ru/archive/catalog/cf2bccdb-5091-44a8-a9f1-fe3b315738a6/944",
       "note": "Женская запись №8: 19 февраля рождение и 21 февраля крещение ст.ст. Родители Архип Васильев Казаков и Дария Федорова. Не доказано тождество с Мариамной Архиповной Шуткиной или родственницей Марии Архиповны Беляевой. Крёстные: Максим Алексеев Казаков и Евдокия Иванова, жена отставного солдата Константина Васильева Казакова; родство не установлено."
+    },
+    {
+      "id": "v183-bayanday-kochenkov-nikolay-birth1918",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1310, скан46, №77 — рождение Николая Коченкова, 1918",
+      "url": "https://ya.ru/archive/catalog/2f68dbbb-9408-4a6f-8841-de8299c372ce/46",
+      "note": "Николай, родился 28 ноября и крещен 1 декабря 1918. Васильевский участок: гражданин Симеон Исидоров Коченков и законная жена Иустиния Феодотова, оба православные. Восприемники: граждане Васильевского участка Леонтий Феодотов Мартиненок и Анастасия Наумова Шайдорова. Родство восприемников не указано. Оригинал визуально прочитан."
+    },
+    {
+      "id": "v183-bayanday-kochenkov-nikolay-death1918",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1310, скан100, муж. №36 — смерть Николая Коченкова, 1918",
+      "url": "https://ya.ru/archive/catalog/2f68dbbb-9408-4a6f-8841-de8299c372ce/100",
+      "note": "2 декабря 1918 умер младенец Николай, сын гражданина Васильевского участка Симеона Исидорова Коченкова, 5 дней, от врожденной слабости. Погребен 3 декабря на Васильевском кладбище. Оригинал визуально прочитан. Возраст, имя отца, место и соседняя дата однозначно согласуются с записью рождения №77."
+    },
+    {
+      "id": "v183-bayanday-iustiniya-kochenkova-godmother1914",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1260, скан56, №78 — Иустиния Коченкова как восприемница, 1914",
+      "url": "https://ya.ru/archive/catalog/29ecb116-b086-4240-8690-463d83163235/56",
+      "note": "22/27 декабря 1914 в Васильевском участке родился/крещен Евфимий, сын Платона Исидорова Коченкова и Марины Дмитриевой. Восприемники — переселенец Петр Лукианов Раздымаха и переселенческая жена Иустиния Феодотова Коченкова, оба Васильевский. Родство Иустинии с родителями не указано. Оригинал визуально прочитан."
+    },
+    {
+      "id": "v183-bayanday-semen-kochenkov-godfather1918",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1310, скан10, №12 — Симеон Коченков как восприемник, 1918",
+      "url": "https://ya.ru/archive/catalog/2f68dbbb-9408-4a6f-8841-de8299c372ce/10",
+      "note": "1/4 марта 1918, Дария, дочь Василия Васильева Хроменкова и Анны Каллистратовой. Восприемники: граждане Васильевского участка Симеон Исидоров Коченков и Агафия Каллистратова Новикова. Оригинал визуально просмотрен. Родственные связи не указаны."
+    },
+    {
+      "id": "v183-kopylovo-kirill1862",
+      "kind": "archive",
+      "title": "ГАИО 50/3/843, скан 203, рождение Кирилл Алексеевич Копылов",
+      "url": "https://ya.ru/archive/catalog/d276134c-5c85-4644-9ea5-2417423f37e1/203",
+      "note": "Копыловской деревни крестьянин Алексей Павлов Копылов и законная жена Фёкла Саввина. 27.03.1862 ст.ст., крещ.29.03. №37. Восприемники: Кирилл Константинов Зуев из Манзурского села и Марина Гаврилова Копылова. Оригинал просмотрен. Родство восприемников с ребёнком/родителями не указано. Год 1862 в архивном названии одногодичного дела."
+    },
+    {
+      "id": "v183-kopylovo-ioann1866",
+      "kind": "archive",
+      "title": "ГАИО 50/9/516, скан 3, рождение Иоанн Алексеевич Копылов",
+      "url": "https://ya.ru/archive/catalog/a5fa4a32-dc1d-4c3a-8d1f-b3e8ea756af1/3",
+      "note": "Копыловской деревни крестьянин Алексей Павлов Копылов и законная жена Фёкла Саввина. 03.01.1866 ст.ст., крещ.05.01. Восприемники: Кириак Константинов из Манзурской слободы и Екатерина Тимофеева Корнилова из Аргунской деревни. Оригинал просмотрен. Родство восприемников с ребёнком/родителями не указано. Оригинальный заголовок 1866."
+    },
+    {
+      "id": "v183-kopylovo-petr1869",
+      "kind": "archive",
+      "title": "ГАИО 50/9/516, скан 46, рождение Пётр Алексеевич Копылов",
+      "url": "https://ya.ru/archive/catalog/a5fa4a32-dc1d-4c3a-8d1f-b3e8ea756af1/46",
+      "note": "Копыловской деревни крестьянин Алексей Павлов Копылов и законная жена Фёкла Саввина. №80, август 1869; по повторительным знакам вероятно 19/21 августа ст.ст. Восприемники: Кирилл Константинов Зуев из Манзурской слободы и Мария Павлова. Оригинал просмотрен. Родство восприемников с ребёнком/родителями не указано. Год 1869 визуально читается в заголовке; OCR ошибочно 1889."
+    },
+    {
+      "id": "v183-kopylovo-elena1874",
+      "kind": "archive",
+      "title": "ГАИО 50/9/516, скан 143, рождение Елена Алексеевна Копылова",
+      "url": "https://ya.ru/archive/catalog/a5fa4a32-dc1d-4c3a-8d1f-b3e8ea756af1/143",
+      "note": "Копыловской деревни крестьянин Алексей Павлов Копылов и законная жена Фёкла Саввина. №49, май 1874, вероятно 19/23 мая ст.ст. Восприемники: Дионисий Петров Черкашин и Марфа Николаева Копылова. Оригинал просмотрен. Родство восприемников с ребёнком/родителями не указано. Оригинальный заголовок 1874."
+    },
+    {
+      "id": "v183-kopylovo-mikhail1879",
+      "kind": "archive",
+      "title": "ГАИО 50/9/516, скан 116, рождение Михаил Алексеевич Копылов",
+      "url": "https://ya.ru/archive/catalog/a5fa4a32-dc1d-4c3a-8d1f-b3e8ea756af1/116",
+      "note": "Копыловской деревни крестьянин Алексей Павлов Копылов и законная жена Фёкла Саввина. №101 Михаил род.29.08.1872 ст.ст., крещ.01.09.1872; в оригинальном заголовке визуально 1872 (OCR ошибочно 1879). Восприемники Яков Артамонов Рыков и Ирина Павлова Копылова. Дубликат — ГАИО50/3/982/569. Родство восприемников не указано."
+    },
+    {
+      "id": "v183-kopylovo-mikhail1872-duplicate",
+      "kind": "archive",
+      "title": "ГАИО 50/3/982, скан 569, Манзурка, 1872, рождение №101",
+      "url": "https://ya.ru/archive/catalog/526aa8a6-5963-402a-9212-02a158c85281/569",
+      "note": "Второй экземпляр того же рождения: Михаил, 29 августа/1 сентября 1872 ст.ст., Копыловская деревня, родители Алексей Павлов Копылов и Фёкла Саввина, восприемники Яков Артамонов Рыков и Ирина Павлова Копылова. Оригинал просмотрен. Дело 1872, год в оригинале 50/9/516/116 также 1872."
+    },
+    {
+      "id": "v183-kornilov-gavrila-wife1809",
+      "title": "ГАИО 50/3/256, скан 194: Мавра, жена Гаврилы Корнилова (1809)",
+      "url": "https://ya.ru/archive/catalog/960665b7-88db-4e43-8e49-29ba62a8b2fb/194",
+      "note": "Восприемница Тимофея, сына Зота Никитина: «крестьянина Гаврила Корнилова жена Мавра». Имя и отношение прямо видны на оригинале, отчество Мавры не дано. Приход Манзурской Введенской церкви подтвержден заголовком скана 191.",
+      "kind": "archive"
+    },
+    {
+      "id": "v183-manzurka-1809-header",
+      "title": "ГАИО 50/3/256, скан 191: заголовок Манзурской Введенской церкви 1809",
+      "url": "https://ya.ru/archive/catalog/960665b7-88db-4e43-8e49-29ba62a8b2fb/191",
+      "note": "Книга Манзурской Введенской церкви на 1809 год, заголовок прочитан на оригинале.",
+      "kind": "archive"
+    },
+    {
+      "id": "v183-kornilova-agrippina-death1817",
+      "title": "ГАИО 50/3/339, скан 327: смерть Агриппины (1817)",
+      "url": "https://ya.ru/archive/catalog/8819812e-e991-47fb-9cfd-ef9287ffbc09/327",
+      "note": "В июле 1817 г. «у крестьянина Гаврила Корнилова умре дочь Агрипина», возраст 2 недели. Оригинал просмотрен. Точный день не прочитан уверенно; мать не названа. То же имя и окружение приходских фамилий, идентичность отца вероятна.",
+      "kind": "archive"
+    },
+    {
+      "id": "v183-kornilova-pelageya-1828",
+      "title": "ГАИО 50/3/390, скан 517: Пелагея, дочь Гаврилы (1828)",
+      "url": "https://ya.ru/archive/catalog/74163930-0790-4c59-b1e4-4abe5f32f46b/517",
+      "note": "Манзурка, в двух строках одной страницы: крёстная Марии, дочери Афанасия Никитина, — «крестьянина Гаврила Никитина дочь девица Пелагия»; крёстная Василия, сына Луки Корнилова — «крестьянина Гаврила Корнилова дочь девица Пелагия», крёстный Киприан Корнилов. Совпадающее имя и патронимик/фамилия в одном приходе дают сильное подтверждение отчества Никитич, но не устанавливают личность его отца. Оригинал прочитан.",
+      "kind": "archive"
+    },
+    {
+      "id": "v183-kornilova-elena-birth1829",
+      "title": "ГАИО 50/3/397, скан 185 №56: рождение Елены (1829)",
+      "url": "https://ya.ru/archive/catalog/66fdc743-76cd-4f6b-a4ff-1c68ae75f650/185",
+      "note": "Манзурка, №56, рождение 8 апреля 1829 ст.ст., крещ.9-го: «у крестьянина Гаврила Корнилова родилась дочь Елена». Имя и отец читаются; мать не названа. Месяц апрель следует из последовательности листа 184 и следующего майского блока.",
+      "kind": "archive"
+    },
+    {
+      "id": "v183-kornilova-elena-april-header",
+      "title": "ГАИО 50/3/397, скан 184: предшествующий апрельский блок (1829)",
+      "url": "https://ya.ru/archive/catalog/66fdc743-76cd-4f6b-a4ff-1c68ae75f650/184",
+      "note": "Проверка последовательности метрических записей перед рождением Елены: март, затем апрель. Визуальный просмотр имени Елены на скане185; месяц следует из смежного блока.",
+      "kind": "archive"
+    },
+    {
+      "id": "v183-gano-904-1136-1137-sevastian1924",
+      "kind": "archive",
+      "title": "ГАНО Р2189/1/904, к1136–1137, л568–568об, №570 · смерть Севастиана Литвинова, 1924",
+      "url": "https://gisarchive.nso.ru/private/documents",
+      "note": "ГАНО Р2189/1/904, л.568–568об, №570, записана 10.09.1924. Севастиан Иван[ович] Литвинов, 4 мес., сын хлебороба, с. Лушниково Боровлянской волости, умер 09.09.1924; дизентерия. Заявитель именно дядя ребенка Павел Литвинов, из того же села, неграмотный (за него расписался другой). Имя и отчество отца не указаны; отчество ребёнка записано сокращённо. Не определять сторону родства дяди. Подлинные оба кадра проверены."
     }
   ]
 }
