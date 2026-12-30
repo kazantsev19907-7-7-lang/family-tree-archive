@@ -4039,7 +4039,9 @@
         "karluk-granovsky-1935-53",
         "karluk-zags-1926",
         "family-ilya-parents-confirmed-20261226",
-        "family-kristina-2024-kazantsev-contradiction-20261226"
+        "family-kristina-2024-kazantsev-contradiction-20261226",
+        "karluk-memorial-newspaper-1968",
+        "karluk-memorial-newspaper-2015"
       ],
       "facts": [
         {
@@ -4120,6 +4122,14 @@
             "karluk-pavel-birth",
             "karluk-pavel-report"
           ]
+        },
+        {
+          "label": "Местная военная память",
+          "value": "Павел Семёнович назван полным именем среди уроженцев Карлука, в честь которых заложен памятник 9 мая 1968. В 2015 вновь указан среди не вернувшихся; Пётр Семёнович указан отдельно среди вернувшихся.",
+          "evidence": [
+            "karluk-memorial-newspaper-1968",
+            "karluk-memorial-newspaper-2015"
+          ]
         }
       ],
       "confidence": "high",
@@ -4137,6 +4147,20 @@
           "sourceUrl": "https://irkraion.ru/images/2025/6._%D0%98%D1%8E%D0%BD%D1%8C_2025_/%D0%9F%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B0/%D0%9A%D0%B0%D1%80%D0%BB%D1%83%D0%BA_-_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D1%8F_%D1%81_%D0%B1%D0%BE%D0%B3%D0%B0%D1%82%D0%BE%D0%B9_%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%B5%D0%B9.pdf#page=70",
           "caption": "Официально опубликованная краеведческая книга, печатная стр.70. На мемориале указаны инициалы П.С., но полное имя не раскрыто. Инициалы П.С. могут относиться к Павлу или Петру Семёновичу.",
           "kind": "card"
+        },
+        {
+          "title": "Торжество в Карлуке (1968) (выделенная вырезка)",
+          "src": "docs/Karluk-1968-pavel-semyonovich-mark.png",
+          "sourceUrl": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Cj%5Cangarskie%2Dogni%5C1968%5Cangarskie%2Dogni%5F1968%5F055%2Epdf&Image_file_mfn=2009461&IMAGE_FILE_DOWNLOAD=1#page=2",
+          "caption": "Полный фрагмент статьи, список уроженцев Карлука. Выделена персональная строка; оригинал доступен по ссылке.",
+          "kind": "scan"
+        },
+        {
+          "title": "Это нужно живым (2015)",
+          "src": "docs/Karluk-2015-pavel-semyonovich.png",
+          "sourceUrl": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Cj%5Cangarskie%2Dogni%5C2015%5Cangarskie%2Dogni%5F2015%5F015%2Epdf&Image_file_mfn=1491691&IMAGE_FILE_DOWNLOAD=1#page=6",
+          "caption": "Павел Семёнович Казанцев, среди не вернувшихся.",
+          "kind": "scan"
         }
       ],
       "dateNote": "По старой росписи 1909–1942, отчество Степанович. Архивные документы дают 1910, Семёнович, Карлук. Семейное сообщение о пропаже 22 мая 1942, архивная отметка август 1942; дата смерти не установлена.",
@@ -5747,7 +5771,8 @@
       "status": "documented",
       "confidence": "high",
       "evidence": [
-        "karluk-child-petr"
+        "karluk-child-petr",
+        "karluk-memorial-newspaper-2015"
       ],
       "facts": [
         {
@@ -5756,9 +5781,25 @@
           "evidence": [
             "karluk-child-petr"
           ]
+        },
+        {
+          "label": "Местная военная память",
+          "value": "Публикация 2015 называет Петра Семёновича Казанцева среди вернувшихся с войны жителей Карлука; совпадение полного имени и населённого пункта с существующей карточкой, но военный документ дополнительно не проверен.",
+          "evidence": [
+            "karluk-memorial-newspaper-2015"
+          ]
         }
       ],
-      "dateNote": "По оригиналу метрической книги, дата рождения приведена по новому стилю; крещение — в сведениях."
+      "dateNote": "По оригиналу метрической книги, дата рождения приведена по новому стилю; крещение — в сведениях.",
+      "documents": [
+        {
+          "title": "Это нужно живым (2015)",
+          "src": "docs/Karluk-2015-petr-semyonovich.png",
+          "sourceUrl": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Cj%5Cangarskie%2Dogni%5C2015%5Cangarskie%2Dogni%5F2015%5F015%2Epdf&Image_file_mfn=1491691&IMAGE_FILE_DOWNLOAD=1#page=6",
+          "caption": "Пётр Семёнович Казанцев назван отдельным от Павла.",
+          "kind": "scan"
+        }
+      ]
     },
     {
       "id": "karluk-child-matfey",
@@ -6316,13 +6357,31 @@
       "confidence": "high",
       "evidence": [
         "karluk-pavel-gavril-birth",
-        "karluk-pavel-gavril-war"
+        "karluk-pavel-gavril-war",
+        "karluk-memorial-newspaper-2015"
       ],
-      "facts": [],
+      "facts": [
+        {
+          "label": "Местная военная память",
+          "value": "Назван среди не вернувшихся с войны жителей Карлука.",
+          "evidence": [
+            "karluk-memorial-newspaper-2015"
+          ]
+        }
+      ],
       "role": "Сын Гавриила и Евдокии",
       "birth": "17.03.1922",
       "death": "пропал без вести, 1942",
-      "researchGroup": "karluk_other_family"
+      "researchGroup": "karluk_other_family",
+      "documents": [
+        {
+          "title": "Это нужно живым (2015)",
+          "src": "docs/Karluk-2015-pavel-gavrilovich.png",
+          "sourceUrl": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Cj%5Cangarskie%2Dogni%5C2015%5Cangarskie%2Dogni%5F2015%5F015%2Epdf&Image_file_mfn=1491691&IMAGE_FILE_DOWNLOAD=1#page=6",
+          "caption": "Павел Гаврилович Казанцев.",
+          "kind": "scan"
+        }
+      ]
     },
     {
       "id": "karluk-innokenty-belyaev",
@@ -24768,11 +24827,30 @@
       "status": "documented",
       "confidence": "high",
       "evidence": [
-        "karluk-mikhail-evdokia-mikhail-birth-1922"
+        "karluk-mikhail-evdokia-mikhail-birth-1922",
+        "karluk-memorial-newspaper-2015"
       ],
       "birth": "1922",
       "archiveCandidateGroup": "karluk_belyaev",
-      "displayAsMainFamily": true
+      "displayAsMainFamily": true,
+      "facts": [
+        {
+          "label": "Местная военная память",
+          "value": "Список 2015 называет Михаила Михайловича Беляева среди вернувшихся с войны жителей Карлука; совпадение ФИО и местности.",
+          "evidence": [
+            "karluk-memorial-newspaper-2015"
+          ]
+        }
+      ],
+      "documents": [
+        {
+          "title": "Это нужно живым (2015)",
+          "src": "docs/Karluk-2015-belyaev-returned.png",
+          "sourceUrl": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Cj%5Cangarskie%2Dogni%5C2015%5Cangarskie%2Dogni%5F2015%5F015%2Epdf&Image_file_mfn=1491691&IMAGE_FILE_DOWNLOAD=1#page=6",
+          "caption": "Беляевы, вернувшиеся с войны.",
+          "kind": "scan"
+        }
+      ]
     },
     {
       "id": "kuda-parfenov-egor-ivanovich-1922",
@@ -27647,7 +27725,9 @@
         "martyshenko-alexandra-1961-newspaper",
         "martyshenko-liza-1960-newspaper",
         "family-irina-martyshenko-descendants-20261229",
-        "martyshenko-maria-1958-library-newspaper"
+        "martyshenko-maria-1958-library-newspaper",
+        "martyshenko-maria-evgeniy-1956-ferma-newspaper",
+        "bayanday-chronicle-kolkhoz-xix-1951-1952"
       ],
       "aliases": [
         "Маруся Никонова",
@@ -27671,6 +27751,14 @@
           "value": "Мария Мартышенко, передовая доярка колхоза имени XIX партсъезда, выступила на читательской конференции Хоготовской сельской библиотеки, поделилась опытом раздоя коров. Вероятно Мария Михайловна; отчество не указано.",
           "evidence": [
             "martyshenko-maria-1958-library-newspaper"
+          ]
+        },
+        {
+          "label": "Вероятное газетное упоминание · 23.05.1956",
+          "value": "В газетном очерке 23.05.1956 доярка Мария Михайловна Мартышенко работает на ферме колхоза им. XIX партсъезда Баяндаевского района; там же работает подросток Женя Мартышенко. Полное ФИО Марии и местность совпадают с семейными сведениями, что делает идентификацию вероятной. Статья не называет её супруга и родство с Женей.",
+          "evidence": [
+            "martyshenko-maria-evgeniy-1956-ferma-newspaper",
+            "bayanday-chronicle-kolkhoz-xix-1951-1952"
           ]
         }
       ],
@@ -27701,6 +27789,13 @@
           "src": "docs/martyshenko-maria-1958-library.png",
           "sourceUrl": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Z21ID=MTYyMlUzUzczNVQ2RTVHNzE3&Image_file_name=%5Cpdf%5Cj%5Cznlen%5C1958%5Cznlen%5F1958%5F031%2Epdf&Image_file_mfn=2620740&IMAGE_FILE_DOWNLOAD=1",
           "caption": "Мария Мартышенко, передовая доярка колхоза имени XIX партсъезда, выступила на читательской конференции Хоготовской сельской библиотеки, поделилась опытом раздоя коров. Вероятно Мария Михайловна; отчество не указано.",
+          "kind": "scan"
+        },
+        {
+          "title": "Советская молодёжь, 23.05.1956, с.2 · На одной ферме (выделенная вырезка)",
+          "src": "docs/martyshenko-evgeniy-maria-ferma-1956-marked.png",
+          "sourceUrl": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Cj%5Csvmol%5C1956%5Csvmol%5F1956%5F100%2Epdf&Image_file_mfn=1568646&IMAGE_FILE_DOWNLOAD=1#page=2",
+          "caption": "В газетном очерке 23.05.1956 доярка Мария Михайловна Мартышенко работает на ферме колхоза им. XIX партсъезда Баяндаевского района; там же работает подросток Женя Мартышенко. Полное ФИО Марии и местность совпадают с семейными сведениями, что делает идентификацию вероятной. Статья не называет её супруга и родство с Женей.",
           "kind": "scan"
         }
       ]
@@ -34288,7 +34383,28 @@
       "status": "family",
       "bio": "Сын Петра Дмитриевича и Марии Михайловны по рассказу Ирины; к декабрю 2026 года уже умер. Точные даты неизвестны.",
       "evidence": [
-        "family-irina-martyshenko-descendants-20261229"
+        "family-irina-martyshenko-descendants-20261229",
+        "martyshenko-maria-evgeniy-1956-ferma-newspaper",
+        "bayanday-chronicle-kolkhoz-xix-1951-1952"
+      ],
+      "facts": [
+        {
+          "label": "Вероятное газетное упоминание · 23.05.1956",
+          "value": "В газете 23.05.1956 описан пастух Женя Мартышенко, подросток 15–16 лет (ориентировочно 1939–1941 г. р.), колхоз им. XIX партсъезда Баяндаевского района. В том же коллективе названа доярка Мария Михайловна Мартышенко. Имя, фамилия, местность и состав семьи дают вероятную идентификацию; отчество и мать Жени в статье не названы. Возраст пока не переносится в подтверждённую дату рождения.",
+          "evidence": [
+            "martyshenko-maria-evgeniy-1956-ferma-newspaper",
+            "bayanday-chronicle-kolkhoz-xix-1951-1952"
+          ]
+        }
+      ],
+      "documents": [
+        {
+          "title": "Советская молодёжь, 23.05.1956, с.2 · На одной ферме (выделенная вырезка)",
+          "src": "docs/martyshenko-evgeniy-maria-ferma-1956-marked.png",
+          "sourceUrl": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Cj%5Csvmol%5C1956%5Csvmol%5F1956%5F100%2Epdf&Image_file_mfn=1568646&IMAGE_FILE_DOWNLOAD=1#page=2",
+          "caption": "В газете 23.05.1956 описан пастух Женя Мартышенко, подросток 15–16 лет (ориентировочно 1939–1941 г. р.), колхоз им. XIX партсъезда Баяндаевского района. В том же коллективе названа доярка Мария Михайловна Мартышенко. Имя, фамилия, местность и состав семьи дают вероятную идентификацию; отчество и мать Жени в статье не названы. Возраст пока не переносится в подтверждённую дату рождения.",
+          "kind": "scan"
+        }
       ]
     },
     {
@@ -34386,7 +34502,8 @@
         "karluk-stefan-birth-1887",
         "karluk-stefan-anna-marriage-1922",
         "karluk-stefan-anna-marriage-1922-duplicate",
-        "karluk-belyaev-confession-1903"
+        "karluk-belyaev-confession-1903",
+        "karluk-memorial-newspaper-2015"
       ],
       "archiveCandidateGroup": "karluk_belyaev",
       "displayAsMainFamily": true,
@@ -34414,6 +34531,13 @@
           "evidence": [
             "karluk-vyguzova-memory-2000"
           ]
+        },
+        {
+          "label": "Местная военная память",
+          "value": "Мария Степановна Выгузова включена в список участников/ветеранов Карлука, не доживших до 70-летия Победы; род военного участия этим документом отдельно не раскрыт.",
+          "evidence": [
+            "karluk-memorial-newspaper-2015"
+          ]
         }
       ],
       "documents": [
@@ -34436,6 +34560,13 @@
           "src": "docs/maria-stepanovna-vyguzova-memory-2000-marked.jpg",
           "sourceUrl": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Ckn%5C0019%5C1630005%5Fpamyat%2Dch%2D10%5F2000%2Epdf&Image_file_mfn=908824&IMAGE_FILE_DOWNLOAD=1#page=279",
           "caption": "Фрагмент открытого издания: год рождения, РВК, дата смерти и место погребения. Упоминание выделено цветом; исходная вырезка сохранена отдельно.",
+          "kind": "scan"
+        },
+        {
+          "title": "Это нужно живым (2015)",
+          "src": "docs/Karluk-2015-maria-vyguzova.png",
+          "sourceUrl": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Cj%5Cangarskie%2Dogni%5C2015%5Cangarskie%2Dogni%5F2015%5F015%2Epdf&Image_file_mfn=1491691&IMAGE_FILE_DOWNLOAD=1#page=6",
+          "caption": "Мария Степановна Выгузова.",
           "kind": "scan"
         }
       ]
@@ -34683,6 +34814,396 @@
       "status": "documented",
       "name": "Татьяна Дмитриевна Жидова",
       "bio": "Рожд. в январе 1920 в Манзурке. Точное число пока не установлено. Родители Дмитрий Тимофеевич Жидов и Марфа Тимофеевна Гуляева."
+    },
+    {
+      "id": "v166-lush-lavrentiy-grigorievich-litvinov",
+      "name": "Лаврентий Григорьевич Литвинов",
+      "aliases": [
+        "Ловрентий Григор. Литвинов"
+      ],
+      "birth": "ок. 1897",
+      "role": "Архивная семья, Лушниково",
+      "branch": "unknown",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "27 лет в январе1924, хлебороб из Лушниково; отец Ивана, заявил его рождение. Отчество сокращено Григор. в документе, имя написано Ловрентий. Родство с Кириллом не установлено.",
+      "evidence": [
+        "v166-gano-720-91-ivan-litvinov"
+      ],
+      "documents": [
+        {
+          "title": "ГАНО Р2189/1/720, №91",
+          "src": "docs/v166-gano-720-0184.jpg",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v166-lush-margarita-mat-litvinova",
+      "name": "Маргарита Мат. Литвинова (?)",
+      "birth": "ок. 1900",
+      "role": "Архивная семья, Лушниково",
+      "branch": "unknown",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "status": "documented",
+      "confidence": "medium",
+      "bio": "24 года в январе1924, домохозяйка, мать Ивана Литвинова; имя читается вероятно Маргарита, отчество сокращено Мат., точное чтение требуется. Графа брака не заполнена. Родство с Кириллом не установлено.",
+      "evidence": [
+        "v166-gano-720-91-ivan-litvinov"
+      ],
+      "documents": [
+        {
+          "title": "ГАНО Р2189/1/720, №91",
+          "src": "docs/v166-gano-720-0184.jpg",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v166-lush-ivan-lavrentievich-litvinov1924",
+      "name": "Иван Лаврентьевич Литвинов",
+      "birth": "20.01.1924",
+      "role": "Архивная семья, Лушниково",
+      "branch": "unknown",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родился в Лушниково; 5-й ребёнок, 4-й живой; родители Лаврентий Григорьевич и Маргарита Мат. (чтение имени матери не окончательное). Заявил отец. Родство с Кириллом не установлено.",
+      "evidence": [
+        "v166-gano-720-91-ivan-litvinov"
+      ],
+      "documents": [
+        {
+          "title": "ГАНО Р2189/1/720, №91",
+          "src": "docs/v166-gano-720-0184.jpg",
+          "kind": "scan"
+        },
+        {
+          "title": "ГАНО Р2189/1/720, №91, оборот",
+          "src": "docs/v166-gano-720-0185.jpg",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v166-lush-grigory-efimovich-aksenov",
+      "name": "Григорий Ефимович Аксёнов",
+      "birth": "ок. 1901",
+      "role": "Архивная семья, Лушниково",
+      "branch": "unknown",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "23 года в августе1924, хлебопашец; супруг Натальи, отец Андрея. При заявлении рождения его сына полное отчество Ефимович читается на обороте. Родство с Кириллом не установлено.",
+      "evidence": [
+        "v166-gano-725-939-andrey-aksenov"
+      ],
+      "documents": [
+        {
+          "title": "ГАНО Р2189/1/725, №939, оборот",
+          "src": "docs/v166-gano-725-0041.jpg",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v166-lush-natalia-aksenova-grigory-wife",
+      "name": "Наталья Аксёнова",
+      "birth": "ок. 1901",
+      "role": "Архивная семья, Лушниково",
+      "branch": "unknown",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "23 года в августе1924; супруга Григория Ефимовича, мать Андрея. Отчество и девичья фамилия в акте не указаны. Родство с Кириллом не установлено.",
+      "evidence": [
+        "v166-gano-725-939-andrey-aksenov"
+      ],
+      "documents": [
+        {
+          "title": "ГАНО Р2189/1/725, №939",
+          "src": "docs/v166-gano-725-0040.jpg",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v166-lush-andrey-grigorievich-aksenov1924",
+      "name": "Андрей Григорьевич Аксёнов",
+      "birth": "27.08.1924",
+      "role": "Архивная семья, Лушниково",
+      "branch": "unknown",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родился 27.08.1924 в Лушниково; зарегистрирован 28.08.1924. Сын Григория Ефимовича и Натальи, четвертый родившийся и второй живой ребёнок. Родство с Кириллом не установлено.",
+      "evidence": [
+        "v166-gano-725-939-andrey-aksenov"
+      ],
+      "documents": [
+        {
+          "title": "ГАНО Р2189/1/725, №939",
+          "src": "docs/v166-gano-725-0040.jpg",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v166-lush-aksenov-vasily-evdokimovich1907",
+      "name": "Василий Евдокимович Аксёнов",
+      "birth": "29.01.1907",
+      "death": "15.05.1983",
+      "role": "Ветеран, капитан, работник ГРСУ-2",
+      "branch": "unknown",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родился в Лушниково Тальменского района Алтайского края, окончил семь классов. Призван 21.06.1941 Тальменским военкоматом; участвовал в Великой Отечественной войне и войне с Японией. В запас уволен в марте 1947 капитаном. Награждён орденами Красной Звезды и Отечественной войны II степени, медалями за оборону Москвы, взятие Кёнигсберга, победу над Германией и Японией, юбилейными медалями. С 1975 жил в Колпашево, работал в ГРСУ-2. Умер и похоронен в Колпашево. Родство с Кириллом не установлено.",
+      "evidence": [
+        "v166-lush-aksenov-vasily-tomsk-memory"
+      ],
+      "facts": [
+        {
+          "label": "Возможное родство (не доказано)",
+          "value": "Возможный брат Анны Евдокимовны Аксёновой 1916 и Марии Евдокимовны Аксёновой около 1905: совпадают редкое отчество и село. Возможный отец — Евдоким Иванович Аксёнов, глава хозяйства из переписи 1917. Не найдена первичная запись рождения или состав семьи."
+        }
+      ]
+    },
+    {
+      "id": "v166-lush-aksenov-anatoly-lavrentevich1938",
+      "name": "Анатолий Лаврентьевич Аксёнов",
+      "birth": "04.03.1938",
+      "death": "2014",
+      "role": "Директор завода, почётный гражданин Черепановского района",
+      "branch": "unknown",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родился в Лушниково Тальменского района. Учился в школе механизации сельского хозяйства и Чернореченском индустриальном техникуме. Занимал руководящие должности на Черепановском заводе строительных материалов и Барабинском кирпичном заводе, возглавлял Дорогинский завод керамических материалов. Награждён знаком «Победитель социалистического соревнования» и юбилейной медалью за доблестный труд. Почётный гражданин Черепановского района Новосибирской области. Отдельная историческая личность, родство с Кириллом не установлено.",
+      "evidence": [
+        "v166-lush-aksenov-anatoly-nso"
+      ]
+    },
+    {
+      "name": "Наталия Дмитриевна Жидова",
+      "birth": "05.09.1900",
+      "bio": "Манзурка, родители Дмитрий Тимофеевич Жидов и Марфа Тимофеевна Гуляева. 23.08.1900 ст.ст. (05.09 н.ст.), крещ.24.08. Месяц «Августъ» установлен на предыдущем скане129. Восприемники Стефан Минин Черноков и девица Ксения Тимофеева Гуляева (сильное совпадение с сестрой Марфы, но самостоятельную крёстную связь не добавляем).",
+      "branch": "maternal",
+      "status": "documented",
+      "role": "Дочь Марфы Гуляевой и Дмитрия Жидова",
+      "evidence": [
+        "v166-manzura-zhidov-nataliya-1900-birth"
+      ],
+      "id": "v166-zhidov-nataliya-1900"
+    },
+    {
+      "name": "Пётр Дмитриевич Жидов",
+      "birth": "18.10.1902",
+      "bio": "Манзурка, родители Дмитрий Тимофеевич Жидов и Марфа Тимофеевна Гуляева. 05.10.1902 ст.ст. (18.10 н.ст.), крещ.7.10. Восприемники Иван Васильев Глызин и девица Варвара Тимофеева Гуляева, соответствующая сестре Марфы (Варвара1886, до брака1910). Это перекрёстное подтверждение родственного круга; родительских связей по восприемству не выводим.",
+      "branch": "maternal",
+      "status": "documented",
+      "role": "Сын Марфы Гуляевой и Дмитрия Жидова",
+      "evidence": [
+        "v166-manzura-zhidov-petr-1902-birth"
+      ],
+      "id": "v166-zhidov-petr-1902"
+    },
+    {
+      "name": "Афанасий Дмитриевич Жидов",
+      "birth": "31.01.1904",
+      "bio": "Манзурка, родители Дмитрий Тимофеевич Жидов и Марфа Тимофеевна Гуляева. 18.01.1904 ст.ст. (31.01 н.ст.), крещ.20.01. Восприемники Аполлон Каллиников Хмелев и Марфа Михайлова Зуева. Возможно тот же Афанасий Дмитриев Жидов, восприемник Татьяны1920 (имя, отчество и село совпадают, но личность отдельно не объединяем).",
+      "branch": "maternal",
+      "status": "documented",
+      "role": "Сын Марфы Гуляевой и Дмитрия Жидова",
+      "evidence": [
+        "v166-manzura-zhidov-afanasiy-1904-birth"
+      ],
+      "id": "v166-zhidov-afanasiy-1904"
+    },
+    {
+      "name": "Пелагия Дмитриевна Жидова",
+      "birth": "15.10.1907",
+      "bio": "Манзурка, родители Дмитрий Тимофеевич Жидов и Марфа Тимофеевна Гуляева. 02.10.1907 ст.ст. (15.10 н.ст.), крещ.4.10. Восприемники Филипп Яковлев Черкашин и Наталия Иванова Гуляева (не отождествлять с Наталией Тимофеевной).",
+      "branch": "maternal",
+      "status": "documented",
+      "role": "Дочь Марфы Гуляевой и Дмитрия Жидова",
+      "evidence": [
+        "v166-manzura-zhidov-pelagiya-1907-birth"
+      ],
+      "id": "v166-zhidov-pelagiya-1907"
+    },
+    {
+      "name": "Евдокия Дмитриевна Жидова",
+      "birth": "04.03.1909",
+      "bio": "Манзурка, родители Дмитрий Тимофеевич Жидов и Марфа Тимофеевна Гуляева. 19.02.1909 ст.ст. (04.03 н.ст.), крещ.20.02. Восприемники Илия Космин Шелкевич и Феодосия Аполлонова Хмелева.",
+      "branch": "maternal",
+      "status": "documented",
+      "role": "Дочь Марфы Гуляевой и Дмитрия Жидова",
+      "evidence": [
+        "v166-manzura-zhidov-evdokiya-1909-birth"
+      ],
+      "id": "v166-zhidov-evdokiya-1909"
+    },
+    {
+      "name": "Мариамна Дмитриевна Жидова",
+      "birth": "21.02.1911",
+      "bio": "Манзурка, родители Дмитрий Тимофеевич Жидов и Марфа Тимофеевна Гуляева. 08.02.1911 ст.ст. (21.02 н.ст.), крещ.9.02. Восприемники Терентий Константинов Безотечества и Стефанида Тимофеева Чернашина. Родство Стефаниды не устанавливаем.",
+      "branch": "maternal",
+      "status": "documented",
+      "role": "Дочь Марфы Гуляевой и Дмитрия Жидова",
+      "evidence": [
+        "v166-manzura-zhidov-mariamna-1911-birth"
+      ],
+      "id": "v166-zhidov-mariamna-1911"
+    },
+    {
+      "name": "Евфимий Дмитриевич Жидов",
+      "birth": "13.04.1915",
+      "bio": "Манзурка, родители Дмитрий Тимофеевич Жидов и Марфа Тимофеевна Гуляева. 31.03.1915 ст.ст. (13.04 н.ст.), крещ.1.04. Восприемники Иоанн Тимофеев Гуляев и девица Евдокия Иннокентиева Шелкевич. Иоанн возможный брат Марфы; отцовство и родство отдельно не подтверждены.",
+      "branch": "maternal",
+      "status": "documented",
+      "role": "Сын Марфы Гуляевой и Дмитрия Жидова",
+      "evidence": [
+        "v166-manzura-zhidov-evfimiy-1915-birth"
+      ],
+      "id": "v166-zhidov-evfimiy-1915"
+    },
+    {
+      "name": "Василий Дмитриевич Жидов",
+      "birth": "05.03.1918",
+      "bio": "Манзурка, родители Дмитрий Тимофеевич Жидов и Марфа Тимофеевна Гуляева. 5 марта 1918, крещ.7 марта — даты как в послереволюционной метрической книге, стиль не определён, пересчёт не сделан. Восприемники Пётр Тимофеев Шелкевич и девица Мариамна Аполлонова Хмелева. Помета: выслано св. №636629 20.01.1954; свидетельствует о выдаче, не доказывает личное присутствие.",
+      "branch": "maternal",
+      "status": "documented",
+      "role": "Сын Марфы Гуляевой и Дмитрия Жидова",
+      "evidence": [
+        "v166-manzura-zhidov-vasiliy-1918-birth"
+      ],
+      "id": "v166-zhidov-vasiliy-1918"
+    },
+    {
+      "id": "karluk-spiridon-petrovich-belyaev",
+      "name": "Спиридон Петрович Беляев",
+      "aliases": [],
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Уроженец Карлука, упомянут среди не вернувшихся в газетах 1968 и 2015. Книга памяти 1990 указывает вариант Беляков, рядовой, дату 28.08.1943 и с. Миргород. Родители и супруга пока не установлены. Совпадение с записью Книги памяти по месту, имени и отчеству вероятное; другое написание фамилии требует первичного документа.",
+      "evidence": [
+        "karluk-memorial-newspaper-1968",
+        "karluk-memorial-newspaper-2015",
+        "karluk-memory-1990-spelling"
+      ],
+      "facts": [
+        {
+          "label": "Вероятная запись в Книге памяти",
+          "value": "Карлук, рядовой, погиб 28.08.1943; в Книге памяти название места смерти приведено как с. Миргород, Харьковская обл. Тождество с лицом в газетах вероятно, не доказано первичным документом.",
+          "evidence": [
+            "karluk-memory-1990-spelling"
+          ]
+        },
+        {
+          "label": "Вариант фамилии",
+          "value": "В газетах Беляев, в книге 1990 Беляков. Вероятный вариант; не подтверждён как точная фамилия.",
+          "evidence": [
+            "karluk-memorial-newspaper-1968",
+            "karluk-memorial-newspaper-2015",
+            "karluk-memory-1990-spelling"
+          ]
+        },
+        {
+          "label": "Вероятная дата гибели",
+          "value": "28.08.1943 (Книга памяти; тождество вероятное)",
+          "evidence": [
+            "karluk-memory-1990-spelling"
+          ]
+        }
+      ],
+      "documents": [
+        {
+          "title": "Торжество в Карлуке (1968) (выделенная вырезка)",
+          "src": "docs/Karluk-1968-spiridon-petrovich-mark.png",
+          "sourceUrl": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Cj%5Cangarskie%2Dogni%5C1968%5Cangarskie%2Dogni%5F1968%5F055%2Epdf&Image_file_mfn=2009461&IMAGE_FILE_DOWNLOAD=1#page=2",
+          "caption": "Полный фрагмент статьи, список уроженцев Карлука. Выделена персональная строка; оригинал доступен по ссылке.",
+          "kind": "scan"
+        },
+        {
+          "title": "Это нужно живым (2015)",
+          "src": "docs/Karluk-2015-spiridon-petr.png",
+          "sourceUrl": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Cj%5Cangarskie%2Dogni%5C2015%5Cangarskie%2Dogni%5F2015%5F015%2Epdf&Image_file_mfn=1491691&IMAGE_FILE_DOWNLOAD=1#page=6",
+          "caption": "Спиридон Петрович и Пётр Афанасьевич Беляевы.",
+          "kind": "scan"
+        },
+        {
+          "title": "Книга памяти, 1990, стр. 280 (выделенная вырезка)",
+          "src": "docs/Karluk-1990-spiridon-petrovich-mark.png",
+          "sourceUrl": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Ckn%5C0006%5C1727157%5Fpamyat%2Dch%2D1%5F1990%2Epdf&Image_file_mfn=656564&IMAGE_FILE_DOWNLOAD=1#page=285",
+          "caption": "Оригинал печатной страницы; варианты фамилии Беляков и Бешеев. Выделена персональная строка; оригинал доступен по ссылке.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "karluk-petr-afanasevich-belyaev",
+      "name": "Пётр Афанасьевич Беляев",
+      "aliases": [],
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Уроженец Карлука; назван среди погибших в 1968 и 2015. Книга памяти 1990 приводит вариант Бешеев, младший сержант, 09.02.1944, д. Покорина Витебской обл. Родство с остальными Беляевыми не установлено. Совпадение с записью Книги памяти по месту, имени и отчеству вероятное; другое написание фамилии требует первичного документа.",
+      "evidence": [
+        "karluk-memorial-newspaper-1968",
+        "karluk-memorial-newspaper-2015",
+        "karluk-memory-1990-spelling"
+      ],
+      "facts": [
+        {
+          "label": "Вероятная запись в Книге памяти",
+          "value": "Младший сержант; погиб 09.02.1944, д. Покорина Витебской обл. (книга памяти 1990). Тождество с лицом в газетах вероятно, не доказано первичным документом.",
+          "evidence": [
+            "karluk-memory-1990-spelling"
+          ]
+        },
+        {
+          "label": "Вариант фамилии",
+          "value": "В газетах Беляев; в книге 1990 Бешеев. Вероятный вариант; не подтверждён как точная фамилия.",
+          "evidence": [
+            "karluk-memorial-newspaper-1968",
+            "karluk-memorial-newspaper-2015",
+            "karluk-memory-1990-spelling"
+          ]
+        },
+        {
+          "label": "Вероятная дата гибели",
+          "value": "09.02.1944 (Книга памяти; тождество вероятное)",
+          "evidence": [
+            "karluk-memory-1990-spelling"
+          ]
+        }
+      ],
+      "documents": [
+        {
+          "title": "Торжество в Карлуке (1968) (выделенная вырезка)",
+          "src": "docs/Karluk-1968-petr-afanasevich-mark.png",
+          "sourceUrl": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Cj%5Cangarskie%2Dogni%5C1968%5Cangarskie%2Dogni%5F1968%5F055%2Epdf&Image_file_mfn=2009461&IMAGE_FILE_DOWNLOAD=1#page=2",
+          "caption": "Полный фрагмент статьи, список уроженцев Карлука. Выделена персональная строка; оригинал доступен по ссылке.",
+          "kind": "scan"
+        },
+        {
+          "title": "Это нужно живым (2015)",
+          "src": "docs/Karluk-2015-spiridon-petr.png",
+          "sourceUrl": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Cj%5Cangarskie%2Dogni%5C2015%5Cangarskie%2Dogni%5F2015%5F015%2Epdf&Image_file_mfn=1491691&IMAGE_FILE_DOWNLOAD=1#page=6",
+          "caption": "Спиридон Петрович и Пётр Афанасьевич Беляевы.",
+          "kind": "scan"
+        },
+        {
+          "title": "Книга памяти, 1990, стр. 280 (выделенная вырезка)",
+          "src": "docs/Karluk-1990-petr-afanasevich-mark.png",
+          "sourceUrl": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Ckn%5C0006%5C1727157%5Fpamyat%2Dch%2D1%5F1990%2Epdf&Image_file_mfn=656564&IMAGE_FILE_DOWNLOAD=1#page=285",
+          "caption": "Оригинал печатной страницы; варианты фамилии Беляков и Бешеев. Выделена персональная строка; оригинал доступен по ссылке.",
+          "kind": "scan"
+        }
+      ]
     }
   ],
   "relationships": [
@@ -51402,6 +51923,274 @@
       "visualDash": false,
       "type": "parent",
       "confidence": "high"
+    },
+    {
+      "from": "v166-lush-lavrentiy-grigorievich-litvinov",
+      "to": "v166-lush-ivan-lavrentievich-litvinov1924",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive_record",
+      "evidence": [
+        "v166-gano-720-91-ivan-litvinov"
+      ]
+    },
+    {
+      "from": "v166-lush-margarita-mat-litvinova",
+      "to": "v166-lush-ivan-lavrentievich-litvinov1924",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive_record",
+      "evidence": [
+        "v166-gano-720-91-ivan-litvinov"
+      ]
+    },
+    {
+      "from": "v166-lush-grigory-efimovich-aksenov",
+      "to": "v166-lush-natalia-aksenova-grigory-wife",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive_record",
+      "evidence": [
+        "v166-gano-725-939-andrey-aksenov"
+      ]
+    },
+    {
+      "from": "v166-lush-grigory-efimovich-aksenov",
+      "to": "v166-lush-andrey-grigorievich-aksenov1924",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive_record",
+      "evidence": [
+        "v166-gano-725-939-andrey-aksenov"
+      ]
+    },
+    {
+      "from": "v166-lush-natalia-aksenova-grigory-wife",
+      "to": "v166-lush-andrey-grigorievich-aksenov1924",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "visualDash": false,
+      "origin": "archive_record",
+      "evidence": [
+        "v166-gano-725-939-andrey-aksenov"
+      ]
+    },
+    {
+      "evidence": [
+        "v166-manzura-zhidov-nataliya-1900-birth"
+      ],
+      "visualDash": false,
+      "origin": "archive",
+      "type": "parent",
+      "to": "v166-zhidov-nataliya-1900",
+      "confidence": "high",
+      "label": "По метрическому акту.",
+      "from": "gulyaeva-marfa-timofeevna-1880",
+      "status": "confirmed"
+    },
+    {
+      "evidence": [
+        "v166-manzura-zhidov-nataliya-1900-birth"
+      ],
+      "visualDash": false,
+      "origin": "archive",
+      "type": "parent",
+      "to": "v166-zhidov-nataliya-1900",
+      "confidence": "high",
+      "label": "По метрическому акту.",
+      "from": "v165-zhidov-dmitry-timofeevich-manzura",
+      "status": "confirmed"
+    },
+    {
+      "evidence": [
+        "v166-manzura-zhidov-petr-1902-birth"
+      ],
+      "visualDash": false,
+      "origin": "archive",
+      "type": "parent",
+      "to": "v166-zhidov-petr-1902",
+      "confidence": "high",
+      "label": "По метрическому акту.",
+      "from": "gulyaeva-marfa-timofeevna-1880",
+      "status": "confirmed"
+    },
+    {
+      "evidence": [
+        "v166-manzura-zhidov-petr-1902-birth"
+      ],
+      "visualDash": false,
+      "origin": "archive",
+      "type": "parent",
+      "to": "v166-zhidov-petr-1902",
+      "confidence": "high",
+      "label": "По метрическому акту.",
+      "from": "v165-zhidov-dmitry-timofeevich-manzura",
+      "status": "confirmed"
+    },
+    {
+      "evidence": [
+        "v166-manzura-zhidov-afanasiy-1904-birth"
+      ],
+      "visualDash": false,
+      "origin": "archive",
+      "type": "parent",
+      "to": "v166-zhidov-afanasiy-1904",
+      "confidence": "high",
+      "label": "По метрическому акту.",
+      "from": "gulyaeva-marfa-timofeevna-1880",
+      "status": "confirmed"
+    },
+    {
+      "evidence": [
+        "v166-manzura-zhidov-afanasiy-1904-birth"
+      ],
+      "visualDash": false,
+      "origin": "archive",
+      "type": "parent",
+      "to": "v166-zhidov-afanasiy-1904",
+      "confidence": "high",
+      "label": "По метрическому акту.",
+      "from": "v165-zhidov-dmitry-timofeevich-manzura",
+      "status": "confirmed"
+    },
+    {
+      "evidence": [
+        "v166-manzura-zhidov-pelagiya-1907-birth"
+      ],
+      "visualDash": false,
+      "origin": "archive",
+      "type": "parent",
+      "to": "v166-zhidov-pelagiya-1907",
+      "confidence": "high",
+      "label": "По метрическому акту.",
+      "from": "gulyaeva-marfa-timofeevna-1880",
+      "status": "confirmed"
+    },
+    {
+      "evidence": [
+        "v166-manzura-zhidov-pelagiya-1907-birth"
+      ],
+      "visualDash": false,
+      "origin": "archive",
+      "type": "parent",
+      "to": "v166-zhidov-pelagiya-1907",
+      "confidence": "high",
+      "label": "По метрическому акту.",
+      "from": "v165-zhidov-dmitry-timofeevich-manzura",
+      "status": "confirmed"
+    },
+    {
+      "evidence": [
+        "v166-manzura-zhidov-evdokiya-1909-birth"
+      ],
+      "visualDash": false,
+      "origin": "archive",
+      "type": "parent",
+      "to": "v166-zhidov-evdokiya-1909",
+      "confidence": "high",
+      "label": "По метрическому акту.",
+      "from": "gulyaeva-marfa-timofeevna-1880",
+      "status": "confirmed"
+    },
+    {
+      "evidence": [
+        "v166-manzura-zhidov-evdokiya-1909-birth"
+      ],
+      "visualDash": false,
+      "origin": "archive",
+      "type": "parent",
+      "to": "v166-zhidov-evdokiya-1909",
+      "confidence": "high",
+      "label": "По метрическому акту.",
+      "from": "v165-zhidov-dmitry-timofeevich-manzura",
+      "status": "confirmed"
+    },
+    {
+      "evidence": [
+        "v166-manzura-zhidov-mariamna-1911-birth"
+      ],
+      "visualDash": false,
+      "origin": "archive",
+      "type": "parent",
+      "to": "v166-zhidov-mariamna-1911",
+      "confidence": "high",
+      "label": "По метрическому акту.",
+      "from": "gulyaeva-marfa-timofeevna-1880",
+      "status": "confirmed"
+    },
+    {
+      "evidence": [
+        "v166-manzura-zhidov-mariamna-1911-birth"
+      ],
+      "visualDash": false,
+      "origin": "archive",
+      "type": "parent",
+      "to": "v166-zhidov-mariamna-1911",
+      "confidence": "high",
+      "label": "По метрическому акту.",
+      "from": "v165-zhidov-dmitry-timofeevich-manzura",
+      "status": "confirmed"
+    },
+    {
+      "evidence": [
+        "v166-manzura-zhidov-evfimiy-1915-birth"
+      ],
+      "visualDash": false,
+      "origin": "archive",
+      "type": "parent",
+      "to": "v166-zhidov-evfimiy-1915",
+      "confidence": "high",
+      "label": "По метрическому акту.",
+      "from": "gulyaeva-marfa-timofeevna-1880",
+      "status": "confirmed"
+    },
+    {
+      "evidence": [
+        "v166-manzura-zhidov-evfimiy-1915-birth"
+      ],
+      "visualDash": false,
+      "origin": "archive",
+      "type": "parent",
+      "to": "v166-zhidov-evfimiy-1915",
+      "confidence": "high",
+      "label": "По метрическому акту.",
+      "from": "v165-zhidov-dmitry-timofeevich-manzura",
+      "status": "confirmed"
+    },
+    {
+      "evidence": [
+        "v166-manzura-zhidov-vasiliy-1918-birth"
+      ],
+      "visualDash": false,
+      "origin": "archive",
+      "type": "parent",
+      "to": "v166-zhidov-vasiliy-1918",
+      "confidence": "high",
+      "label": "По метрическому акту.",
+      "from": "gulyaeva-marfa-timofeevna-1880",
+      "status": "confirmed"
+    },
+    {
+      "evidence": [
+        "v166-manzura-zhidov-vasiliy-1918-birth"
+      ],
+      "visualDash": false,
+      "origin": "archive",
+      "type": "parent",
+      "to": "v166-zhidov-vasiliy-1918",
+      "confidence": "high",
+      "label": "По метрическому акту.",
+      "from": "v165-zhidov-dmitry-timofeevich-manzura",
+      "status": "confirmed"
     }
   ],
   "evidence": [
@@ -59161,6 +59950,146 @@
       "id": "v165-manzura-zhidova-marfa-godmother-1920",
       "url": "https://ya.ru/archive/catalog/24fceae0-d98a-4ed3-b44a-b57489b60415/70",
       "kind": "archive"
+    },
+    {
+      "id": "v166-gano-720-91-ivan-litvinov",
+      "kind": "archive",
+      "title": "ГАНО Р2189/1/720, л.91–91об., к.184–185, акт №91: Иван Литвинов",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418493773&attributeId=3596&serial=184&group=2966&ext=.jpg",
+      "note": "Иван род.20.01.1924, рег.21.01, Лушниково Боровлянской волости Черепановского уезда. Отец Лаврентий Григор.[ьевич]27 (вписано Ловрентий), мать Маргарита(?) Мат.24; материнские имя/отчество требуют осторожности. Хлебороб и домохозяйка, 5-й родившийся/4 живых. Заявитель отец, подпись Литвинов. Графа брака пуста."
+    },
+    {
+      "id": "v166-gano-725-939-andrey-aksenov",
+      "kind": "archive",
+      "title": "ГАНО Р2189/1/725, л.20–20об., к.40–41, акт №939: Андрей Григорьевич Аксенов",
+      "url": "https://gisarchive.nso.ru/srv/private/imageViewer/show?objectId=418493778&attributeId=3596&serial=40&group=2966&ext=.jpg",
+      "note": "Род.27.08.1924, рег.28.08, Лушниково. Родители состоят в браке, Григорий Ефимович Аксенов23 (отчество на обороте), Наталья23 (отчество не указано), хлебопашество; 4-й родившийся/2 живых; отец заявил и подписался. Не объединять с другими семьями Аксеновых только по фамилии."
+    },
+    {
+      "id": "v166-lush-aksenov-vasily-tomsk-memory",
+      "kind": "article",
+      "title": "Отвага в бою, доблесть в труде: 1941–1945. Том 5. Томск, 2010. С. 87. Колпашевский район",
+      "url": "https://elib.tomsk.ru/purl/1-56792/",
+      "note": "Точная публикация биографии Василия Евдокимовича Аксёнова, уроженца Лушниково 29.01.1907. PDF с текстом страницы также https://veteran.tomsk.gov.ru/uploads/ckfinder/369/userfiles/files/Отвага%20в%20бою,%20доблесть%20в%20труде%20Т5.pdf#page=87. Источник доступен в текстовом индексе; локальный скан пока не подтверждён."
+    },
+    {
+      "id": "v166-lush-aksenov-anatoly-nso",
+      "kind": "article",
+      "title": "Мультимедийный архив Новосибирской области: Аксенов Анатолий Лаврентьевич",
+      "url": "https://archportal.nso.ru/tematicheskie-bazy-dannykh/787035/",
+      "note": "Историческая карточка почётного гражданина Черепановского района. 04.03.1938 Лушниково, умер 2014. Родители не названы."
+    },
+    {
+      "note": "Метрический акт о рождении: крестьянин с. Манзурского Дмитрий Тимофеев Жидов и законная жена Марфа Тимофеева. 23.08.1900 ст.ст. (05.09 н.ст.), крещ.24.08. Месяц «Августъ» установлен на предыдущем скане129. Восприемники Стефан Минин Черноков и девица Ксения Тимофеева Гуляева (сильное совпадение с сестрой Марфы, но самостоятельную крёстную связь не добавляем). Оригинал визуально прочитан.",
+      "url": "https://ya.ru/archive/catalog/0f143b29-cc19-42e7-ae56-b7325f6e6808/130",
+      "title": "ГАИО 50/9/731 ск.130, жен.№55 · Наталия Дмитриевна Жидова",
+      "id": "v166-manzura-zhidov-nataliya-1900-birth",
+      "kind": "archive"
+    },
+    {
+      "note": "Метрический акт о рождении: крестьянин с. Манзурского Дмитрий Тимофеев Жидов и законная жена Марфа Тимофеева. 05.10.1902 ст.ст. (18.10 н.ст.), крещ.7.10. Восприемники Иван Васильев Глызин и девица Варвара Тимофеева Гуляева, соответствующая сестре Марфы (Варвара1886, до брака1910). Это перекрёстное подтверждение родственного круга; родительских связей по восприемству не выводим. Оригинал визуально прочитан.",
+      "url": "https://ya.ru/archive/catalog/383ea7b0-f66e-4d10-978a-1e7babefb818/38",
+      "title": "ГАИО 50/9/741 ск.38, муж.№75 · Пётр Дмитриевич Жидов",
+      "id": "v166-manzura-zhidov-petr-1902-birth",
+      "kind": "archive"
+    },
+    {
+      "note": "Метрический акт о рождении: крестьянин с. Манзурского Дмитрий Тимофеев Жидов и законная жена Марфа Тимофеева. 18.01.1904 ст.ст. (31.01 н.ст.), крещ.20.01. Восприемники Аполлон Каллиников Хмелев и Марфа Михайлова Зуева. Возможно тот же Афанасий Дмитриев Жидов, восприемник Татьяны1920 (имя, отчество и село совпадают, но личность отдельно не объединяем). Оригинал визуально прочитан.",
+      "url": "https://ya.ru/archive/catalog/f8af268c-0e6c-49b5-ae58-cede9f241cba/5",
+      "title": "ГАИО 50/9/421 ск.5, муж.№5 · Афанасий Дмитриевич Жидов",
+      "id": "v166-manzura-zhidov-afanasiy-1904-birth",
+      "kind": "archive"
+    },
+    {
+      "note": "Метрический акт о рождении: крестьянин с. Манзурского Дмитрий Тимофеев Жидов и законная жена Марфа Тимофеева. 02.10.1907 ст.ст. (15.10 н.ст.), крещ.4.10. Восприемники Филипп Яковлев Черкашин и Наталия Иванова Гуляева (не отождествлять с Наталией Тимофеевной). Оригинал визуально прочитан.",
+      "url": "https://ya.ru/archive/catalog/b65cb56c-a840-4e5e-896b-473f7a320c44/234",
+      "title": "ГАИО 50/9/755 ск.234, жен.№62 · Пелагия Дмитриевна Жидова",
+      "id": "v166-manzura-zhidov-pelagiya-1907-birth",
+      "kind": "archive"
+    },
+    {
+      "note": "Метрический акт о рождении: крестьянин с. Манзурского Дмитрий Тимофеев Жидов и законная жена Марфа Тимофеева. 19.02.1909 ст.ст. (04.03 н.ст.), крещ.20.02. Восприемники Илия Космин Шелкевич и Феодосия Аполлонова Хмелева. Оригинал визуально прочитан.",
+      "url": "https://ya.ru/archive/catalog/89a37758-425c-43f8-9b01-b6a3d3bf5937/96",
+      "title": "ГАИО 50/9/768 ск.96, жен.№18 · Евдокия Дмитриевна Жидова",
+      "id": "v166-manzura-zhidov-evdokiya-1909-birth",
+      "kind": "archive"
+    },
+    {
+      "note": "Метрический акт о рождении: крестьянин с. Манзурского Дмитрий Тимофеев Жидов и законная жена Марфа Тимофеева. 08.02.1911 ст.ст. (21.02 н.ст.), крещ.9.02. Восприемники Терентий Константинов Безотечества и Стефанида Тимофеева Чернашина. Родство Стефаниды не устанавливаем. Оригинал визуально прочитан.",
+      "url": "https://ya.ru/archive/catalog/b772d4e8-ed12-401d-98df-153fbabe493f/121",
+      "title": "ГАИО 50/9/782 ск.121, жен.№19 · Мариамна Дмитриевна Жидова",
+      "id": "v166-manzura-zhidov-mariamna-1911-birth",
+      "kind": "archive"
+    },
+    {
+      "note": "Метрический акт о рождении: крестьянин с. Манзурского Дмитрий Тимофеев Жидов и законная жена Марфа Тимофеева. 31.03.1915 ст.ст. (13.04 н.ст.), крещ.1.04. Восприемники Иоанн Тимофеев Гуляев и девица Евдокия Иннокентиева Шелкевич. Иоанн возможный брат Марфы; отцовство и родство отдельно не подтверждены. Оригинал визуально прочитан.",
+      "url": "https://ya.ru/archive/catalog/470bdedc-9a9b-4f16-8678-c5d57e2f8eaf/134",
+      "title": "ГАИО 50/9/1754 ск.134, муж.№29 · Евфимий Дмитриевич Жидов",
+      "id": "v166-manzura-zhidov-evfimiy-1915-birth",
+      "kind": "archive"
+    },
+    {
+      "note": "Метрический акт о рождении: крестьянин с. Манзурского Дмитрий Тимофеев Жидов и законная жена Марфа Тимофеева. 5 марта 1918, крещ.7 марта — даты как в послереволюционной метрической книге, стиль не определён, пересчёт не сделан. Восприемники Пётр Тимофеев Шелкевич и девица Мариамна Аполлонова Хмелева. Помета: выслано св. №636629 20.01.1954; свидетельствует о выдаче, не доказывает личное присутствие. Оригинал визуально прочитан.",
+      "url": "https://ya.ru/archive/catalog/9159642b-39ce-416f-b5aa-5fddfa2a8cd4/145",
+      "title": "ГАИО 50/9/1755 ск.145, муж.№20 · Василий Дмитриевич Жидов",
+      "id": "v166-manzura-zhidov-vasiliy-1918-birth",
+      "kind": "archive"
+    },
+    {
+      "id": "martyshenko-maria-evgeniy-1956-ferma-newspaper",
+      "kind": "web",
+      "title": "Советская молодёжь №100, 23.05.1956, с.2 · На одной ферме",
+      "url": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Cj%5Csvmol%5C1956%5Csvmol%5F1956%5F100%2Epdf&Image_file_mfn=1568646&IMAGE_FILE_DOWNLOAD=1#page=2",
+      "note": "Очерк Е. Еремеева, колхоз имени XIX партсъезда Баяндаевского района. Названы Женя Мартышенко, пастух 15–16 лет, и доярка Мария Михайловна Мартышенко. Председатель — Николай Васильевич Хандаров. Отчество Жени и родство с Марией не указаны. Оригинальная газетная страница прочитана визуально."
+    },
+    {
+      "id": "bayanday-chronicle-kolkhoz-xix-1951-1952",
+      "kind": "web",
+      "title": "Летопись Баяндаевского района, 1951–1952 гг. · Объединение колхозов и Н. В. Хандаров",
+      "url": "https://elpamayat.ru/летопись-баяндаевского-района/",
+      "note": "Колхоз имени XIX партсъезда образован объединением хозяйств Хогота, Духовщины, Хандагая и Унгуры; председателем избран Николай Васильевич Хандаров. Это независимая проверка географии статьи, но не родства."
+    },
+    {
+      "id": "karluk-memorial-newspaper-1968",
+      "kind": "newspaper",
+      "title": "Ангарские огни, №55 от 16.05.1968, с.2: «Торжество в Карлуке»",
+      "url": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Cj%5Cangarskie%2Dogni%5C1968%5Cangarskie%2Dogni%5F1968%5F055%2Epdf&Image_file_mfn=2009461&IMAGE_FILE_DOWNLOAD=1#page=2",
+      "note": "В. Копылова описывает закладку памятника уроженцам Карлука 9 мая 1968. Полными именами названы Павел Семёнович Казанцев, Спиридон Петрович Беляев, Пётр Афанасьевич Беляев."
+    },
+    {
+      "id": "karluk-memorial-newspaper-2015",
+      "kind": "newspaper",
+      "title": "Ангарские огни, №15 (10346), 24.04.2015, с.6: «Это нужно живым»",
+      "url": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Cj%5Cangarskie%2Dogni%5C2015%5Cangarskie%2Dogni%5F2015%5F015%2Epdf&Image_file_mfn=1491691&IMAGE_FILE_DOWNLOAD=1#page=6",
+      "note": "Раиса Татаурова, председатель Совета ветеранов Карлукского МО, перечисляет погибших и вернувшихся. Павел Семёнович и Павел Гаврилович Казанцевы названы среди погибших; Пётр Семёнович и Константин Степанович среди вернувшихся; также названы Беляевы и Мария Степановна Выгузова."
+    },
+    {
+      "id": "karluk-memory-1990-spelling",
+      "kind": "book",
+      "title": "Память, ч.1, 1990, печ. с.280 (PDF285)",
+      "url": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Ckn%5C0006%5C1727157%5Fpamyat%2Dch%2D1%5F1990%2Epdf&Image_file_mfn=656564&IMAGE_FILE_DOWNLOAD=1#page=285",
+      "note": "В разделе Иркутского района: Беляков Спиридон Петрович, Карлук, рядовой, 28.08.1943, с. Миргород, Харьковская обл.; Бешеев Пётр Афанасьевич, Карлук, мл. сержант, 09.02.1944, д. Покорина, Витебская обл. Фамилии различаются с газетами 1968/2015; первичный военный документ не найден."
+    },
+    {
+      "id": "karluk-chapaev-1938",
+      "kind": "newspaper",
+      "title": "Колхозник Восточной Сибири, №10 май 1938, с.30–31",
+      "url": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Cj%5Ckolxoznik%5C1938%5Ckolxoznik%5F1938%5F010%2Epdf&Image_file_mfn=955164&IMAGE_FILE_DOWNLOAD=1#page=35",
+      "note": "Колхоз им. Чапаева в Карлуке, председатель М.Е. Беляев; заведующий М.Г. Беляев; старшая доярка У.И. Беляева, доярка Н.И. Беляева, телятница Е.П. Беляева, ветфельдшер П.А. Беляев. Инициалы не раскрыты, связь с родственниками не установлена."
+    },
+    {
+      "id": "karluk-chapaev-1941-harvest",
+      "kind": "newspaper",
+      "title": "Сталинский путь, №66 (542), 14.08.1941, с.2 «День ударника»",
+      "url": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Cj%5Cstalput%5C1941%5Cstalput%5F1941%5F066%2Epdf&Image_file_mfn=1560990&IMAGE_FILE_DOWNLOAD=1#page=2",
+      "note": "Карлук, артель им. Чапаева; А.П. Беляева, Е.С. Беляева, пожилой колхозник И.И. Беляев, автор Е. Беляев (учётчик труда). Полные имена не установлены."
+    },
+    {
+      "id": "karluk-school-1941-labor",
+      "kind": "newspaper",
+      "title": "Восточно-Сибирская правда, №182, 03.08.1941, с.2 «Активная общественница»",
+      "url": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Cj%5Cvsibpr%5C1941%5Cvsibpr%5F1941%5F182%2Epdf&Image_file_mfn=1600973&IMAGE_FILE_DOWNLOAD=1#page=2",
+      "note": "Учитель Карлукской школы Клавдия Фёдоровна Гончарова и ученики Василий Беляев (60 трудодней), Пётр Беляев (32 трудодня). Отчества не указаны."
     }
   ]
 }
