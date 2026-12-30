@@ -1,7 +1,7 @@
 {
   "version": 1,
   "rootId": "kirill",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "persons": [
     {
       "id": "kristina",
@@ -6209,7 +6209,9 @@
         "karluk-belyaev-confession-1903",
         "karluk-stefan-birth-1887",
         "karluk-stefan-anna-marriage-1922",
-        "karluk-stefan-anna-marriage-1922-duplicate"
+        "karluk-stefan-anna-marriage-1922-duplicate",
+        "karluk-vyguzova-ao-1998",
+        "karluk-vyguzova-ao-1996"
       ],
       "facts": [
         {
@@ -6226,6 +6228,16 @@
           "evidence": [
             "karluk-stefan-anna-marriage-1922",
             "karluk-stefan-anna-marriage-1922-duplicate"
+          ]
+        },
+        {
+          "label": "Вероятное позднее свидетельство об отце Марии Степановны",
+          "value": "В очерках 1996 и 1998 годов Мария Степановна Выгузова (Беляева), родившаяся в 1924 в Карлуке, названа дочерью Степана Ильича Беляева, умершего в 1941. Поэтому её отец весьма вероятно совпадает с Стефаном Ильичем из документов 1887–1922. Прямое тождество и материнство Анны не доказаны.",
+          "evidence": [
+            "karluk-vyguzova-ao-1998",
+            "karluk-vyguzova-ao-1996",
+            "karluk-stefan-birth-1887",
+            "karluk-stefan-anna-marriage-1922"
           ]
         }
       ],
@@ -21255,7 +21267,7 @@
         },
         {
           "label": "Профессия и награда в Хоготовской МТС, 1957",
-          "value": "В опубликованном именном списке награждённых за освоение целинных земель, решение №237 от29.04.1957, под №157 указан Никонов Михаил Михайлович, кузнец Хоготовской МТС. Полное ФИО и район совпадают с семейными сведениями, возможный возраст28. Сильное независимое соответствие.",
+          "value": "В именном списке награждённых медалью «За освоение целинных земель», решение №237 от 29.04.1957, под №157 указан Никонов Михаил Михайлович, кузнец Хоготовской МТС. Архивная ссылка публикации: ОГКУ ГАИО, Усть-Ордынский филиал, ф. Р-64, оп. 1, д. 143, л. 8–64. Совпадают ФИО и место; тождество высоковероятно, но год рождения отсутствует. Подлинный архивный лист не просмотрен.",
           "evidence": [
             "family-irina-nikonov-kopylov-20261227",
             "nikonov-mikhail-mikhailovich-award-1957"
@@ -21298,6 +21310,13 @@
           "src": "docs/nikonov-mikhail-1979-election.png",
           "sourceUrl": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Z21ID=MTgyMlU1UzYzNVQwRThHNjEy&Image_file_name=%5Cpdf%5Cj%5Cznlen%5C1979%5Cznlen%5F1979%5F154%2D155%2Epdf&Image_file_mfn=2641892&IMAGE_FILE_DOWNLOAD=1",
           "caption": "Никонов Михаил Михайлович назван членом окружной избирательной комиссии №32 от Хоготовского дорожного участка. Совпадение ФИО и местности сильное, но год рождения отсутствует; вероятная идентификация, не установленный факт о карьере.",
+          "kind": "scan"
+        },
+        {
+          "title": "Никонов М.М. · медаль «За освоение целинных земель», 1957",
+          "src": "docs/nikonov-1957-medal-extract.png",
+          "sourceUrl": "https://elpamayat.ru/1950-е-годы/",
+          "caption": "Снимок выдержки открытой районной публикации (НЕ факсимиле архивного дела). Решение №237 от 29.04.1957; №157; ГАИО, Усть-Ордынский филиал, Р-64/1/143, л. 8–64. Вероятное тождество.",
           "kind": "scan"
         }
       ]
@@ -34295,6 +34314,81 @@
         "family-irina-martyshenko-descendants-20261229"
       ],
       "confidence": "low"
+    },
+    {
+      "id": "karluk-maria-stepanovna-vyguzova-1924",
+      "name": "Мария Степановна Выгузова (Беляева)",
+      "aliases": [
+        "Мария Степановна Беляева",
+        "Мария Беляева"
+      ],
+      "branch": "paternal",
+      "birth": "1924",
+      "death": "16.02.1998",
+      "role": "Карлук · ветеран войны и труда",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родилась в Карлуке в 1924 году. В 1939 окончила семилетнюю школу, поступила в училище с намерением стать библиотекарем. После смерти отца Степана Ильича Беляева в 1941 вернулась в Карлук, работала в колхозе им. Чапаева учётчицей, затем счетоводом. В августе 1943 призвана Иркутским райвоенкоматом; после подготовки служила старшим сержантом, поваром. Демобилизована в 1945, вернулась в Карлук и работала на ферме. Умерла 16 февраля 1998, похоронена в Карлуке. Биография и портрет опубликованы в районной газете, дата смерти подтверждена Книгой памяти. Вероятно, её отец — Стефан Ильич Беляев из архивной семьи Карлука; прямой акт рождения Марии пока не найден, мать по документам не установлена.",
+      "evidence": [
+        "karluk-vyguzova-ao-1998",
+        "karluk-vyguzova-ao-1996",
+        "karluk-vyguzova-memory-2000",
+        "karluk-stefan-birth-1887",
+        "karluk-stefan-anna-marriage-1922",
+        "karluk-stefan-anna-marriage-1922-duplicate",
+        "karluk-belyaev-confession-1903"
+      ],
+      "archiveCandidateGroup": "karluk_belyaev",
+      "displayAsMainFamily": true,
+      "facts": [
+        {
+          "label": "Отец по газетным очеркам",
+          "value": "Степан Ильич Беляев, умер в 1941. Точно назван в газетах 1996 и 1998. Вероятно совпадает с архивным Стефаном Ильичем (Карлук, метрика 1887; брак 1922), но год рождения дочери не подтверждён актом. Мать не установлена.",
+          "evidence": [
+            "karluk-vyguzova-ao-1998",
+            "karluk-vyguzova-ao-1996",
+            "karluk-stefan-birth-1887",
+            "karluk-stefan-anna-marriage-1922"
+          ]
+        },
+        {
+          "label": "Военная служба и труд",
+          "value": "Август 1943–1945: служба после подготовки, звание старшего сержанта, повар. До войны и после возвращения работала в Карлуке, в том числе в колхозе им. Чапаева и на ферме.",
+          "evidence": [
+            "karluk-vyguzova-ao-1998"
+          ]
+        },
+        {
+          "label": "Книга памяти и захоронение",
+          "value": "В томе 10 (2000), печатная с.275: 1924 г.р., Иркутский РВК, умерла 16.02.1998, с. Карлук.",
+          "evidence": [
+            "karluk-vyguzova-memory-2000"
+          ]
+        }
+      ],
+      "documents": [
+        {
+          "title": "Мария Степановна Выгузова · портрет 1998",
+          "src": "docs/maria-stepanovna-vyguzova-1998-portrait.png",
+          "sourceUrl": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Cj%5Cangarskie%2Dogni%5C1998%5Cangarskie%2Dogni%5F1998%5F006%2Epdf&Image_file_mfn=964289&IMAGE_FILE_DOWNLOAD=1#page=2",
+          "caption": "Опубликованная архивная газетная фотография из очерка Б. Шепелева, «Ангарские огни» №6, 13.02.1998, с.2.",
+          "kind": "portrait"
+        },
+        {
+          "title": "Ангарские огни №6, 13.02.1998, с.2 · биографическая выдержка",
+          "src": "docs/maria-stepanovna-vyguzova-1998-article-extract.png",
+          "sourceUrl": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Cj%5Cangarskie%2Dogni%5C1998%5Cangarskie%2Dogni%5F1998%5F006%2Epdf&Image_file_mfn=964289&IMAGE_FILE_DOWNLOAD=1#page=2",
+          "caption": "Фрагмент опубликованной статьи: рождение, отец, учёба, работа и военная служба.",
+          "kind": "scan"
+        },
+        {
+          "title": "Книга памяти, ч.10, 2000, с.275 · Мария Выгузова",
+          "src": "docs/maria-stepanovna-vyguzova-memory-2000.jpg",
+          "sourceUrl": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Ckn%5C0019%5C1630005%5Fpamyat%2Dch%2D10%5F2000%2Epdf&Image_file_mfn=908824&IMAGE_FILE_DOWNLOAD=1#page=279",
+          "caption": "Фрагмент открытого издания: год рождения, РВК, дата смерти и место погребения.",
+          "kind": "scan"
+        }
+      ]
     }
   ],
   "relationships": [
@@ -50830,6 +50924,24 @@
       "evidence": [
         "family-irina-martyshenko-descendants-20261229"
       ]
+    },
+    {
+      "from": "karluk-stefan-belyaev",
+      "to": "karluk-maria-stepanovna-vyguzova-1924",
+      "type": "parent",
+      "status": "hypothesis",
+      "confidence": "high",
+      "visualDash": true,
+      "origin": "archive_record",
+      "evidence": [
+        "karluk-vyguzova-ao-1998",
+        "karluk-vyguzova-ao-1996",
+        "karluk-belyaev-confession-1903",
+        "karluk-stefan-birth-1887",
+        "karluk-stefan-anna-marriage-1922",
+        "karluk-stefan-anna-marriage-1922-duplicate"
+      ],
+      "label": "Вероятное тождество отца, названного газетами: Степан Ильич Беляев из Карлука; прямой акт рождения Марии не найден."
     }
   ],
   "evidence": [
@@ -56135,7 +56247,7 @@
       "kind": "web",
       "title": "Решение Иркутского облисполкома №237 от 29.04.1957 · Никонов Михаил Михайлович",
       "url": "https://elpamayat.ru/1950-е-годы/",
-      "note": "В районной исторической публикации воспроизведён перечень 324 работников Баяндаевского района, удостоенных медали «За освоение целинных земель». Решение №237 от29.04.1957: №157 «Никонов Михаил Михайлович, кузнец Хоготовской МТС». Совпадают точное полное имя, район и правдоподобный возраст по свидетельству бабушки (1929). Очень сильное соответствие; независимая публикация не содержит даты рождения или супруги, оригинал решения ещё не просмотрен."
+      "note": "В публикации «Электронная память Баяндаевского района», раздел «1950-е годы», позиция №157 списка награждённых медалью «За освоение целинных земель»: Никонов Михаил Михайлович, кузнец Хоготовской МТС. Указана ссылка на ОГКУ ГАИО, Усть-Ордынский филиал, ф. Р-64, оп. 1, д. 143, л. 8–64. Совпадают точное ФИО и местность; вероятное тождество, поскольку в списке нет года рождения. Подлинник архивного дела не просмотрен."
     },
     {
       "id": "family-kopylov-siblings-20261227",
@@ -58498,6 +58610,27 @@
       "title": "Ленинская правда №5, 14.01.1960, с.2–3 · итоги 1959",
       "url": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Z21ID=MTYyMlUzUzczNVQ2RTVHNzE3&Image_file_name=%5Cpdf%5Cj%5Cleninpr1%5C1960%5Cleninpr1%5F1960%5F005%2Epdf&Image_file_mfn=2254334&IMAGE_FILE_DOWNLOAD=1",
       "note": "Мартышенко А. П., 2384 л на корову, третья в колхозе имени XIX партсъезда. Возможно Александра, учитывая работу дояркой в том же колхозе; только инициалы, тождество не установлено."
+    },
+    {
+      "id": "karluk-vyguzova-ao-1998",
+      "kind": "web",
+      "title": "Ангарские огни №6, 13.02.1998, с.2 · Её величество – женщина",
+      "url": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Cj%5Cangarskie%2Dogni%5C1998%5Cangarskie%2Dogni%5F1998%5F006%2Epdf&Image_file_mfn=964289&IMAGE_FILE_DOWNLOAD=1#page=2",
+      "note": "Очерк Б. Шепелева и авторский портрет Марии Степановны Выгузовой (урождённой Беляевой). В статье названы рождение в Карлуке в 1924, отец Степан Ильич Беляев (умер в 1941), учёба, работа, служба в 1943–1945 и послевоенная жизнь."
+    },
+    {
+      "id": "karluk-vyguzova-ao-1996",
+      "kind": "web",
+      "title": "Ангарские огни №13, 29.03.1996, с.8 · Мария Степановна Выгузова",
+      "url": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Cj%5Cangarskie%2Dogni%5C1996%5Cangarskie%2Dogni%5F1996%5F013%2Epdf&Image_file_mfn=964208&IMAGE_FILE_DOWNLOAD=1#page=8",
+      "note": "Более ранняя газетная публикация о той же Марии Степановне Выгузовой; повторно подтверждает сведения об отце Степане Ильиче Беляеве. Не независимая архивная запись о её рождении."
+    },
+    {
+      "id": "karluk-vyguzova-memory-2000",
+      "kind": "web",
+      "title": "Память, ч.10, Иркутск, 2000, печатная с.275 (PDF с.279)",
+      "url": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Ckn%5C0019%5C1630005%5Fpamyat%2Dch%2D10%5F2000%2Epdf&Image_file_mfn=908824&IMAGE_FILE_DOWNLOAD=1#page=279",
+      "note": "Составитель П. Ф. Московских. Выгузова Мария Степановна, 1924 г.р., Иркутский РВК, умерла 16.02.1998, место погребения с. Карлук."
     }
   ]
 }
