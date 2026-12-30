@@ -39208,6 +39208,400 @@
       "aliases": [
         "Евдокия Киприанова"
       ]
+    },
+    {
+      "id": "v182-kornilov-timofey-kiprianovich",
+      "name": "Тимофей Киприанович Корнилов",
+      "role": "Аргунская · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Крестьянин Аргунского селения. Жена Ирина Ильина; подтверждены дети Константин (1832), Козма (1852), Николай (1858). Крестным Козмы был Киприан Никитин Корнилов, а крестной Константина — его дочь Евдокия. Возможно родство, но прямое указание отца Тимофея отсутствует; ветви не соединены.",
+      "researchGroup": "historical_manzurka_candidates",
+      "archiveCandidateGroup": "archive_kornilov_timofey_irina_argunskaya",
+      "evidence": [
+        "v181-kornilov-kiprian-daughter1832",
+        "v182-kornilov-kozma-birth1852",
+        "v182-kornilov-nikolay-birth1858",
+        "v181-manzurka-1832-header",
+        "v181-kornilov-kiprian-spouse1831"
+      ]
+    },
+    {
+      "id": "v182-kornilova-irina-ilinichna",
+      "name": "Ирина Ильинична Корнилова",
+      "role": "Аргунская · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Законная жена крестьянина Тимофея Киприанова Корнилова, мать трех документированных детей. Девичья фамилия не установлена.",
+      "researchGroup": "historical_manzurka_candidates",
+      "archiveCandidateGroup": "archive_kornilov_timofey_irina_argunskaya",
+      "evidence": [
+        "v181-kornilov-kiprian-daughter1832",
+        "v182-kornilov-kozma-birth1852",
+        "v182-kornilov-nikolay-birth1858",
+        "v181-manzurka-1832-header",
+        "v181-kornilov-kiprian-spouse1831"
+      ]
+    },
+    {
+      "id": "v182-kornilov-konstantin-timofeyevich-1832",
+      "name": "Константин Тимофеевич Корнилов",
+      "role": "Аргунская · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Сын Тимофея Киприанова Корнилова и Ирины Ильиной. Восприемница — Евдокия Киприановна Корнилова. Родился 14.05.1832 ст.ст., крещён 18.05.",
+      "researchGroup": "historical_manzurka_candidates",
+      "archiveCandidateGroup": "archive_kornilov_timofey_irina_argunskaya",
+      "evidence": [
+        "v181-kornilov-kiprian-daughter1832",
+        "v181-manzurka-1832-header"
+      ],
+      "birth": "26.05.1832",
+      "dateNote": "14.05.1832 ст.ст. = 26.05.1832 н.ст."
+    },
+    {
+      "id": "v182-kornilov-kozma-timofeyevich-1852",
+      "name": "Козма Тимофеевич Корнилов",
+      "role": "Аргунская · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Сын Тимофея и Ирины; род. 11.10.1852 ст.ст., крещ.12.10. Крёстные Киприан Никитин и Марфа Ильина Копылова. Их родство не указано.",
+      "researchGroup": "historical_manzurka_candidates",
+      "archiveCandidateGroup": "archive_kornilov_timofey_irina_argunskaya",
+      "evidence": [
+        "v182-kornilov-kozma-birth1852"
+      ],
+      "birth": "23.10.1852",
+      "dateNote": "11.10.1852 ст.ст. = 23.10.1852 н.ст."
+    },
+    {
+      "id": "v182-kornilov-nikolay-timofeyevich-1858",
+      "name": "Николай Тимофеевич Корнилов",
+      "role": "Аргунская · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Сын Тимофея и Ирины; род. 29.04.1858 ст.ст., крещ.30.04. Аргунская.",
+      "researchGroup": "historical_manzurka_candidates",
+      "archiveCandidateGroup": "archive_kornilov_timofey_irina_argunskaya",
+      "evidence": [
+        "v182-kornilov-nikolay-birth1858"
+      ],
+      "birth": "11.05.1858",
+      "dateNote": "29.04.1858 ст.ст. = 11.05.1858 н.ст."
+    },
+    {
+      "id": "bayanday-parfemenko-parfen-saveliev",
+      "name": "Парфен (Парфений) Савельевич Парфеменко",
+      "birth": "",
+      "dateNote": "",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_bayanday_parfemenko_archive",
+      "bio": "Крестьянин Васильевского участка, в 1914 прямо назван переселенцем. Отец Наталии1913, восприемник Параскевы1914 и Матроны1916 Арсеньевых Мартиненок. Участвует в брачных актах 1916 (Мончик и Симеон Парфеменко), вероятно и 1918 (вариант Порфеменко), где также засвидетельствован Евфимий Павлюченко. Степень родства этих лиц не указана; приписка неизвестна. Не отождествлять с Парфением Саввиным 1916 без доказательства.",
+      "evidence": [
+        "v182-bayanday-parfemenko-natalia1913",
+        "bayanday-1914-44-paraskeva",
+        "bayanday-1916-18-martinenko",
+        "v182-bayanday-monchik-marriage1916",
+        "v182-bayanday-semen-parfemenko-marriage1916",
+        "v182-bayanday-pavlyuchenko-witness1918"
+      ]
+    },
+    {
+      "id": "bayanday-parfemenko-mariamna-simeonova",
+      "name": "Мариамна Симеоновна Парфеменко",
+      "birth": "",
+      "dateNote": "",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_bayanday_parfemenko_archive",
+      "bio": "Законная жена Парфена Савелиева и мать Наталии1913, Васильевский участок. Не отождествлять автоматически с Марией Симеоновой 1916.",
+      "evidence": [
+        "v182-bayanday-parfemenko-natalia1913"
+      ]
+    },
+    {
+      "id": "bayanday-parfemenko-natalia-1913",
+      "name": "Наталия Парфеновна Парфеменко",
+      "birth": "17.08.1913",
+      "dateNote": "Старый стиль (30.08.1913 н.ст.), крещена 18.08 ст.ст.",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_bayanday_parfemenko_archive",
+      "bio": "Родилась в семье Парфена Савелиева Парфеменко и Мариамны Симеоновой в Васильевском участке.",
+      "evidence": [
+        "v182-bayanday-parfemenko-natalia1913"
+      ]
+    },
+    {
+      "id": "bayanday-semen-parfemenko-saveliev",
+      "name": "Симеон Савельевич Парфеменко",
+      "birth": "ок. 1897–1898",
+      "dateNote": "",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_bayanday_semen_parfemenko_archive",
+      "bio": "На первом браке 9 мая 1916 18 лет, Васильевский участок. Поручитель Парфений Савелов Парфеменко; родство не указано. Со стороны невесты поручитель Леонтий Феодотов Мартиненко.",
+      "evidence": [
+        "v182-bayanday-semen-parfemenko-marriage1916"
+      ]
+    },
+    {
+      "id": "bayanday-sigklitikia-prikhodkina",
+      "name": "Сигклитикия Николаевна Приходькина",
+      "birth": "ок. 1898–1899",
+      "dateNote": "",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_bayanday_semen_parfemenko_archive",
+      "bio": "Дочь крестьянина, Шаманский участок, 17 лет в первом браке с Симеоном Парфеменко.",
+      "evidence": [
+        "v182-bayanday-semen-parfemenko-marriage1916"
+      ]
+    },
+    {
+      "id": "bayanday-ioann-monchik",
+      "name": "Иоанн Иулианович Мончик",
+      "birth": "ок. 1896–1897",
+      "dateNote": "",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_bayanday_monchik_archive",
+      "bio": "Крестьянин Васильевского участка, 19 лет при первом браке с Параскевой Селедцовой.",
+      "evidence": [
+        "v182-bayanday-monchik-marriage1916"
+      ]
+    },
+    {
+      "id": "bayanday-paraskeva-seledtsova",
+      "name": "Параскева Даниловна Селедцова",
+      "birth": "ок. 1893–1894",
+      "dateNote": "",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_bayanday_monchik_archive",
+      "bio": "Дочь крестьянина Васильевского участка, 22 года при браке с Иоанном Мончика. В 1913 восприемница Наталии Парфеменко.",
+      "evidence": [
+        "v182-bayanday-monchik-marriage1916",
+        "v182-bayanday-parfemenko-natalia1913"
+      ]
+    },
+    {
+      "id": "bayanday-pavlyuchenko-evfimiy-vlasov",
+      "name": "Евфимий Власович Павлюченко",
+      "birth": "ок. 1896–1897",
+      "dateNote": "",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_bayanday_pavlyuchenko_archive",
+      "bio": "Гражданин Толстовского участка. В 1918 поручитель на браке Маркова и Макаровой. При первом браке 5 ноября 1918 21 год, поручитель Яков Иоаннов Белодед из Полтавской губернии, Переяславского уезда и волости, деревни Карань. Приписка Белодеда не доказывает происхождение Павлюченко. Связь с основной ветвью Мартышенко не установлена.",
+      "evidence": [
+        "v182-bayanday-pavlyuchenko-witness1918",
+        "v182-bayanday-pavlyuchenko-marriage1918"
+      ]
+    },
+    {
+      "id": "bayanday-anna-sengota",
+      "name": "Анна Фоминична Сенгота",
+      "birth": "ок. 1898–1899",
+      "dateNote": "",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_bayanday_pavlyuchenko_archive",
+      "bio": "Гражданка-девица Пономаревского участка Новониколаевской волости, 19 лет при первом браке 5 ноября 1918 с Евфимием Павлюченко.",
+      "evidence": [
+        "v182-bayanday-pavlyuchenko-marriage1918"
+      ]
+    },
+    {
+      "id": "v182-khogot-kopylov-mikhail-alekseevich",
+      "name": "Михаил Алексеевич Копылов",
+      "birth": "",
+      "role": "Архивный свидетель",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_kopylov_khogot_mikhail_archive",
+      "bio": "Крёстный в Хоготовском приходе в 1916; в 1918 гражданин села Хогота и восприемник Наталии Борисовны Копыловой. Совпадение имени и прихода поддерживает отождествление двух упоминаний, но его родители, супруга и дети не установлены. Связь с Валентином Михайловичем Копыловым не доказана.",
+      "evidence": [
+        "v182-khogot-kopylov-mikhail-godfather1916",
+        "khogot-1918-11"
+      ]
+    },
+    {
+      "id": "v182-kuret-kopylov-mikhail-alekseevich",
+      "name": "Михаил Алексеевич Копылов",
+      "birth": "",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_kopylov_kuret_mikhail_archive",
+      "bio": "Крестьянин деревни Куретской. В 1902 назван отцом Иакова, законная жена Наталия Логинова. В 1902 умерла дочь Хиония, мать не названа; в 1904 умер сын Яков. Не отождествлён с одноимённым хоготовским свидетелем и основной семьёй.",
+      "evidence": [
+        "v182-kuret-kopylov-yakov-birth1902",
+        "v182-kuret-kopylov-yakov-death1904",
+        "v182-kuret-kopylova-khionia-death1902"
+      ]
+    },
+    {
+      "id": "v182-kuret-kopylova-natalia-loginovna",
+      "name": "Наталия Логиновна Копылова",
+      "birth": "",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_kopylov_kuret_mikhail_archive",
+      "bio": "Законная жена Михаила Алексеева Копылова, мать Иакова (1902). Девичья фамилия неизвестна. Материнство Хионии не установлено.",
+      "evidence": [
+        "v182-kuret-kopylov-yakov-birth1902"
+      ]
+    },
+    {
+      "id": "v182-kuret-kopylov-yakov1902",
+      "name": "Иаков Михайлович Копылов",
+      "birth": "05.01.1903",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_kopylov_kuret_mikhail_archive",
+      "bio": "Сын Михаила Алексеева и Наталии Логиновой; род. 23.12.1902 ст.ст., крещ.24.12. В 1904 умер в возрасте 1½ года, место и имя отца совпадают.",
+      "evidence": [
+        "v182-kuret-kopylov-yakov-birth1902",
+        "v182-kuret-kopylov-yakov-death1904"
+      ],
+      "death": "10.09.1904",
+      "dateNote": "Рождение 23.12.1902 ст.ст. = 05.01.1903 н.ст.; смерть 28.08.1904 ст.ст., погребение 30.08."
+    },
+    {
+      "id": "v182-kuret-kopylova-khionia1899",
+      "name": "Хиония Михайловна Копылова",
+      "birth": "ок. 1899–1900",
+      "role": "Участник архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "historical_kopylov_kuret_mikhail_archive",
+      "bio": "Дочь крестьянина Михаила Алексеева Копылова из Куретской, умерла 29.05.1902 ст.ст. в возрасте 2½ года. Мать не названа.",
+      "evidence": [
+        "v182-kuret-kopylova-khionia-death1902"
+      ],
+      "death": "11.06.1902",
+      "dateNote": "Смерть 29.05.1902 ст.ст. = 11.06.1902 н.ст., погребение 30.05."
+    },
+    {
+      "id": "v182-kazakov-arkhip-vasilievich",
+      "name": "Архип Васильевич Казаков",
+      "role": "Лыловская слобода • архивная семья Казаковых",
+      "branch": "unknown",
+      "researchGroup": "historical_lylovskaya_kazakov_arkhip_daria",
+      "archiveCandidateGroup": "historical_lylovskaya_kazakov_arkhip_daria",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Крестьянин Лыловской слободы; документально назван отцом Илии, Гавриила, Мариамны и Ферапонта. Его родители пока не установлены.",
+      "evidence": [
+        "v182-kazakov-ilya-birth1832",
+        "v182-kazakov-ilya-death1832",
+        "v182-kazakov-gavriil-birth1838",
+        "v182-kazakov-gavriil-death1838",
+        "v182-kazakov-ferapont-death1844",
+        "v182-kazakov-mariamna-birth1849"
+      ]
+    },
+    {
+      "id": "v182-kazakov-daria-fedorovna",
+      "name": "Дария Фёдоровна Казакова",
+      "role": "Лыловская слобода • архивная семья Казаковых",
+      "branch": "unknown",
+      "researchGroup": "historical_lylovskaya_kazakov_arkhip_daria",
+      "archiveCandidateGroup": "historical_lylovskaya_kazakov_arkhip_daria",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Законная жена Архипа Васильевича; названная мать Илии, Гавриила и Мариамны. Девичья фамилия и родители не установлены.",
+      "evidence": [
+        "v182-kazakov-ilya-birth1832",
+        "v182-kazakov-gavriil-birth1838",
+        "v182-kazakov-mariamna-birth1849"
+      ]
+    },
+    {
+      "id": "v182-kazakov-ilya1832",
+      "name": "Илия Архипович Казаков",
+      "role": "Лыловская слобода • архивная семья Казаковых",
+      "branch": "unknown",
+      "researchGroup": "historical_lylovskaya_kazakov_arkhip_daria",
+      "archiveCandidateGroup": "historical_lylovskaya_kazakov_arkhip_daria",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родился 13 июля, крещён 16 июля 1832 ст.ст.; умер младенцем 1 августа того же года.",
+      "evidence": [
+        "v182-kazakov-ilya-birth1832",
+        "v182-kazakov-ilya-death1832"
+      ],
+      "birth": "25.07.1832",
+      "death": "13.08.1832",
+      "dateNote": "Даты жизни по новому стилю; исходные даты по старому стилю в описании и источниках."
+    },
+    {
+      "id": "v182-kazakov-gavriil1838",
+      "name": "Гавриил Архипович Казаков",
+      "role": "Лыловская слобода • архивная семья Казаковых",
+      "branch": "unknown",
+      "researchGroup": "historical_lylovskaya_kazakov_arkhip_daria",
+      "archiveCandidateGroup": "historical_lylovskaya_kazakov_arkhip_daria",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родился 20 марта, крещён 21 марта 1838 ст.ст.; умер 2 августа в возрасте около четырёх месяцев.",
+      "evidence": [
+        "v182-kazakov-gavriil-birth1838",
+        "v182-kazakov-gavriil-death1838"
+      ],
+      "birth": "01.04.1838",
+      "death": "14.08.1838",
+      "dateNote": "Даты жизни по новому стилю; исходные даты по старому стилю в описании и источниках."
+    },
+    {
+      "id": "v182-kazakov-ferapont1844",
+      "name": "Ферапонт Архипович Казаков",
+      "role": "Лыловская слобода • архивная семья Казаковых",
+      "branch": "unknown",
+      "researchGroup": "historical_lylovskaya_kazakov_arkhip_daria",
+      "archiveCandidateGroup": "historical_lylovskaya_kazakov_arkhip_daria",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Умер 22 июня 1844 ст.ст.; документ назвал отца, но не мать. Рождение и возраст не установлены.",
+      "evidence": [
+        "v182-kazakov-ferapont-death1844"
+      ],
+      "death": "04.07.1844",
+      "dateNote": "Даты жизни по новому стилю; исходные даты по старому стилю в описании и источниках."
+    },
+    {
+      "id": "v182-kazakov-mariamna1849",
+      "name": "Мариамна Архиповна Казакова",
+      "role": "Лыловская слобода • архивная семья Казаковых",
+      "branch": "unknown",
+      "researchGroup": "historical_lylovskaya_kazakov_arkhip_daria",
+      "archiveCandidateGroup": "historical_lylovskaya_kazakov_arkhip_daria",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родилась 19 февраля, крещена 21 февраля 1849 ст.ст.; дальнейшая биография не установлена.",
+      "evidence": [
+        "v182-kazakov-mariamna-birth1849"
+      ],
+      "birth": "03.03.1849",
+      "dateNote": "Даты жизни по новому стилю; исходные даты по старому стилю в описании и источниках."
     }
   ],
   "relationships": [
@@ -59532,6 +59926,320 @@
       "status": "confirmed",
       "visualDash": false,
       "label": "Отец прямо назван в метрике 1832"
+    },
+    {
+      "from": "v182-kornilov-timofey-kiprianovich",
+      "to": "v182-kornilova-irina-ilinichna",
+      "type": "spouse",
+      "evidence": [
+        "v181-kornilov-kiprian-daughter1832",
+        "v182-kornilov-kozma-birth1852",
+        "v182-kornilov-nikolay-birth1858"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "visualDash": false,
+      "label": "Законная супруга по метрикам детей"
+    },
+    {
+      "from": "v182-kornilov-timofey-kiprianovich",
+      "to": "v182-kornilov-konstantin-timofeyevich-1832",
+      "type": "parent",
+      "evidence": [
+        "v181-kornilov-kiprian-daughter1832",
+        "v181-manzurka-1832-header"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "visualDash": false,
+      "label": "Отец прямо назван в метрике"
+    },
+    {
+      "from": "v182-kornilova-irina-ilinichna",
+      "to": "v182-kornilov-konstantin-timofeyevich-1832",
+      "type": "parent",
+      "evidence": [
+        "v181-kornilov-kiprian-daughter1832",
+        "v181-manzurka-1832-header"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "visualDash": false,
+      "label": "Мать прямо названа в метрике"
+    },
+    {
+      "from": "v182-kornilov-timofey-kiprianovich",
+      "to": "v182-kornilov-kozma-timofeyevich-1852",
+      "type": "parent",
+      "evidence": [
+        "v182-kornilov-kozma-birth1852"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "visualDash": false,
+      "label": "Отец прямо назван в метрике"
+    },
+    {
+      "from": "v182-kornilova-irina-ilinichna",
+      "to": "v182-kornilov-kozma-timofeyevich-1852",
+      "type": "parent",
+      "evidence": [
+        "v182-kornilov-kozma-birth1852"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "visualDash": false,
+      "label": "Мать прямо названа в метрике"
+    },
+    {
+      "from": "v182-kornilov-timofey-kiprianovich",
+      "to": "v182-kornilov-nikolay-timofeyevich-1858",
+      "type": "parent",
+      "evidence": [
+        "v182-kornilov-nikolay-birth1858"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "visualDash": false,
+      "label": "Отец прямо назван в метрике"
+    },
+    {
+      "from": "v182-kornilova-irina-ilinichna",
+      "to": "v182-kornilov-nikolay-timofeyevich-1858",
+      "type": "parent",
+      "evidence": [
+        "v182-kornilov-nikolay-birth1858"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "visualDash": false,
+      "label": "Мать прямо названа в метрике"
+    },
+    {
+      "from": "bayanday-parfemenko-parfen-saveliev",
+      "to": "bayanday-parfemenko-mariamna-simeonova",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v182-bayanday-parfemenko-natalia1913"
+      ]
+    },
+    {
+      "from": "bayanday-parfemenko-parfen-saveliev",
+      "to": "bayanday-parfemenko-natalia-1913",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v182-bayanday-parfemenko-natalia1913"
+      ]
+    },
+    {
+      "from": "bayanday-parfemenko-mariamna-simeonova",
+      "to": "bayanday-parfemenko-natalia-1913",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v182-bayanday-parfemenko-natalia1913"
+      ]
+    },
+    {
+      "from": "bayanday-semen-parfemenko-saveliev",
+      "to": "bayanday-sigklitikia-prikhodkina",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v182-bayanday-semen-parfemenko-marriage1916"
+      ]
+    },
+    {
+      "from": "bayanday-ioann-monchik",
+      "to": "bayanday-paraskeva-seledtsova",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v182-bayanday-monchik-marriage1916"
+      ]
+    },
+    {
+      "from": "bayanday-pavlyuchenko-evfimiy-vlasov",
+      "to": "bayanday-anna-sengota",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v182-bayanday-pavlyuchenko-marriage1918"
+      ]
+    },
+    {
+      "from": "v182-kuret-kopylov-mikhail-alekseevich",
+      "to": "v182-kuret-kopylova-natalia-loginovna",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v182-kuret-kopylov-yakov-birth1902"
+      ]
+    },
+    {
+      "from": "v182-kuret-kopylov-mikhail-alekseevich",
+      "to": "v182-kuret-kopylov-yakov1902",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v182-kuret-kopylov-yakov-birth1902",
+        "v182-kuret-kopylov-yakov-death1904"
+      ]
+    },
+    {
+      "from": "v182-kuret-kopylova-natalia-loginovna",
+      "to": "v182-kuret-kopylov-yakov1902",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v182-kuret-kopylov-yakov-birth1902"
+      ]
+    },
+    {
+      "from": "v182-kuret-kopylov-mikhail-alekseevich",
+      "to": "v182-kuret-kopylova-khionia1899",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "v182-kuret-kopylova-khionia-death1902"
+      ]
+    },
+    {
+      "from": "v182-kazakov-arkhip-vasilievich",
+      "to": "v182-kazakov-daria-fedorovna",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v182-kazakov-ilya-birth1832",
+        "v182-kazakov-gavriil-birth1838",
+        "v182-kazakov-mariamna-birth1849"
+      ],
+      "label": "Родственная роль прямо указана в метрической записи."
+    },
+    {
+      "from": "v182-kazakov-arkhip-vasilievich",
+      "to": "v182-kazakov-ilya1832",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v182-kazakov-ilya-birth1832"
+      ],
+      "label": "Родственная роль прямо указана в метрической записи."
+    },
+    {
+      "from": "v182-kazakov-daria-fedorovna",
+      "to": "v182-kazakov-ilya1832",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v182-kazakov-ilya-birth1832"
+      ],
+      "label": "Родственная роль прямо указана в метрической записи."
+    },
+    {
+      "from": "v182-kazakov-arkhip-vasilievich",
+      "to": "v182-kazakov-gavriil1838",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v182-kazakov-gavriil-birth1838"
+      ],
+      "label": "Родственная роль прямо указана в метрической записи."
+    },
+    {
+      "from": "v182-kazakov-daria-fedorovna",
+      "to": "v182-kazakov-gavriil1838",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v182-kazakov-gavriil-birth1838"
+      ],
+      "label": "Родственная роль прямо указана в метрической записи."
+    },
+    {
+      "from": "v182-kazakov-arkhip-vasilievich",
+      "to": "v182-kazakov-ferapont1844",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v182-kazakov-ferapont-death1844"
+      ],
+      "label": "Родственная роль прямо указана в метрической записи."
+    },
+    {
+      "from": "v182-kazakov-arkhip-vasilievich",
+      "to": "v182-kazakov-mariamna1849",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v182-kazakov-mariamna-birth1849"
+      ],
+      "label": "Родственная роль прямо указана в метрической записи."
+    },
+    {
+      "from": "v182-kazakov-daria-fedorovna",
+      "to": "v182-kazakov-mariamna1849",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v182-kazakov-mariamna-birth1849"
+      ],
+      "label": "Родственная роль прямо указана в метрической записи."
     }
   ],
   "evidence": [
@@ -67742,7 +68450,7 @@
       "kind": "archive",
       "title": "ГАИО 1918, 50/8/1308, скан 11",
       "url": "https://ya.ru/archive/catalog/78fe9ffe-c730-4f2f-853c-65870434b778/11",
-      "note": "Наталия 14/29 августа; Борис Фёдорович Копылов и Анна Павловна, Хогот."
+      "note": "Наталия 14/29 августа; Борис Фёдорович Копылов и Анна Павловна, Хогот. Восприемники: гражданин села Хогота Михаил Алексеев Копылов и гражданка Афанасия Александрова Копылова. Родство не названо; оригинал просмотрен."
     },
     {
       "id": "v169-gano-4415-georgiy-pershin-1909",
@@ -68702,6 +69410,125 @@
       "url": "https://ya.ru/archive/catalog/024535f1-33eb-4ffe-9614-523b91c7d795/589",
       "note": "В печатном заголовке визуально читается «на 1832-й год»; OCR ошибочно распознал 1852. Рождения декабря1831 внесены в январь1832, поэтому дата последующего мая относится к 1832.",
       "kind": "archive"
+    },
+    {
+      "id": "v182-kornilov-kozma-birth1852",
+      "title": "ГАИО 50/3/713, скан 203 №87: рождение Козмы (1852)",
+      "url": "https://ya.ru/archive/catalog/510b6490-1ced-475b-8303-e0425b8d53a4/203",
+      "note": "В октябре 1852, №87, род. 11.10 ст.ст., крещ.12.10, Козма. Аргунской крестьянин Тимофей Киприанов Корнилов и законная жена его Ирина Ильина, православные. Восприемники: крестьянин Киприан Никитин Корнилов и крестьянская жена Марфа Ильина Копылова. Оригинал визуально прочитан; родство восприемников не указано.",
+      "kind": "archive"
+    },
+    {
+      "id": "v182-kornilov-nikolay-birth1858",
+      "title": "ГАИО 50/3/798, скан 238: рождение Николая (1858)",
+      "url": "https://ya.ru/archive/catalog/2c45d8cf-d1f2-4a22-859f-7e74d52b89dd/238",
+      "note": "29.04.1858 ст.ст., крещ.30.04; Николай, родители: крестьянин Аргунского села Тимофей Киприанов Корнилов и законная жена Ирина Ильина, православные. Оригинал визуально прочитан. Восприемники священник Георгий Алексеев Сотников и дочь его Мария Георгиева.",
+      "kind": "archive"
+    },
+    {
+      "id": "v182-bayanday-parfemenko-natalia1913",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1238, скан25, жен. №29 — Наталия Парфеменко, 1913",
+      "url": "https://ya.ru/archive/catalog/9fb0bfde-0ec9-4473-ad26-30722061e95e/25",
+      "note": "Рождение 17.08.1913 ст.ст. (30.08 н.ст.), крещение 18.08 ст.ст. Родители: Парфен Савелиев Парфеменко и законная жена Мариамна Симеонова, крестьяне Васильевского участка. Восприемники: Евфимий Георгиев Коваленков и Параскева Данилова Селедцова. Оригинал визуально прочитан."
+    },
+    {
+      "id": "v182-bayanday-monchik-marriage1916",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1286, скан47, №1 — брак Мончик и Селедцовой, 1916",
+      "url": "https://ya.ru/archive/catalog/830f17f5-de67-41c2-96ea-3cbe25bc0f6c/47",
+      "note": "17 января 1916 ст.ст. (30 января н.ст.). Иоанн Иулианов Мончик19 и Параскева Данилова Селедцова22, оба Васильевский участок и первые браки. Поручители: Парфений Савелиев Парфеменко, Евфимий Георгиев Коваленков, Андрей Филиппов Брычков из Толстовского участка и Онуфрий Георгиев Коваленков. Родство поручителей не указано. Оригинал прочитан."
+    },
+    {
+      "id": "v182-bayanday-semen-parfemenko-marriage1916",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1286, скан52, №10 — брак Симеона Парфеменко, 1916",
+      "url": "https://ya.ru/archive/catalog/830f17f5-de67-41c2-96ea-3cbe25bc0f6c/52",
+      "note": "9 мая 1916 ст.ст. (22 мая н.ст.). Симеон Савелов Парфеменко18, Васильевский участок и Сигклитикия Николаева Приходькина17, Шаманский участок, первые браки. Поручители: Парфений Савелов Парфеменко и Павел Евфимиев Богданов; Максим Исидоров Коченков и Леонтий Феодотов Мартиненко. Родство не указано. Оригинал визуально прочитан."
+    },
+    {
+      "id": "v182-bayanday-pavlyuchenko-witness1918",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1310, скан66 — поручители на браке Маркова, 1918",
+      "url": "https://ya.ru/archive/catalog/2f68dbbb-9408-4a6f-8841-de8299c372ce/66",
+      "note": "№21, 18 февраля по книге 1918 (год в OCR ошибочно 1911 — не использовать как точный). Брак Георгия Иоаннова Маркова с Феклой Феодоровой Макаровой. Поручители жениха Евфимий Власов Павлюченко (Толстовский) и Стефан Марков (Шаманский); невесты Парфений Савелиев Порфеменко (вариант чтения) и Онуфрий Георгиев Коваленко, оба Васильевский. Имя-отчество, фамилия, место совпадают с Парфеменко и Коваленковым в 1916 скан47. Это документальное окружение, не указание родства."
+    },
+    {
+      "id": "v182-bayanday-pavlyuchenko-marriage1918",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1310, скан80, №46 — брак Евфимия Павлюченко, 1918",
+      "url": "https://ya.ru/archive/catalog/2f68dbbb-9408-4a6f-8841-de8299c372ce/80",
+      "note": "5 ноября 1918, Евфимий Власов Павлюченко21 из Толстовского участка и Анна Фомина Сенгота19 из Пономаревского участка Новониколаевской волости, первые браки. Поручитель по жениху Яков Иоаннов Белодед, Полтавская губерния, Переяславский уезд и волость, деревня Карань; второй Иаким Дробот из Толстовского участка. Поручители невесты Петр Максимов Сенгота и Дионисий Сильвестров Сенгота. Приписка Полтавская относится к Белодеду, не к Павлюченко. Оригинал прочитан."
+    },
+    {
+      "id": "v182-khogot-kopylov-mikhail-godfather1916",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1285, скан 19, Хоготовский приход, 1916",
+      "url": "https://ya.ru/archive/catalog/54024b15-2989-437e-8221-8625df30e7d4/19",
+      "note": "Николай №20, род.30.11, крещ.14.12 ст.ст.; мать Анастасия Абдулова Зубаренкова. Восприемники крестьянин Михаил Алексеев Копылов и Параскева Иванова Стерхова. Родство не указано. Оригинал просмотрен."
+    },
+    {
+      "id": "v182-kuret-kopylov-yakov-birth1902",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1727, скан 97, Еланцинский Покровский приход, 1902",
+      "url": "https://ya.ru/archive/catalog/2500094e-be1b-4def-8939-d4e5609658bf/97",
+      "note": "Иаков, род.23.12.1902, крещ.24.12 ст.ст.; деревни Куретской крестьянин Михаил Алексеев Копылов и законная жена Наталия Логинова. Оригинал просмотрен."
+    },
+    {
+      "id": "v182-kuret-kopylov-yakov-death1904",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1730, скан 51, Еланцинский Покровский приход, 1904",
+      "url": "https://ya.ru/archive/catalog/00c82bf0-372e-49d7-9d53-faff6a5bbc5d/51",
+      "note": "№12 муж., умер28.08, погр.30.08.1904 ст.ст.; деревни Куретской крестьянина Михаила Алексеева Копылова младенец, сын Яков, 1½ года. Оригинал просмотрен."
+    },
+    {
+      "id": "v182-kuret-kopylova-khionia-death1902",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1730, скан 22, Еланцинский Покровский приход, 1902",
+      "url": "https://ya.ru/archive/catalog/00c82bf0-372e-49d7-9d53-faff6a5bbc5d/22",
+      "note": "№17 жен., умерла29.05, погр.30.05.1902 ст.ст.; дочь крестьянина деревни Куретской Михаила Алексеева Копылова Хиония, 2½ года. Мать отсутствует. Год 1902 на оригинальном заголовке, машинный заголовок ошибочно 1901. Оригинал просмотрен."
+    },
+    {
+      "id": "v182-kazakov-ilya-birth1832",
+      "kind": "archive",
+      "title": "ГАИО 50/3/417, скан 223 — рождение Илии, Лыловская слобода, 1832",
+      "url": "https://ya.ru/archive/catalog/86e9d2b4-19e0-49a3-89a8-54a09f2f35f5/223",
+      "note": "13 июля рождение, 16 июля крещение ст.ст. Родители крестьянин Архип Васильев Казаков и законная жена Дария Федорова. Богородице-Владимирская церковь Лыловской слободы; титул года на скане 218, заголовок июля на скане 222. Восприемники Семён Пахомов Лылов и девица Гликерия Васильева Казакова, дочь умершего Василия Григорьева Казакова; родственная связь с Архипом не указана."
+    },
+    {
+      "id": "v182-kazakov-ilya-death1832",
+      "kind": "archive",
+      "title": "ГАИО 50/3/417, скан 237 — смерть младенца Илии, 1832",
+      "url": "https://ya.ru/archive/catalog/86e9d2b4-19e0-49a3-89a8-54a09f2f35f5/237",
+      "note": "1 августа ст.ст., сын Лыловского крестьянина Архипа Васильева Казакова Илия, умер от младенческой. Сопоставление с рождением в июле в той же книге убедительно по отцу, имени, месту и возрасту младенца."
+    },
+    {
+      "id": "v182-kazakov-gavriil-birth1838",
+      "kind": "archive",
+      "title": "ГАИО 50/3/526, скан 304 — рождение Гавриила, 1838",
+      "url": "https://ya.ru/archive/catalog/a1c3ed80-e060-4685-b752-2f9ebb99e670/304",
+      "note": "Мужская запись №14. 20 марта рождение и 21 марта крещение ст.ст., родители крестьянин Архип Васильев Казаков и законная жена Дария Федорова. Восприемники Логин Яковлев Кабанов и Феодосия Павлова, жена крестьянина Константина Васильева Казакова; родство Константина с Архипом не доказано."
+    },
+    {
+      "id": "v182-kazakov-gavriil-death1838",
+      "kind": "archive",
+      "title": "ГАИО 50/3/520, скан 363 — смерть Гавриила, 1838",
+      "url": "https://ya.ru/archive/catalog/86fff5d1-7e02-4aa0-8fbb-862c59d11ccc/363",
+      "note": "Мужская запись №15: 2 августа умер, 4 августа погребён ст.ст. Сын крестьянина Архипа Васильева Казакова, Гавриил, 4 месяца, от младенческой. Сопоставление с рождением марта по отцу, имени и возрасту убедительно."
+    },
+    {
+      "id": "v182-kazakov-ferapont-death1844",
+      "kind": "archive",
+      "title": "ГАИО 50/3/633, скан 305 — смерть Ферапонта, 1844",
+      "url": "https://ya.ru/archive/catalog/0cea946e-743b-4a89-a6b6-7a8f7326ce39/305",
+      "note": "22/23 июня ст.ст. Умер/погребён Ферапонт, сын Архипа Васильева Казакова, от младенческой. Мать и точный возраст не установлены по этой записи; отдельной записи рождения пока нет."
+    },
+    {
+      "id": "v182-kazakov-mariamna-birth1849",
+      "kind": "archive",
+      "title": "ГАИО 50/3/682, скан 944 — рождение Мариамны Казаковой, 1849",
+      "url": "https://ya.ru/archive/catalog/cf2bccdb-5091-44a8-a9f1-fe3b315738a6/944",
+      "note": "Женская запись №8: 19 февраля рождение и 21 февраля крещение ст.ст. Родители Архип Васильев Казаков и Дария Федорова. Не доказано тождество с Мариамной Архиповной Шуткиной или родственницей Марии Архиповны Беляевой. Крёстные: Максим Алексеев Казаков и Евдокия Иванова, жена отставного солдата Константина Васильева Казакова; родство не установлено."
     }
   ]
 }
