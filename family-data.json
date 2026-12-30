@@ -29998,7 +29998,7 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_dranishnikovo_1909_candidates",
-      "bio": "Иоанн родился 9 октября, крещён 18 октября 1909 ст.ст.; Дранишникова, Яков Петрович и Матрёна Дмитриевна Ударцевы. Крёстный Иван Тимофеевич, родство отдельно не названо. Родство с семьёй Кирилла не установлено.",
+      "bio": "Иоанн родился 9 октября, крещён 18 октября 1909 ст.ст.; Дранишникова, Яков Петрович и Матрёна Филипповна Ударцевы. Крёстный Иван Тимофеевич, родство отдельно не названо. Родство с семьёй Кирилла не установлено.",
       "evidence": [
         "gano-dranish-udartsev-yakov-matrona-ioann-birth1909"
       ]
@@ -35907,11 +35907,13 @@
       "archiveCandidateGroup": "historical_urik_ovechkin_vyguzov",
       "status": "documented",
       "confidence": "high",
-      "bio": "Крестьянин Урика; 30 января 1919, 24 лет, венчался первым браком с Анной Ивановной Выгузовой (20 лет) из Грановского. В мае 1920 указан отцом Иоанна Овечкина. Вероятно, он же умер 8 ноября 1919 от воспаления лёгких, погребён 10 ноября на Уриковском кладбище; в смерти возраст 21 и назван запасным армии. Возрастное расхождение сохраняем. Если смерть относится к этому человеку, сын родился посмертно; в записи о рождении отец не назван умершим.",
+      "bio": "Крестьянин Урика; 30 января 1919, 24 лет, венчался первым браком с Анной Ивановной Выгузовой (20 лет) из Грановского. В мае 1920 указан отцом Иоанна Овечкина. Вероятно, он же умер 8 ноября 1919 от воспаления лёгких, погребён 10 ноября на Уриковском кладбище; в смерти возраст 21 и назван запасным армии. Возрастное расхождение сохраняем. Если смерть относится к этому человеку, сын родился посмертно; в записи о рождении отец не назван умершим. Возможный отец — Павел Константинович Овечкин из Урика: его сын Феодор 1902, вероятно, совпадает с восприемником Иоанна 1920. Прямая метрика Адриана не найдена; связь не установлена.",
       "evidence": [
         "v168-urik-ovechkin-vyguzova-marriage-1919",
         "v168-urik-adrian-ovechkin-death-1919",
-        "v168-urik-ioann-ovechkin-birth-1920"
+        "v168-urik-ioann-ovechkin-birth-1920",
+        "v169-urik-fedor-pavlovich-ovechkin-birth-1902",
+        "v169-urik-anna-pavlovna-ovechkina-birth-1906"
       ],
       "facts": [
         {
@@ -35920,6 +35922,14 @@
           "evidence": [
             "v168-urik-ovechkin-vyguzova-marriage-1919",
             "v168-urik-adrian-ovechkin-death-1919"
+          ]
+        },
+        {
+          "label": "Кандидат на отца",
+          "value": "Павел Константинович Овечкин, отец Феодора1902. Феодор Павлович — восприемник Иоанна Адриановича1920. Родство не названо.",
+          "evidence": [
+            "v169-urik-fedor-pavlovich-ovechkin-birth-1902",
+            "v168-urik-ioann-ovechkin-birth-1920"
           ]
         }
       ]
@@ -35934,7 +35944,7 @@
       "archiveCandidateGroup": "historical_urik_ovechkin_vyguzov",
       "status": "documented",
       "confidence": "high",
-      "bio": "Крестьянская дочь Грановского села, девица, 20 лет. 30 января 1919 вступила в первый брак с Адрианом Павловичем Овечкиным из Урика. В мае 1920 названа матерью Иоанна Овечкина. Очень вероятно, она же Анна Ивановна Овечкина, вдова 1899 года рождения из Урика, в 1922 вступившая в брак со Степаном Ильичом Беляевым из Карлука. Два документальных упоминания не слиты. Родство с Марией Степановной Выгузовой (урождённой Беляевой) не доказано. В Урике была и другая Анна Ивановна Овечкина, жена Адриана Ивановича, но уже в 1908 она родила Николая, т.е. не могла быть обычной матерью в возрасте 9 лет, если родилась в 1899.",
+      "bio": "Крестьянская дочь Грановского села, девица, 20 лет. 30 января 1919 вступила в первый брак с Адрианом Павловичем Овечкиным из Урика. В мае 1920 названа матерью Иоанна Овечкина. Очень вероятно, она же Анна Ивановна Овечкина, вдова 1899 года рождения из Урика, в 1922 вступившая в брак со Степаном Ильичом Беляевым из Карлука. Два документальных упоминания не слиты. Родство с Марией Степановной Выгузовой (урождённой Беляевой) не доказано. В Урике была и другая Анна Ивановна Овечкина, жена Адриана Ивановича, но уже в 1908 она родила Николая, т.е. не могла быть обычной матерью в возрасте 9 лет, если родилась в 1899. Вероятная родственница Павла Ивановна Выгузова, девица из Грановского, в 1914 и 1920 указана восприемницей; родство и родители не установлены.",
       "evidence": [
         "v168-urik-ovechkin-vyguzova-marriage-1919",
         "v168-urik-ioann-ovechkin-birth-1920",
@@ -35942,7 +35952,18 @@
         "karluk-stefan-anna-marriage-1922",
         "karluk-stefan-anna-marriage-1922-duplicate",
         "v168-urik-nikolai-adrianovich-birth-1908",
-        "v168-urik-maria-adrianovna-birth-1918"
+        "v168-urik-maria-adrianovna-birth-1918",
+        "v169-granovsk-pavla-vyguzova-godmother-1914"
+      ],
+      "facts": [
+        {
+          "label": "Возможная родственница",
+          "value": "Павла Ивановна Выгузова, девица из Грановского, в 1914 восприемница Татианы Викторовны Поздняковой, а в 1920 — Иоанна Адриановича Овечкина. Родство не указано.",
+          "evidence": [
+            "v169-granovsk-pavla-vyguzova-godmother-1914",
+            "v168-urik-ioann-ovechkin-birth-1920"
+          ]
+        }
       ]
     },
     {
@@ -36085,6 +36106,644 @@
         "v168-kuda-1922-121-alexandra-parfenova-death"
       ],
       "death": "10.09.1922"
+    },
+    {
+      "id": "v169-vera-ivanovna-shoshina-gulyaeva-1839",
+      "name": "Вера Ивановна Гуляева (Шошина)",
+      "aliases": [
+        "Вера Иванова",
+        "Вера Ивановна Шошина"
+      ],
+      "role": "Жена Ивана Сидоровича Гуляева по браку 1839",
+      "birth": "1820?",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "В браке 20.07.1839 ст.ст. (01.08 н.ст.) названная дочерью умершего крестьянина Ивана Михайлова Большого Шошина, супруга водворённого поселенца Ивана Сидорова Гуляева. Пять детей по документам 1840–1851: Стефанида, Мирон, Михей, Матрона и Василий. Возможное тождество с Верой Гуляевой, матерью незаконнорождённого Тимофея 1854, не установлено. Метрика Веры Шошиной 13.09.1820 ст.ст. (25.09 н.ст.) вероятно её, но дата оставлена с вопросом.",
+      "evidence": [
+        "gulyaev-ivan-vera-marriage1839",
+        "shoshin-vera-birth-1820-original",
+        "gulyaev-vasily-1851-birth-death",
+        "v169-gulyaev-stefanida-1840-birth",
+        "v169-gulyaev-miron-1843-birth",
+        "v169-gulyaev-mikhey-1846-birth",
+        "v169-gulyaev-matrona-1848-birth",
+        "v169-gulyaev-miron-1846-death"
+      ]
+    },
+    {
+      "id": "v169-gulyaev-stefanida-1840",
+      "name": "Стефанида Ивановна Гуляева",
+      "birth": "22.11.1840",
+      "role": "Дочь Ивана Сидоровича и Веры Ивановны",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "Родилась в Манзурской слободе 10.11.1840 ст.ст. (22.11 н.ст.), крещена 11 ноября. Родители поселенцы Манзурской слободы Иван Сидоров Гуляев и законная жена Вера Иванова.",
+      "evidence": [
+        "v169-gulyaev-stefanida-1840-birth"
+      ]
+    },
+    {
+      "id": "v169-gulyaev-miron-1843",
+      "name": "Мирон Иванович Гуляев",
+      "birth": "08.1843",
+      "role": "Сын Ивана Сидоровича и Веры Ивановны",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "Родился в августе 1843, точный день не утверждается; вероятно умер 27.08.1846 ст.ст. (08.09 н.ст.), возраст 3 года (единица возраста читается вероятно). Не смешивать с взрослым Мироном Ивановичем-поручителем. Родители поселенцы Манзурской слободы Иван Сидоров Гуляев и законная жена Вера Иванова.",
+      "evidence": [
+        "v169-gulyaev-miron-1843-birth",
+        "v169-gulyaev-miron-1846-death"
+      ],
+      "death": "08.09.1846?"
+    },
+    {
+      "id": "v169-gulyaev-mikhey-1846",
+      "name": "Михей Иванович Гуляев",
+      "birth": "21.08.1846",
+      "role": "Сын Ивана Сидоровича и Веры Ивановны",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "Родился 09.08.1846 ст.ст. (21.08 н.ст.), крещён 11.08. Имя в записи именно Михей; не приписывать ему запись смерти Мирона 1846. Родители поселенцы Манзурской слободы Иван Сидоров Гуляев и законная жена Вера Иванова.",
+      "evidence": [
+        "v169-gulyaev-mikhey-1846-birth"
+      ]
+    },
+    {
+      "id": "v169-gulyaev-matrona-1848",
+      "name": "Матрона Ивановна Гуляева",
+      "birth": "03.1848",
+      "role": "Дочь Ивана Сидоровича и Веры Ивановны",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "Родилась в марте 1848, точный день не утверждается. Родители поселенцы Манзурской слободы Иван Сидоров Гуляев и законная жена Вера Иванова.",
+      "evidence": [
+        "v169-gulyaev-matrona-1848-birth"
+      ]
+    },
+    {
+      "id": "v169-gulyaev-vasily-1851",
+      "name": "Василий Иванович Гуляев",
+      "birth": "20.04.1851",
+      "role": "Сын Ивана Сидоровича и Веры Ивановны",
+      "branch": "maternal",
+      "status": "documented",
+      "bio": "Родился 08.04.1851 ст.ст. (20.04 н.ст.), крещён 09.04, умер в четыре месяца. Не является Василием Ивановым Гуляевым, женившимся в 1872. Родители поселенцы Манзурской слободы Иван Сидоров Гуляев и законная жена Вера Иванова.",
+      "evidence": [
+        "gulyaev-vasily-1851-birth-death"
+      ],
+      "death": "1851"
+    },
+    {
+      "id": "kopylov-khogot-prokopiy-father",
+      "name": "Прокопий Фёдорович Копылов",
+      "role": "Отец архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_khogot-prokopiy_archive",
+      "bio": "Хогот. Супруги названы в метрике рождения ребёнка/детей. Связь с основной линией Копыловых не доказана.",
+      "evidence": [
+        "khogot-1916-9",
+        "khogot-1918-2"
+      ]
+    },
+    {
+      "id": "kopylov-khogot-prokopiy-mother",
+      "name": "Екатерина Александровна Копылова",
+      "role": "Мать архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_khogot-prokopiy_archive",
+      "bio": "Хогот. Супруги названы в метрике рождения ребёнка/детей. Связь с основной линией Копыловых не доказана.",
+      "evidence": [
+        "khogot-1916-9",
+        "khogot-1918-2"
+      ]
+    },
+    {
+      "id": "kopylov-khogot-prokopiy-anna1916",
+      "name": "Анна Прокопьевна Копылова",
+      "birth": "08.04.1916",
+      "dateNote": "Дата по метрической записи; крещение 13.04.1916. Старый стиль.",
+      "role": "Ребёнок архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_khogot-prokopiy_archive",
+      "bio": "Хогот. Родители: Прокопий Фёдорович Копылов и Екатерина Александровна Копылова, по метрике. Связь с основной веткой не доказана.",
+      "evidence": [
+        "khogot-1916-9"
+      ]
+    },
+    {
+      "id": "kopylov-khogot-prokopiy-feodora1918",
+      "name": "Феодора Прокопьевна Копылова",
+      "birth": "07.02.1918",
+      "dateNote": "Дата по метрической записи; крещение 11.02.1918. Календарный стиль 1918 не уточнён.",
+      "role": "Ребёнок архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_khogot-prokopiy_archive",
+      "bio": "Хогот. Родители: Прокопий Фёдорович Копылов и Екатерина Александровна Копылова, по метрике. Связь с основной веткой не доказана.",
+      "evidence": [
+        "khogot-1918-2"
+      ]
+    },
+    {
+      "id": "kopylov-khogot-boris-father",
+      "name": "Борис Фёдорович Копылов",
+      "role": "Отец архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_khogot-boris_archive",
+      "bio": "Хогот. Супруги названы в метрике рождения ребёнка/детей. Связь с основной линией Копыловых не доказана.",
+      "evidence": [
+        "khogot-1918-11"
+      ]
+    },
+    {
+      "id": "kopylov-khogot-boris-mother",
+      "name": "Анна Павловна Копылова",
+      "role": "Мать архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_khogot-boris_archive",
+      "bio": "Хогот. Супруги названы в метрике рождения ребёнка/детей. Связь с основной линией Копыловых не доказана.",
+      "evidence": [
+        "khogot-1918-11"
+      ]
+    },
+    {
+      "id": "kopylov-khogot-boris-natalia1918",
+      "name": "Наталия Борисовна Копылова",
+      "birth": "14.08.1918",
+      "dateNote": "Дата по метрической записи; крещение 29.08.1918. Календарный стиль 1918 не уточнён.",
+      "role": "Ребёнок архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_khogot-boris_archive",
+      "bio": "Хогот. Родители: Борис Фёдорович Копылов и Анна Павловна Копылова, по метрике. Связь с основной веткой не доказана.",
+      "evidence": [
+        "khogot-1918-11"
+      ]
+    },
+    {
+      "id": "kopylov-khogot-aleksey-father",
+      "name": "Алексей Фёдорович Копылов",
+      "role": "Отец архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_khogot-aleksey_archive",
+      "bio": "Хогот. Супруги названы в метрике рождения ребёнка/детей. Связь с основной линией Копыловых не доказана.",
+      "evidence": [
+        "khogot-1916-4"
+      ]
+    },
+    {
+      "id": "kopylov-khogot-aleksey-mother",
+      "name": "Наталия Панфиловна Копылова",
+      "role": "Мать архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_khogot-aleksey_archive",
+      "bio": "Хогот. Супруги названы в метрике рождения ребёнка/детей. Связь с основной линией Копыловых не доказана.",
+      "evidence": [
+        "khogot-1916-4"
+      ]
+    },
+    {
+      "id": "kopylov-khogot-aleksey-grigory1916",
+      "name": "Григорий Алексеевич Копылов",
+      "birth": "10.01.1916",
+      "dateNote": "Дата по метрической записи; крещение 17.01.1916. Старый стиль.",
+      "role": "Ребёнок архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_khogot-aleksey_archive",
+      "bio": "Хогот. Родители: Алексей Фёдорович Копылов и Наталия Панфиловна Копылова, по метрике. Связь с основной веткой не доказана.",
+      "evidence": [
+        "khogot-1916-4"
+      ]
+    },
+    {
+      "id": "kopylov-adyk-innokenty-father",
+      "name": "Иннокентий Гаврилович Копылов",
+      "role": "Отец архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_adyk-innokenty_archive",
+      "bio": "Адыкский выселок Косостепской волости. Супруги названы в метрике рождения ребёнка/детей. Связь с основной линией Копыловых не доказана.",
+      "evidence": [
+        "khogot-1916-7",
+        "khogot-1917-12"
+      ]
+    },
+    {
+      "id": "kopylov-adyk-innokenty-mother",
+      "name": "Акилина Григорьевна Копылова",
+      "role": "Мать архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_adyk-innokenty_archive",
+      "bio": "Адыкский выселок Косостепской волости. Супруги названы в метрике рождения ребёнка/детей. Связь с основной линией Копыловых не доказана.",
+      "evidence": [
+        "khogot-1916-7",
+        "khogot-1917-12"
+      ]
+    },
+    {
+      "id": "kopylov-adyk-innokenty-mikhail1916",
+      "name": "Михаил Иннокентьевич Копылов",
+      "birth": "11.02.1916",
+      "dateNote": "Дата по метрической записи; крещение 14.02.1916. Старый стиль.",
+      "role": "Ребёнок архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_adyk-innokenty_archive",
+      "bio": "Адыкский выселок Косостепской волости. Родители: Иннокентий Гаврилович Копылов и Акилина Григорьевна Копылова, по метрике. Связь с основной веткой не доказана.",
+      "evidence": [
+        "khogot-1916-7"
+      ]
+    },
+    {
+      "id": "kopylov-adyk-innokenty-ekaterina1917",
+      "name": "Екатерина Иннокентьевна Копылова",
+      "birth": "18.11.1917",
+      "dateNote": "Дата по метрической записи; крещение 19.11.1917. Старый стиль.",
+      "role": "Ребёнок архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_adyk-innokenty_archive",
+      "bio": "Адыкский выселок Косостепской волости. Родители: Иннокентий Гаврилович Копылов и Акилина Григорьевна Копылова, по метрике. Связь с основной веткой не доказана.",
+      "evidence": [
+        "khogot-1917-12"
+      ]
+    },
+    {
+      "id": "kopylov-khogot-yakov-father",
+      "name": "Яков Яковлевич Копылов",
+      "role": "Отец архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_khogot-yakov_archive",
+      "bio": "Хогот. Супруги названы в метрике рождения ребёнка/детей. Связь с основной линией Копыловых не доказана.",
+      "evidence": [
+        "khogot-1916-16"
+      ]
+    },
+    {
+      "id": "kopylov-khogot-yakov-mother",
+      "name": "Александра Павловна Копылова",
+      "role": "Мать архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_khogot-yakov_archive",
+      "bio": "Хогот. Супруги названы в метрике рождения ребёнка/детей. Связь с основной линией Копыловых не доказана.",
+      "evidence": [
+        "khogot-1916-16"
+      ]
+    },
+    {
+      "id": "kopylov-khogot-yakov-nadezhda1916",
+      "name": "Надежда Яковлевна Копылова",
+      "birth": "15.09.1916",
+      "dateNote": "Дата по метрической записи; крещение 18.09.1916. Старый стиль.",
+      "role": "Ребёнок архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_khogot-yakov_archive",
+      "bio": "Хогот. Родители: Яков Яковлевич Копылов и Александра Павловна Копылова, по метрике. Связь с основной веткой не доказана.",
+      "evidence": [
+        "khogot-1916-16"
+      ]
+    },
+    {
+      "id": "kopylov-khogot-dmitry-father",
+      "name": "Дмитрий Яковлевич Копылов",
+      "role": "Отец архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_khogot-dmitry_archive",
+      "bio": "Хогот / Манзура. Брак подтверждён метрической записью. Связь с основной линией Копыловых не доказана.",
+      "evidence": [
+        "khogot-1917-18"
+      ]
+    },
+    {
+      "id": "kopylov-khogot-dmitry-mother",
+      "name": "Анна Григорьевна Копылова (Алабугина)",
+      "role": "Мать архивной семьи",
+      "status": "documented",
+      "branch": "unknown",
+      "researchGroup": "kopylov_khogot-dmitry_archive",
+      "bio": "Хогот / Манзура. Брак подтверждён метрической записью. Связь с основной линией Копыловых не доказана.",
+      "evidence": [
+        "khogot-1917-18"
+      ]
+    },
+    {
+      "id": "v169-dranish-nikolai-dmitrievich-udartsev-1908",
+      "name": "Николай Дмитриевич Ударцев",
+      "birth": "ок. 1888–1889",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Дранишникова · архивная семья",
+      "researchGroup": "historical_dranishnikovo_udartsev_kuznetsova_1908",
+      "archiveCandidateGroup": "historical_dranishnikovo_udartsev_kuznetsova_1908",
+      "bio": "Крестьянин Дранишниковой, 19 лет. Первый брак с Натальей Ивановной Кузнецовой 11/24.02.1908. Родство с Павлом Дмитриевичем Ударцевым 1923 года или другими однофамильцами не установлено. Родство с семьёй Кирилла не установлено.",
+      "aliases": [],
+      "evidence": [
+        "v122-udartsev-1908-50"
+      ],
+      "facts": [
+        {
+          "label": "Документированный первый брак",
+          "value": "11.02.1908 ст.ст. = 24.02.1908 н.ст.",
+          "evidence": [
+            "v122-udartsev-1908-50"
+          ]
+        }
+      ],
+      "documents": [
+        {
+          "title": "ГААК 144/6/1062 · брак Николая Ударцева, 11 февраля 1908",
+          "src": "docs/144-6-1062-file16.jpg",
+          "sourceUrl": "https://altarchives.ru/case/527720519",
+          "caption": "Кадр 16, л.124, №50, 11 февраля ст. ст. (24 февраля н. ст.). Крестьянин Николай Дмитриевич Ударцев19 из Дранишниковой и Наталья Ивановна Кузнецова17 из с. Луговского Тальменской волости, оба первым браком. Поручители жениха — крестьяне Дранишниковой Григорий Федотов и Венедикт Петров Ударцевы. Это совместное участие в браке подтверждает знакомство, а не кровное родство.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v169-lugovskoe-natalia-ivanovna-kuznetsova-1908",
+      "name": "Наталья Ивановна Кузнецова",
+      "birth": "ок. 1890–1891",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Луговское · архивная семья",
+      "researchGroup": "historical_dranishnikovo_udartsev_kuznetsova_1908",
+      "archiveCandidateGroup": "historical_dranishnikovo_udartsev_kuznetsova_1908",
+      "bio": "Крестьянская дочь из с. Луговского Тальменской волости, 17 лет. Первый брак с Николаем Дмитриевичем Ударцевым 11/24.02.1908; родители и дальнейшая судьба не установлены.",
+      "aliases": [],
+      "evidence": [
+        "v122-udartsev-1908-50"
+      ],
+      "facts": [
+        {
+          "label": "Документированный первый брак",
+          "value": "11.02.1908 ст.ст. = 24.02.1908 н.ст.",
+          "evidence": [
+            "v122-udartsev-1908-50"
+          ]
+        }
+      ],
+      "documents": [
+        {
+          "title": "ГААК 144/6/1062 · брак Николая Ударцева, 11 февраля 1908",
+          "src": "docs/144-6-1062-file16.jpg",
+          "sourceUrl": "https://altarchives.ru/case/527720519",
+          "caption": "Кадр 16, л.124, №50, 11 февраля ст. ст. (24 февраля н. ст.). Крестьянин Николай Дмитриевич Ударцев19 из Дранишниковой и Наталья Ивановна Кузнецова17 из с. Луговского Тальменской волости, оба первым браком. Поручители жениха — крестьяне Дранишниковой Григорий Федотов и Венедикт Петров Ударцевы. Это совместное участие в браке подтверждает знакомство, а не кровное родство.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v169-dranish-andrei-kupriyanovich-pershin-1908",
+      "name": "Андрей Куприянович Першин",
+      "birth": "ок. 1882–1883",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Дранишникова · архивная семья",
+      "researchGroup": "historical_dranishnikovo_bezbozhnaya_pershin_udartseva_1908",
+      "archiveCandidateGroup": "historical_dranishnikovo_bezbozhnaya_pershin_udartseva_1908",
+      "bio": "Крестьянин Дранишниковой, 25½ года. Первый брак с Ириной Симеоновной Ударцевой из Безбожной 2/15.07.1908. Документ подтверждает семейную брачную связь двух населённых пунктов, но не кровное родство с поручителями.",
+      "aliases": [],
+      "evidence": [
+        "udartsev-1908-dranishnikovo-poruchitel-original",
+        "v169-gano-4415-georgiy-pershin-1909"
+      ],
+      "facts": [
+        {
+          "label": "Документированный первый брак",
+          "value": "02.07.1908 ст.ст. = 15.07.1908 н.ст.",
+          "evidence": [
+            "udartsev-1908-dranishnikovo-poruchitel-original"
+          ]
+        },
+        {
+          "label": "Рождение сына Георгия",
+          "value": "02.11.1909 ст.ст. = 15.11.1909 н.ст.",
+          "evidence": [
+            "v169-gano-4415-georgiy-pershin-1909"
+          ]
+        }
+      ],
+      "documents": [
+        {
+          "title": "ГААК 144/6/1062 · брак Андрея Першина и Ирины Ударцевой, 1908",
+          "src": "docs/144-6-1062-file24.jpg",
+          "sourceUrl": "https://altarchives.ru/case/527720519",
+          "caption": "Кадр24 №83, 2 июля 1908 ст. ст. Жених Андрей Куприянов Першин 25½, Дранишникова; невеста Ирина Симеонова Ударцева 16, Безбожная. Поручители жениха Степан Куприянов Першин и Григорий Федотов Ударцев, поручители невесты Серапион Яковлев Ударцев и Иван Васильев Дранишников. Родство поручителей с брачующимися не названо.",
+          "kind": "scan"
+        },
+        {
+          "title": "ГАНО Д156/1/4415, акт №422",
+          "src": "docs/v169-gano-4415-0039.jpg",
+          "sourceUrl": "https://gisarchive.nso.ru/private/documents",
+          "caption": "ГАНО Д156/1/4415, кадр 39, л.37об.–38, муж. №422, ноябрь 1909. Георгий родился 2 ноября, крещён 14 ноября ст. ст. Родители: дер. Дранишниковой крестьянин Андрей Куприянов Першин и законная жена Ирина Семенова, оба православные. Восприемник Никифор(?) Федоров Першин; его родство не указано. Родители совпадают с брачным актом 1908 №83. Оригинал проверен.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v169-bezbozhnaya-irina-simeonovna-udartseva-1908",
+      "name": "Ирина Симеоновна Ударцева",
+      "birth": "ок. 1891–1892",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Безбожная · архивная семья",
+      "researchGroup": "historical_dranishnikovo_bezbozhnaya_pershin_udartseva_1908",
+      "archiveCandidateGroup": "historical_dranishnikovo_bezbozhnaya_pershin_udartseva_1908",
+      "bio": "Крестьянская дочь из деревни Безбожной Боровлянской волости, 16 лет. Первый брак с Андреем Куприяновичем Першиным 2/15.07.1908. Полное имя отца не указано. Не отождествлять отца с Семёном Михайловичем из указателя1917 без первичной анкеты. Родство с семьёй Кирилла не установлено.",
+      "aliases": [
+        "Ирина Семёновна Ударцева"
+      ],
+      "evidence": [
+        "udartsev-1908-dranishnikovo-poruchitel-original",
+        "v169-gano-4415-georgiy-pershin-1909"
+      ],
+      "facts": [
+        {
+          "label": "Документированный первый брак",
+          "value": "02.07.1908 ст.ст. = 15.07.1908 н.ст.",
+          "evidence": [
+            "udartsev-1908-dranishnikovo-poruchitel-original"
+          ]
+        },
+        {
+          "label": "Рождение сына Георгия",
+          "value": "02.11.1909 ст.ст. = 15.11.1909 н.ст.",
+          "evidence": [
+            "v169-gano-4415-georgiy-pershin-1909"
+          ]
+        }
+      ],
+      "documents": [
+        {
+          "title": "ГААК 144/6/1062 · брак Андрея Першина и Ирины Ударцевой, 1908",
+          "src": "docs/144-6-1062-file24.jpg",
+          "sourceUrl": "https://altarchives.ru/case/527720519",
+          "caption": "Кадр24 №83, 2 июля 1908 ст. ст. Жених Андрей Куприянов Першин 25½, Дранишникова; невеста Ирина Симеонова Ударцева 16, Безбожная. Поручители жениха Степан Куприянов Першин и Григорий Федотов Ударцев, поручители невесты Серапион Яковлев Ударцев и Иван Васильев Дранишников. Родство поручителей с брачующимися не названо.",
+          "kind": "scan"
+        },
+        {
+          "title": "ГАНО Д156/1/4415, акт №422",
+          "src": "docs/v169-gano-4415-0039.jpg",
+          "sourceUrl": "https://gisarchive.nso.ru/private/documents",
+          "caption": "ГАНО Д156/1/4415, кадр 39, л.37об.–38, муж. №422, ноябрь 1909. Георгий родился 2 ноября, крещён 14 ноября ст. ст. Родители: дер. Дранишниковой крестьянин Андрей Куприянов Першин и законная жена Ирина Семенова, оба православные. Восприемник Никифор(?) Федоров Першин; его родство не указано. Родители совпадают с брачным актом 1908 №83. Оригинал проверен.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v169-dranish-georgiy-andreevich-pershin-1909",
+      "name": "Георгий Андреевич Першин",
+      "birth": "15.11.1909",
+      "dateNote": "02.11.1909 ст.ст. = 15.11.1909 н.ст.; крещён 14.11.1909 ст.ст.",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Дранишниково • архивная семья",
+      "researchGroup": "historical_dranishnikovo_bezbozhnaya_pershin_udartseva_1908",
+      "archiveCandidateGroup": "historical_dranishnikovo_bezbozhnaya_pershin_udartseva_1908",
+      "bio": "Сын Андрея Куприяновича Першина и Ирины Симеоновны Ударцевой. Родился в Дранишникове 2 ноября 1909 ст.ст. Связь с семьёй Кирилла не установлена.",
+      "evidence": [
+        "v169-gano-4415-georgiy-pershin-1909"
+      ],
+      "documents": [
+        {
+          "title": "ГАНО Д156/1/4415, акт №422",
+          "src": "docs/v169-gano-4415-0039.jpg",
+          "sourceUrl": "https://gisarchive.nso.ru/private/documents",
+          "caption": "ГАНО Д156/1/4415, кадр 39, л.37об.–38, муж. №422, ноябрь 1909. Георгий родился 2 ноября, крещён 14 ноября ст. ст. Родители: дер. Дранишниковой крестьянин Андрей Куприянов Першин и законная жена Ирина Семенова, оба православные. Восприемник Никифор(?) Федоров Першин; его родство не указано. Родители совпадают с брачным актом 1908 №83. Оригинал проверен.",
+          "kind": "scan"
+        }
+      ]
+    },
+    {
+      "id": "v169-urik-pavel-konstantinovich-ovechkin-adult",
+      "name": "Павел Константинович Овечкин",
+      "role": "Урик · крестьянин, отец Феодора и Анны",
+      "branch": "unknown",
+      "researchGroup": "historical_urik_pavel_konstantinovich_ovechkin",
+      "archiveCandidateGroup": "historical_urik_pavel_konstantinovich_ovechkin",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "В 1902 и 1906 назван родителем Феодора и Анны; жена Екатерина Михайловна. В 1903 поручитель на браке Александра Ивановича Овечкина. Одноимённый Павел родился в Урике 1868, совпадение возможно. Феодор Павлович был, вероятно, восприемником Иоанна Адриановича Овечкина 1920: поэтому Павел Константинович кандидат на отца Адриана, но доказательства нет.",
+      "evidence": [
+        "v169-urik-fedor-pavlovich-ovechkin-birth-1902",
+        "v169-urik-anna-pavlovna-ovechkina-birth-1906",
+        "v169-urik-pavel-konstantinovich-ovechkin-birth-1868",
+        "v169-urik-pavel-ovechkin-witness-1903",
+        "v168-urik-ioann-ovechkin-birth-1920"
+      ]
+    },
+    {
+      "id": "v169-urik-ekaterina-mikhailovna-ovechkina",
+      "name": "Екатерина Михайловна Овечкина",
+      "role": "Урик · жена Павла Константиновича",
+      "branch": "unknown",
+      "researchGroup": "historical_urik_pavel_konstantinovich_ovechkin",
+      "archiveCandidateGroup": "historical_urik_pavel_konstantinovich_ovechkin",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Документированная жена Павла Константиновича и мать Феодора1902, Анны1906; девичья фамилия и год рождения не установлены.",
+      "evidence": [
+        "v169-urik-fedor-pavlovich-ovechkin-birth-1902",
+        "v169-urik-anna-pavlovna-ovechkina-birth-1906"
+      ]
+    },
+    {
+      "id": "v169-urik-fedor-pavlovich-ovechkin-1902",
+      "name": "Феодор Павлович Овечкин",
+      "birth": "28.09.1902",
+      "dateNote": "15.09.1902 ст.ст. = 28.09.1902 н.ст.; крещение 22.09 ст.ст.",
+      "role": "Урик · метрическая запись",
+      "branch": "unknown",
+      "researchGroup": "historical_urik_pavel_konstantinovich_ovechkin",
+      "archiveCandidateGroup": "historical_urik_pavel_konstantinovich_ovechkin",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родился 15 сентября, крещён 22 сентября 1902 ст.ст., родители Павел Константинов и Екатерина Михайлова. В июне 1920 восприемник Иоанна Адриановича Овечкина назван Феодором Павловым Овечкиным, вероятно это он. Возможное братство с Адрианом пока не подтверждено.",
+      "evidence": [
+        "v169-urik-fedor-pavlovich-ovechkin-birth-1902",
+        "v168-urik-ioann-ovechkin-birth-1920"
+      ]
+    },
+    {
+      "id": "v169-urik-anna-pavlovna-ovechkina-1906",
+      "name": "Анна Павловна Овечкина",
+      "birth": "20.12.1906",
+      "dateNote": "07.12.1906 ст.ст. = 20.12.1906 н.ст.; крещение 17.12 ст.ст.",
+      "role": "Урик · метрическая запись",
+      "branch": "unknown",
+      "researchGroup": "historical_urik_pavel_konstantinovich_ovechkin",
+      "archiveCandidateGroup": "historical_urik_pavel_konstantinovich_ovechkin",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родилась 7 декабря 1906, крещена 17 декабря ст.ст., родители Павел Константинов и Екатерина Михайлова. В 1918 в метрике Марии Адриановны была восприемница Анна Павлова Овечкина; не доказано, что это та же Анна.",
+      "evidence": [
+        "v169-urik-anna-pavlovna-ovechkina-birth-1906",
+        "v168-urik-maria-adrianovna-birth-1918"
+      ]
+    },
+    {
+      "id": "v169-urik-konstantin-petrovich-ovechkin",
+      "name": "Константин Петрович Овечкин",
+      "role": "Урик · крестьянин",
+      "branch": "unknown",
+      "researchGroup": "historical_urik_konstantin_petrovich_ovechkin",
+      "archiveCandidateGroup": "historical_urik_konstantin_petrovich_ovechkin",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "В декабре 1868 назван отцом Павла, законная жена Анисия Васильевна. Связь со взрослым Павлом1902/1906 возможна только через кандидатное тождество сына.",
+      "evidence": [
+        "v169-urik-pavel-konstantinovich-ovechkin-birth-1868"
+      ]
+    },
+    {
+      "id": "v169-urik-anisia-vasilievna-ovechkina",
+      "name": "Анисия Васильевна Овечкина",
+      "role": "Урик · жена Константина Петровича",
+      "branch": "unknown",
+      "researchGroup": "historical_urik_konstantin_petrovich_ovechkin",
+      "archiveCandidateGroup": "historical_urik_konstantin_petrovich_ovechkin",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Мать Павла1868, законная супруга Константина Петровича.",
+      "evidence": [
+        "v169-urik-pavel-konstantinovich-ovechkin-birth-1868"
+      ]
+    },
+    {
+      "id": "v169-urik-pavel-konstantinovich-ovechkin-1868",
+      "name": "Павел Константинович Овечкин",
+      "birth": "23.12.1868",
+      "dateNote": "11.12.1868 ст.ст. = 23.12.1868 н.ст.; крещение 15.12 ст.ст.",
+      "role": "Урик · метрическая запись 1868",
+      "branch": "unknown",
+      "researchGroup": "historical_urik_konstantin_petrovich_ovechkin",
+      "archiveCandidateGroup": "historical_urik_konstantin_petrovich_ovechkin",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Рождён 11 декабря 1868 ст.ст., крещён 15 декабря, отец Константин Петров, мать Анисия Васильева. Вероятно, совпадает с Павлом Константиновичем из Урика, отцом детей1902/1906; оставлен отдельной карточкой.",
+      "evidence": [
+        "v169-urik-pavel-konstantinovich-ovechkin-birth-1868",
+        "v169-urik-fedor-pavlovich-ovechkin-birth-1902",
+        "v169-urik-anna-pavlovna-ovechkina-birth-1906"
+      ]
     }
   ],
   "relationships": [
@@ -53649,6 +54308,560 @@
       "evidence": [
         "v168-kuda-1922-50-alexandra-parfenova-birth"
       ]
+    },
+    {
+      "from": "gulyaev-ivan-sidorovich-1839",
+      "to": "v169-vera-ivanovna-shoshina-gulyaeva-1839",
+      "type": "spouse",
+      "evidence": [
+        "gulyaev-ivan-vera-marriage1839"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "shomin-ivan-mikhailovich-bolshoy-1839",
+      "to": "v169-vera-ivanovna-shoshina-gulyaeva-1839",
+      "type": "parent",
+      "evidence": [
+        "gulyaev-ivan-vera-marriage1839"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "v169-vera-ivanovna-shoshina-gulyaeva-1839",
+      "to": "gulyaeva-vera-ivanovna-manzura-candidate",
+      "type": "possible_identity",
+      "evidence": [
+        "gulyaev-ivan-vera-marriage1839",
+        "gulyaev-timofey-birth1854-candidate",
+        "gulyaev-vasily-1851-birth-death"
+      ],
+      "origin": "archive_candidate",
+      "confidence": "medium",
+      "status": "hypothesis",
+      "label": "Вероятное тождество документированной супруги 1839 с матерью Тимофея 1854; прямой переход не установлен, персоны не объединять.",
+      "visualDash": true
+    },
+    {
+      "from": "gulyaev-ivan-sidorovich-1839",
+      "to": "v169-gulyaev-stefanida-1840",
+      "type": "parent",
+      "evidence": [
+        "v169-gulyaev-stefanida-1840-birth"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "v169-vera-ivanovna-shoshina-gulyaeva-1839",
+      "to": "v169-gulyaev-stefanida-1840",
+      "type": "parent",
+      "evidence": [
+        "v169-gulyaev-stefanida-1840-birth"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "gulyaev-ivan-sidorovich-1839",
+      "to": "v169-gulyaev-miron-1843",
+      "type": "parent",
+      "evidence": [
+        "v169-gulyaev-miron-1843-birth"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "v169-vera-ivanovna-shoshina-gulyaeva-1839",
+      "to": "v169-gulyaev-miron-1843",
+      "type": "parent",
+      "evidence": [
+        "v169-gulyaev-miron-1843-birth"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "gulyaev-ivan-sidorovich-1839",
+      "to": "v169-gulyaev-mikhey-1846",
+      "type": "parent",
+      "evidence": [
+        "v169-gulyaev-mikhey-1846-birth"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "v169-vera-ivanovna-shoshina-gulyaeva-1839",
+      "to": "v169-gulyaev-mikhey-1846",
+      "type": "parent",
+      "evidence": [
+        "v169-gulyaev-mikhey-1846-birth"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "gulyaev-ivan-sidorovich-1839",
+      "to": "v169-gulyaev-matrona-1848",
+      "type": "parent",
+      "evidence": [
+        "v169-gulyaev-matrona-1848-birth"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "v169-vera-ivanovna-shoshina-gulyaeva-1839",
+      "to": "v169-gulyaev-matrona-1848",
+      "type": "parent",
+      "evidence": [
+        "v169-gulyaev-matrona-1848-birth"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "gulyaev-ivan-sidorovich-1839",
+      "to": "v169-gulyaev-vasily-1851",
+      "type": "parent",
+      "evidence": [
+        "gulyaev-vasily-1851-birth-death"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "v169-vera-ivanovna-shoshina-gulyaeva-1839",
+      "to": "v169-gulyaev-vasily-1851",
+      "type": "parent",
+      "evidence": [
+        "gulyaev-vasily-1851-birth-death"
+      ],
+      "origin": "archive",
+      "confidence": "high",
+      "status": "confirmed",
+      "label": "По метрическому акту.",
+      "visualDash": false
+    },
+    {
+      "from": "kopylov-khogot-prokopiy-father",
+      "to": "kopylov-khogot-prokopiy-mother",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-1916-9",
+        "khogot-1918-2"
+      ]
+    },
+    {
+      "from": "kopylov-khogot-prokopiy-father",
+      "to": "kopylov-khogot-prokopiy-anna1916",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-1916-9"
+      ]
+    },
+    {
+      "from": "kopylov-khogot-prokopiy-mother",
+      "to": "kopylov-khogot-prokopiy-anna1916",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-1916-9"
+      ]
+    },
+    {
+      "from": "kopylov-khogot-prokopiy-father",
+      "to": "kopylov-khogot-prokopiy-feodora1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-1918-2"
+      ]
+    },
+    {
+      "from": "kopylov-khogot-prokopiy-mother",
+      "to": "kopylov-khogot-prokopiy-feodora1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-1918-2"
+      ]
+    },
+    {
+      "from": "kopylov-khogot-boris-father",
+      "to": "kopylov-khogot-boris-mother",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-1918-11"
+      ]
+    },
+    {
+      "from": "kopylov-khogot-boris-father",
+      "to": "kopylov-khogot-boris-natalia1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-1918-11"
+      ]
+    },
+    {
+      "from": "kopylov-khogot-boris-mother",
+      "to": "kopylov-khogot-boris-natalia1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-1918-11"
+      ]
+    },
+    {
+      "from": "kopylov-khogot-aleksey-father",
+      "to": "kopylov-khogot-aleksey-mother",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-1916-4"
+      ]
+    },
+    {
+      "from": "kopylov-khogot-aleksey-father",
+      "to": "kopylov-khogot-aleksey-grigory1916",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-1916-4"
+      ]
+    },
+    {
+      "from": "kopylov-khogot-aleksey-mother",
+      "to": "kopylov-khogot-aleksey-grigory1916",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-1916-4"
+      ]
+    },
+    {
+      "from": "kopylov-adyk-innokenty-father",
+      "to": "kopylov-adyk-innokenty-mother",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-1916-7",
+        "khogot-1917-12"
+      ]
+    },
+    {
+      "from": "kopylov-adyk-innokenty-father",
+      "to": "kopylov-adyk-innokenty-mikhail1916",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-1916-7"
+      ]
+    },
+    {
+      "from": "kopylov-adyk-innokenty-mother",
+      "to": "kopylov-adyk-innokenty-mikhail1916",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-1916-7"
+      ]
+    },
+    {
+      "from": "kopylov-adyk-innokenty-father",
+      "to": "kopylov-adyk-innokenty-ekaterina1917",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-1917-12"
+      ]
+    },
+    {
+      "from": "kopylov-adyk-innokenty-mother",
+      "to": "kopylov-adyk-innokenty-ekaterina1917",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-1917-12"
+      ]
+    },
+    {
+      "from": "kopylov-khogot-yakov-father",
+      "to": "kopylov-khogot-yakov-mother",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-1916-16"
+      ]
+    },
+    {
+      "from": "kopylov-khogot-yakov-father",
+      "to": "kopylov-khogot-yakov-nadezhda1916",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-1916-16"
+      ]
+    },
+    {
+      "from": "kopylov-khogot-yakov-mother",
+      "to": "kopylov-khogot-yakov-nadezhda1916",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-1916-16"
+      ]
+    },
+    {
+      "from": "kopylov-khogot-dmitry-father",
+      "to": "kopylov-khogot-dmitry-mother",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "visualDash": false,
+      "evidence": [
+        "khogot-1917-18"
+      ]
+    },
+    {
+      "from": "v169-dranish-nikolai-dmitrievich-udartsev-1908",
+      "to": "v169-lugovskoe-natalia-ivanovna-kuznetsova-1908",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v122-udartsev-1908-50"
+      ],
+      "label": "Первый брак 24.02.1908 (11.02 ст.ст.)"
+    },
+    {
+      "from": "v169-dranish-andrei-kupriyanovich-pershin-1908",
+      "to": "v169-bezbozhnaya-irina-simeonovna-udartseva-1908",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "udartsev-1908-dranishnikovo-poruchitel-original"
+      ],
+      "label": "Первый брак 15.07.1908 (02.07 ст.ст.)"
+    },
+    {
+      "from": "v169-dranish-andrei-kupriyanovich-pershin-1908",
+      "to": "v169-dranish-georgiy-andreevich-pershin-1909",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v169-gano-4415-georgiy-pershin-1909"
+      ]
+    },
+    {
+      "from": "v169-bezbozhnaya-irina-simeonovna-udartseva-1908",
+      "to": "v169-dranish-georgiy-andreevich-pershin-1909",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v169-gano-4415-georgiy-pershin-1909"
+      ]
+    },
+    {
+      "from": "v169-urik-pavel-konstantinovich-ovechkin-adult",
+      "to": "v169-urik-ekaterina-mikhailovna-ovechkina",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "evidence": [
+        "v169-urik-fedor-pavlovich-ovechkin-birth-1902",
+        "v169-urik-anna-pavlovna-ovechkina-birth-1906"
+      ]
+    },
+    {
+      "from": "v169-urik-pavel-konstantinovich-ovechkin-adult",
+      "to": "v169-urik-fedor-pavlovich-ovechkin-1902",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "evidence": [
+        "v169-urik-fedor-pavlovich-ovechkin-birth-1902"
+      ]
+    },
+    {
+      "from": "v169-urik-ekaterina-mikhailovna-ovechkina",
+      "to": "v169-urik-fedor-pavlovich-ovechkin-1902",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "evidence": [
+        "v169-urik-fedor-pavlovich-ovechkin-birth-1902"
+      ]
+    },
+    {
+      "from": "v169-urik-pavel-konstantinovich-ovechkin-adult",
+      "to": "v169-urik-anna-pavlovna-ovechkina-1906",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "evidence": [
+        "v169-urik-anna-pavlovna-ovechkina-birth-1906"
+      ]
+    },
+    {
+      "from": "v169-urik-ekaterina-mikhailovna-ovechkina",
+      "to": "v169-urik-anna-pavlovna-ovechkina-1906",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "evidence": [
+        "v169-urik-anna-pavlovna-ovechkina-birth-1906"
+      ]
+    },
+    {
+      "from": "v169-urik-konstantin-petrovich-ovechkin",
+      "to": "v169-urik-anisia-vasilievna-ovechkina",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "evidence": [
+        "v169-urik-pavel-konstantinovich-ovechkin-birth-1868"
+      ]
+    },
+    {
+      "from": "v169-urik-konstantin-petrovich-ovechkin",
+      "to": "v169-urik-pavel-konstantinovich-ovechkin-1868",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "evidence": [
+        "v169-urik-pavel-konstantinovich-ovechkin-birth-1868"
+      ]
+    },
+    {
+      "from": "v169-urik-anisia-vasilievna-ovechkina",
+      "to": "v169-urik-pavel-konstantinovich-ovechkin-1868",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "evidence": [
+        "v169-urik-pavel-konstantinovich-ovechkin-birth-1868"
+      ]
+    },
+    {
+      "from": "v169-urik-pavel-konstantinovich-ovechkin-1868",
+      "to": "v169-urik-pavel-konstantinovich-ovechkin-adult",
+      "type": "possible_identity",
+      "status": "hypothesis",
+      "confidence": "high",
+      "evidence": [
+        "v169-urik-pavel-konstantinovich-ovechkin-birth-1868",
+        "v169-urik-fedor-pavlovich-ovechkin-birth-1902",
+        "v169-urik-anna-pavlovna-ovechkina-birth-1906"
+      ],
+      "visualDash": true,
+      "label": "Совпадение полного имени, села и подходящей хронологии; между записями нет прямой связи."
     }
   ],
   "evidence": [
@@ -61769,6 +62982,139 @@
       "title": "Безменова, сельскохозяйственная перепись 1917 · опубликованный указатель глав хозяйств",
       "url": "https://forum.vgd.ru/post/17/97805/p4758775.htm",
       "note": "Вторичная именная выписка 25.11.2021; указан Назар Иванович Оксенов и отдельно Поликарп Иванович, Семен Иванович, Илья Иванович, Дмитрий Иванович (Аксёнов). Совместимо с пятью сыновьями Ивана в оригинале 1867. Не означает документального установления отцовства младшим Назаровичам."
+    },
+    {
+      "id": "v169-gulyaev-stefanida-1840-birth",
+      "title": "ГАИО 50/3/551 с.577, рождение Стефаниды Гуляевой",
+      "url": "https://ya.ru/archive/catalog/1990ed09-75a9-47a4-bdda-a87eda15de94/577",
+      "note": "10.11.1840 ст.ст. (22.11 н.ст.), крещ.11.11. Родители Манзурской слободы поселенец Иван Сидоров Гуляев и законная жена Вера Иванова. Восприемники Григорий Иванов Цепляев, Анна Филипова Глинкина. Оригинал сверён.",
+      "kind": "archive"
+    },
+    {
+      "id": "v169-gulyaev-miron-1843-birth",
+      "title": "ГАИО 50/3/624 с.223 №60, рождение Мирона Гуляева",
+      "url": "https://ya.ru/archive/catalog/da99ff69-ab44-4070-9e74-d826e0d08285/223",
+      "note": "Август 1843 (месяц указан на предыдущем листе 222). В графах дня стоят прочерки повторения; точный день не утверждается. Отец Иван Сидоров Гуляев, поселенец Манзурской слободы; мать законная жена Вера Иванова. Восприемники Афанасий Гаврилов Афанасьев и Евдокия Никифорова Воробьёва. Визуально сверён увеличенный оригинал.",
+      "kind": "archive"
+    },
+    {
+      "id": "v169-gulyaev-mikhey-1846-birth",
+      "title": "ГАИО 50/3/658 с.516 №72, рождение Михея Гуляева",
+      "url": "https://ya.ru/archive/catalog/54e7aea3-c923-4c3b-a546-167fc3cfab74/516",
+      "note": "09.08.1846 ст.ст. (21.08 н.ст.), крещ.11.08, родители Иван Сидоров Гуляев и законная жена Вера Иванова, Манзурская слобода. Восприемники Григорий Иванов Цепляев и Анна Григорьева Юрютина. Имя ребёнка именно Михей, проверено по увеличенному оригиналу.",
+      "kind": "archive"
+    },
+    {
+      "id": "v169-gulyaev-matrona-1848-birth",
+      "title": "ГАИО 50/3/674 с.88, рождение Матроны Гуляевой",
+      "url": "https://ya.ru/archive/catalog/5c465d5a-883d-4021-b483-5cabdd0190b8/88",
+      "note": "Март 1848, точный день не утверждается из-за слабой читаемости даты; родители Иван Сидоров Гуляев и законная жена Вера Иванова, поселенцы Манзурской слободы. Восприемники Вукол Ильин Шошин и Анна Григорьева Нерютина (чтение фамилии второй вероятное). Оригинал визуально сверён.",
+      "kind": "archive"
+    },
+    {
+      "id": "v169-gulyaev-miron-1846-death",
+      "title": "ГАИО 50/3/658 с.555 №69, смерть Мирона Гуляева",
+      "url": "https://ya.ru/archive/catalog/54e7aea3-c923-4c3b-a546-167fc3cfab74/555",
+      "note": "27.08.1846 ст.ст. (08.09 н.ст.), погребение 28.08. Поселенца Манзурской слободы Ивана Сидорова Гуляева сын Мирон. Возраст 3, над цифрой вероятнее 'годовъ', не 'недѣль' (см. увеличенный оригинал, сопоставление соседних строк). Согласуется с Мироном августа1843; считать вероятным тождество, не отождествлять со взрослым Мироном Ивановичем-поручителем 1872/1896.",
+      "kind": "archive"
+    },
+    {
+      "id": "khogot-1916-4",
+      "kind": "archive",
+      "title": "ГАИО 1916, 50/8/1285, скан 4",
+      "url": "https://ya.ru/archive/catalog/54024b15-2989-437e-8221-8625df30e7d4/4",
+      "note": "Григорий, 10/17 января, Хогот, Алексей Фёдорович и Наталия Панфилова Копыловы."
+    },
+    {
+      "id": "khogot-1916-7",
+      "kind": "archive",
+      "title": "ГАИО 1916, 50/8/1285, скан 7",
+      "url": "https://ya.ru/archive/catalog/54024b15-2989-437e-8221-8625df30e7d4/7",
+      "note": "Михаил, 11/14 февраля, Адыкский выселок Косостепской волости; Иннокентий Гаврилович Копылов и Акилина Григорьевна."
+    },
+    {
+      "id": "khogot-1916-9",
+      "kind": "archive",
+      "title": "ГАИО 1916, 50/8/1285, скан 9",
+      "url": "https://ya.ru/archive/catalog/54024b15-2989-437e-8221-8625df30e7d4/9",
+      "note": "Анна, 8/13 апреля, Хогот; Прокопий Фёдорович Копылов и Екатерина Александровна."
+    },
+    {
+      "id": "khogot-1916-16",
+      "kind": "archive",
+      "title": "ГАИО 1916, 50/8/1285, скан 16",
+      "url": "https://ya.ru/archive/catalog/54024b15-2989-437e-8221-8625df30e7d4/16",
+      "note": "Надежда, 15/18 сентября, Хогот; Яков Яковлевич Копылов и Александра Павловна."
+    },
+    {
+      "id": "khogot-1917-12",
+      "kind": "archive",
+      "title": "ГАИО 1917, 50/8/1300, скан 12",
+      "url": "https://ya.ru/archive/catalog/5c8cc3a0-4d12-49cc-861c-b087818b4468/12",
+      "note": "Екатерина, 18/19 ноября, Адыкский выселок; Иннокентий Гаврилович Копылов и Акилина Григорьевна."
+    },
+    {
+      "id": "khogot-1917-18",
+      "kind": "archive",
+      "title": "ГАИО 1917, 50/8/1300, скан 18",
+      "url": "https://ya.ru/archive/catalog/5c8cc3a0-4d12-49cc-861c-b087818b4468/18",
+      "note": "Первый брак Дмитрия Яковлевича Копылова (24) и Анны Григорьевны Алабугиной (24), октябрь; Хогот / Манзура."
+    },
+    {
+      "id": "khogot-1918-2",
+      "kind": "archive",
+      "title": "ГАИО 1918, 50/8/1308, скан 2",
+      "url": "https://ya.ru/archive/catalog/78fe9ffe-c730-4f2f-853c-65870434b778/2",
+      "note": "Феодора 7/11 февраля; Прокопий Фёдорович Копылов и Екатерина Александровна, Хогот."
+    },
+    {
+      "id": "khogot-1918-11",
+      "kind": "archive",
+      "title": "ГАИО 1918, 50/8/1308, скан 11",
+      "url": "https://ya.ru/archive/catalog/78fe9ffe-c730-4f2f-853c-65870434b778/11",
+      "note": "Наталия 14/29 августа; Борис Фёдорович Копылов и Анна Павловна, Хогот."
+    },
+    {
+      "id": "v169-gano-4415-georgiy-pershin-1909",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4415, кадр39, №422 · рождение Георгия Першина",
+      "url": "https://gisarchive.nso.ru/private/documents",
+      "note": "ГАНО Д156/1/4415, кадр 39, л.37об.–38, муж. №422, ноябрь 1909. Георгий родился 2 ноября, крещён 14 ноября ст. ст. Родители: дер. Дранишниковой крестьянин Андрей Куприянов Першин и законная жена Ирина Семенова, оба православные. Восприемник Никифор(?) Федоров Першин; его родство не указано. Родители совпадают с брачным актом 1908 №83. Оригинал проверен. Точный URL кадра не восстановлен, копия сохранена локально."
+    },
+    {
+      "id": "v169-urik-fedor-pavlovich-ovechkin-birth-1902",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1857, ск.479, л.477, рождение №48, Урик, 1902",
+      "url": "https://ya.ru/archive/catalog/b6a4050e-dd16-4075-9ebf-8019ebf3dd17/479",
+      "note": "Феодор родился 15 сентября 1902 ст.ст., крещён 22 сентября. Отец уриковский крестьянин Павел Константинов Овечкин, мать Екатерина Михайлова. Восприемники Прокофий Григорьев Овечкин и девица Екатерина Иоаннова Овечкина; родство не указано. Оригинал визуально сверён."
+    },
+    {
+      "id": "v169-urik-anna-pavlovna-ovechkina-birth-1906",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1919, ск.265, л.264, рождение №83, Урик, 1906",
+      "url": "https://ya.ru/archive/catalog/c2cbd090-187f-431e-894a-5bd0023d2984/265",
+      "note": "Анна родилась 7 декабря 1906 ст.ст., крещена 17 декабря. Родители Урик, Павел Константинов Овечкин и законная жена Екатерина Михайлова. Восприемники Андрей Иванов Овечкин и девица Елена Симеонова Шуткина. Оригинал визуально сверён."
+    },
+    {
+      "id": "v169-urik-pavel-konstantinovich-ovechkin-birth-1868",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1876, ск.29, л.28, рождение Павла, Урик, 1868",
+      "url": "https://ya.ru/archive/catalog/c69fc73a-1411-415c-9a74-a7a8447dabcc/29",
+      "note": "Павел, 11 декабря 1868 ст.ст., крещён 15 декабря. Родители Константин Петров Овечкин и его законная жена Анисия Васильева, Урик. Восприемники Иван Константинов Овечкин и девица Агафия Михайлова Козакова. Оригинал визуально сверён. Тождество с взрослым Павлом 1902/1906 вероятно, не доказано."
+    },
+    {
+      "id": "v169-granovsk-pavla-vyguzova-godmother-1914",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1804, ск.352, л.357, восприемница Павла Иванова Выгузова, 1914",
+      "url": "https://ya.ru/archive/catalog/298a11ec-ff9e-4207-a4df-ff126e3238da/352",
+      "note": "Татиана Викторовна Позднякова род.11 января, крещ.19 января 1914. Восприемники крестьянский сын Павел Степанов Поздняков и девица Павла Иванова Выгузова из Грановского. Совпадает с именем восприемницы Иоанна Овечкина1920. Родители самой Павлы не названы, родство с Анной Выгузовой не доказано. Оригинал визуально сверён."
+    },
+    {
+      "id": "v169-urik-pavel-ovechkin-witness-1903",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1900, ск.384, поручитель Павел Константинович Овечкин, 1903",
+      "url": "https://ya.ru/archive/catalog/506fab05-c81a-4945-a9b4-5964d8c0fa13/384",
+      "note": "В браке Александра Иванова Овечкина указан поручитель жениха Павел Константинов Овечкин и запасной рядовой Василий Немазанников. Поручитель невесты — Пётр Иванов Оверинский и Андриан Овечкин без отчества; последнего не смешивать с Адрианом Павловичем 1894–95 (в 1903 ещё ребёнок)."
     }
   ]
 }
