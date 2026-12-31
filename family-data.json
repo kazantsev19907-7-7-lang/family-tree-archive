@@ -46061,7 +46061,9 @@
         "v224-khlyzov-ilya-sorokina-marriage1913",
         "v224-khlyzov-ilya-marriage-year1913",
         "v224-khlyzov-dmitriy-birth1914",
-        "v225-khlyzova-tatiana-birth1920"
+        "v225-khlyzova-tatiana-birth1920",
+        "v226-kuda-sorokiny-house249-1903",
+        "v226-kuda-sorokiny-house255-excluded-1903"
       ],
       "researchGroup": "historical_Куда",
       "role": "Куда · отдельная архивная семья",
@@ -46076,6 +46078,16 @@
             "v225-khlyzova-tatiana-birth1920",
             "v224-khlyzov-dmitriy-birth1914",
             "v224-khlyzov-ilya-sorokina-marriage1913"
+          ]
+        },
+        {
+          "label": "Возможная родительская семья: Куда, двор249 в1903",
+          "value": "Анна Петровна10 в дворе249 — дочь Петра Дмитриевича и Стефаниды Васильевны; возраст, имя, отчество и Куда согласуются с невестой19 лет в1913. В этом дворе младшая дочь Стефанида; одноимённая девица была восприемницей Дмитрия1914, но тождество не доказано. Двор255 и Анна12 из двора250 — отдельные семьи. Родители жены Илии остаются не доказанными, кандидатная запись показана отдельно.",
+          "evidence": [
+            "v226-kuda-sorokiny-house249-1903",
+            "v226-kuda-sorokiny-house255-excluded-1903",
+            "v224-khlyzov-ilya-sorokina-marriage1913",
+            "v224-khlyzov-dmitriy-birth1914"
           ]
         }
       ]
@@ -46141,6 +46153,108 @@
         "v224-khlyzov-dmitriy-birth1914",
         "v224-khlyzov-ilya-sorokina-marriage1913"
       ]
+    },
+    {
+      "role": "Куда · двор249, отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "evidence": [
+        "v226-kuda-sorokiny-house249-1903"
+      ],
+      "id": "v226-kuda-sorokin-house249-anastasia-lukina",
+      "name": "Анастасия Лукинична Сорокина",
+      "birth": "ок. 1842",
+      "bio": "Вдова первого брака,61 год в исповедной росписи Куды1903, двор249, мать Петра Дмитриева Сорокина. Девичья фамилия и имя супруга не установлены."
+    },
+    {
+      "role": "Куда · двор249, отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "evidence": [
+        "v226-kuda-sorokiny-house249-1903"
+      ],
+      "id": "v226-kuda-sorokin-house249-petr-dmitrievich",
+      "name": "Пётр Дмитриевич Сорокин",
+      "birth": "ок. 1864",
+      "bio": "39 лет в росписи двора249 Куды1903, сын Анастасии Лукиной, муж Стефаниды Васильевой, отец Петра, Евдокии, Анны и Стефаниды. Не Пётр Кириллов из двора255."
+    },
+    {
+      "role": "Куда · двор249, отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "evidence": [
+        "v226-kuda-sorokiny-house249-1903"
+      ],
+      "id": "v226-kuda-sorokin-house249-stefanida-vasilyevna",
+      "name": "Стефанида Васильевна Сорокина",
+      "birth": "ок. 1864",
+      "bio": "39 лет в росписи двора249 Куды1903; жена Петра Дмитриева, мать Петра, Евдокии, Анны и Стефаниды. Девичья фамилия не установлена. Не Стефанида Николаева двора255."
+    },
+    {
+      "role": "Куда · двор249, отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "evidence": [
+        "v226-kuda-sorokiny-house249-1903"
+      ],
+      "id": "v226-kuda-sorokin-house249-petr-petrovich",
+      "name": "Пётр Петрович Сорокин",
+      "birth": "ок. 1898",
+      "bio": "5 лет в1903, двор249 Куды; сын Петра Дмитриева и Стефаниды Васильевой."
+    },
+    {
+      "role": "Куда · двор249, отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "evidence": [
+        "v226-kuda-sorokiny-house249-1903"
+      ],
+      "id": "v226-kuda-sorokin-house249-evdokia-petrovna",
+      "name": "Евдокия Петровна Сорокина",
+      "birth": "ок. 1890",
+      "bio": "13 лет в1903, двор249 Куды; дочь Петра Дмитриева и Стефаниды Васильевой."
+    },
+    {
+      "role": "Куда · двор249, отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "evidence": [
+        "v226-kuda-sorokiny-house249-1903",
+        "v226-kuda-sorokiny-house255-excluded-1903",
+        "v224-khlyzov-ilya-sorokina-marriage1913",
+        "v224-khlyzov-dmitriy-birth1914"
+      ],
+      "id": "v226-kuda-sorokin-house249-anna-petrovna",
+      "name": "Анна Петровна Сорокина (двор249, 1903)",
+      "birth": "ок. 1893",
+      "bio": "10 лет в1903, двор249 Куды; дочь Петра Дмитриева и Стефаниды Васильевой. Имя, возраст и место согласуются с невестой1913 Ильи Хлызова; тождество ещё не доказано. Отдельная карточка, не переносить на жену Ильи без первичного подтверждения."
+    },
+    {
+      "role": "Куда · двор249, отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "evidence": [
+        "v226-kuda-sorokiny-house249-1903",
+        "v224-khlyzov-dmitriy-birth1914"
+      ],
+      "id": "v226-kuda-sorokin-house249-stefanida-petrovna",
+      "name": "Стефанида Петровна Сорокина",
+      "birth": "ок. 1901",
+      "bio": "2 года в1903, двор249 Куды; дочь Петра Дмитриева и Стефаниды Васильевой. В1914 в Куде одноимённая девица названа восприемницей Дмитрия Хлызова: возможное, но не доказанное тождество."
     }
   ],
   "relationships": [
@@ -71198,6 +71312,152 @@
       ],
       "label": "Мать прямо названа в акте1920; совпадает с парой1913–1914.",
       "visualDash": false
+    },
+    {
+      "from": "v226-kuda-sorokin-house249-anastasia-lukina",
+      "to": "v226-kuda-sorokin-house249-petr-dmitrievich",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v226-kuda-sorokiny-house249-1903"
+      ],
+      "label": "В росписи указан «сын ея».",
+      "visualDash": false
+    },
+    {
+      "from": "v226-kuda-sorokin-house249-petr-dmitrievich",
+      "to": "v226-kuda-sorokin-house249-stefanida-vasilyevna",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v226-kuda-sorokiny-house249-1903"
+      ],
+      "label": "В росписи указана «жена его».",
+      "visualDash": false
+    },
+    {
+      "from": "v226-kuda-sorokin-house249-petr-dmitrievich",
+      "to": "v226-kuda-sorokin-house249-petr-petrovich",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v226-kuda-sorokiny-house249-1903"
+      ],
+      "label": "В исповедной росписи указано «дети их».",
+      "visualDash": false
+    },
+    {
+      "from": "v226-kuda-sorokin-house249-stefanida-vasilyevna",
+      "to": "v226-kuda-sorokin-house249-petr-petrovich",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v226-kuda-sorokiny-house249-1903"
+      ],
+      "label": "В исповедной росписи указано «дети их».",
+      "visualDash": false
+    },
+    {
+      "from": "v226-kuda-sorokin-house249-petr-dmitrievich",
+      "to": "v226-kuda-sorokin-house249-evdokia-petrovna",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v226-kuda-sorokiny-house249-1903"
+      ],
+      "label": "В исповедной росписи указано «дети их».",
+      "visualDash": false
+    },
+    {
+      "from": "v226-kuda-sorokin-house249-stefanida-vasilyevna",
+      "to": "v226-kuda-sorokin-house249-evdokia-petrovna",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v226-kuda-sorokiny-house249-1903"
+      ],
+      "label": "В исповедной росписи указано «дети их».",
+      "visualDash": false
+    },
+    {
+      "from": "v226-kuda-sorokin-house249-petr-dmitrievich",
+      "to": "v226-kuda-sorokin-house249-anna-petrovna",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v226-kuda-sorokiny-house249-1903"
+      ],
+      "label": "В исповедной росписи указано «дети их».",
+      "visualDash": false
+    },
+    {
+      "from": "v226-kuda-sorokin-house249-stefanida-vasilyevna",
+      "to": "v226-kuda-sorokin-house249-anna-petrovna",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v226-kuda-sorokiny-house249-1903"
+      ],
+      "label": "В исповедной росписи указано «дети их».",
+      "visualDash": false
+    },
+    {
+      "from": "v226-kuda-sorokin-house249-petr-dmitrievich",
+      "to": "v226-kuda-sorokin-house249-stefanida-petrovna",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v226-kuda-sorokiny-house249-1903"
+      ],
+      "label": "В исповедной росписи указано «дети их».",
+      "visualDash": false
+    },
+    {
+      "from": "v226-kuda-sorokin-house249-stefanida-vasilyevna",
+      "to": "v226-kuda-sorokin-house249-stefanida-petrovna",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v226-kuda-sorokiny-house249-1903"
+      ],
+      "label": "В исповедной росписи указано «дети их».",
+      "visualDash": false
+    },
+    {
+      "from": "v224-kuda-sorokina-anna-petrovna",
+      "to": "v226-kuda-sorokin-house249-anna-petrovna",
+      "type": "possible_identity",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "visualDash": true,
+      "origin": "archive_candidate",
+      "label": "Совпали имя, отчество, возраст и место; вероятное, но не доказанное тождество двух записей. Не объединять родителей без отдельного акта.",
+      "evidence": [
+        "v226-kuda-sorokiny-house249-1903",
+        "v226-kuda-sorokiny-house255-excluded-1903",
+        "v224-khlyzov-ilya-sorokina-marriage1913",
+        "v224-khlyzov-dmitriy-birth1914"
+      ]
     }
   ],
   "evidence": [
@@ -82768,6 +83028,20 @@
       "title": "ГАИО50/9/1896 ск.184 л.183 №9 — возможная смерть Дмитрия Хлызова, 1915",
       "url": "https://ya.ru/archive/catalog/f054ef48-70f5-4547-aa7b-1bee339d0d30/184",
       "note": "Кудинская церковь, смерть20.01.1915 ст.ст. =02.02 н.ст., погребение21.01 ст.ст. Сын крестьянина Кудинского села Ильи Афонасьева Хлызова младенец Димитрий; причина простуда, возраст выглядит 8 месяцев. Между рождением Дмитрия27.09.1914 ст.ст. и этой смертью только3 месяца24 дня, поэтому тождество вероятно по имени, отцу и месту, но возраст расходится. Мать не указана. Визуально сверено; не назначать exact death без подтверждения."
+    },
+    {
+      "id": "v226-kuda-sorokiny-house249-1903",
+      "kind": "archive",
+      "title": "ГАИО50/1/7954 ск.38 л.36 — исповедная роспись Куды, двор249, 1903",
+      "url": "https://ya.ru/archive/catalog/56e853c8-148d-4743-b8a5-2f8f44698874/38",
+      "note": "Двор249: Сорокина Анастасия Лукина, вдова первого брака,61 (ж763); её сын Пётр Димитриев Сорокин,39 (м774); его жена Стефанида Васильева,39 (ж764); дети их Пётр5 (м775), Евдокия13 (ж765), Анна10 (ж766), Стефанида2 (ж767). Оригинал визуально прочитан. В соседнем дворе250 Анна12 дочь Николая Афанасьева Сорокина, другая семья. Дата рождения по возрасту приблизительна. Анна10 соответствует невесте1913 по имени, возрасту и месту; сестра Стефанида согласуется с именем возможной восприемницы1914, но тождество не доказано."
+    },
+    {
+      "id": "v226-kuda-sorokiny-house255-excluded-1903",
+      "kind": "archive",
+      "title": "ГАИО50/1/7954 ск.39 л.37 — отдельный двор255 Сорокиных, 1903",
+      "url": "https://ya.ru/archive/catalog/56e853c8-148d-4743-b8a5-2f8f44698874/39",
+      "note": "В соседнем дворе255 Пётр Кириллов и Стефанида Николаева, оба во втором браке. Его дети Мария, Евдокия, Дария; её дети Волынкины от первого брака; общие Трофим и Стефанида. Анна не названа. Не смешивать с Петром Дмитриевичем и Стефанидой Васильевной двора249."
     }
   ]
 }
