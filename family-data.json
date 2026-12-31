@@ -14,9 +14,18 @@
       "evidence": [
         "family-account",
         "vgd",
-        "vgd-graph-view"
+        "vgd-graph-view",
+        "family-mikhail-kristina-photo-20261231"
       ],
-      "role": "Сестра"
+      "role": "Сестра",
+      "documents": [
+        {
+          "title": "Михаил Бамбаев и Кристина Казанцева — семейная фотография",
+          "src": "docs/mikhail-bambaev-kristina-kazantseva-family-photo.jpg",
+          "caption": "По семейной подписи: слева Михаил Бамбаев, рядом Кристина Казанцева; человек справа не идентифицирован. Дата и место съёмки не установлены.",
+          "kind": "photo"
+        }
+      ]
     },
     {
       "id": "viktor",
@@ -3416,7 +3425,8 @@
       "bio": "Сын Александра и Любови. Связь указана в старом дереве Кристины.",
       "evidence": [
         "vgd",
-        "vgd-graph-view"
+        "vgd-graph-view",
+        "family-prunkin-vladimir-portrait-20261231"
       ],
       "role": "Сын Александра и Любови",
       "documents": [
@@ -3426,10 +3436,16 @@
           "caption": "Любовь сзади в центре, Юрий спереди в центре, Владимир спереди слева. Остальные люди не идентифицированы. Подпись семьи от 29.12.2026; дата снимка неизвестна.",
           "kind": "portrait",
           "crop": "prunkin-vladimir"
+        },
+        {
+          "title": "Владимир Прунькин — семейный портрет",
+          "src": "docs/prunkin-vladimir-family-portrait-20261231.jpg",
+          "caption": "Владимир Прунькин. Личность указана семьёй; дата и место съёмки не установлены.",
+          "kind": "portrait"
         }
       ],
-      "portraitSrc": "docs/prunkin-family-group-photo.png",
-      "portraitTitle": "Владимир Прунькин — семейная фотография"
+      "portraitSrc": "docs/prunkin-vladimir-family-portrait-20261231.jpg",
+      "portraitTitle": "Владимир Прунькин — семейный портрет"
     },
     {
       "id": "vgd-49",
@@ -21966,13 +21982,14 @@
       "branch": "maternal",
       "role": "Муж Галины Бамбаевой",
       "status": "family",
-      "bio": "Муж Галины Бамбаевой. По открытому списку выборов 2011 — депутат Думы муниципального образования Хогот. Кирилл подтвердил личность по полному имени. Документы о браке и отцовстве не проверены.",
+      "bio": "Муж Галины Бамбаевой. По открытому списку выборов 2011 — депутат Думы муниципального образования Хогот. Кирилл подтвердил личность по полному имени. По семейному уточнению отец Анны, Михаила и Евгении. Документы о браке и отцовстве не проверены.",
       "evidence": [
         "family-galina-bambaeva-descendants",
         "family-iosif-bambayev-identity-20261228",
         "bambayev-iosif-khogot-election2011",
         "bambayev-iosif-khogot-public-protocol2023",
-        "family-bambaev-kazantsev-photo-2006-20261231"
+        "family-bambaev-kazantsev-photo-2006-20261231",
+        "family-bambaev-father-siblings-20261231"
       ],
       "birth": "1955",
       "dateNote": "Год указан в публичном списке выборов 2011; акт рождения не проверен.",
@@ -22013,25 +22030,36 @@
       "name": "Анна Бамбаева",
       "aliases": [],
       "branch": "maternal",
-      "role": "Дочь Галины",
+      "role": "Дочь Галины и Иосифа",
       "status": "family",
-      "bio": "Дочь Галины Бамбаевой по семейным сведениям.",
+      "bio": "Дочь Галины и Иосифа Бамбаевых по семейным сведениям.",
       "evidence": [
-        "family-galina-bambaeva-descendants"
+        "family-galina-bambaeva-descendants",
+        "family-bambaev-father-siblings-20261231"
       ]
     },
     {
       "id": "mikhail-galina-son",
-      "name": "Михаил",
+      "name": "Михаил Бамбаев",
       "aliases": [
         "Миша"
       ],
       "branch": "maternal",
-      "role": "Сын Галины",
+      "role": "Сын Галины и Иосифа",
       "status": "family",
-      "bio": "Сын Галины Бамбаевой, семейное имя Миша; фамилия и отчество не уточнены.",
+      "bio": "Сын Галины и Иосифа Бамбаевых по семейным сведениям. Семейное имя Миша; отчество не уточнено.",
       "evidence": [
-        "family-galina-bambaeva-descendants"
+        "family-galina-bambaeva-descendants",
+        "family-mikhail-kristina-photo-20261231",
+        "family-bambaev-father-siblings-20261231"
+      ],
+      "documents": [
+        {
+          "title": "Михаил Бамбаев и Кристина Казанцева — семейная фотография",
+          "src": "docs/mikhail-bambaev-kristina-kazantseva-family-photo.jpg",
+          "caption": "По семейной подписи: слева Михаил Бамбаев, рядом Кристина Казанцева; человек справа не идентифицирован. Дата и место съёмки не установлены.",
+          "kind": "photo"
+        }
       ]
     },
     {
@@ -41144,6 +41172,17 @@
       ],
       "portraitSrc": "docs/evdokia-egorovna-family-photo-20261231.jpg",
       "portraitTitle": "Василий — семейное фото с Евдокией Егоровной"
+    },
+    {
+      "id": "evgenia-iosif-daughter",
+      "name": "Евгения",
+      "branch": "maternal",
+      "role": "Сестра Анны и Михаила",
+      "status": "family",
+      "bio": "Сестра Анны и Михаила по семейным сведениям. Отец Иосиф Бамбаев; мать, фамилия и даты жизни не установлены.",
+      "evidence": [
+        "family-bambaev-father-siblings-20261231"
+      ]
     }
   ],
   "relationships": [
@@ -63243,6 +63282,36 @@
         "family-evdokia-photo-20261231"
       ],
       "label": "Супруги по семейной подписи к фотографии"
+    },
+    {
+      "from": "iosif-galina-spouse",
+      "to": "anna-bambaeva-daughter",
+      "type": "parent",
+      "status": "confirmed",
+      "label": "Отцовство по семейным сведениям",
+      "evidence": [
+        "family-bambaev-father-siblings-20261231"
+      ]
+    },
+    {
+      "from": "iosif-galina-spouse",
+      "to": "mikhail-galina-son",
+      "type": "parent",
+      "status": "confirmed",
+      "label": "Отцовство по семейным сведениям",
+      "evidence": [
+        "family-bambaev-father-siblings-20261231"
+      ]
+    },
+    {
+      "from": "iosif-galina-spouse",
+      "to": "evgenia-iosif-daughter",
+      "type": "parent",
+      "status": "confirmed",
+      "label": "Отцовство по семейным сведениям",
+      "evidence": [
+        "family-bambaev-father-siblings-20261231"
+      ]
     }
   ],
   "evidence": [
@@ -73212,6 +73281,24 @@
       "title": "Обелиски нашей памяти · МО Хогот, список участников и ветеранов войны, стр. 67",
       "url": "https://elpamayat.ru/wp-content/uploads/2022/11/Обелиски-нашей-памяти.pdf#page=66",
       "note": "В списке по МО Хогот на печатной стр. 67 (PDF-страница 66) указаны № 144 Константин Дмитриевич Мартышенко и № 145 Пётр Дмитриевич Мартышенко. Это отдельное письменное свидетельство об этих именах в Хоготе, не доказательство родства или места рождения."
+    },
+    {
+      "id": "family-mikhail-kristina-photo-20261231",
+      "kind": "family",
+      "title": "Семейная фотография Михаила Бамбаева и Кристины Казанцевой",
+      "note": "По семейной подписи: слева Михаил Бамбаев, рядом Кристина Казанцева; человек справа не идентифицирован. Дата и место съёмки не установлены."
+    },
+    {
+      "id": "family-bambaev-father-siblings-20261231",
+      "kind": "family",
+      "title": "Семейное уточнение о детях Иосифа Бамбаева · 31.12.2026",
+      "note": "По уточнению семьи Иосиф Сидорович Бамбаев — отец Анны, Михаила и Евгении. Евгения — сестра Анны и Михаила. Мать Евгении не установлена; документальные записи о родстве не проверены."
+    },
+    {
+      "id": "family-prunkin-vladimir-portrait-20261231",
+      "kind": "family",
+      "title": "Владимир Прунькин — семейный портрет",
+      "note": "Владимир Прунькин. Личность указана семьёй; дата и место съёмки не установлены."
     }
   ]
 }
