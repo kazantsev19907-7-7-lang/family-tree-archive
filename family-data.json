@@ -80,7 +80,8 @@
         "vgd",
         "zags-service",
         "zags-fns",
-        "vgd-graph-view"
+        "vgd-graph-view",
+        "family-bambaev-kazantsev-photo-2006-20261231"
       ],
       "role": "Мама",
       "facts": [
@@ -91,6 +92,14 @@
             "zags-service",
             "zags-fns"
           ]
+        }
+      ],
+      "documents": [
+        {
+          "title": "Семейная фотография Бамбаевых и Казанцевых",
+          "src": "docs/bambaev-kazantsev-family-photo-2006.jpg",
+          "caption": "По семейной подписи слева направо: Галина Бамбаева, Иосиф Бамбаев, маленький Кирилл Казанцев и его мама Светлана. На снимке отпечатано «10 9 '06»; порядок дня и месяца не установлен.",
+          "kind": "photo"
         }
       ]
     },
@@ -1994,9 +2003,18 @@
       "evidence": [
         "family-account",
         "vgd",
-        "vgd-graph-view"
+        "vgd-graph-view",
+        "family-bambaev-kazantsev-photo-2006-20261231"
       ],
-      "role": "Ты"
+      "role": "Ты",
+      "documents": [
+        {
+          "title": "Семейная фотография Бамбаевых и Казанцевых",
+          "src": "docs/bambaev-kazantsev-family-photo-2006.jpg",
+          "caption": "По семейной подписи слева направо: Галина Бамбаева, Иосиф Бамбаев, маленький Кирилл Казанцев и его мама Светлана. На снимке отпечатано «10 9 '06»; порядок дня и месяца не установлен.",
+          "kind": "photo"
+        }
+      ]
     },
     {
       "id": "konstantin-martyshenko",
@@ -2051,7 +2069,8 @@
         "martyshenko-front-letter-1944",
         "family-konstantin-memorial-photo-20261229",
         "martyshenko-1947-election-newspaper",
-        "martyshenko-1987-retrospective-news"
+        "martyshenko-1987-retrospective-news",
+        "khogot-obeliski-pamyati-martyshenko-144-145"
       ],
       "facts": [
         {
@@ -2314,6 +2333,13 @@
           "value": "Г. Богданов вспоминает письмо К. Мартыненко, бывшего колхозника той же артели «Большевик» Хоготского сельсовета, опубликованное 22.09.1944. Разночтение фамилии в более поздней статье; не самостоятельное доказательство полного ФИО.",
           "evidence": [
             "martyshenko-1987-retrospective-news"
+          ]
+        },
+        {
+          "label": "Книга памяти — МО Хогот",
+          "value": "В списке участников и ветеранов войны из книги «Обелиски нашей памяти», печатная стр. 67 (PDF-страница 66), № 144: Константин Дмитриевич Мартышенко. Это подтверждает упоминание по ФИО и месту; родство в списке не указано.",
+          "evidence": [
+            "khogot-obeliski-pamyati-martyshenko-144-145"
           ]
         }
       ],
@@ -2594,7 +2620,8 @@
         "family-lyudmila-pyotr-tykheev-20261227",
         "tykheev-pyotr-vgd-candidate",
         "tykheev-pyotr-khogot-biography",
-        "family-tykheev-portrait-identified-20261227"
+        "family-tykheev-portrait-identified-20261227",
+        "family-bambaev-kazantsev-photo-2006-20261231"
       ],
       "role": "Дочь Людмилы",
       "facts": [
@@ -2621,6 +2648,14 @@
             "tykheev-pyotr-khogot-biography",
             "family-tykheev-portrait-identified-20261227"
           ]
+        }
+      ],
+      "documents": [
+        {
+          "title": "Семейная фотография Бамбаевых и Казанцевых",
+          "src": "docs/bambaev-kazantsev-family-photo-2006.jpg",
+          "caption": "По семейной подписи слева направо: Галина Бамбаева, Иосиф Бамбаев, маленький Кирилл Казанцев и его мама Светлана. На снимке отпечатано «10 9 '06»; порядок дня и месяца не установлен.",
+          "kind": "photo"
         }
       ]
     },
@@ -21936,7 +21971,8 @@
         "family-galina-bambaeva-descendants",
         "family-iosif-bambayev-identity-20261228",
         "bambayev-iosif-khogot-election2011",
-        "bambayev-iosif-khogot-public-protocol2023"
+        "bambayev-iosif-khogot-public-protocol2023",
+        "family-bambaev-kazantsev-photo-2006-20261231"
       ],
       "birth": "1955",
       "dateNote": "Год указан в публичном списке выборов 2011; акт рождения не проверен.",
@@ -21961,6 +21997,14 @@
           "evidence": [
             "bambayev-iosif-khogot-public-protocol2023"
           ]
+        }
+      ],
+      "documents": [
+        {
+          "title": "Семейная фотография Бамбаевых и Казанцевых",
+          "src": "docs/bambaev-kazantsev-family-photo-2006.jpg",
+          "caption": "По семейной подписи слева направо: Галина Бамбаева, Иосиф Бамбаев, маленький Кирилл Казанцев и его мама Светлана. На снимке отпечатано «10 9 '06»; порядок дня и месяца не установлен.",
+          "kind": "photo"
         }
       ]
     },
@@ -28180,7 +28224,8 @@
         "family-irina-voice-transcripts-20261227",
         "family-martyshenko-military-confirmed-20261228",
         "family-irina-testimony-20261229-martyshenko",
-        "family-irina-martyshenko-descendants-20261229"
+        "family-irina-martyshenko-descendants-20261229",
+        "khogot-obeliski-pamyati-martyshenko-144-145"
       ],
       "facts": [
         {
@@ -28188,6 +28233,13 @@
           "value": "Семья называет Леонида Дмитриевича, вернувшегося в Пензенскую область, вероятным братом Константина и Петра; возможная сестра Раиса (имя от Галины). Точные даты и родственные документы отсутствуют.",
           "evidence": [
             "family-irina-testimony-20261229-martyshenko"
+          ]
+        },
+        {
+          "label": "Книга памяти — МО Хогот",
+          "value": "В списке участников и ветеранов войны из книги «Обелиски нашей памяти», печатная стр. 67 (PDF-страница 66), № 145: Пётр Дмитриевич Мартышенко. Это подтверждает упоминание по ФИО и месту; родство в списке не указано.",
+          "evidence": [
+            "khogot-obeliski-pamyati-martyshenko-144-145"
           ]
         }
       ]
@@ -73147,6 +73199,19 @@
       "kind": "family",
       "title": "Групповая семейная фотография Литвиновых",
       "note": "По семейной подписи. Верхний ряд слева направо: Владимир Казанцев, Валентина (жена Владимира Литвинова), дядя Василий, Валентина Зацарёная, Прокопий Семёнович Литвинов, Галина Казанцева (Литвинова). Нижний ряд слева направо: Сергей Литвинов, Владимир (Вова) Зацарёный, Вячеслав Литвинов. Дата и место съёмки не установлены."
+    },
+    {
+      "id": "family-bambaev-kazantsev-photo-2006-20261231",
+      "kind": "family",
+      "title": "Семейная фотография Бамбаевых и Казанцевых",
+      "note": "По семейной подписи слева направо: Галина Бамбаева, Иосиф Бамбаев, маленький Кирилл Казанцев и его мама Светлана. На снимке отпечатано «10 9 '06»; порядок дня и месяца не установлен."
+    },
+    {
+      "id": "khogot-obeliski-pamyati-martyshenko-144-145",
+      "kind": "book",
+      "title": "Обелиски нашей памяти · МО Хогот, список участников и ветеранов войны, стр. 67",
+      "url": "https://elpamayat.ru/wp-content/uploads/2022/11/Обелиски-нашей-памяти.pdf#page=66",
+      "note": "В списке по МО Хогот на печатной стр. 67 (PDF-страница 66) указаны № 144 Константин Дмитриевич Мартышенко и № 145 Пётр Дмитриевич Мартышенко. Это отдельное письменное свидетельство об этих именах в Хоготе, не доказательство родства или места рождения."
     }
   ]
 }
