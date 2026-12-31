@@ -45470,12 +45470,14 @@
       "status": "documented",
       "confidence": "high",
       "role": "Манзурка · отдельная архивная запись, тождество семьи проверяется",
-      "bio": "28.07.1884 ст.ст. =09.08 н.ст., крещён31.07. Манзурка; родители Василий Кирилов Зуев и законная жена Матрона Яковлева, восприемники Назарий Тимофеев Рогалев и Агриппина Аггеева Рогалева. Отчество отца Кирилов; иной акт рождения, не объединять с Василием1876. Тождество семьи с Василием Кириаковичем пока не доказано.",
+      "bio": "28.07.1884 ст.ст. =09.08 н.ст., крещён31.07. Манзурка; родители Василий Кирилов Зуев и законная жена Матрона Яковлева, восприемники Назарий Тимофеев Рогалев и Агриппина Аггеева Рогалева. Отчество отца Кирилов; иной акт рождения, не объединять с Василием1876. Тождество семьи с Василием Кириаковичем пока не доказано. С высокой вероятностью тот же Василий умер 26.05.1899 ст.ст. (07.06 н.ст.) в возрасте 15 лет по акту, от чахотки. Сын Василия Кириллова Зуева; связь с Василием Кириаковичем и матерью Матроной из основной семьи сохраняется кандидатной.",
       "evidence": [
         "v218-zuev-vasiliy-birth1884",
         "v219-zuev-ilya-death1875",
         "v219-zuev-ioann-death1877",
-        "v219-zuev-vasiliy-death1876-excluded"
+        "v219-zuev-vasiliy-death1876-excluded",
+        "v223-zuev-vasiliy-1884-death1899",
+        "v223-zuev-vasiliy-1899-may-heading"
       ],
       "facts": [
         {
@@ -45493,9 +45495,20 @@
             "v219-zuev-ioann-death1877",
             "v219-zuev-vasiliy-death1876-excluded"
           ]
+        },
+        {
+          "label": "Смерть1899: сильное документальное совпадение",
+          "value": "26.05.1899 ст.ст. =07.06 н.ст., погребён27.05. Назван сыном манзурского крестьянина Василия Кириллова Зуева,15 лет, чахотка. По рождению28.07.1884 ст.ст. фактический возраст14 лет9 месяцев, допустимое округление; имя, отец и деревня совпадают. Не присваивать смерть Василию1876 и не выводить тождество родителей в основной семье.",
+          "evidence": [
+            "v223-zuev-vasiliy-1884-death1899",
+            "v223-zuev-vasiliy-1899-may-heading",
+            "v218-zuev-vasiliy-birth1884"
+          ]
         }
       ],
-      "researchGroup": "historical_manzura_zuev_kirilov_1883_1884"
+      "researchGroup": "historical_manzura_zuev_kirilov_1883_1884",
+      "death": "07.06.1899",
+      "dateNote": "Смерть 26.05.1899 ст.ст. (07.06 н.ст.), погребение27.05; тождество с рождённым в1884 очень вероятно по имени, отцу, селу и возрасту."
     },
     {
       "id": "v218-kuda-khlyzov-semen-fedorovich",
@@ -45785,7 +45798,148 @@
       "researchGroup": "historical_Копыловское_восприемники_1918",
       "bio": "Гражданин из крестьян Копыловского селения, восприемник в записи крещения Якова Дудниченко 23.10.1918. Возраст и супруг не указаны. Не присваивать брак с Евдокией или родство с Яковом; связь с основной семьёй не установлена.",
       "evidence": [
-        "v222-kopylov-godparents-1918"
+        "v222-kopylov-godparents-1918",
+        "v223-kopylov-petr-nikolayevich-birth1920"
+      ],
+      "facts": [
+        {
+          "label": "Другой акт с полным совпадением имени и места, 1920",
+          "value": "В 1920 у Николая Никифорова Копылова из Копыловского и законной жены Александры Николаевны родился Пётр. Вероятное тождество с восприемником1918 по имени и селению, однако возраст и собственный брак не известны. Документированная семья1920 показана отдельными карточками. Евдокия Ильинична из записи1918 не названа женой именно Николая.",
+          "evidence": [
+            "v223-kopylov-petr-nikolayevich-birth1920",
+            "v222-kopylov-godparents-1918"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Николай_Александра_1920",
+      "evidence": [
+        "v223-kopylov-petr-nikolayevich-birth1920"
+      ],
+      "id": "v223-kopylov-nikolay-nikiforovich-1920",
+      "name": "Николай Никифорович Копылов",
+      "bio": "Крестьянин села Копыловского. В рождении сына Петра17.06.1920 прямо названа законная жена Александра Николаевна. Возможное тождество с одноимённым восприемником1918 вероятно по имени и месту, но не доказано; записи оставлены отдельно. Не присваивать Евдокию женой, не связывать с Валентином."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Николай_Александра_1920",
+      "evidence": [
+        "v223-kopylov-petr-nikolayevich-birth1920"
+      ],
+      "id": "v223-kopylova-aleksandra-nikolaevna-1920",
+      "name": "Александра Николаевна Копылова",
+      "bio": "Законная жена Николая Никифорова Копылова из Копыловского и мать Петра в записи1920. Возраст, девичья фамилия, родители неизвестны; не объединять с Александрой Николаевной1893, не отождествлять с Евдокией Ильиничной."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Николай_Александра_1920",
+      "evidence": [
+        "v223-kopylov-petr-nikolayevich-birth1920"
+      ],
+      "id": "v223-kopylov-petr-nikolayevich-1920",
+      "name": "Пётр Николаевич Копылов",
+      "birth": "17.06.1920",
+      "dateNote": "Дата как в церковной книге, крещение19.06; календарный стиль не установлен.",
+      "bio": "Сын крестьянина Николая Никифоровича и законной жены Александры Николаевны, Копыловское. Родился17 июня1920, крещён19 июня. Восприемники не доказаны родственниками. Связь с основной семьёй не установлена."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "id": "v223-manzura-zuev-gavriil-sofronovich",
+      "name": "Гавриил Софронович Зуев",
+      "bio": "Крестьянин Манзурской слободы. В метрической записи Симеона1843 прямо назван родным братом Ильи Софроновича. В 1844 законная супруга Стефанида Меркурьевна, дочь Анастасия. Не отождествлять с Гавриилом Константиновичем1838, не присваивать общего отца Софрона Федорова без доказательства.",
+      "evidence": [
+        "v223-zuev-semyon-ilich-birth1843",
+        "v223-zueva-anastasiya-gavrilovna-birth1844",
+        "v223-zueva-anastasiya-month-start1844",
+        "v223-zueva-anastasiya-month-end1844"
+      ]
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "id": "v223-manzura-zueva-stefanida-merkuryevna",
+      "name": "Стефанида Меркурьевна Зуева",
+      "bio": "Законная жена Гавриила Софронова Зуева, мать Анастасии по рождению1844. Девичья фамилия и родители неизвестны. Не путать со Стефанидой Прокопьевной.",
+      "evidence": [
+        "v223-zueva-anastasiya-gavrilovna-birth1844",
+        "v223-zueva-anastasiya-month-start1844",
+        "v223-zueva-anastasiya-month-end1844"
+      ]
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "id": "v223-manzura-zueva-anastasiya-gavrilovna-1844",
+      "name": "Анастасия Гавриловна Зуева",
+      "birth": "04.11.1844",
+      "dateNote": "23.10.1844 ст.ст., крещение26.10.",
+      "bio": "Родилась 23 октября1844 ст.ст. в Манзурской слободе в семье Гавриила Софроновича Зуева и законной жены Стефаниды Меркурьевой. Связь с основной семьёй не установлена.",
+      "evidence": [
+        "v223-zueva-anastasiya-gavrilovna-birth1844",
+        "v223-zueva-anastasiya-month-start1844",
+        "v223-zueva-anastasiya-month-end1844"
+      ]
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "id": "v223-manzura-zuev-ilya-sofronovich",
+      "name": "Илья Софронович Зуев",
+      "bio": "Крестьянин Манзурской слободы, супруг Стефаниды Прокопьевой, отец Симеона1843. При крещении Симеона прямо указан родной брат Ильи Гавриил Софронов Зуев. Тождество отца с ранее известным Софроном Федоровым и родство с Константином Софроновичем не доказаны.",
+      "evidence": [
+        "v223-zuev-semyon-ilich-birth1843"
+      ]
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "id": "v223-manzura-zueva-stefanida-prokopyevna",
+      "name": "Стефанида Прокопьевна Зуева",
+      "bio": "Законная жена Ильи Софронова Зуева, мать Симеона по рождению1843. Девичья фамилия и родители неизвестны. Не путать со Стефанидой Меркурьевной.",
+      "evidence": [
+        "v223-zuev-semyon-ilich-birth1843"
+      ]
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "id": "v223-manzura-zuev-semyon-ilich-1843",
+      "name": "Симеон Ильич Зуев",
+      "birth": "11.02.1843",
+      "dateNote": "30.01.1843 ст.ст., крещение31.01.",
+      "bio": "Сын крестьянина Манзурской слободы Ильи Софронова Зуева и Стефаниды Прокопьевой; родился30 января1843 ст.ст. Восприемник родной брат отца Гавриил Софронов, родство указано прямо. Связь с основной семьёй не установлена.",
+      "evidence": [
+        "v223-zuev-semyon-ilich-birth1843"
       ]
     }
   ],
@@ -70565,6 +70719,136 @@
       ],
       "label": "Мать Анна Афанасьева названа прямо; тождество с Анной двора245 весьма вероятно.",
       "visualDash": true
+    },
+    {
+      "from": "v223-kopylov-nikolay-nikiforovich-1920",
+      "to": "v223-kopylova-aleksandra-nikolaevna-1920",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v223-kopylov-petr-nikolayevich-birth1920"
+      ],
+      "label": "Законная жена прямо названа в акте рождения сына.",
+      "visualDash": false
+    },
+    {
+      "from": "v223-kopylov-nikolay-nikiforovich-1920",
+      "to": "v223-kopylov-petr-nikolayevich-1920",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v223-kopylov-petr-nikolayevich-birth1920"
+      ],
+      "label": "Отец прямо указан в акте рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "v223-kopylova-aleksandra-nikolaevna-1920",
+      "to": "v223-kopylov-petr-nikolayevich-1920",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v223-kopylov-petr-nikolayevich-birth1920"
+      ],
+      "label": "Мать прямо указана в акте рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "v223-manzura-zuev-gavriil-sofronovich",
+      "to": "v223-manzura-zueva-stefanida-merkuryevna",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v223-zueva-anastasiya-gavrilovna-birth1844"
+      ],
+      "label": "Законные супруги названы в метрике рождения дочери.",
+      "visualDash": false
+    },
+    {
+      "from": "v223-manzura-zuev-gavriil-sofronovich",
+      "to": "v223-manzura-zueva-anastasiya-gavrilovna-1844",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v223-zueva-anastasiya-gavrilovna-birth1844"
+      ],
+      "label": "Отец прямо указан в метрике рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "v223-manzura-zueva-stefanida-merkuryevna",
+      "to": "v223-manzura-zueva-anastasiya-gavrilovna-1844",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v223-zueva-anastasiya-gavrilovna-birth1844"
+      ],
+      "label": "Мать прямо указана в метрике рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "v223-manzura-zuev-ilya-sofronovich",
+      "to": "v223-manzura-zueva-stefanida-prokopyevna",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v223-zuev-semyon-ilich-birth1843"
+      ],
+      "label": "Законные супруги названы в метрике рождения сына.",
+      "visualDash": false
+    },
+    {
+      "from": "v223-manzura-zuev-ilya-sofronovich",
+      "to": "v223-manzura-zuev-semyon-ilich-1843",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v223-zuev-semyon-ilich-birth1843"
+      ],
+      "label": "Отец прямо указан в метрике рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "v223-manzura-zueva-stefanida-prokopyevna",
+      "to": "v223-manzura-zuev-semyon-ilich-1843",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v223-zuev-semyon-ilich-birth1843"
+      ],
+      "label": "Мать прямо указана в метрике рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "v223-manzura-zuev-ilya-sofronovich",
+      "to": "v223-manzura-zuev-gavriil-sofronovich",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v223-zuev-semyon-ilich-birth1843"
+      ],
+      "label": "Восприемник Гавриил прямо назван «Брат Его родной» Ильи.",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -82030,6 +82314,55 @@
       "title": "ГАИО50/9/1766 ск.72 №62 — Копыловы, восприемники, 1918",
       "url": "https://ya.ru/archive/catalog/f89d9873-0581-4e69-a277-50dabc63dbe0/72",
       "note": "Седовская Богородице-Казанская церковь, Яков Дудниченко, родился20.10.1918, крещён23.10. Родители Ананий Стефанов Дудниченко и Марфа Яковлева. Восприемники: гражданин из крестьян Копыловского селения Николай Никифоров Копылов и жена гражданина Евдокия Ильина Копылова. Акт не устанавливает, чей именно супруг Николай или Евдокия. Не родители Якова; не доказана связь с женщиной1971 или Валентином. Оригинал сверен визуально."
+    },
+    {
+      "id": "v223-zuev-vasiliy-1884-death1899",
+      "kind": "archive",
+      "title": "ГАИО50/9/731 ск.76 №31 — смерть Василия Зуева, 1899",
+      "url": "https://ya.ru/archive/catalog/0f143b29-cc19-42e7-ae56-b7325f6e6808/76",
+      "note": "Манзурская Вознесенская церковь. Запись31: 26.05.1899 ст.ст. =07.06 н.ст., погребён27.05 ст.ст.; сын крестьянина села Монзурского Василия Кириллова Зуева Василий,15 лет, причина чахотка. Оригинал визуально прочитан. Возраст округлён относительно рождения28.07.1884 ст.ст.; имя, отчество отца и село совпадают. Не относится к Василию1876, которому было бы22 года. Мать не названа, отсутствие обозначения «умерший» у отца не является доказательством, что он был жив."
+    },
+    {
+      "id": "v223-zuev-vasiliy-1899-may-heading",
+      "kind": "archive",
+      "title": "ГАИО50/9/731 ск.75 — подтверждение месяца май 1899",
+      "url": "https://ya.ru/archive/catalog/0f143b29-cc19-42e7-ae56-b7325f6e6808/75",
+      "note": "Предшествующий лист устанавливает месяц май для записи №31 на ск.76."
+    },
+    {
+      "id": "v223-kopylov-petr-nikolayevich-birth1920",
+      "kind": "archive",
+      "title": "ГАИО50/9/1756 ск.66 №38 — рождение Петра Копылова, 1920",
+      "url": "https://ya.ru/archive/catalog/24fceae0-d98a-4ed3-b44a-b57489b60415/66",
+      "note": "Манзурская Введенская церковь; Пётр, рождение17 июня1920, крещение19 июня, календарный стиль не установлен. Кр-н села Копыловского Николай Никифоров Копылов и законная жена Александра Николаева, оба православные. Восприемники Иоанн Алек[сеев?] Копылов и девица Фекла Никифорова Копылова; их родство не доказано. Оригинал визуально прочитан. Не присваивать Александру1893, Евдокию1918 или Валентина. Совпадение Николая с одноимённым восприемником1918 вероятно, но отдельное тождество не доказано."
+    },
+    {
+      "id": "v223-zueva-anastasiya-gavrilovna-birth1844",
+      "kind": "archive",
+      "title": "ГАИО50/3/640 ск.168 №82 — Анастасия Зуева, 1844",
+      "url": "https://ya.ru/archive/catalog/bd1f3f74-9602-4c2e-bf88-5e555c6e99e6/168",
+      "note": "Манзурская слобода. 23.10.1844 ст.ст. =04.11 н.ст., крещена26.10 ст.ст. Родители крестьянин Гаврило Софронов Зуев и законная жена Стефанида Меркуриева. Восприемники крестьянский сын Василий Константинов Зуев и крестьянская дочь Марфа Гаврилова Корнилова. Не выводить их родство. Оригинал визуально сверён."
+    },
+    {
+      "id": "v223-zueva-anastasiya-month-start1844",
+      "kind": "archive",
+      "title": "ГАИО50/3/640 ск.165 — начало октября 1844",
+      "url": "https://ya.ru/archive/catalog/bd1f3f74-9602-4c2e-bf88-5e555c6e99e6/165",
+      "note": "Начало месяца октябрь подтверждает дату рождения Анастасии в записи №82."
+    },
+    {
+      "id": "v223-zueva-anastasiya-month-end1844",
+      "kind": "archive",
+      "title": "ГАИО50/3/640 ск.169 — итог октября 1844",
+      "url": "https://ya.ru/archive/catalog/bd1f3f74-9602-4c2e-bf88-5e555c6e99e6/169",
+      "note": "Итог месяца подтверждает октябрь в записи №82."
+    },
+    {
+      "id": "v223-zuev-semyon-ilich-birth1843",
+      "kind": "archive",
+      "title": "ГАИО50/3/624 ск.205 №9 — рождение Симеона и родные братья Зуевы, 1843",
+      "url": "https://ya.ru/archive/catalog/da99ff69-ab44-4070-9e74-d826e0d08285/205",
+      "note": "30.01.1843 ст.ст. =11.02 н.ст.; крещён31.01 ст.ст. Манзурская слобода, родители крестьянин Илия Софронов Зуев и законная жена Стефанида Прокопьева. Восприемник «Братъ Его родной Гаврило Софроновъ Зуевъ», восприемница жена Анастасия Павлова Глызина. Братство указано прямо, оригинал увеличен и проверен. Форма отчества указывает Софрона, но тождество с ранее найденным Софроном Федоровым не установлено."
     }
   ]
 }
