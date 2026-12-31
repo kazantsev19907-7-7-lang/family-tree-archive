@@ -42497,11 +42497,13 @@
       "branch": "maternal",
       "status": "documented",
       "confidence": "high",
-      "bio": "Мужская запись №50, родился 23-го, крещён 24-го, месяц неизвестен. Родители Кирилл Константинов Зуев и Анастасия Зуева; та же пара по селению и именам родителей.",
+      "bio": "Мужская запись №50, родился 23.06.1855 ст.ст. (05.07 н.ст.), крещён 24.06; месяц установлен по соседним листам. Родители Кирилл Константинов Зуев и Анастасия Зуева; та же пара по селению и именам родителей.",
       "evidence": [
-        "v205-manzurka-1855-ioann"
+        "v205-manzurka-1855-ioann",
+        "v229-zuev-june1855-start",
+        "v229-zuev-june1855-end"
       ],
-      "birth": "1855",
+      "birth": "05.07.1855",
       "aliases": [
         "Иван Кириллович Зуев"
       ]
@@ -46619,7 +46621,9 @@
       "researchGroup": "historical_manzurka",
       "evidence": [
         "v227-zuev-akilina-1856-birth",
-        "v228-zueva-akilina-timofeev-marriage1878"
+        "v228-zueva-akilina-timofeev-marriage1878",
+        "v229-timofeev-ioann-ivanovich-birth1879",
+        "v229-timofeev-pavel-ivanovich-birth1885"
       ],
       "id": "v227-manzura-zuev-akilina-1856",
       "name": "Акилина Павловна Зуева",
@@ -46631,6 +46635,14 @@
           "value": "08.11.1878 ст.ст. в браке с Иоанном Тимофеевым названа девица Манзурской слободы Акилина Павлова Зуева, 22 года. Совпадение сильное, но родителей акт не называет. Отдельная карточка.",
           "evidence": [
             "v228-zueva-akilina-timofeev-marriage1878"
+          ]
+        },
+        {
+          "label": "Дополнительные источники кандидата",
+          "value": "У детей Акилины, вышедшей замуж за Иоанна Тимофеева, восприемники Гавриил Софронов Зуев в1879 и девица Параскева Павлова Зуева в1885. Это усиливает возможное совпадение с Акилиной1856, но тождество и сестринство не доказаны.",
+          "evidence": [
+            "v229-timofeev-ioann-ivanovich-birth1879",
+            "v229-timofeev-pavel-ivanovich-birth1885"
           ]
         }
       ]
@@ -46693,7 +46705,10 @@
       "confidence": "high",
       "researchGroup": "historical_manzurka",
       "evidence": [
-        "v227-zuev-nestor-gavrilovich-birth1834"
+        "v227-zuev-nestor-gavrilovich-birth1834",
+        "v229-zuev-yakov-prokopyeva-marriage1854",
+        "v229-zuev-petr-yakovlevich-birth1855",
+        "v229-zueva-natalia-yakovlevna-birth1856"
       ],
       "id": "v227-manzura-zuev-nestor-gavrilovich-1834",
       "name": "Иаков (Яков) Гаврилович Зуев",
@@ -46702,6 +46717,17 @@
       "aliases": [
         "Яков Гаврилович Зуев",
         "Иаков Гаврилович Зуев"
+      ],
+      "facts": [
+        {
+          "label": "Кандидат к жениху 1854",
+          "value": "Яков Гаврилов Зуев из Манзурки, 20 лет, в первом браке с Агафией Харлампиевной Прокопьевой; у их детей1855/1856 среди восприемников Анастасия Гаврилова и Гавриил Софронов. Это сильная версия тождества, но не прямое подтверждение родительства. Сохранены две карточки.",
+          "evidence": [
+            "v229-zuev-yakov-prokopyeva-marriage1854",
+            "v229-zuev-petr-yakovlevich-birth1855",
+            "v229-zueva-natalia-yakovlevna-birth1856"
+          ]
+        }
       ]
     },
     {
@@ -47051,12 +47077,24 @@
       "confidence": "high",
       "researchGroup": "historical_manzurka",
       "evidence": [
-        "v228-zueva-akilina-timofeev-marriage1878"
+        "v228-zueva-akilina-timofeev-marriage1878",
+        "v229-timofeev-ioann-ivanovich-birth1879",
+        "v229-timofeev-pavel-ivanovich-birth1885"
       ],
       "id": "v228-zueva-akilina-pavlovna-bride1878",
       "name": "Акилина Павловна Зуева",
       "birth": "ок. 1856",
-      "bio": "Девица Манзурской слободы, 22 года, 08.11.1878 ст.ст. венчалась с Иоанном Тимофеевым из Карлука. Имя, отчество и возраст согласуются с Акилиной1856, но тождество не доказано. Родители не названы."
+      "bio": "Девица Манзурской слободы, 22 года, 08.11.1878 ст.ст. венчалась с Иоанном Тимофеевым из Карлука. Имя, отчество и возраст согласуются с Акилиной1856, но тождество не доказано. Родители не названы.",
+      "facts": [
+        {
+          "label": "Крещения детей 1879/1885",
+          "value": "Сыновья Иоанн1879 и Павел1885. Восприемники Гавриил Софронов Зуев (1879) и девица Параскева Павлова Зуева (1885) поддерживают возможное тождество этой Акилины с Акилиной1856, но точное родство не названо, родители не переносились.",
+          "evidence": [
+            "v229-timofeev-ioann-ivanovich-birth1879",
+            "v229-timofeev-pavel-ivanovich-birth1885"
+          ]
+        }
+      ]
     },
     {
       "role": "Манзурка · отдельная архивная семья",
@@ -47065,7 +47103,9 @@
       "confidence": "high",
       "researchGroup": "historical_manzurka",
       "evidence": [
-        "v228-zueva-akilina-timofeev-marriage1878"
+        "v228-zueva-akilina-timofeev-marriage1878",
+        "v229-timofeev-ioann-ivanovich-birth1879",
+        "v229-timofeev-pavel-ivanovich-birth1885"
       ],
       "id": "v228-timofeev-ioann-timofeevich-groom1878",
       "name": "Иоанн Тимофеевич Тимофеев",
@@ -47083,7 +47123,9 @@
       "researchGroup": "historical_manzurka",
       "evidence": [
         "v228-zueva-paraskeva-sukhanov-marriage1895-a",
-        "v228-zueva-paraskeva-sukhanov-marriage1895-b"
+        "v228-zueva-paraskeva-sukhanov-marriage1895-b",
+        "v229-sukhanov-grigory-petrovich-birth1898",
+        "v229-sukhanov-pavel-petrovich-birth1904"
       ],
       "id": "v228-zueva-paraskeva-pavlovna-bride1895",
       "name": "Параскева Павловна Зуева",
@@ -47098,12 +47140,151 @@
       "researchGroup": "historical_manzurka",
       "evidence": [
         "v228-zueva-paraskeva-sukhanov-marriage1895-a",
-        "v228-zueva-paraskeva-sukhanov-marriage1895-b"
+        "v228-zueva-paraskeva-sukhanov-marriage1895-b",
+        "v229-sukhanov-grigory-petrovich-birth1898",
+        "v229-sukhanov-pavel-petrovich-birth1904"
       ],
       "id": "v228-sukhanov-petr-grigoryevich-groom1895",
       "name": "Пётр Григорьевич Суханов",
       "birth": "ок. 1859–1860",
       "bio": "Крестьянин Манзурской волости и селения, 35 лет в браке 14.05.1895 ст.ст. с Параскевой Павловой Зуевой. В двух копиях расходится номер брака жениха (первый или второй); не выбирать без дополнительного источника."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v229-zuev-yakov-prokopyeva-marriage1854",
+        "v229-zuev-petr-yakovlevich-birth1855",
+        "v229-zueva-natalia-yakovlevna-birth1856"
+      ],
+      "id": "v229-zuev-yakov-gavrilovich-groom1854",
+      "name": "Яков Гаврилович Зуев",
+      "birth": "ок. 1833–1834",
+      "aliases": [
+        "Иаков Гаврилович Зуев"
+      ],
+      "bio": "Крестьянин Манзурской слободы, 20 лет, первый брак 08.01.1854 ст.ст. с Агафией Харлампиевной Прокопьевой. Возможно тождество с Иаковом, родившимся 13.10.1834 ст.ст.; пока самостоятельная запись."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v229-zuev-yakov-prokopyeva-marriage1854",
+        "v229-zuev-petr-yakovlevich-birth1855",
+        "v229-zueva-natalia-yakovlevna-birth1856"
+      ],
+      "id": "v229-zueva-agafiya-kharlampievna-prokopyeva",
+      "name": "Агафия Харлампиевна Зуева (Прокопьева)",
+      "birth": "ок. 1831–1832",
+      "aliases": [
+        "Агафия Харлампиевна Прокопьева"
+      ],
+      "bio": "22 года в браке 08.01.1854 ст.ст.; дочь умершего Харлампия Денисова Прокопьева из Седовской. Супруг Яков Гаврилович Зуев."
+    },
+    {
+      "role": "Седовское · архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Седовское",
+      "evidence": [
+        "v229-zuev-yakov-prokopyeva-marriage1854"
+      ],
+      "id": "v229-prokopyev-kharlampiy-denisovich",
+      "name": "Харлампий Денисович Прокопьев",
+      "bio": "Из Седовской; в браке дочери Агафии 08.01.1854 ст.ст. назван умершим. Даты рождения и смерти неизвестны."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v229-zuev-petr-yakovlevich-birth1855",
+        "v229-zuev-june1855-start",
+        "v229-zuev-june1855-end"
+      ],
+      "id": "v229-zuev-petr-yakovlevich-1855",
+      "name": "Пётр Яковлевич Зуев",
+      "birth": "10.07.1855",
+      "bio": "Родился 28.06.1855 ст.ст., крещён 29.06. Восприемница Анастасия Гаврилова Зуева."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v229-zueva-natalia-yakovlevna-birth1856"
+      ],
+      "id": "v229-zueva-natalia-yakovlevna-1856",
+      "name": "Наталья Яковлевна Зуева",
+      "birth": "03.09.1856",
+      "bio": "Родилась 22.08.1856 ст.ст., крещена 24.08. Восприемники Гавриил Софронов и его дочь Анастасия Зуевы."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v229-sukhanov-grigory-petrovich-birth1898"
+      ],
+      "id": "v229-sukhanov-grigory-petrovich-1898",
+      "name": "Григорий Петрович Суханов",
+      "birth": "29.01.1898",
+      "bio": "Родился 17.01.1898 ст.ст., крещён 20.01. Сын Петра Григорьевича Суханова и Параскевы Павловны."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v229-sukhanov-pavel-petrovich-birth1904"
+      ],
+      "id": "v229-sukhanov-pavel-petrovich-1904",
+      "name": "Павел Петрович Суханов",
+      "birth": "03.09.1904",
+      "bio": "Родился 21.08.1904 ст.ст., крещён 22.08. Сын Петра Григорьевича Суханова и Параскевы Павловны."
+    },
+    {
+      "role": "Аргунская · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v229-timofeev-ioann-ivanovich-birth1879"
+      ],
+      "id": "v229-timofeev-ioann-ivanovich-1879",
+      "name": "Иоанн Иванович Тимофеев",
+      "birth": "20.09.1879",
+      "bio": "Родился 08.09.1879 ст.ст., крещён 09.09. Отец Иван Тимофеевич Тимофеев и мать Акилина Павлова; отец записан крестьянином Аргунской деревни."
+    },
+    {
+      "role": "Карлук · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v229-timofeev-pavel-ivanovich-birth1885"
+      ],
+      "id": "v229-timofeev-pavel-ivanovich-1885",
+      "name": "Павел Иванович Тимофеев",
+      "birth": "02.09.1885",
+      "bio": "Родился 21.08.1885 ст.ст., крещён 23.08. Отец Иван Тимофеевич Тимофеев (в акте крестьянин деревни «Корлунской»), мать Акилина Павлова. Восприемница Параскева Павлова Зуева; родство не указано."
     }
   ],
   "relationships": [
@@ -72979,6 +73160,188 @@
       ],
       "label": "Брак 14.05.1895 ст.ст. (26.05 н.ст.); номер брака жениха в копиях различается.",
       "visualDash": false
+    },
+    {
+      "from": "v229-zuev-yakov-gavrilovich-groom1854",
+      "to": "v229-zueva-agafiya-kharlampievna-prokopyeva",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v229-zuev-yakov-prokopyeva-marriage1854"
+      ],
+      "label": "Брак 08.01.1854 ст.ст. (20.01 н.ст.).",
+      "visualDash": false
+    },
+    {
+      "from": "v229-prokopyev-kharlampiy-denisovich",
+      "to": "v229-zueva-agafiya-kharlampievna-prokopyeva",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v229-zuev-yakov-prokopyeva-marriage1854"
+      ],
+      "label": "В брачной записи названа дочерью умершего Харлампия Денисова Прокопьева.",
+      "visualDash": false
+    },
+    {
+      "from": "v229-zuev-yakov-gavrilovich-groom1854",
+      "to": "v229-zuev-petr-yakovlevich-1855",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v229-zuev-petr-yakovlevich-birth1855"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v229-zueva-agafiya-kharlampievna-prokopyeva",
+      "to": "v229-zuev-petr-yakovlevich-1855",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v229-zuev-petr-yakovlevich-birth1855"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v229-zuev-yakov-gavrilovich-groom1854",
+      "to": "v229-zueva-natalia-yakovlevna-1856",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v229-zueva-natalia-yakovlevna-birth1856"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v229-zueva-agafiya-kharlampievna-prokopyeva",
+      "to": "v229-zueva-natalia-yakovlevna-1856",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v229-zueva-natalia-yakovlevna-birth1856"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-sukhanov-petr-grigoryevich-groom1895",
+      "to": "v229-sukhanov-grigory-petrovich-1898",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v229-sukhanov-grigory-petrovich-birth1898"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-zueva-paraskeva-pavlovna-bride1895",
+      "to": "v229-sukhanov-grigory-petrovich-1898",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v229-sukhanov-grigory-petrovich-birth1898"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-sukhanov-petr-grigoryevich-groom1895",
+      "to": "v229-sukhanov-pavel-petrovich-1904",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v229-sukhanov-pavel-petrovich-birth1904"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-zueva-paraskeva-pavlovna-bride1895",
+      "to": "v229-sukhanov-pavel-petrovich-1904",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v229-sukhanov-pavel-petrovich-birth1904"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-timofeev-ioann-timofeevich-groom1878",
+      "to": "v229-timofeev-ioann-ivanovich-1879",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v229-timofeev-ioann-ivanovich-birth1879"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-zueva-akilina-pavlovna-bride1878",
+      "to": "v229-timofeev-ioann-ivanovich-1879",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v229-timofeev-ioann-ivanovich-birth1879"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-timofeev-ioann-timofeevich-groom1878",
+      "to": "v229-timofeev-pavel-ivanovich-1885",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v229-timofeev-pavel-ivanovich-birth1885"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-zueva-akilina-pavlovna-bride1878",
+      "to": "v229-timofeev-pavel-ivanovich-1885",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v229-timofeev-pavel-ivanovich-birth1885"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -83240,7 +83603,7 @@
       "kind": "archive",
       "title": "ГАИО 50/3/754, скан 242, №50: Иоанн Зуев",
       "url": "https://ya.ru/archive/catalog/137f70ea-a7d7-474e-a522-2044e19aa5b1/242",
-      "note": "Манзурская слобода. Дни 23 и 24 (месяц не установлен). Родители Кирилл Константинов Зуев и законная жена Анастасия Зуева. Восприемники Илия Софронов Зуев и девица Наталия Ильина Зуева. Родство восприемников не установлено. Оригинал просмотрен."
+      "note": "Манзурская слобода. Рождение 23.06.1855 ст.ст. = 05.07 н.ст., крещение 24.06 ст.ст. Месяц подтверждён соседними листами ск.240 и 243. Родители Кирилл Константинов Зуев и законная жена Анастасия Зуева. Восприемники Илия Софронов Зуев и девица Наталия Ильина Зуева. Родство восприемников не установлено. Оригинал просмотрен."
     },
     {
       "id": "v205-manzurka-1861-marfa",
@@ -84815,6 +85178,69 @@
       "title": "ГАИО50/9/239 ск.82 №23 — вторая копия брака Петра и Параскевы, 1895",
       "url": "https://ya.ru/archive/catalog/2a48c684-2d58-4219-8228-f6062763309a/82",
       "note": "Вторая копия того же брака: 14.05.1895 ст.ст., Пётр Григорьев Суханов 35 и Параскева Павлова Зуева 34, оба из Манзурки. В отличие от первой копии, брак жениха назван первым, а не вторым. Противоречие не устранено. У невесты первый брак в обеих копиях."
+    },
+    {
+      "id": "v229-zuev-yakov-prokopyeva-marriage1854",
+      "kind": "archive",
+      "title": "ГАИО50/3/743 ск.184 №3 — брак Якова Зуева и Агафьи Прокопьевой, 1854",
+      "url": "https://ya.ru/archive/catalog/0d936eb5-a257-401c-9fd8-a9e18312bd54/184",
+      "note": "08.01.1854 ст.ст. = 20.01 н.ст. Яков Гаврилов Зуев из Манзурской слободы, 20 лет, первый брак; Агафия Харлампиева Прокопьева, дочь умершего Харлампия Денисова Прокопьева из Седовской, 22 года, первый брак. Возраст согласуется с Иаковом1834, но тождество не устанавливать только по этому совпадению."
+    },
+    {
+      "id": "v229-zuev-petr-yakovlevich-birth1855",
+      "kind": "archive",
+      "title": "ГАИО50/3/754 ск.242 №51 — Пётр Зуев, 1855",
+      "url": "https://ya.ru/archive/catalog/137f70ea-a7d7-474e-a522-2044e19aa5b1/242",
+      "note": "28.06.1855 ст.ст. = 10.07 н.ст., крещён 29.06. Родители Яков Гаврилов Зуев и законная жена Агафия Харлампиева. Восприемники Константин Прокопьев Стариков и девица Анастасия Гаврилова Зуева."
+    },
+    {
+      "id": "v229-zueva-natalia-yakovlevna-birth1856",
+      "kind": "archive",
+      "title": "ГАИО50/3/773 ск.175 №76 — Наталья Зуева, 1856",
+      "url": "https://ya.ru/archive/catalog/74af7d63-c53f-461e-a3a2-90a79c8038ee/175",
+      "note": "22.08.1856 ст.ст. = 03.09 н.ст., крещена 24.08. Родители Яков Гаврилов Зуев и законная жена Агафия Харлампиева. Восприемники Гавриил Софронов Зуев и прямо названная его дочь Анастасия. Существенная связь семей, но не прямое доказательство отцовства Якова."
+    },
+    {
+      "id": "v229-sukhanov-grigory-petrovich-birth1898",
+      "kind": "archive",
+      "title": "ГАИО50/9/724 ск.238 №5 — Григорий Суханов, 1898",
+      "url": "https://ya.ru/archive/catalog/8dbb4861-6540-440d-a44d-807e4c55c85e/238",
+      "note": "17.01.1898 ст.ст. = 29.01 н.ст., крещён 20.01. Родители Пётр Григорьев Суханов и законная супруга Параскева Павлова. Восприемники Захар Григорьев Суханов и девица Елена Григорьева. Родство восприемников не выводить."
+    },
+    {
+      "id": "v229-sukhanov-pavel-petrovich-birth1904",
+      "kind": "archive",
+      "title": "ГАИО50/9/421 ск.26 №46 — Павел Суханов, 1904",
+      "url": "https://ya.ru/archive/catalog/f8af268c-0e6c-49b5-ae58-cede9f241cba/26",
+      "note": "21.08.1904 ст.ст. = 03.09 н.ст., крещён 22.08. Родители Пётр Григорьев Суханов и законная супруга Параскева Павлова. Восприемники Андрей Константинов Шошин и девица Наталья Петрова Суханова. Родство восприемников не установлено."
+    },
+    {
+      "id": "v229-zuev-june1855-start",
+      "kind": "archive",
+      "title": "ГАИО50/3/754 ск.240 — начало июня 1855",
+      "url": "https://ya.ru/archive/catalog/137f70ea-a7d7-474e-a522-2044e19aa5b1/240",
+      "note": "Начало июня, подтверждение месяца для записей №50 и №51 ск.242."
+    },
+    {
+      "id": "v229-zuev-june1855-end",
+      "kind": "archive",
+      "title": "ГАИО50/3/754 ск.243 — конец июня и начало июля 1855",
+      "url": "https://ya.ru/archive/catalog/137f70ea-a7d7-474e-a522-2044e19aa5b1/243",
+      "note": "Последний июньский блок и начало июля; подтверждение месяца для записей №50/51 предшествующего листа."
+    },
+    {
+      "id": "v229-timofeev-ioann-ivanovich-birth1879",
+      "kind": "archive",
+      "title": "ГАИО50/9/487 ск.415 — Иоанн Тимофеев, 1879",
+      "url": "https://ya.ru/archive/catalog/8897f2ef-e766-4e30-b898-b2cfe803602a/415",
+      "note": "08.09.1879 ст.ст. = 20.09 н.ст., крещён 09.09. Родители: крестьянин Аргунской деревни Иван Тимофеев Тимофеев и законная жена Акилина Павлова. Восприемники Гавриил Софронов Зуев и Фёкла Саввина Прокопьева, родство прямо не названо."
+    },
+    {
+      "id": "v229-timofeev-pavel-ivanovich-birth1885",
+      "kind": "archive",
+      "title": "ГАИО50/9/489 ск.206 №75 — Павел Тимофеев, 1885",
+      "url": "https://ya.ru/archive/catalog/cd76d866-bc17-4506-b7cc-aeae52fa8db1/206",
+      "note": "21.08.1885 ст.ст. = 02.09 н.ст., крещён 23.08. Родители: крестьянин деревни Корлунской Иван Тимофеев Тимофеев и законная жена Акилина Павлова. Восприемники Андрей Яковлев Зуев и девица Параскева Павлова Зуева. Возможное сестринство Акилины и Параскевы не доказано."
     }
   ]
 }
