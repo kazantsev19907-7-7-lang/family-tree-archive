@@ -1,7 +1,7 @@
 {
   "version": 1,
   "rootId": "kirill",
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "persons": [
     {
       "id": "kristina",
@@ -700,7 +700,8 @@
         "prokopiy-1919-mogilev-distinct-candidate",
         "marriage1916",
         "family-litvinov-parents-confirmed-20261227",
-        "v121-litvinov-1917-364"
+        "v121-litvinov-1917-364",
+        "family-prokopiy-photo-20261231"
       ],
       "facts": [
         {
@@ -839,8 +840,17 @@
           "sourceUrl": "https://altarchives.ru/case/533633139",
           "caption": "Крупный фрагмент оригинала для чтения. Семён Спиридонович Литвинов38, жена Анастасия26, дети Марина18, Ксения15, Михаил14, Николай12 и Андрей3. Брак 1916 второй, дети старше заключения брака; их материнство не установлено.",
           "kind": "scan"
+        },
+        {
+          "title": "Прокопий Семёнович Литвинов — семейное фото",
+          "src": "docs/prokopiy-litvinov-family-photo-20261231.jpg",
+          "caption": "По семейной подписи: слева Прокопий Семёнович Литвинов, справа Василий (фамилия не указана). Дата и место съёмки не установлены.",
+          "kind": "portrait",
+          "crop": "family-prokopiy-20261231"
         }
-      ]
+      ],
+      "portraitSrc": "docs/prokopiy-litvinov-family-photo-20261231.jpg",
+      "portraitTitle": "Прокопий Семёнович Литвинов — семейное фото"
     },
     {
       "id": "feoktisa",
@@ -865,7 +875,8 @@
         "family-litvinov-parents-confirmed-20261227",
         "v121-butarev-1897-280",
         "v121-butarev-marriage-1911-108",
-        "v121-butarev-1917-90"
+        "v121-butarev-1917-90",
+        "family-evdokia-photo-20261231"
       ],
       "role": "Прабабушка",
       "confidence": "low",
@@ -924,6 +935,12 @@
           "caption": "По семейной подписи: сверху слева направо Сергей (ребёнок), Юрий Прунькин и Виктор Казанцев; снизу слева направо Владимир Ильич Казанцев, Феоктиса Егоровна Литвинова (Бутарева), Галина Казанцева (Литвинова), Любовь Прунькина и Александр Прунькин. Две промежуточные фигуры не идентифицированы. Семейное фото, предоставлено Кириллом 29.12.2026; дата съёмки неизвестна.",
           "kind": "portrait",
           "crop": "family-feoktisa"
+        },
+        {
+          "title": "Евдокия Егоровна и Василий — семейное фото",
+          "src": "docs/evdokia-egorovna-family-photo-20261231.jpg",
+          "caption": "По семейной подписи: в центре Евдокия Егоровна, сестра Феоктисы; справа её муж Василий; слева племянник, имя неизвестно. Дата и место съёмки не установлены.",
+          "kind": "photo"
         }
       ],
       "portraitSrc": "docs/kazantsev-litvinov-prunkin-family-group.png",
@@ -40992,6 +41009,50 @@
       ],
       "birth": "ок. 1845",
       "death": "14.10.1847"
+    },
+    {
+      "id": "litvinov-evdokia-egorovna-family-photo",
+      "name": "Евдокия Егоровна",
+      "branch": "paternal",
+      "role": "Сестра Феоктисы Егоровны",
+      "status": "family",
+      "bio": "Сестра Феоктисы Егоровны по семейным сведениям. Фамилия и даты жизни не установлены.",
+      "evidence": [
+        "family-evdokia-photo-20261231"
+      ],
+      "documents": [
+        {
+          "title": "Евдокия Егоровна — семейное фото",
+          "src": "docs/evdokia-egorovna-family-photo-20261231.jpg",
+          "caption": "По семейной подписи: в центре Евдокия Егоровна, сестра Феоктисы; справа её муж Василий; слева племянник, имя неизвестно. Дата и место съёмки не установлены.",
+          "kind": "portrait",
+          "crop": "family-evdokia-20261231"
+        }
+      ],
+      "portraitSrc": "docs/evdokia-egorovna-family-photo-20261231.jpg",
+      "portraitTitle": "Евдокия Егоровна — семейное фото"
+    },
+    {
+      "id": "litvinov-evdokia-vasiliy-family-photo",
+      "name": "Василий",
+      "branch": "paternal",
+      "role": "Муж Евдокии Егоровны",
+      "status": "family",
+      "bio": "Муж Евдокии Егоровны по семейной подписи к фотографии. Фамилия и даты жизни не указаны.",
+      "evidence": [
+        "family-evdokia-photo-20261231"
+      ],
+      "documents": [
+        {
+          "title": "Василий — семейное фото с Евдокией Егоровной",
+          "src": "docs/evdokia-egorovna-family-photo-20261231.jpg",
+          "caption": "По семейной подписи: в центре Евдокия Егоровна, сестра Феоктисы; справа её муж Василий; слева племянник, имя неизвестно. Дата и место съёмки не установлены.",
+          "kind": "portrait",
+          "crop": "family-evdokia-vasiliy-20261231"
+        }
+      ],
+      "portraitSrc": "docs/evdokia-egorovna-family-photo-20261231.jpg",
+      "portraitTitle": "Василий — семейное фото с Евдокией Егоровной"
     }
   ],
   "relationships": [
@@ -63071,6 +63132,26 @@
         "family-parfenov-ulyana-kartseva-20261227",
         "family-parfenov-one-sister-name-conflict-20261230"
       ]
+    },
+    {
+      "from": "feoktisa",
+      "to": "litvinov-evdokia-egorovna-family-photo",
+      "type": "sibling",
+      "status": "confirmed",
+      "evidence": [
+        "family-evdokia-photo-20261231"
+      ],
+      "label": "Сёстры по семейным сведениям"
+    },
+    {
+      "from": "litvinov-evdokia-egorovna-family-photo",
+      "to": "litvinov-evdokia-vasiliy-family-photo",
+      "type": "spouse",
+      "status": "confirmed",
+      "evidence": [
+        "family-evdokia-photo-20261231"
+      ],
+      "label": "Супруги по семейной подписи к фотографии"
     }
   ],
   "evidence": [
@@ -73009,6 +73090,18 @@
       "kind": "family",
       "title": "Уточнение семьи об Анастасии/Наде Латышевой · 30.12.2026",
       "note": "Кирилл подтвердил: «Анастасия и Надя это одна и та же женщина». Ранее это было только предположение; сохраняется основная документальная карточка Анастасии Егоровны Латышевой; Надя — семейное имя."
+    },
+    {
+      "id": "family-evdokia-photo-20261231",
+      "kind": "family",
+      "title": "Семейная фотография Евдокии Егоровны и Василия",
+      "note": "По семейной подписи: в центре Евдокия Егоровна, сестра Феоктисы; справа её муж Василий; слева племянник, имя неизвестно. Дата и место съёмки не установлены."
+    },
+    {
+      "id": "family-prokopiy-photo-20261231",
+      "kind": "family",
+      "title": "Семейная фотография Прокопия Семёновича Литвинова",
+      "note": "По семейной подписи: слева Прокопий Семёнович Литвинов, справа Василий (фамилия не указана). Дата и место съёмки не установлены."
     }
   ]
 }
