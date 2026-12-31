@@ -405,3 +405,6 @@ body{background:linear-gradient(180deg,#f7f1e7 0,#f2ecdf 100%);color:var(--ink)}
 .profile-portrait-open .profile-portrait-crop.family-kartseva-ulyana-new img{object-view-box:inset(20% 49% 22% 26%);object-position:center top}
 .profile-portrait-open .profile-portrait-crop.family-parfenova-maria-new img{object-view-box:inset(27% 60% 15% 5%);object-position:center top}
 .profile-portrait-open .profile-portrait-crop.family-parfenov-mikhail-new img{object-view-box:inset(26% 14.5% 14.5% 48%);object-position:center top}
+
+/* Full, labelled family photographs belong to a distinct gallery. */
+.person-photo-gallery .doc-img{height:clamp(145px,32vw,235px);object-fit:contain}.photo-gallery-note{font-size:.82rem;color:#776a52;line-height:1.35;margin:4px 0 8px}.row-status .badge + .badge{margin-left:4px}
