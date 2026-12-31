@@ -45688,7 +45688,14 @@
         "v221-zuev-pavel-ksenia-marriage1850",
         "v222-zuev-georgiy-birth1864",
         "v222-zueva-nadezhda-birth1865",
-        "v222-zueva-nadezhda-september1865"
+        "v222-zueva-nadezhda-september1865",
+        "v227-zuev-daria-1851-birth",
+        "v227-zuev-nataliya-1853-birth",
+        "v227-zuev-daria-1855-birth",
+        "v227-zuev-akilina-1856-birth",
+        "v227-zuev-prokopiy-1859-birth",
+        "v227-zuev-paraskeva-1860-birth",
+        "v227-zuev-pavel-gavrilovich-birth1831"
       ],
       "id": "v221-manzura-zuev-pavel-gavrilovich",
       "name": "Павел Гаврилович Зуев",
@@ -45701,6 +45708,25 @@
             "v222-zuev-georgiy-birth1864",
             "v222-zueva-nadezhda-birth1865",
             "v222-zueva-nadezhda-september1865"
+          ]
+        },
+        {
+          "label": "Дети 1851–1865",
+          "value": "Подтверждены восемь отдельных записей детей: Дария1851, Наталия1853, Дария1855, Акилина1856, Прокопий1859, Параскева1860, Георгий1864, Надежда1865. Участие Гавриила Софроновича и его дочери в крещениях укрепляет контекст, но не доказывает родство Павла с Гавриилом.",
+          "evidence": [
+            "v227-zuev-daria-1851-birth",
+            "v227-zuev-nataliya-1853-birth",
+            "v227-zuev-daria-1855-birth",
+            "v227-zuev-akilina-1856-birth",
+            "v227-zuev-prokopiy-1859-birth",
+            "v227-zuev-paraskeva-1860-birth"
+          ]
+        },
+        {
+          "label": "Кандидат к рождению 1831",
+          "value": "21.08.1831 ст.ст. родился Павел, сын Гаврилы Софронова Зуева и Марии Николаевой. Возраст жениха1850 соответствует, но идентичность не доказана. Отдельная карточка.",
+          "evidence": [
+            "v227-zuev-pavel-gavrilovich-birth1831"
           ]
         }
       ]
@@ -45716,7 +45742,13 @@
         "v221-zuev-pavel-ksenia-marriage1850",
         "v222-zuev-georgiy-birth1864",
         "v222-zueva-nadezhda-birth1865",
-        "v222-zueva-nadezhda-september1865"
+        "v222-zueva-nadezhda-september1865",
+        "v227-zuev-daria-1851-birth",
+        "v227-zuev-nataliya-1853-birth",
+        "v227-zuev-daria-1855-birth",
+        "v227-zuev-akilina-1856-birth",
+        "v227-zuev-prokopiy-1859-birth",
+        "v227-zuev-paraskeva-1860-birth"
       ],
       "id": "v221-manzura-sumkina-ksenia-stefanovna",
       "name": "Ксения Стефановна Сумкина",
@@ -45729,6 +45761,18 @@
             "v222-zuev-georgiy-birth1864",
             "v222-zueva-nadezhda-birth1865",
             "v222-zueva-nadezhda-september1865"
+          ]
+        },
+        {
+          "label": "Дети 1851–1865",
+          "value": "Восемь отдельных метрических записей. Две Дарии не объединены без свидетельства о смерти первой.",
+          "evidence": [
+            "v227-zuev-daria-1851-birth",
+            "v227-zuev-nataliya-1853-birth",
+            "v227-zuev-daria-1855-birth",
+            "v227-zuev-akilina-1856-birth",
+            "v227-zuev-prokopiy-1859-birth",
+            "v227-zuev-paraskeva-1860-birth"
           ]
         }
       ],
@@ -45909,7 +45953,11 @@
         "v223-zueva-anastasiya-gavrilovna-birth1844",
         "v223-zueva-anastasiya-month-start1844",
         "v223-zueva-anastasiya-month-end1844",
-        "v224-zuev-petr-birth1839"
+        "v224-zuev-petr-birth1839",
+        "v227-zuev-nestor-gavrilovich-birth1834",
+        "v227-zuev-dmitriy-gavrilovich-birth1837",
+        "v227-zuev-dmitriy-gavrilovich-death1838",
+        "v227-zuev-pavel-gavrilovich-birth1831"
       ],
       "facts": [
         {
@@ -45917,6 +45965,13 @@
           "value": "В первичной метрической записи 1839 назван(а) родителем Петра.",
           "evidence": [
             "v224-zuev-petr-birth1839"
+          ]
+        },
+        {
+          "label": "Одноимённый отец в 1831",
+          "value": "Отец Павла1831 назван Гаврилой Софроновым, супруга Мария Николаева; при другом имени жены запись не объединена с Гавриилом и Стефанидой.",
+          "evidence": [
+            "v227-zuev-pavel-gavrilovich-birth1831"
           ]
         }
       ]
@@ -45934,7 +45989,10 @@
         "v223-zueva-anastasiya-gavrilovna-birth1844",
         "v223-zueva-anastasiya-month-start1844",
         "v223-zueva-anastasiya-month-end1844",
-        "v224-zuev-petr-birth1839"
+        "v224-zuev-petr-birth1839",
+        "v227-zuev-nestor-gavrilovich-birth1834",
+        "v227-zuev-dmitriy-gavrilovich-birth1837",
+        "v227-zuev-dmitriy-gavrilovich-death1838"
       ],
       "facts": [
         {
@@ -46175,12 +46233,22 @@
       "confidence": "high",
       "researchGroup": "historical_Куда",
       "evidence": [
-        "v226-kuda-sorokiny-house249-1903"
+        "v226-kuda-sorokiny-house249-1903",
+        "v227-kuda-sorokiny-marriage1883"
       ],
       "id": "v226-kuda-sorokin-house249-petr-dmitrievich",
       "name": "Пётр Дмитриевич Сорокин",
       "birth": "ок. 1864",
-      "bio": "39 лет в росписи двора249 Куды1903, сын Анастасии Лукиной, муж Стефаниды Васильевой, отец Петра, Евдокии, Анны и Стефаниды. Не Пётр Кириллов из двора255."
+      "bio": "39 лет в росписи двора249 Куды1903, сын Анастасии Лукиной, муж Стефаниды Васильевой, отец Петра, Евдокии, Анны и Стефаниды. Не Пётр Кириллов из двора255.",
+      "facts": [
+        {
+          "label": "Первый брак 1883",
+          "value": "19.10.1883 ст.ст. (31.10 н.ст.) венчался первым браком с девицей Стефанидой Васильевной Парфёновой. Оба по 19 лет.",
+          "evidence": [
+            "v227-kuda-sorokiny-marriage1883"
+          ]
+        }
+      ]
     },
     {
       "role": "Куда · двор249, отдельная архивная семья",
@@ -46189,12 +46257,26 @@
       "confidence": "high",
       "researchGroup": "historical_Куда",
       "evidence": [
-        "v226-kuda-sorokiny-house249-1903"
+        "v226-kuda-sorokiny-house249-1903",
+        "v227-kuda-sorokiny-marriage1883"
       ],
       "id": "v226-kuda-sorokin-house249-stefanida-vasilyevna",
-      "name": "Стефанида Васильевна Сорокина",
+      "name": "Стефанида Васильевна Сорокина (Парфёнова)",
       "birth": "ок. 1864",
-      "bio": "39 лет в росписи двора249 Куды1903; жена Петра Дмитриева, мать Петра, Евдокии, Анны и Стефаниды. Девичья фамилия не установлена. Не Стефанида Николаева двора255."
+      "bio": "39 лет в росписи двора249 Куды1903; жена Петра Дмитриева, мать Петра, Евдокии, Анны и Стефаниды. В браке 19.10.1883 ст.ст. названа девицей Стефанидой, дочерью Василия Кириллова Парфёнова, 19 лет, первый брак. Не Стефанида Николаева двора255.",
+      "aliases": [
+        "Стефанида Васильева Парфёнова",
+        "Стефанида Васильевна Парфёнова"
+      ],
+      "facts": [
+        {
+          "label": "Девичья фамилия и отец",
+          "value": "Брачная запись 19.10.1883 ст.ст. (=31.10 н.ст.) установила отца — Василия Кириллова Парфёнова. Связь с другими Парфёновыми не доказана.",
+          "evidence": [
+            "v227-kuda-sorokiny-marriage1883"
+          ]
+        }
+      ]
     },
     {
       "role": "Куда · двор249, отдельная архивная семья",
@@ -46255,6 +46337,316 @@
       "name": "Стефанида Петровна Сорокина",
       "birth": "ок. 1901",
       "bio": "2 года в1903, двор249 Куды; дочь Петра Дмитриева и Стефаниды Васильевой. В1914 в Куде одноимённая девица названа восприемницей Дмитрия Хлызова: возможное, но не доказанное тождество."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Никифор_Анисия_1890_1901",
+      "evidence": [
+        "v227-kopylova-irina-nikiforovna-birth1890",
+        "v227-kopylova-irina-death1894",
+        "v227-kopylova-irina-nikiforovna-birth1899",
+        "v227-kopylov-pavel-nikiforovich-birth1901",
+        "v227-kopylov-nikita-nikiforovich-death1895",
+        "v227-kopylova-anna-nikiforovna-birth1889"
+      ],
+      "id": "v227-kopylov-nikifor-mikheevich",
+      "name": "Никифор Михеевич Копылов",
+      "bio": "Копыловское. Назван отцом Ирины1890, второй Ирины1899 и Павла1901. Законная супруга Анисия Диомидовна; не установлена связь с Николаем Никифоровичем или Валентином.",
+      "facts": [
+        {
+          "label": "Одноимённая запись 1889",
+          "value": "В 1889 у Никифора Михеева Копылова из того же селения родилась Анна; мать Анисия Дементьева, не Диомидова. Оставлена отдельная семья до проверки.",
+          "evidence": [
+            "v227-kopylova-anna-nikiforovna-birth1889"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Никифор_Анисия_1890_1901",
+      "evidence": [
+        "v227-kopylova-irina-nikiforovna-birth1890",
+        "v227-kopylova-irina-nikiforovna-birth1899",
+        "v227-kopylov-pavel-nikiforovich-birth1901",
+        "v227-kopylova-irina-death1894"
+      ],
+      "id": "v227-kopylova-anisia-diomidovna",
+      "name": "Анисия Диомидовна Копылова",
+      "bio": "Законная жена Никифора Михеева Копылова; мать Ирины1890, второй Ирины1899 и Павла1901. Девичья фамилия неизвестна."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Никифор_Анисия_1890_1901",
+      "evidence": [
+        "v227-kopylova-irina-nikiforovna-birth1890",
+        "v227-kopylova-irina-death1894"
+      ],
+      "id": "v227-kopylova-irina-nikiforovna-1890",
+      "name": "Ирина Никифоровна Копылова",
+      "birth": "20.05.1890",
+      "death": "03.01.1895",
+      "bio": "Родилась 08.05.1890 ст.ст., крещена 09.05; умерла 22.12.1894 ст.ст. в возрасте 4½ года, погребена 23.12. Не вторая Ирина1899."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Никифор_Анисия_1890_1901",
+      "evidence": [
+        "v227-kopylova-irina-nikiforovna-birth1899"
+      ],
+      "id": "v227-kopylova-irina-nikiforovna-1899",
+      "name": "Ирина Никифоровна Копылова",
+      "birth": "22.04.1899",
+      "bio": "Родилась 10.04.1899 ст.ст., крещена 12.04; вторая Ирина после смерти одноимённой сестры."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Никифор_Анисия_1890_1901",
+      "evidence": [
+        "v227-kopylov-pavel-nikiforovich-birth1901"
+      ],
+      "id": "v227-kopylov-pavel-nikiforovich-1901",
+      "name": "Павел Никифорович Копылов",
+      "birth": "15.06.1901",
+      "death": "27.06.1902",
+      "bio": "Родился 02.06.1901 ст.ст., крещён 03.06. На полях записи отмечена смерть 14.06.1902 ст.ст., №25; самостоятельный акт смерти не проверен."
+    },
+    {
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "evidence": [
+        "v227-kuda-sorokiny-marriage1883"
+      ],
+      "id": "v227-kuda-vasiliy-kirillovich-parfenov",
+      "name": "Василий Кириллович Парфёнов",
+      "bio": "Назван отцом девицы Стефаниды Васильевны Парфёновой в её браке 19.10.1883 ст.ст. с Петром Дмитриевым Сорокиным. Даты, супруга и родство с основными Парфёновыми не установлены."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Никифор_Анисия_1890_1901",
+      "evidence": [
+        "v227-kopylov-nikita-nikiforovich-death1895"
+      ],
+      "id": "v227-kopylov-nikita-nikiforovich",
+      "name": "Никита Никифорович Копылов",
+      "birth": "ок. 1892",
+      "death": "06.04.1895",
+      "bio": "Умер 25.03.1895 ст.ст., погребён 27.03; возраст 3 года, назван сыном Никифора Михеева Копылова. Мать не указана, не присваивать Анисию Диомидовну."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Никифор_Анисия_Дементьева_1889",
+      "evidence": [
+        "v227-kopylova-anna-nikiforovna-birth1889"
+      ],
+      "id": "v227-kopylov-nikifor-mikheevich-1889",
+      "name": "Никифор Михеевич Копылов",
+      "bio": "Отец Анны1889, жена названа Анисией Дементьевой. Записи отца детей1890–1901 с женой Анисией Диомидовой оставлены отдельно до разрешения расхождения отчества матери."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Никифор_Анисия_Дементьева_1889",
+      "evidence": [
+        "v227-kopylova-anna-nikiforovna-birth1889"
+      ],
+      "id": "v227-kopylova-anisia-dementyevna",
+      "name": "Анисия Дементьевна Копылова",
+      "bio": "Мать Анны1889, жена Никифора Михеева Копылова. Не отождествлять с Анисией Диомидовой, матерью детей1890–1901, без дополнительного документа."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Никифор_Анисия_Дементьева_1889",
+      "evidence": [
+        "v227-kopylova-anna-nikiforovna-birth1889"
+      ],
+      "id": "v227-kopylova-anna-nikiforovna-1889",
+      "name": "Анна Никифоровна Копылова",
+      "birth": "12.02.1889",
+      "bio": "Родилась 31.01.1889 ст.ст., крещена 01.02; отец Никифор Михеев Копылов, мать Анисия Дементьева. Отчество матери отличается от записи других детей."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v227-zuev-daria-1851-birth"
+      ],
+      "id": "v227-manzura-zuev-daria-1851",
+      "name": "Дария Павловна Зуева",
+      "birth": "14.03.1851",
+      "bio": "Манзурская слобода. Рождение 02.03.1851 ст.ст. = 14.03.1851 н.ст., крещение 05.03 ст.ст. Родители Павел Гаврилов Зуев и законная жена Ксения Степанова (Сумкина). Не отождествлять с Дарией1855; смерть первой пока не установлена."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v227-zuev-nataliya-1853-birth"
+      ],
+      "id": "v227-manzura-zuev-nataliya-1853",
+      "name": "Наталия Павловна Зуева",
+      "birth": "28.08.1853",
+      "bio": "Манзурская слобода. Рождение 16.08.1853 ст.ст. = 28.08.1853 н.ст., крещение 16.08 ст.ст. Родители Павел Гаврилов Зуев и законная жена Ксения Степанова (Сумкина). Восприемники Гавриил Софронов Зуев и его дочь Анастасия — не доказательство отцовства Павла."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v227-zuev-daria-1855-birth"
+      ],
+      "id": "v227-manzura-zuev-daria-1855",
+      "name": "Дария Павловна Зуева",
+      "birth": "26.03.1855",
+      "bio": "Манзурская слобода. Рождение 14.03.1855 ст.ст. = 26.03.1855 н.ст., крещение 15.03 ст.ст. Родители Павел Гаврилов Зуев и законная жена Ксения Степанова (Сумкина). Вторая Дария; отдельная запись рождения, смерть первой не установлена."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v227-zuev-akilina-1856-birth"
+      ],
+      "id": "v227-manzura-zuev-akilina-1856",
+      "name": "Акилина Павловна Зуева",
+      "birth": "12.07.1856",
+      "bio": "Манзурская слобода. Рождение 30.06.1856 ст.ст. = 12.07.1856 н.ст., крещение 01.07 ст.ст. Родители Павел Гаврилов Зуев и законная жена Ксения Степанова (Сумкина). Восприемники Анастасия и Евфимий Степанов Сумкин."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v227-zuev-prokopiy-1859-birth"
+      ],
+      "id": "v227-manzura-zuev-prokopiy-1859",
+      "name": "Прокопий Павлович Зуев",
+      "birth": "15.07.1859",
+      "bio": "Манзурская слобода. Рождение 03.07.1859 ст.ст. = 15.07.1859 н.ст., крещение 04.07 ст.ст. Родители Павел Гаврилов Зуев и законная жена Ксения Степанова (Сумкина). Восприемники Гавриил Софронов Зуев и его дочь Анастасия; родство с отцом Павлом не доказано."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v227-zuev-paraskeva-1860-birth"
+      ],
+      "id": "v227-manzura-zuev-paraskeva-1860",
+      "name": "Параскева Павловна Зуева",
+      "birth": "26.10.1860",
+      "bio": "Манзурская слобода. Рождение 14.10.1860 ст.ст. = 26.10.1860 н.ст., крещение 15.10 ст.ст. Родители Павел Гаврилов Зуев и законная жена Ксения Степанова (Сумкина). Восприемники Анастасия и Евфимий Степанов Сумкин."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v227-zuev-nestor-gavrilovich-birth1834"
+      ],
+      "id": "v227-manzura-zuev-nestor-gavrilovich-1834",
+      "name": "Нестор Гаврилович Зуев",
+      "birth": "25.10.1834",
+      "bio": "Родился 13.10.1834 ст.ст., крещён 16.10; сын Гаврилы Софронова и Стефаниды Меркурьевой."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v227-zuev-dmitriy-gavrilovich-birth1837",
+        "v227-zuev-dmitriy-gavrilovich-death1838"
+      ],
+      "id": "v227-manzura-zuev-dmitriy-gavrilovich-1837",
+      "name": "Дмитрий Гаврилович Зуев",
+      "birth": "01.11.1837",
+      "death": "07.08.1838",
+      "bio": "Родился 20.10.1837 ст.ст., крещён 22.10; умер 26.07.1838 ст.ст., погребён 27.07, возраст округлён до 10 месяцев."
+    },
+    {
+      "role": "Архивная запись 1831 · приход уточняется",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Иркутский_и_Верхоленский_уезды_1831",
+      "evidence": [
+        "v227-zuev-pavel-gavrilovich-birth1831"
+      ],
+      "id": "v227-zuev-gavriil-sofronovich-1831",
+      "name": "Гавриил Софронович Зуев",
+      "bio": "В записи рождения Павла1831 отец назван Гаврилой Софроновым, жена Марией Николаевой. Возможно то же лицо, что муж Стефаниды Меркурьевой в 1834–1844, но тождество не установлено."
+    },
+    {
+      "role": "Архивная запись 1831 · приход уточняется",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Иркутский_и_Верхоленский_уезды_1831",
+      "evidence": [
+        "v227-zuev-pavel-gavrilovich-birth1831"
+      ],
+      "id": "v227-zueva-maria-nikolaevna-1831",
+      "name": "Мария Николаевна Зуева",
+      "bio": "Законная жена Гаврилы Софронова Зуева, мать Павла1831. Девичья фамилия неизвестна. Не отождествлять со Стефанидой Меркурьевой; смерть Марии и повторный брак не найдены."
+    },
+    {
+      "role": "Архивная запись 1831 · приход уточняется",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Иркутский_и_Верхоленский_уезды_1831",
+      "evidence": [
+        "v227-zuev-pavel-gavrilovich-birth1831"
+      ],
+      "id": "v227-zuev-pavel-gavrilovich-1831",
+      "name": "Павел Гаврилович Зуев",
+      "birth": "02.09.1831",
+      "bio": "Родился 21.08.1831 ст.ст., крещён 23.08. Отец Гаврило Софронов Зуев, мать Мария Николаева. Возраст соответствует жениху1850 (18 лет), но тождество не подтверждено и приход ранней записи проверяется."
     }
   ],
   "relationships": [
@@ -71334,9 +71726,10 @@
       "confidence": "high",
       "origin": "archive_record",
       "evidence": [
-        "v226-kuda-sorokiny-house249-1903"
+        "v226-kuda-sorokiny-house249-1903",
+        "v227-kuda-sorokiny-marriage1883"
       ],
-      "label": "В росписи указана «жена его».",
+      "label": "Первый брак обоих 19.10.1883 ст.ст.; в 1903 супруги названы в росписи двора249.",
       "visualDash": false
     },
     {
@@ -71458,6 +71851,411 @@
         "v224-khlyzov-ilya-sorokina-marriage1913",
         "v224-khlyzov-dmitriy-birth1914"
       ]
+    },
+    {
+      "from": "v227-kopylov-nikifor-mikheevich",
+      "to": "v227-kopylova-anisia-diomidovna",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-kopylova-irina-nikiforovna-birth1890",
+        "v227-kopylova-irina-nikiforovna-birth1899",
+        "v227-kopylov-pavel-nikiforovich-birth1901"
+      ],
+      "label": "Родители и законная жена прямо названы в метриках.",
+      "visualDash": false
+    },
+    {
+      "from": "v227-kopylov-nikifor-mikheevich",
+      "to": "v227-kopylova-irina-nikiforovna-1890",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-kopylova-irina-nikiforovna-birth1890"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v227-kopylova-anisia-diomidovna",
+      "to": "v227-kopylova-irina-nikiforovna-1890",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-kopylova-irina-nikiforovna-birth1890"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v227-kopylov-nikifor-mikheevich",
+      "to": "v227-kopylova-irina-nikiforovna-1899",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-kopylova-irina-nikiforovna-birth1899"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v227-kopylova-anisia-diomidovna",
+      "to": "v227-kopylova-irina-nikiforovna-1899",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-kopylova-irina-nikiforovna-birth1899"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v227-kopylov-nikifor-mikheevich",
+      "to": "v227-kopylov-pavel-nikiforovich-1901",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-kopylov-pavel-nikiforovich-birth1901"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v227-kopylova-anisia-diomidovna",
+      "to": "v227-kopylov-pavel-nikiforovich-1901",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-kopylov-pavel-nikiforovich-birth1901"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v227-kuda-vasiliy-kirillovich-parfenov",
+      "to": "v226-kuda-sorokin-house249-stefanida-vasilyevna",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-kuda-sorokiny-marriage1883"
+      ],
+      "label": "В брачной записи названа дочерью Василия Кириллова Парфёнова.",
+      "visualDash": false
+    },
+    {
+      "from": "v227-kopylov-nikifor-mikheevich",
+      "to": "v227-kopylov-nikita-nikiforovich",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-kopylov-nikita-nikiforovich-death1895"
+      ],
+      "label": "В записи смерти прямо назван отец Никифор Михеев; мать не указана.",
+      "visualDash": false
+    },
+    {
+      "from": "v227-kopylov-nikifor-mikheevich-1889",
+      "to": "v227-kopylova-anisia-dementyevna",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-kopylova-anna-nikiforovna-birth1889"
+      ],
+      "label": "Супруги названы в метрике рождения Анны.",
+      "visualDash": false
+    },
+    {
+      "from": "v227-kopylov-nikifor-mikheevich-1889",
+      "to": "v227-kopylova-anna-nikiforovna-1889",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-kopylova-anna-nikiforovna-birth1889"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v227-kopylova-anisia-dementyevna",
+      "to": "v227-kopylova-anna-nikiforovna-1889",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-kopylova-anna-nikiforovna-birth1889"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v221-manzura-zuev-pavel-gavrilovich",
+      "to": "v227-manzura-zuev-daria-1851",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-zuev-daria-1851-birth"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v221-manzura-sumkina-ksenia-stefanovna",
+      "to": "v227-manzura-zuev-daria-1851",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-zuev-daria-1851-birth"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v221-manzura-zuev-pavel-gavrilovich",
+      "to": "v227-manzura-zuev-nataliya-1853",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-zuev-nataliya-1853-birth"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v221-manzura-sumkina-ksenia-stefanovna",
+      "to": "v227-manzura-zuev-nataliya-1853",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-zuev-nataliya-1853-birth"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v221-manzura-zuev-pavel-gavrilovich",
+      "to": "v227-manzura-zuev-daria-1855",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-zuev-daria-1855-birth"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v221-manzura-sumkina-ksenia-stefanovna",
+      "to": "v227-manzura-zuev-daria-1855",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-zuev-daria-1855-birth"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v221-manzura-zuev-pavel-gavrilovich",
+      "to": "v227-manzura-zuev-akilina-1856",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-zuev-akilina-1856-birth"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v221-manzura-sumkina-ksenia-stefanovna",
+      "to": "v227-manzura-zuev-akilina-1856",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-zuev-akilina-1856-birth"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v221-manzura-zuev-pavel-gavrilovich",
+      "to": "v227-manzura-zuev-prokopiy-1859",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-zuev-prokopiy-1859-birth"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v221-manzura-sumkina-ksenia-stefanovna",
+      "to": "v227-manzura-zuev-prokopiy-1859",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-zuev-prokopiy-1859-birth"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v221-manzura-zuev-pavel-gavrilovich",
+      "to": "v227-manzura-zuev-paraskeva-1860",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-zuev-paraskeva-1860-birth"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v221-manzura-sumkina-ksenia-stefanovna",
+      "to": "v227-manzura-zuev-paraskeva-1860",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-zuev-paraskeva-1860-birth"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v223-manzura-zuev-gavriil-sofronovich",
+      "to": "v227-manzura-zuev-nestor-gavrilovich-1834",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-zuev-nestor-gavrilovich-birth1834"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v223-manzura-zueva-stefanida-merkuryevna",
+      "to": "v227-manzura-zuev-nestor-gavrilovich-1834",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-zuev-nestor-gavrilovich-birth1834"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v223-manzura-zuev-gavriil-sofronovich",
+      "to": "v227-manzura-zuev-dmitriy-gavrilovich-1837",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-zuev-dmitriy-gavrilovich-birth1837"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v223-manzura-zueva-stefanida-merkuryevna",
+      "to": "v227-manzura-zuev-dmitriy-gavrilovich-1837",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-zuev-dmitriy-gavrilovich-birth1837"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v227-zuev-gavriil-sofronovich-1831",
+      "to": "v227-zueva-maria-nikolaevna-1831",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-zuev-pavel-gavrilovich-birth1831"
+      ],
+      "label": "В метрике рождения Павла названы супруги.",
+      "visualDash": false
+    },
+    {
+      "from": "v227-zuev-gavriil-sofronovich-1831",
+      "to": "v227-zuev-pavel-gavrilovich-1831",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-zuev-pavel-gavrilovich-birth1831"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v227-zueva-maria-nikolaevna-1831",
+      "to": "v227-zuev-pavel-gavrilovich-1831",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v227-zuev-pavel-gavrilovich-birth1831"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -83042,6 +83840,125 @@
       "title": "ГАИО50/1/7954 ск.39 л.37 — отдельный двор255 Сорокиных, 1903",
       "url": "https://ya.ru/archive/catalog/56e853c8-148d-4743-b8a5-2f8f44698874/39",
       "note": "В соседнем дворе255 Пётр Кириллов и Стефанида Николаева, оба во втором браке. Его дети Мария, Евдокия, Дария; её дети Волынкины от первого брака; общие Трофим и Стефанида. Анна не названа. Не смешивать с Петром Дмитриевичем и Стефанидой Васильевной двора249."
+    },
+    {
+      "id": "v227-kopylova-irina-nikiforovna-birth1890",
+      "kind": "archive",
+      "title": "ГАИО50/9/720 ск.16 №31 — Ирина Копылова, 1890",
+      "url": "https://ya.ru/archive/catalog/86db8edd-71b1-481f-8209-e162815a83ab/16",
+      "note": "Рождение 08.05.1890 ст.ст. = 20.05 н.ст., крещение 09.05. Родители Никифор Михеев Копылов и законная жена Анисия Диомидова. Оригинал проверен. Не присоединять к Николаю Никифоровичу без прямого документа."
+    },
+    {
+      "id": "v227-kopylova-irina-death1894",
+      "kind": "archive",
+      "title": "ГАИО50/9/518 ск.263 №58 — смерть Ирины Копыловой, 1894",
+      "url": "https://ya.ru/archive/catalog/69df626e-b8c7-40fc-b1a0-d75e39eaf5ab/263",
+      "note": "Умерла 22.12.1894 ст.ст. = 03.01.1895 н.ст., погребена 23.12 ст.ст.; возраст 4½ года, дочь Никифора Михеева. Причина: дифтерит, Копыловское кладбище. Согласуется с рождением 08.05.1890, не относится ко второй Ирине 1899."
+    },
+    {
+      "id": "v227-kopylova-irina-nikiforovna-birth1899",
+      "kind": "archive",
+      "title": "ГАИО50/9/520 ск.19 №22 — вторая Ирина Копылова, 1899",
+      "url": "https://ya.ru/archive/catalog/616b38b1-f229-4a5a-82f8-594fd5e5af4b/19",
+      "note": "10.04.1899 ст.ст. = 22.04 н.ст.; крещена 12.04. Родители Никифор Михеев Копылов и законная жена Анисия Диомидова. Восприемники Фаддей Филиппов Филиппов и Дария Иванова Копылова. Первая Ирина 1890 умерла в 1894 ст.ст., это разные дети."
+    },
+    {
+      "id": "v227-kopylov-pavel-nikiforovich-birth1901",
+      "kind": "archive",
+      "title": "ГАИО50/9/520 ск.227 №36 — Павел Копылов, 1901",
+      "url": "https://ya.ru/archive/catalog/616b38b1-f229-4a5a-82f8-594fd5e5af4b/227",
+      "note": "02.06.1901 ст.ст. = 15.06 н.ст.; крещён 03.06. Родители Никифор Михеев Копылов и законная жена Анисия Диомидова. На полях запись о смерти 14.06.1902 ст.ст. = 27.06 н.ст., №25."
+    },
+    {
+      "id": "v227-kuda-sorokiny-marriage1883",
+      "kind": "archive",
+      "title": "ГАИО50/9/1879 ск.507 №27 — брак Петра Сорокина и Стефаниды Парфёновой, 1883",
+      "url": "https://ya.ru/archive/catalog/8a759c07-59db-4445-9ec0-fcdf55522434/507",
+      "note": "19.10.1883 ст.ст. = 31.10 н.ст. Пётр Дмитриев Сорокин, 19 лет; девица Стефанида, дочь Василия Кириллова Парфёнова, 19 лет; оба первым браком. Возраст, отчества и имена соответствуют супругам двора249 росписи1903. Анна Петровна двора249 всё ещё кандидат к невесте Хлызова1913."
+    },
+    {
+      "id": "v227-kopylov-nikita-nikiforovich-death1895",
+      "kind": "archive",
+      "title": "ГАИО50/9/519 ск.73 №15 — смерть Никиты Копылова, 1895",
+      "url": "https://ya.ru/archive/catalog/31869913-c0e7-41c3-b8b2-0e7408912433/73",
+      "note": "25.03.1895 ст.ст. = 06.04 н.ст., погребён 27.03; возраст 3 года, отец Никифор Михеев Копылов. Мать не указана. Причина: горячка, Копыловское кладбище. Совпадают имя/отчество отца и селение."
+    },
+    {
+      "id": "v227-kopylova-anna-nikiforovna-birth1889",
+      "kind": "archive",
+      "title": "ГАИО50/9/517 ск.115 №8 — Анна Копылова, 1889",
+      "url": "https://ya.ru/archive/catalog/bb15788c-0ba2-4a38-b413-273f8ccb688a/115",
+      "note": "31.01.1889 ст.ст. = 12.02 н.ст., крещена 1.02. Отец Никифор Михеев Копылов из того же селения, мать Анисия Дементьева. В более поздних метриках жена Никифора названа Анисией Диомидовой; не объединять супругов без первичного свидетельства о вариативности отчества или повторном браке."
+    },
+    {
+      "id": "v227-zuev-daria-1851-birth",
+      "kind": "archive",
+      "title": "ГАИО50/3/704 ск.178 №27 — Дария Зуева, 1851",
+      "url": "https://ya.ru/archive/catalog/78afb606-b6d4-410e-9e95-2759eedb1eda/178",
+      "note": "Манзурская слобода. Рождение 02.03.1851 ст.ст. = 14.03.1851 н.ст., крещение 05.03 ст.ст. Родители Павел Гаврилов Зуев и законная жена Ксения Степанова (Сумкина). Не отождествлять с Дарией1855; смерть первой пока не установлена."
+    },
+    {
+      "id": "v227-zuev-nataliya-1853-birth",
+      "kind": "archive",
+      "title": "ГАИО50/3/734 ск.189 №55 — Наталия Зуева, 1853",
+      "url": "https://ya.ru/archive/catalog/ce9dd583-d540-408c-8998-0ee5135d771d/189",
+      "note": "Манзурская слобода. Рождение 16.08.1853 ст.ст. = 28.08.1853 н.ст., крещение 16.08 ст.ст. Родители Павел Гаврилов Зуев и законная жена Ксения Степанова (Сумкина). Восприемники Гавриил Софронов Зуев и его дочь Анастасия — не доказательство отцовства Павла."
+    },
+    {
+      "id": "v227-zuev-daria-1855-birth",
+      "kind": "archive",
+      "title": "ГАИО50/3/754 ск.233 №11 — Дария Зуева, 1855",
+      "url": "https://ya.ru/archive/catalog/137f70ea-a7d7-474e-a522-2044e19aa5b1/233",
+      "note": "Манзурская слобода. Рождение 14.03.1855 ст.ст. = 26.03.1855 н.ст., крещение 15.03 ст.ст. Родители Павел Гаврилов Зуев и законная жена Ксения Степанова (Сумкина). Вторая Дария; отдельная запись рождения, смерть первой не установлена."
+    },
+    {
+      "id": "v227-zuev-akilina-1856-birth",
+      "kind": "archive",
+      "title": "ГАИО50/3/773 ск.165 №49 жен. — Акилина Зуева, 1856",
+      "url": "https://ya.ru/archive/catalog/74af7d63-c53f-461e-a3a2-90a79c8038ee/165",
+      "note": "Манзурская слобода. Рождение 30.06.1856 ст.ст. = 12.07.1856 н.ст., крещение 01.07 ст.ст. Родители Павел Гаврилов Зуев и законная жена Ксения Степанова (Сумкина). Восприемники Анастасия и Евфимий Степанов Сумкин."
+    },
+    {
+      "id": "v227-zuev-prokopiy-1859-birth",
+      "kind": "archive",
+      "title": "ГАИО50/3/804 ск.185 №49 муж. — Прокопий Зуев, 1859",
+      "url": "https://ya.ru/archive/catalog/9c1cc534-3d5b-45a6-ae8a-8e538a1c487c/185",
+      "note": "Манзурская слобода. Рождение 03.07.1859 ст.ст. = 15.07.1859 н.ст., крещение 04.07 ст.ст. Родители Павел Гаврилов Зуев и законная жена Ксения Степанова (Сумкина). Восприемники Гавриил Софронов Зуев и его дочь Анастасия; родство с отцом Павлом не доказано."
+    },
+    {
+      "id": "v227-zuev-paraskeva-1860-birth",
+      "kind": "archive",
+      "title": "ГАИО50/3/819 ск.203 №92 — Параскева Зуева, 1860",
+      "url": "https://ya.ru/archive/catalog/8be7f22a-d9eb-401c-be7f-9a6aef90abfe/203",
+      "note": "Манзурская слобода. Рождение 14.10.1860 ст.ст. = 26.10.1860 н.ст., крещение 15.10 ст.ст. Родители Павел Гаврилов Зуев и законная жена Ксения Степанова (Сумкина). Восприемники Анастасия и Евфимий Степанов Сумкин."
+    },
+    {
+      "id": "v227-zuev-nestor-gavrilovich-birth1834",
+      "kind": "archive",
+      "title": "ГАИО50/3/453 ск.297 №92 — Нестор Зуев, 1834",
+      "url": "https://ya.ru/archive/catalog/78269cc4-b609-498d-a70f-d308f2be5f41/297",
+      "note": "Манзурка. Родился 13.10.1834 ст.ст. = 25.10 н.ст., крещён 16.10. Родители Гавриил Софронов Зуев и Стефанида Меркурьева. Восприемники Михаил Петров Лаврентиев и девица Лукия Константинова Зуева."
+    },
+    {
+      "id": "v227-zuev-dmitriy-gavrilovich-birth1837",
+      "kind": "archive",
+      "title": "ГАИО50/3/513 ск.421 №72 — Дмитрий Зуев, 1837",
+      "url": "https://ya.ru/archive/catalog/f9c1a68c-4720-40b7-a856-0cc24b86346c/421",
+      "note": "Манзурка. 20.10.1837 ст.ст. = 01.11 н.ст., крещён 22.10. Родители Гавриил Софронов Зуев и Стефанида Меркурьева. Восприемники Яков Климов Ельников и девица Лукия Константинова Зуева; родство не доказано."
+    },
+    {
+      "id": "v227-zuev-dmitriy-gavrilovich-death1838",
+      "kind": "archive",
+      "title": "ГАИО50/3/521 ск.449 №70 — смерть Дмитрия Зуева, 1838",
+      "url": "https://ya.ru/archive/catalog/88464464-cb3c-435e-9bb0-840935f8f57e/449",
+      "note": "Умер 26.07.1838 ст.ст. = 07.08 н.ст., погребён 27.07, возраст 10 месяцев, по метрике рождения 9 месяцев 6 дней (округление согласуется). Отец Гавриил Софронов Зуев; причина «от родимца». Мать не названа, тождество с рождением 1837 сильно обосновано, но возраст округлён."
+    },
+    {
+      "id": "v227-zuev-pavel-gavrilovich-birth1831",
+      "kind": "archive",
+      "title": "ГАИО50/3/407 ск.240 №112 — Павел Зуев, 1831",
+      "url": "https://ya.ru/archive/catalog/8edfdd56-9b85-45db-8331-a8c47f6cdc1d/240",
+      "note": "21.08.1831 ст.ст. = 02.09 н.ст., крещён 23.08 ст.ст. Сын крестьянина Гаврилы Софронова Зуева и законной жены Марии Николаевой. Восприемники Софрон Федоров Зуев и девица Лукия, дочь Константина Зуева. Общий заголовок дела — метрическая книга Иркутского и Верхоленского уездов; приход требует окончательной сверки. Возраст 18 лет 5 месяцев к браку1850 согласуется, но тождество не доказано. Другая жена Гавриила в последующих актах требует отдельного документа о браке/смерти; Софрон не назван дедом."
     }
   ]
 }
