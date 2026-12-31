@@ -46123,7 +46123,8 @@
         "v224-khlyzov-dmitriy-birth1914",
         "v225-khlyzova-tatiana-birth1920",
         "v226-kuda-sorokiny-house249-1903",
-        "v226-kuda-sorokiny-house255-excluded-1903"
+        "v226-kuda-sorokiny-house255-excluded-1903",
+        "v230-kuda-sorokina-stefanida-petrovna-birth1900"
       ],
       "researchGroup": "historical_Куда",
       "role": "Куда · отдельная архивная семья",
@@ -46142,11 +46143,21 @@
         },
         {
           "label": "Возможная родительская семья: Куда, двор249 в1903",
-          "value": "Анна Петровна10 в дворе249 — дочь Петра Дмитриевича и Стефаниды Васильевны; возраст, имя, отчество и Куда согласуются с невестой19 лет в1913. В этом дворе младшая дочь Стефанида; одноимённая девица была восприемницей Дмитрия1914, но тождество не доказано. Двор255 и Анна12 из двора250 — отдельные семьи. Родители жены Илии остаются не доказанными, кандидатная запись показана отдельно.",
+          "value": "Анна Петровна10 в дворе249 — дочь Петра Дмитриевича и Стефаниды Васильевны; возраст, имя, отчество и Куда согласуются с невестой19 лет в1913. Однако в двух дворах249/255 были разные Стефаниды Петровны, обе 2 лет в1903. Восприемница Дмитрия1914 по имени неоднозначна; родительство Анны этим не подтверждается. Двор255 и Анна12 из двора250 — отдельные семьи.",
           "evidence": [
             "v226-kuda-sorokiny-house249-1903",
             "v226-kuda-sorokiny-house255-excluded-1903",
             "v224-khlyzov-ilya-sorokina-marriage1913",
+            "v224-khlyzov-dmitriy-birth1914",
+            "v230-kuda-sorokina-stefanida-petrovna-birth1900"
+          ]
+        },
+        {
+          "label": "Уточнение кандидатной родительской семьи",
+          "value": "Две Стефаниды Петровны Сорокины (двор249 и двор255), обе 2 лет в1903. Метрика1900 подтверждает отдельную Стефаниду двора255. Одноимённая восприемница Дмитрия Хлызова1914 больше не служит уникальным подтверждением двора249; возможное тождество Анны с невестой1913 остаётся по имени, возрасту и месту, но родители не установлены.",
+          "evidence": [
+            "v226-kuda-sorokiny-house255-excluded-1903",
+            "v230-kuda-sorokina-stefanida-petrovna-birth1900",
             "v224-khlyzov-dmitriy-birth1914"
           ]
         }
@@ -46301,12 +46312,26 @@
       "confidence": "high",
       "researchGroup": "historical_Куда",
       "evidence": [
-        "v226-kuda-sorokiny-house249-1903"
+        "v226-kuda-sorokiny-house249-1903",
+        "v226-kuda-sorokiny-house255-excluded-1903",
+        "v230-kuda-sorokina-vetrov-marriage1907",
+        "v230-kuda-sorokina-evdokia-godmother1907"
       ],
       "id": "v226-kuda-sorokin-house249-evdokia-petrovna",
       "name": "Евдокия Петровна Сорокина",
       "birth": "ок. 1890",
-      "bio": "13 лет в1903, двор249 Куды; дочь Петра Дмитриева и Стефаниды Васильевой."
+      "bio": "13 лет в1903, двор249 Куды; дочь Петра Дмитриева и Стефаниды Васильевой.",
+      "facts": [
+        {
+          "label": "Кандидат к браку 1907",
+          "value": "Евдокия Петрова Сорокина, 18 лет, вышла замуж за Алексея Ветрова 16.02.1907 ст.ст. В дворах249/255 две Евдокии Петровны; в сентябре1907 одноимённая девица указана восприемницей. Кто из них невеста, не установлено. Родители не переносились.",
+          "evidence": [
+            "v226-kuda-sorokiny-house255-excluded-1903",
+            "v230-kuda-sorokina-vetrov-marriage1907",
+            "v230-kuda-sorokina-evdokia-godmother1907"
+          ]
+        }
+      ]
     },
     {
       "role": "Куда · двор249, отдельная архивная семья",
@@ -46318,12 +46343,24 @@
         "v226-kuda-sorokiny-house249-1903",
         "v226-kuda-sorokiny-house255-excluded-1903",
         "v224-khlyzov-ilya-sorokina-marriage1913",
-        "v224-khlyzov-dmitriy-birth1914"
+        "v224-khlyzov-dmitriy-birth1914",
+        "v230-kuda-sorokina-stefanida-petrovna-birth1900"
       ],
       "id": "v226-kuda-sorokin-house249-anna-petrovna",
       "name": "Анна Петровна Сорокина (двор249, 1903)",
       "birth": "ок. 1893",
-      "bio": "10 лет в1903, двор249 Куды; дочь Петра Дмитриева и Стефаниды Васильевой. Имя, возраст и место согласуются с невестой1913 Ильи Хлызова; тождество ещё не доказано. Отдельная карточка, не переносить на жену Ильи без первичного подтверждения."
+      "bio": "10 лет в1903, двор249 Куды; дочь Петра Дмитриева и Стефаниды Васильевой. Имя, возраст и место согласуются с невестой1913 Ильи Хлызова; тождество ещё не доказано. Отдельная карточка, не переносить на жену Ильи без первичного подтверждения.",
+      "facts": [
+        {
+          "label": "Уточнение кандидатной родительской семьи",
+          "value": "Две Стефаниды Петровны Сорокины (двор249 и двор255), обе 2 лет в1903. Метрика1900 подтверждает отдельную Стефаниду двора255. Одноимённая восприемница Дмитрия Хлызова1914 больше не служит уникальным подтверждением двора249; возможное тождество Анны с невестой1913 остаётся по имени, возрасту и месту, но родители не установлены.",
+          "evidence": [
+            "v226-kuda-sorokiny-house255-excluded-1903",
+            "v230-kuda-sorokina-stefanida-petrovna-birth1900",
+            "v224-khlyzov-dmitriy-birth1914"
+          ]
+        }
+      ]
     },
     {
       "role": "Куда · двор249, отдельная архивная семья",
@@ -46333,12 +46370,25 @@
       "researchGroup": "historical_Куда",
       "evidence": [
         "v226-kuda-sorokiny-house249-1903",
-        "v224-khlyzov-dmitriy-birth1914"
+        "v224-khlyzov-dmitriy-birth1914",
+        "v226-kuda-sorokiny-house255-excluded-1903",
+        "v230-kuda-sorokina-stefanida-petrovna-birth1900"
       ],
       "id": "v226-kuda-sorokin-house249-stefanida-petrovna",
       "name": "Стефанида Петровна Сорокина",
       "birth": "ок. 1901",
-      "bio": "2 года в1903, двор249 Куды; дочь Петра Дмитриева и Стефаниды Васильевой. В1914 в Куде одноимённая девица названа восприемницей Дмитрия Хлызова: возможное, но не доказанное тождество."
+      "bio": "2 года в1903, двор249 Куды; дочь Петра Дмитриева и Стефаниды Васильевой. В1914 в Куде одноимённая девица названа восприемницей Дмитрия Хлызова: возможное, но не доказанное тождество.",
+      "facts": [
+        {
+          "label": "Одноимённая восприемница 1914",
+          "value": "Две Стефаниды Петровны Сорокины из разных дворов Куды, обе по 2 года в1903. Восприемницу Дмитрия Хлызова1914 нельзя присваивать одной из них только по имени.",
+          "evidence": [
+            "v226-kuda-sorokiny-house255-excluded-1903",
+            "v230-kuda-sorokina-stefanida-petrovna-birth1900",
+            "v224-khlyzov-dmitriy-birth1914"
+          ]
+        }
+      ]
     },
     {
       "role": "Копыловское · отдельная архивная семья",
@@ -46793,7 +46843,9 @@
       "confidence": "high",
       "researchGroup": "historical_Копыловское_Михей_Мария_1863",
       "evidence": [
-        "v228-kopylov-nikifor-mikheevich-birth1863"
+        "v228-kopylov-nikifor-mikheevich-birth1863",
+        "v230-kopylov-evfimiy-mikheevich-birth1853",
+        "v230-kopylov-alexander-mikheevich-birth1859"
       ],
       "id": "v228-kopylov-mikhei-dmitrievich",
       "name": "Михей Дмитриевич Копылов",
@@ -46806,11 +46858,24 @@
       "confidence": "high",
       "researchGroup": "historical_Копыловское_Михей_Мария_1863",
       "evidence": [
-        "v228-kopylov-nikifor-mikheevich-birth1863"
+        "v228-kopylov-nikifor-mikheevich-birth1863",
+        "v230-kopylov-evfimiy-mikheevich-birth1853",
+        "v230-kopylov-alexander-mikheevich-birth1859",
+        "v230-kopylova-maria-egorovna-death1867"
       ],
       "id": "v228-kopylova-maria-egorovna",
       "name": "Мария Егоровна Копылова",
-      "bio": "Законная жена Михея Дмитриева Копылова, мать Никифора1863. Девичья фамилия неизвестна."
+      "bio": "Законная жена Михея Дмитриева Копылова, мать Никифора1863. Девичья фамилия неизвестна.",
+      "death": "05.12.1867",
+      "facts": [
+        {
+          "label": "Смерть 1867",
+          "value": "23.11.1867 ст.ст. (05.12 н.ст.), погребена 26.11. Возраст не прочитан, год рождения неизвестен.",
+          "evidence": [
+            "v230-kopylova-maria-egorovna-death1867"
+          ]
+        }
+      ]
     },
     {
       "role": "Копыловское · отдельная архивная семья",
@@ -47158,7 +47223,10 @@
       "evidence": [
         "v229-zuev-yakov-prokopyeva-marriage1854",
         "v229-zuev-petr-yakovlevich-birth1855",
-        "v229-zueva-natalia-yakovlevna-birth1856"
+        "v229-zueva-natalia-yakovlevna-birth1856",
+        "v230-zueva-elizaveta-yakovlevna-birth1857",
+        "v230-zueva-marfa-yakovlevna-birth1859",
+        "v230-zueva-anastasia-yakovlevna-birth1861"
       ],
       "id": "v229-zuev-yakov-gavrilovich-groom1854",
       "name": "Яков Гаврилович Зуев",
@@ -47166,7 +47234,18 @@
       "aliases": [
         "Иаков Гаврилович Зуев"
       ],
-      "bio": "Крестьянин Манзурской слободы, 20 лет, первый брак 08.01.1854 ст.ст. с Агафией Харлампиевной Прокопьевой. Возможно тождество с Иаковом, родившимся 13.10.1834 ст.ст.; пока самостоятельная запись."
+      "bio": "Крестьянин Манзурской слободы, 20 лет, первый брак 08.01.1854 ст.ст. с Агафией Харлампиевной Прокопьевой. Возможно тождество с Иаковом, родившимся 13.10.1834 ст.ст.; пока самостоятельная запись.",
+      "facts": [
+        {
+          "label": "Дети 1855–1861",
+          "value": "Дети Пётр1855, Наталья1856, Елизавета1857, Марфа1859 и Анастасия1861 подтверждены отдельными записями. Восприемники Гавриил Софронов, Анастасия Гаврилова и Павел Гаврилов усиливают возможную связь, не доказывая тождество с Иаковом1834 или родство с Павлом.",
+          "evidence": [
+            "v230-zueva-elizaveta-yakovlevna-birth1857",
+            "v230-zueva-marfa-yakovlevna-birth1859",
+            "v230-zueva-anastasia-yakovlevna-birth1861"
+          ]
+        }
+      ]
     },
     {
       "role": "Манзурка · отдельная архивная семья",
@@ -47177,7 +47256,10 @@
       "evidence": [
         "v229-zuev-yakov-prokopyeva-marriage1854",
         "v229-zuev-petr-yakovlevich-birth1855",
-        "v229-zueva-natalia-yakovlevna-birth1856"
+        "v229-zueva-natalia-yakovlevna-birth1856",
+        "v230-zueva-elizaveta-yakovlevna-birth1857",
+        "v230-zueva-marfa-yakovlevna-birth1859",
+        "v230-zueva-anastasia-yakovlevna-birth1861"
       ],
       "id": "v229-zueva-agafiya-kharlampievna-prokopyeva",
       "name": "Агафия Харлампиевна Зуева (Прокопьева)",
@@ -47285,6 +47367,231 @@
       "name": "Павел Иванович Тимофеев",
       "birth": "02.09.1885",
       "bio": "Родился 21.08.1885 ст.ст., крещён 23.08. Отец Иван Тимофеевич Тимофеев (в акте крестьянин деревни «Корлунской»), мать Акилина Павлова. Восприемница Параскева Павлова Зуева; родство не указано."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v230-zueva-elizaveta-yakovlevna-birth1857"
+      ],
+      "id": "v230-zueva-elizaveta-yakovlevna-1857",
+      "name": "Елизавета Яковлевна Зуева",
+      "birth": "03.11.1857",
+      "bio": "Родилась 22.10.1857 ст.ст., крещена 24.10. Дочь документированной пары Якова Гавриловича Зуева и Агафии Харлампиевны."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v230-zueva-marfa-yakovlevna-birth1859"
+      ],
+      "id": "v230-zueva-marfa-yakovlevna-1859",
+      "name": "Марфа Яковлевна Зуева",
+      "birth": "13.07.1859",
+      "bio": "Родилась 01.07.1859 ст.ст., крещена 02.07; дочь Якова и Агафии. Восприемники Гавриил Софронов Зуев и девица Анастасия Гаврилова."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v230-zueva-anastasia-yakovlevna-birth1861"
+      ],
+      "id": "v230-zueva-anastasia-yakovlevna-1861",
+      "name": "Анастасия Яковлевна Зуева",
+      "birth": "07.11.1861",
+      "bio": "Родилась 26.10.1861 ст.ст., крещена 27.10. Дочь Якова и Агафии; восприемник Павел Гаврилов Зуев, родство не указано."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Михей_Мария_1863",
+      "evidence": [
+        "v230-kopylov-evfimiy-mikheevich-birth1853"
+      ],
+      "id": "v230-kopylov-evfimiy-mikheevich-1853",
+      "name": "Евфимий Михеевич Копылов",
+      "birth": "03.03.1853",
+      "bio": "Родился 19.02.1853 ст.ст., крещён 20.02; сын Михея Дмитриева и Марии Егоровой."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Михей_Мария_1863",
+      "evidence": [
+        "v230-kopylov-alexander-mikheevich-birth1859"
+      ],
+      "id": "v230-kopylov-alexander-mikheevich-1859",
+      "name": "Александр Михеевич Копылов",
+      "birth": "09.09.1859",
+      "bio": "Родился 28.08.1859 ст.ст., крещён 30.08; сын Михея Дмитриева и Марии Егоровой."
+    },
+    {
+      "role": "Куда · двор255, отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "evidence": [
+        "v226-kuda-sorokiny-house255-excluded-1903",
+        "v230-kuda-sorokina-stefanida-petrovna-birth1900"
+      ],
+      "id": "v230-kuda-sorokin-house255-petr-kirillovich",
+      "name": "Пётр Кириллович Сорокин",
+      "birth": "ок. 1861",
+      "bio": "В дворе255 Куды1903, 42 года, во втором браке. Его дети Мария19, Евдокия15 и Дария11, мать не установлена. Стефанида Николаева — жена; общие дети Трофим и Стефанида."
+    },
+    {
+      "role": "Куда · двор255, отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "evidence": [
+        "v226-kuda-sorokiny-house255-excluded-1903",
+        "v230-kuda-sorokina-stefanida-petrovna-birth1900"
+      ],
+      "id": "v230-kuda-sorokin-house255-stefanida-nikolaevna",
+      "name": "Стефанида Николаевна Сорокина",
+      "birth": "ок. 1872",
+      "bio": "В дворе255 Куды1903, 31 год, во втором браке с Петром Кирилловым Сорокиным. Её дети от предыдущего брака Афанасий8 и Евгения5; общие дети Трофим и Стефанида. Девичья фамилия неизвестна."
+    },
+    {
+      "role": "Куда · двор255, отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "evidence": [
+        "v226-kuda-sorokiny-house255-excluded-1903"
+      ],
+      "id": "v230-kuda-sorokin-house255-maria",
+      "name": "Мария Петровна Сорокина",
+      "birth": "ок. 1884",
+      "bio": "19 лет в исповедной росписи двора255 Куды1903; дочь Петра Кириллова Сорокина. Мать не названа, не присваивать Стефаниду Николаевну."
+    },
+    {
+      "role": "Куда · двор255, отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "evidence": [
+        "v226-kuda-sorokiny-house255-excluded-1903",
+        "v230-kuda-sorokina-vetrov-marriage1907",
+        "v230-kuda-sorokina-evdokia-godmother1907"
+      ],
+      "id": "v230-kuda-sorokin-house255-evdokia",
+      "name": "Евдокия Петровна Сорокина",
+      "birth": "ок. 1888",
+      "bio": "15 лет в исповедной росписи двора255 Куды1903; дочь Петра Кириллова Сорокина. Мать не названа, не присваивать Стефаниду Николаевну.",
+      "facts": [
+        {
+          "label": "Кандидат к браку 1907",
+          "value": "Евдокия Петрова Сорокина, 18 лет, вышла замуж за Алексея Ветрова 16.02.1907 ст.ст. В дворах249/255 две Евдокии Петровны; в сентябре1907 одноимённая девица указана восприемницей. Кто из них невеста, не установлено. Родители не переносились.",
+          "evidence": [
+            "v226-kuda-sorokiny-house255-excluded-1903",
+            "v230-kuda-sorokina-vetrov-marriage1907",
+            "v230-kuda-sorokina-evdokia-godmother1907"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "Куда · двор255, отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "evidence": [
+        "v226-kuda-sorokiny-house255-excluded-1903"
+      ],
+      "id": "v230-kuda-sorokin-house255-daria",
+      "name": "Дария Петровна Сорокина",
+      "birth": "ок. 1892",
+      "bio": "11 лет в исповедной росписи двора255 Куды1903; дочь Петра Кириллова Сорокина. Мать не названа, не присваивать Стефаниду Николаевну."
+    },
+    {
+      "role": "Куда · двор255, отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "evidence": [
+        "v226-kuda-sorokiny-house255-excluded-1903"
+      ],
+      "id": "v230-kuda-sorokin-house255-trofim-petrovich",
+      "name": "Трофим Петрович Сорокин",
+      "birth": "ок. 1902",
+      "bio": "1 год в росписи двора255 Куды1903, общий ребёнок Петра Кириллова и Стефаниды Николаевой."
+    },
+    {
+      "role": "Куда · двор255, отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "evidence": [
+        "v226-kuda-sorokiny-house255-excluded-1903",
+        "v230-kuda-sorokina-stefanida-petrovna-birth1900",
+        "v224-khlyzov-dmitriy-birth1914"
+      ],
+      "id": "v230-kuda-sorokin-house255-stefanida-petrovna",
+      "name": "Стефанида Петровна Сорокина",
+      "birth": "12.11.1900",
+      "bio": "2 года в росписи двора255 Куды1903; рождение подтверждено 30.10.1900 ст.ст., крещение31.10, родители Пётр Кириллов и Стефанида Николаева. Одноимённая Стефанида двора249 другого происхождения; восприемницу Дмитрия Хлызова1914 нельзя присваивать одной из двух без проверки.",
+      "facts": [
+        {
+          "label": "Одноимённая восприемница 1914",
+          "value": "Две Стефаниды Петровны Сорокины из разных дворов Куды, обе по 2 года в1903. Восприемницу Дмитрия Хлызова1914 нельзя присваивать одной из них только по имени.",
+          "evidence": [
+            "v226-kuda-sorokiny-house255-excluded-1903",
+            "v230-kuda-sorokina-stefanida-petrovna-birth1900",
+            "v224-khlyzov-dmitriy-birth1914"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "Куда · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "evidence": [
+        "v230-kuda-sorokina-vetrov-marriage1907",
+        "v230-kuda-sorokina-evdokia-godmother1907"
+      ],
+      "id": "v230-kuda-sorokina-evdokia-petrovna-bride1907",
+      "name": "Евдокия Петровна Сорокина",
+      "birth": "ок. 1888–1889",
+      "bio": "18 лет в первом браке с Алексеем Ветровым 16.02.1907 ст.ст. Неизвестно, дочь ли Петра Дмитриева двора249, Петра Кириллова двора255 или тёзка; в сентябре1907 одноимённая девица была восприемницей. Не присваивать родителей."
+    },
+    {
+      "role": "Талкино · отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Куда",
+      "evidence": [
+        "v230-kuda-sorokina-vetrov-marriage1907"
+      ],
+      "id": "v230-vetrov-alexey-po-vospitatelyu-ivanov",
+      "name": "Алексей Ветров (по воспитателю Иванов)",
+      "birth": "ок. 1887–1888",
+      "bio": "19 лет, из Талкино, в первом браке 16.02.1907 ст.ст. с Евдокией Петровой Сорокиной. «По воспитателю Иванов» — формулировка источника; не устанавливает биологического отца."
     }
   ],
   "relationships": [
@@ -72482,12 +72789,13 @@
       "confidence": "medium",
       "visualDash": true,
       "origin": "archive_candidate",
-      "label": "Совпали имя, отчество, возраст и место; вероятное, но не доказанное тождество двух записей. Не объединять родителей без отдельного акта.",
+      "label": "Совпали имя, отчество, возраст и место, возможное тождество. Восприемница1914 неоднозначна: две тёзки Стефаниды. Родители не доказаны.",
       "evidence": [
         "v226-kuda-sorokiny-house249-1903",
         "v226-kuda-sorokiny-house255-excluded-1903",
         "v224-khlyzov-ilya-sorokina-marriage1913",
-        "v224-khlyzov-dmitriy-birth1914"
+        "v224-khlyzov-dmitriy-birth1914",
+        "v230-kuda-sorokina-stefanida-petrovna-birth1900"
       ]
     },
     {
@@ -73341,6 +73649,256 @@
         "v229-timofeev-pavel-ivanovich-birth1885"
       ],
       "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v229-zuev-yakov-gavrilovich-groom1854",
+      "to": "v230-zueva-elizaveta-yakovlevna-1857",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v230-zueva-elizaveta-yakovlevna-birth1857"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v229-zueva-agafiya-kharlampievna-prokopyeva",
+      "to": "v230-zueva-elizaveta-yakovlevna-1857",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v230-zueva-elizaveta-yakovlevna-birth1857"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v229-zuev-yakov-gavrilovich-groom1854",
+      "to": "v230-zueva-marfa-yakovlevna-1859",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v230-zueva-marfa-yakovlevna-birth1859"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v229-zueva-agafiya-kharlampievna-prokopyeva",
+      "to": "v230-zueva-marfa-yakovlevna-1859",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v230-zueva-marfa-yakovlevna-birth1859"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v229-zuev-yakov-gavrilovich-groom1854",
+      "to": "v230-zueva-anastasia-yakovlevna-1861",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v230-zueva-anastasia-yakovlevna-birth1861"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v229-zueva-agafiya-kharlampievna-prokopyeva",
+      "to": "v230-zueva-anastasia-yakovlevna-1861",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v230-zueva-anastasia-yakovlevna-birth1861"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-kopylov-mikhei-dmitrievich",
+      "to": "v230-kopylov-evfimiy-mikheevich-1853",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v230-kopylov-evfimiy-mikheevich-birth1853"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-kopylova-maria-egorovna",
+      "to": "v230-kopylov-evfimiy-mikheevich-1853",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v230-kopylov-evfimiy-mikheevich-birth1853"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-kopylov-mikhei-dmitrievich",
+      "to": "v230-kopylov-alexander-mikheevich-1859",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v230-kopylov-alexander-mikheevich-birth1859"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-kopylova-maria-egorovna",
+      "to": "v230-kopylov-alexander-mikheevich-1859",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v230-kopylov-alexander-mikheevich-birth1859"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v230-kuda-sorokin-house255-petr-kirillovich",
+      "to": "v230-kuda-sorokin-house255-stefanida-nikolaevna",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v226-kuda-sorokiny-house255-excluded-1903",
+        "v230-kuda-sorokina-stefanida-petrovna-birth1900"
+      ],
+      "label": "В росписи оба во втором браке, в метрике1900 названы родителями и супругами.",
+      "visualDash": false
+    },
+    {
+      "from": "v230-kuda-sorokin-house255-petr-kirillovich",
+      "to": "v230-kuda-sorokin-house255-maria",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v226-kuda-sorokiny-house255-excluded-1903"
+      ],
+      "label": "В росписи отнесена к его детям; мать не указана.",
+      "visualDash": false
+    },
+    {
+      "from": "v230-kuda-sorokin-house255-petr-kirillovich",
+      "to": "v230-kuda-sorokin-house255-evdokia",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v226-kuda-sorokiny-house255-excluded-1903"
+      ],
+      "label": "В росписи отнесена к его детям; мать не указана.",
+      "visualDash": false
+    },
+    {
+      "from": "v230-kuda-sorokin-house255-petr-kirillovich",
+      "to": "v230-kuda-sorokin-house255-daria",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v226-kuda-sorokiny-house255-excluded-1903"
+      ],
+      "label": "В росписи отнесена к его детям; мать не указана.",
+      "visualDash": false
+    },
+    {
+      "from": "v230-kuda-sorokin-house255-petr-kirillovich",
+      "to": "v230-kuda-sorokin-house255-trofim-petrovich",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v226-kuda-sorokiny-house255-excluded-1903"
+      ],
+      "label": "В росписи отнесён к общим детям.",
+      "visualDash": false
+    },
+    {
+      "from": "v230-kuda-sorokin-house255-stefanida-nikolaevna",
+      "to": "v230-kuda-sorokin-house255-trofim-petrovich",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v226-kuda-sorokiny-house255-excluded-1903"
+      ],
+      "label": "В росписи отнесён к общим детям.",
+      "visualDash": false
+    },
+    {
+      "from": "v230-kuda-sorokin-house255-petr-kirillovich",
+      "to": "v230-kuda-sorokin-house255-stefanida-petrovna",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v226-kuda-sorokiny-house255-excluded-1903",
+        "v230-kuda-sorokina-stefanida-petrovna-birth1900"
+      ],
+      "label": "Роспись и отдельная метрическая запись прямо называют родителей.",
+      "visualDash": false
+    },
+    {
+      "from": "v230-kuda-sorokin-house255-stefanida-nikolaevna",
+      "to": "v230-kuda-sorokin-house255-stefanida-petrovna",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v226-kuda-sorokiny-house255-excluded-1903",
+        "v230-kuda-sorokina-stefanida-petrovna-birth1900"
+      ],
+      "label": "Роспись и отдельная метрическая запись прямо называют родителей.",
+      "visualDash": false
+    },
+    {
+      "from": "v230-vetrov-alexey-po-vospitatelyu-ivanov",
+      "to": "v230-kuda-sorokina-evdokia-petrovna-bride1907",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v230-kuda-sorokina-vetrov-marriage1907"
+      ],
+      "label": "Первый брак обоих 16.02.1907 ст.ст. (01.03 н.ст.).",
       "visualDash": false
     }
   ],
@@ -84925,7 +85483,7 @@
       "kind": "archive",
       "title": "ГАИО50/1/7954 ск.39 л.37 — отдельный двор255 Сорокиных, 1903",
       "url": "https://ya.ru/archive/catalog/56e853c8-148d-4743-b8a5-2f8f44698874/39",
-      "note": "В соседнем дворе255 Пётр Кириллов и Стефанида Николаева, оба во втором браке. Его дети Мария, Евдокия, Дария; её дети Волынкины от первого брака; общие Трофим и Стефанида. Анна не названа. Не смешивать с Петром Дмитриевичем и Стефанидой Васильевной двора249."
+      "note": "В дворе255 Пётр Кириллов Сорокин, 42 года, и Стефанида Николаева, 31 год, оба во втором браке. «Дети его»: Мария19, Евдокия15, Дария11. «Дети ея 1-го бр.»: Афанасий8, Евгения5; слово «Волынкины» читается, но применение к обоим детям неясно, фамилии не присвоены. «Дети ихъ»: Трофим1 и Стефанида2. Анна не названа. Не смешивать с двором249. Рождение Стефаниды 1900 подтверждено отдельной метрикой."
     },
     {
       "id": "v227-kopylova-irina-nikiforovna-birth1890",
@@ -85241,6 +85799,69 @@
       "title": "ГАИО50/9/489 ск.206 №75 — Павел Тимофеев, 1885",
       "url": "https://ya.ru/archive/catalog/cd76d866-bc17-4506-b7cc-aeae52fa8db1/206",
       "note": "21.08.1885 ст.ст. = 02.09 н.ст., крещён 23.08. Родители: крестьянин деревни Корлунской Иван Тимофеев Тимофеев и законная жена Акилина Павлова. Восприемники Андрей Яковлев Зуев и девица Параскева Павлова Зуева. Возможное сестринство Акилины и Параскевы не доказано."
+    },
+    {
+      "id": "v230-zueva-elizaveta-yakovlevna-birth1857",
+      "kind": "archive",
+      "title": "ГАИО50/3/787 ск.247 №102 — Елизавета Зуева, 1857",
+      "url": "https://ya.ru/archive/catalog/6845e5d9-db08-4fd0-9244-916c5fd310e1/247",
+      "note": "22.10.1857 ст.ст. = 03.11 н.ст., крещена 24.10. Манзурка. Родители Яков Гаврилов Зуев и законная супруга Агафия Харлампиева. Восприемники Гавриил Зуев и его дочь девица Анастасия; отчество Гавриила здесь не установлено."
+    },
+    {
+      "id": "v230-zueva-marfa-yakovlevna-birth1859",
+      "kind": "archive",
+      "title": "ГАИО50/3/804 ск.185 №43 — Марфа Зуева, 1859",
+      "url": "https://ya.ru/archive/catalog/9c1cc534-3d5b-45a6-ae8a-8e538a1c487c/185",
+      "note": "01.07.1859 ст.ст. = 13.07 н.ст., крещена 02.07. Родители Яков Гаврилов Зуев и Агафия Харлампиева. Восприемники Гавриил Софронов Зуев и девица Анастасия Гаврилова; не выводить родство."
+    },
+    {
+      "id": "v230-zueva-anastasia-yakovlevna-birth1861",
+      "kind": "archive",
+      "title": "ГАИО50/3/836 ск.38 №103 — Анастасия Зуева, 1861",
+      "url": "https://ya.ru/archive/catalog/06e15411-b417-4402-a74e-9ac3dc4fec9c/38",
+      "note": "26.10.1861 ст.ст. = 07.11 н.ст., крещена 27.10. Родители Яков Гаврилов Зуев и законная супруга Агафия Харлампиева. Восприемники Павел Гаврилов Зуев и вдова Домна Фомина Черкасова. Родство Павла с Яковом не доказано."
+    },
+    {
+      "id": "v230-kopylov-evfimiy-mikheevich-birth1853",
+      "kind": "archive",
+      "title": "ГАИО50/3/734 ск.173 №11 — Евфимий Копылов, 1853",
+      "url": "https://ya.ru/archive/catalog/ce9dd583-d540-408c-8998-0ee5135d771d/173",
+      "note": "19.02.1853 ст.ст. = 03.03 н.ст., крещён 20.02. Родители Михей Дмитриев Копылов и законная супруга Мария Егорова. Восприемники Никифор Сидоров Рогалев и жена Егора Копылова Марфа Андреева; родство не указано."
+    },
+    {
+      "id": "v230-kopylov-alexander-mikheevich-birth1859",
+      "kind": "archive",
+      "title": "ГАИО50/3/804 ск.191 №69 — Александр Копылов, 1859",
+      "url": "https://ya.ru/archive/catalog/9c1cc534-3d5b-45a6-ae8a-8e538a1c487c/191",
+      "note": "28.08.1859 ст.ст. = 09.09 н.ст., крещён 30.08. Родители Михей Дмитриев Копылов и законная супруга Мария Егорова. Восприемники Николай Григорьев Ощепков и крестьянская дочь Евдокия Иванова Копылова."
+    },
+    {
+      "id": "v230-kopylova-maria-egorovna-death1867",
+      "kind": "archive",
+      "title": "ГАИО50/9/483 ск.258 — смерть Марии Копыловой, 1867",
+      "url": "https://ya.ru/archive/catalog/93b5ff04-3160-4d1c-8632-8d503499ccbe/258",
+      "note": "23.11.1867 ст.ст. = 05.12 н.ст., погребена 26.11. Мария Егорова, супруга Михея Дмитриева Копылова. Причина: «от колотья», приходское кладбище. Возраст на изображении не прочитан; год рождения не выводить, номер акта не подтверждён."
+    },
+    {
+      "id": "v230-kuda-sorokina-stefanida-petrovna-birth1900",
+      "kind": "archive",
+      "title": "ГАИО50/9/1897 ск.248 №102 — Стефанида Сорокина, 1900",
+      "url": "https://ya.ru/archive/catalog/aeeef6fa-2cf3-482c-a7ac-3210ab845dfd/248",
+      "note": "30.10.1900 ст.ст. = 12.11 н.ст., крещена 31.10. Родители Пётр Кириллов Сорокин и законная жена Стефанида Николаева, Куда. Восприемники Пётр Андреев Емельянов и незамужняя Евдокия Петрова Сорокина; отец Евдокии не назван, не отождествлять с дочерью конкретного Петра. Рождение согласуется с возрастом 2 года в дворе255 росписи1903. Не дочь Петра Дмитриева и Стефаниды Васильевой двора249."
+    },
+    {
+      "id": "v230-kuda-sorokina-vetrov-marriage1907",
+      "kind": "archive",
+      "title": "ГАИО50/9/1902 ск.114 №33 — брак Алексея Ветрова и Евдокии Сорокиной, 1907",
+      "url": "https://ya.ru/archive/catalog/42a40c7b-84ab-45a0-a226-aaa565199c62/114",
+      "note": "16.02.1907 ст.ст. = 01.03 н.ст. Алексей «по воспитателю Иванов» Ветров, 19 лет, Талкино, и Евдокия Петрова Сорокина, 18 лет, оба первым браком. Родителей Евдокии не называют. В Куде1903 две Евдокии Петровны, в сентябре1907 одноимённая девица названа восприемницей. Тождество не устанавливать."
+    },
+    {
+      "id": "v230-kuda-sorokina-evdokia-godmother1907",
+      "kind": "archive",
+      "title": "ГАИО50/9/1902 ск.79 №121 — незамужняя восприемница Евдокия Сорокина, 1907",
+      "url": "https://ya.ru/archive/catalog/42a40c7b-84ab-45a0-a226-aaa565199c62/79",
+      "note": "В записи №121 о рождении 23.09.1907 ст.ст. и крещении 06.10 у Николая Николаева Сорокина и Екатерины Стефановой восприемники Иван Константинов Парфентьев и крестьянская дочь девица Евдокия Петрова Сорокина. Её статус девицы указан через несколько месяцев после брака одноимённой женщины в феврале1907. Какая из двух известных Евдокий была женой Ветрова или девицей-восприемницей, не установлено."
     }
   ]
 }
