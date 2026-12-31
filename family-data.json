@@ -46350,7 +46350,14 @@
         "v227-kopylova-irina-nikiforovna-birth1899",
         "v227-kopylov-pavel-nikiforovich-birth1901",
         "v227-kopylov-nikita-nikiforovich-death1895",
-        "v227-kopylova-anna-nikiforovna-birth1889"
+        "v227-kopylova-anna-nikiforovna-birth1889",
+        "v228-kopylov-nikifor-mikheevich-birth1863",
+        "v228-kopylova-natalia-nikiforovna-1896-a",
+        "v228-kopylova-natalia-nikiforovna-1896-b",
+        "v228-kopylova-fekla-nikiforovna-birth1902",
+        "v228-kopylov-nikita-nikiforovich-1904-a",
+        "v228-kopylova-evdokia-nikiforovna-1906-b",
+        "v228-kopylov-evgeniy-nikiforovich-1911-a"
       ],
       "id": "v227-kopylov-nikifor-mikheevich",
       "name": "Никифор Михеевич Копылов",
@@ -46361,6 +46368,24 @@
           "value": "В 1889 у Никифора Михеева Копылова из того же селения родилась Анна; мать Анисия Дементьева, не Диомидова. Оставлена отдельная семья до проверки.",
           "evidence": [
             "v227-kopylova-anna-nikiforovna-birth1889"
+          ]
+        },
+        {
+          "label": "Кандидат к рождению 1863",
+          "value": "1.06.1863 ст.ст. в Копыловской деревне родился Никифор, сын Михея Дмитриева и Марии Егоровой. Тождество с данным взрослым Никифором не доказано; запись отдельная, родители не переносились.",
+          "evidence": [
+            "v228-kopylov-nikifor-mikheevich-birth1863"
+          ]
+        },
+        {
+          "label": "Разные буквальные отчества супруги",
+          "value": "Никифор Михеев Копылов назван отцом в записях 1889–1911, но отчества матери различаются: Дементьева 1889, Диомидова 1890–1901, Демидова 1902/1907, Дементиева/Доментиева 1904/1906, Дометиева 1911. Архивные семейные узлы оставлены раздельно; тождество отцов и матерей не доказано.",
+          "evidence": [
+            "v228-kopylova-natalia-nikiforovna-1896-a",
+            "v228-kopylova-fekla-nikiforovna-birth1902",
+            "v228-kopylov-nikita-nikiforovich-1904-a",
+            "v228-kopylova-evdokia-nikiforovna-1906-b",
+            "v228-kopylov-evgeniy-nikiforovich-1911-a"
           ]
         }
       ]
@@ -46375,7 +46400,9 @@
         "v227-kopylova-irina-nikiforovna-birth1890",
         "v227-kopylova-irina-nikiforovna-birth1899",
         "v227-kopylov-pavel-nikiforovich-birth1901",
-        "v227-kopylova-irina-death1894"
+        "v227-kopylova-irina-death1894",
+        "v228-kopylova-natalia-nikiforovna-1896-a",
+        "v228-kopylova-natalia-nikiforovna-1896-b"
       ],
       "id": "v227-kopylova-anisia-diomidovna",
       "name": "Анисия Диомидовна Копылова",
@@ -46404,12 +46431,23 @@
       "confidence": "high",
       "researchGroup": "historical_Копыловское_Никифор_Анисия_1890_1901",
       "evidence": [
-        "v227-kopylova-irina-nikiforovna-birth1899"
+        "v227-kopylova-irina-nikiforovna-birth1899",
+        "v228-kopylova-irina-nikiforovna-death1903"
       ],
       "id": "v227-kopylova-irina-nikiforovna-1899",
       "name": "Ирина Никифоровна Копылова",
       "birth": "22.04.1899",
-      "bio": "Родилась 10.04.1899 ст.ст., крещена 12.04; вторая Ирина после смерти одноимённой сестры."
+      "bio": "Родилась 10.04.1899 ст.ст., крещена 12.04; вторая Ирина после смерти одноимённой сестры.",
+      "death": "31.01.1903",
+      "facts": [
+        {
+          "label": "Смерть в 1903 году",
+          "value": "18.01.1903 ст.ст. (31.01 н.ст.), погребена 19.01; 4 года по акту (3г9м), корь, Копыловское кладбище.",
+          "evidence": [
+            "v228-kopylova-irina-nikiforovna-death1903"
+          ]
+        }
+      ]
     },
     {
       "role": "Копыловское · отдельная архивная семья",
@@ -46461,11 +46499,37 @@
       "confidence": "high",
       "researchGroup": "historical_Копыловское_Никифор_Анисия_Дементьева_1889",
       "evidence": [
-        "v227-kopylova-anna-nikiforovna-birth1889"
+        "v227-kopylova-anna-nikiforovna-birth1889",
+        "v228-kopylov-nikifor-mikheevich-birth1863",
+        "v228-kopylova-natalia-nikiforovna-1896-a",
+        "v228-kopylova-fekla-nikiforovna-birth1902",
+        "v228-kopylov-nikita-nikiforovich-1904-a",
+        "v228-kopylova-evdokia-nikiforovna-1906-b",
+        "v228-kopylov-evgeniy-nikiforovich-1911-a"
       ],
       "id": "v227-kopylov-nikifor-mikheevich-1889",
       "name": "Никифор Михеевич Копылов",
-      "bio": "Отец Анны1889, жена названа Анисией Дементьевой. Записи отца детей1890–1901 с женой Анисией Диомидовой оставлены отдельно до разрешения расхождения отчества матери."
+      "bio": "Отец Анны1889, жена названа Анисией Дементьевой. Записи отца детей1890–1901 с женой Анисией Диомидовой оставлены отдельно до разрешения расхождения отчества матери.",
+      "facts": [
+        {
+          "label": "Кандидат к рождению 1863",
+          "value": "1.06.1863 ст.ст. в Копыловской деревне родился Никифор, сын Михея Дмитриева и Марии Егоровой. Тождество с данным взрослым Никифором не доказано; запись отдельная, родители не переносились.",
+          "evidence": [
+            "v228-kopylov-nikifor-mikheevich-birth1863"
+          ]
+        },
+        {
+          "label": "Разные буквальные отчества супруги",
+          "value": "Никифор Михеев Копылов назван отцом в записях 1889–1911, но отчества матери различаются: Дементьева 1889, Диомидова 1890–1901, Демидова 1902/1907, Дементиева/Доментиева 1904/1906, Дометиева 1911. Архивные семейные узлы оставлены раздельно; тождество отцов и матерей не доказано.",
+          "evidence": [
+            "v228-kopylova-natalia-nikiforovna-1896-a",
+            "v228-kopylova-fekla-nikiforovna-birth1902",
+            "v228-kopylov-nikita-nikiforovich-1904-a",
+            "v228-kopylova-evdokia-nikiforovna-1906-b",
+            "v228-kopylov-evgeniy-nikiforovich-1911-a"
+          ]
+        }
+      ]
     },
     {
       "role": "Копыловское · отдельная архивная семья",
@@ -46529,12 +46593,23 @@
       "confidence": "high",
       "researchGroup": "historical_manzurka",
       "evidence": [
-        "v227-zuev-daria-1855-birth"
+        "v227-zuev-daria-1855-birth",
+        "v228-zueva-daria-1855-death"
       ],
       "id": "v227-manzura-zuev-daria-1855",
       "name": "Дария Павловна Зуева",
       "birth": "26.03.1855",
-      "bio": "Манзурская слобода. Рождение 14.03.1855 ст.ст. = 26.03.1855 н.ст., крещение 15.03 ст.ст. Родители Павел Гаврилов Зуев и законная жена Ксения Степанова (Сумкина). Вторая Дария; отдельная запись рождения, смерть первой не установлена."
+      "bio": "Манзурская слобода. Рождение 14.03.1855 ст.ст. = 26.03.1855 н.ст., крещение 15.03 ст.ст. Родители Павел Гаврилов Зуев и законная жена Ксения Степанова (Сумкина). Вторая Дария; отдельная запись рождения, смерть первой не установлена.",
+      "death": "01.04.1855",
+      "facts": [
+        {
+          "label": "Смерть младенца",
+          "value": "20.03.1855 ст.ст. (01.04 н.ст.), погребена 22.03. В записи возраст 5 дней, по датам 6 дней. Это вторая Дария1855.",
+          "evidence": [
+            "v228-zueva-daria-1855-death"
+          ]
+        }
+      ]
     },
     {
       "role": "Манзурка · отдельная архивная семья",
@@ -46543,12 +46618,22 @@
       "confidence": "high",
       "researchGroup": "historical_manzurka",
       "evidence": [
-        "v227-zuev-akilina-1856-birth"
+        "v227-zuev-akilina-1856-birth",
+        "v228-zueva-akilina-timofeev-marriage1878"
       ],
       "id": "v227-manzura-zuev-akilina-1856",
       "name": "Акилина Павловна Зуева",
       "birth": "12.07.1856",
-      "bio": "Манзурская слобода. Рождение 30.06.1856 ст.ст. = 12.07.1856 н.ст., крещение 01.07 ст.ст. Родители Павел Гаврилов Зуев и законная жена Ксения Степанова (Сумкина). Восприемники Анастасия и Евфимий Степанов Сумкин."
+      "bio": "Манзурская слобода. Рождение 30.06.1856 ст.ст. = 12.07.1856 н.ст., крещение 01.07 ст.ст. Родители Павел Гаврилов Зуев и законная жена Ксения Степанова (Сумкина). Восприемница девица Анастасия Гаврилова Зуева; имя восприемника читается Иван, полное имя неуверенно.",
+      "facts": [
+        {
+          "label": "Кандидат к браку 1878",
+          "value": "08.11.1878 ст.ст. в браке с Иоанном Тимофеевым названа девица Манзурской слободы Акилина Павлова Зуева, 22 года. Совпадение сильное, но родителей акт не называет. Отдельная карточка.",
+          "evidence": [
+            "v228-zueva-akilina-timofeev-marriage1878"
+          ]
+        }
+      ]
     },
     {
       "role": "Манзурка · отдельная архивная семья",
@@ -46557,12 +46642,23 @@
       "confidence": "high",
       "researchGroup": "historical_manzurka",
       "evidence": [
-        "v227-zuev-prokopiy-1859-birth"
+        "v227-zuev-prokopiy-1859-birth",
+        "v228-zuev-prokopiy-1859-death"
       ],
       "id": "v227-manzura-zuev-prokopiy-1859",
       "name": "Прокопий Павлович Зуев",
       "birth": "15.07.1859",
-      "bio": "Манзурская слобода. Рождение 03.07.1859 ст.ст. = 15.07.1859 н.ст., крещение 04.07 ст.ст. Родители Павел Гаврилов Зуев и законная жена Ксения Степанова (Сумкина). Восприемники Гавриил Софронов Зуев и его дочь Анастасия; родство с отцом Павлом не доказано."
+      "bio": "Манзурская слобода. Рождение 03.07.1859 ст.ст. = 15.07.1859 н.ст., крещение 04.07 ст.ст. Родители Павел Гаврилов Зуев и законная жена Ксения Степанова (Сумкина). Восприемники Гавриил Софронов Зуев и его дочь Анастасия; родство с отцом Павлом не доказано.",
+      "death": "13.08.1859",
+      "facts": [
+        {
+          "label": "Смерть младенца",
+          "value": "01.08.1859 ст.ст. (13.08 н.ст.), погребён 03.08; возраст 1 месяц.",
+          "evidence": [
+            "v228-zuev-prokopiy-1859-death"
+          ]
+        }
+      ]
     },
     {
       "role": "Манзурка · отдельная архивная семья",
@@ -46571,12 +46667,24 @@
       "confidence": "high",
       "researchGroup": "historical_manzurka",
       "evidence": [
-        "v227-zuev-paraskeva-1860-birth"
+        "v227-zuev-paraskeva-1860-birth",
+        "v228-zueva-paraskeva-sukhanov-marriage1895-a",
+        "v228-zueva-paraskeva-sukhanov-marriage1895-b"
       ],
       "id": "v227-manzura-zuev-paraskeva-1860",
       "name": "Параскева Павловна Зуева",
       "birth": "26.10.1860",
-      "bio": "Манзурская слобода. Рождение 14.10.1860 ст.ст. = 26.10.1860 н.ст., крещение 15.10 ст.ст. Родители Павел Гаврилов Зуев и законная жена Ксения Степанова (Сумкина). Восприемники Анастасия и Евфимий Степанов Сумкин."
+      "bio": "Манзурская слобода. Рождение 14.10.1860 ст.ст. = 26.10.1860 н.ст., крещение 15.10 ст.ст. Родители Павел Гаврилов Зуев и законная жена Ксения Степанова (Сумкина). Восприемники Анастасия и Евфимий Степанов Сумкин.",
+      "facts": [
+        {
+          "label": "Кандидат к браку 1895",
+          "value": "14.05.1895 ст.ст. в двух копиях брака Петра Григорьевича Суханова названа Параскева Павлова Зуева, 34 года, первый брак. Возраст и имя совпадают с рождением1860; родители в браке не указаны. Отдельная карточка.",
+          "evidence": [
+            "v228-zueva-paraskeva-sukhanov-marriage1895-a",
+            "v228-zueva-paraskeva-sukhanov-marriage1895-b"
+          ]
+        }
+      ]
     },
     {
       "role": "Манзурка · отдельная архивная семья",
@@ -46588,9 +46696,13 @@
         "v227-zuev-nestor-gavrilovich-birth1834"
       ],
       "id": "v227-manzura-zuev-nestor-gavrilovich-1834",
-      "name": "Нестор Гаврилович Зуев",
+      "name": "Иаков (Яков) Гаврилович Зуев",
       "birth": "25.10.1834",
-      "bio": "Родился 13.10.1834 ст.ст., крещён 16.10; сын Гаврилы Софронова и Стефаниды Меркурьевой."
+      "bio": "Родился 13.10.1834 ст.ст., крещён 16.10; сын Гаврилы Софронова и Стефаниды Меркурьевой. Повторное визуальное чтение №92 подтвердило имя Иаков (Яков); Нестор относится к соседней записи другого отца.",
+      "aliases": [
+        "Яков Гаврилович Зуев",
+        "Иаков Гаврилович Зуев"
+      ]
     },
     {
       "role": "Манзурка · отдельная архивная семья",
@@ -46647,6 +46759,351 @@
       "name": "Павел Гаврилович Зуев",
       "birth": "02.09.1831",
       "bio": "Родился 21.08.1831 ст.ст., крещён 23.08. Отец Гаврило Софронов Зуев, мать Мария Николаева. Возраст соответствует жениху1850 (18 лет), но тождество не подтверждено и приход ранней записи проверяется."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Михей_Мария_1863",
+      "evidence": [
+        "v228-kopylov-nikifor-mikheevich-birth1863"
+      ],
+      "id": "v228-kopylov-mikhei-dmitrievich",
+      "name": "Михей Дмитриевич Копылов",
+      "bio": "Крестьянин Копыловской деревни, в рождении Никифора1863 назван отцом; законная супруга Мария Егорова. Не присваивать родство с основным деревом."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Михей_Мария_1863",
+      "evidence": [
+        "v228-kopylov-nikifor-mikheevich-birth1863"
+      ],
+      "id": "v228-kopylova-maria-egorovna",
+      "name": "Мария Егоровна Копылова",
+      "bio": "Законная жена Михея Дмитриева Копылова, мать Никифора1863. Девичья фамилия неизвестна."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Михей_Мария_1863",
+      "evidence": [
+        "v228-kopylov-nikifor-mikheevich-birth1863"
+      ],
+      "id": "v228-kopylov-nikifor-mikheevich-1863",
+      "name": "Никифор Михеевич Копылов",
+      "birth": "13.06.1863",
+      "bio": "Родился 01.06.1863 ст.ст., крещён 02.06; отец Михей Дмитриев Копылов, мать Мария Егорова. Совпадение имени, отчества и места со взрослыми Никифорами вероятно, однако тождество не установлено."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Никифор_Анисия_1890_1901",
+      "evidence": [
+        "v228-kopylova-natalia-nikiforovna-1896-a",
+        "v228-kopylova-natalia-nikiforovna-1896-b"
+      ],
+      "id": "v228-kopylova-natalia-nikiforovna-1896",
+      "name": "Наталья Никифоровна Копылова",
+      "birth": "03.09.1896",
+      "bio": "Родилась 22.08.1896 ст.ст., крещена 25.08. Родители и дата подтверждены двумя копиями метрики."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Никифор_Анисия_Демидова_1902_1907",
+      "evidence": [
+        "v228-kopylova-fekla-nikiforovna-birth1902",
+        "v228-kopylov-adrian-nikiforovich-birth1907",
+        "v228-kopylova-natalia-nikiforovna-1896-a",
+        "v228-kopylov-nikita-nikiforovich-1904-a",
+        "v228-kopylova-evdokia-nikiforovna-1906-b",
+        "v228-kopylov-evgeniy-nikiforovich-1911-a"
+      ],
+      "id": "v228-kopylov-nikifor-mikheevich-demidova",
+      "name": "Никифор Михеевич Копылов",
+      "bio": "Отец Фёклы1902 и Адриана1907; законная супруга в обоих актах Анисия Демидова. Отдельный документальный семейный узел. Возможное тождество с одноимёнными отцами не установлено.",
+      "facts": [
+        {
+          "label": "Разные буквальные отчества супруги",
+          "value": "Никифор Михеев Копылов назван отцом в записях 1889–1911, но отчества матери различаются: Дементьева 1889, Диомидова 1890–1901, Демидова 1902/1907, Дементиева/Доментиева 1904/1906, Дометиева 1911. Архивные семейные узлы оставлены раздельно; тождество отцов и матерей не доказано.",
+          "evidence": [
+            "v228-kopylova-natalia-nikiforovna-1896-a",
+            "v228-kopylova-fekla-nikiforovna-birth1902",
+            "v228-kopylov-nikita-nikiforovich-1904-a",
+            "v228-kopylova-evdokia-nikiforovna-1906-b",
+            "v228-kopylov-evgeniy-nikiforovich-1911-a"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Никифор_Анисия_Демидова_1902_1907",
+      "evidence": [
+        "v228-kopylova-fekla-nikiforovna-birth1902",
+        "v228-kopylov-adrian-nikiforovich-birth1907"
+      ],
+      "id": "v228-kopylova-anisia-demidovna",
+      "name": "Анисия Демидовна Копылова",
+      "bio": "В двух записях буквальное отчество Демидова, жена Никифора Михеева и мать Фёклы1902/Адриана1907. Возможный вариант Диомидова, но не объединять без прямой проверки."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Никифор_Анисия_Демидова_1902_1907",
+      "evidence": [
+        "v228-kopylova-fekla-nikiforovna-birth1902"
+      ],
+      "id": "v228-kopylova-fekla-nikiforovna-1902",
+      "name": "Фёкла Никифоровна Копылова",
+      "birth": "23.08.1902",
+      "bio": "Родилась 10.08.1902 ст.ст., крещена 11.08; мать записана Анисией Демидовой."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Никифор_Анисия_Демидова_1902_1907",
+      "evidence": [
+        "v228-kopylov-adrian-nikiforovich-birth1907"
+      ],
+      "id": "v228-kopylov-adrian-nikiforovich-1907",
+      "name": "Адриан Никифорович Копылов",
+      "birth": "24.08.1907",
+      "bio": "Родился 11.08.1907 ст.ст., крещён 12.08; мать записана Анисией Демидовой."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Никифор_Анисия_Дементиева_1904_1906",
+      "evidence": [
+        "v228-kopylov-nikita-nikiforovich-1904-a",
+        "v228-kopylov-nikita-nikiforovich-1904-b",
+        "v228-kopylova-evdokia-nikiforovna-1906-a",
+        "v228-kopylova-evdokia-nikiforovna-1906-b",
+        "v228-kopylova-evdokia-nikiforovna-death1906",
+        "v228-kopylova-natalia-nikiforovna-1896-a",
+        "v228-kopylova-fekla-nikiforovna-birth1902",
+        "v228-kopylov-evgeniy-nikiforovich-1911-a"
+      ],
+      "id": "v228-kopylov-nikifor-mikheevich-dementieva",
+      "name": "Никифор Михеевич Копылов",
+      "bio": "Отец Никиты1904 и Евдокии1906; супруга Анисия Дементиева/Доментиева по двум копиям. Не отождествлять автоматически с отцами в записях с Анисией Дементьевой1889, Диомидовой и Демидовой.",
+      "facts": [
+        {
+          "label": "Разные буквальные отчества супруги",
+          "value": "Никифор Михеев Копылов назван отцом в записях 1889–1911, но отчества матери различаются: Дементьева 1889, Диомидова 1890–1901, Демидова 1902/1907, Дементиева/Доментиева 1904/1906, Дометиева 1911. Архивные семейные узлы оставлены раздельно; тождество отцов и матерей не доказано.",
+          "evidence": [
+            "v228-kopylova-natalia-nikiforovna-1896-a",
+            "v228-kopylova-fekla-nikiforovna-birth1902",
+            "v228-kopylov-nikita-nikiforovich-1904-a",
+            "v228-kopylova-evdokia-nikiforovna-1906-b",
+            "v228-kopylov-evgeniy-nikiforovich-1911-a"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Никифор_Анисия_Дементиева_1904_1906",
+      "evidence": [
+        "v228-kopylov-nikita-nikiforovich-1904-a",
+        "v228-kopylov-nikita-nikiforovich-1904-b",
+        "v228-kopylova-evdokia-nikiforovna-1906-a",
+        "v228-kopylova-evdokia-nikiforovna-1906-b",
+        "v228-kopylova-evdokia-nikiforovna-death1906"
+      ],
+      "id": "v228-kopylova-anisia-dementievna",
+      "name": "Анисия Дементиевна Копылова",
+      "aliases": [
+        "Анисия Дементиева",
+        "Анисия Доментиева"
+      ],
+      "bio": "Мать Никиты1904 и Евдокии1906, законная супруга Никифора Михеева. В разных экземплярах записи Евдокии — Дементиева и Доментиева. Не объединять автоматически с Анисией Дементьевой1889."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Никифор_Анисия_Дементиева_1904_1906",
+      "evidence": [
+        "v228-kopylov-nikita-nikiforovich-1904-a",
+        "v228-kopylov-nikita-nikiforovich-1904-b"
+      ],
+      "id": "v228-kopylov-nikita-nikiforovich-1904",
+      "name": "Никита Никифорович Копылов",
+      "birth": "25.09.1904",
+      "bio": "Родился 12.09.1904 ст.ст., крещён 14.09; мать Анисия Дементиева. Другой Никита по сравнению с умершим в 1895."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Никифор_Анисия_Дементиева_1904_1906",
+      "evidence": [
+        "v228-kopylova-evdokia-nikiforovna-1906-a",
+        "v228-kopylova-evdokia-nikiforovna-1906-b",
+        "v228-kopylova-evdokia-nikiforovna-death1906"
+      ],
+      "id": "v228-kopylova-evdokia-nikiforovna-1906",
+      "name": "Евдокия Никифоровна Копылова",
+      "birth": "20.02.1906",
+      "death": "18.06.1906",
+      "bio": "Родилась 07.02.1906 ст.ст., крещена 09.02; умерла 05.06.1906 ст.ст. от младенческой слабости, погребена 07.06. Мать записана Дементиева/Доментиева."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Никифор_Анисия_Дометиева_1911",
+      "evidence": [
+        "v228-kopylov-evgeniy-nikiforovich-1911-a",
+        "v228-kopylov-evgeniy-nikiforovich-1911-b",
+        "v228-kopylova-natalia-nikiforovna-1896-a",
+        "v228-kopylova-fekla-nikiforovna-birth1902",
+        "v228-kopylov-nikita-nikiforovich-1904-a",
+        "v228-kopylova-evdokia-nikiforovna-1906-b"
+      ],
+      "id": "v228-kopylov-nikifor-mikheevich-dometieva",
+      "name": "Никифор Михеевич Копылов",
+      "bio": "Отец Евгения1911, законная супруга Анисия Дометиева. Это самостоятельная запись пары; тождество с прочими одноимёнными отцами не доказано.",
+      "facts": [
+        {
+          "label": "Разные буквальные отчества супруги",
+          "value": "Никифор Михеев Копылов назван отцом в записях 1889–1911, но отчества матери различаются: Дементьева 1889, Диомидова 1890–1901, Демидова 1902/1907, Дементиева/Доментиева 1904/1906, Дометиева 1911. Архивные семейные узлы оставлены раздельно; тождество отцов и матерей не доказано.",
+          "evidence": [
+            "v228-kopylova-natalia-nikiforovna-1896-a",
+            "v228-kopylova-fekla-nikiforovna-birth1902",
+            "v228-kopylov-nikita-nikiforovich-1904-a",
+            "v228-kopylova-evdokia-nikiforovna-1906-b",
+            "v228-kopylov-evgeniy-nikiforovich-1911-a"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Никифор_Анисия_Дометиева_1911",
+      "evidence": [
+        "v228-kopylov-evgeniy-nikiforovich-1911-a",
+        "v228-kopylov-evgeniy-nikiforovich-1911-b"
+      ],
+      "id": "v228-kopylova-anisia-dometievna",
+      "name": "Анисия Дометиевна Копылова",
+      "bio": "Мать Евгения1911; буквальное отчество Дометиева в двух копиях. Возможный вариант других отчеств, но запись не сливалась."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Никифор_Анисия_Дометиева_1911",
+      "evidence": [
+        "v228-kopylov-evgeniy-nikiforovich-1911-a",
+        "v228-kopylov-evgeniy-nikiforovich-1911-b",
+        "v228-kopylov-evgeniy-nikiforovich-death1913-candidate"
+      ],
+      "id": "v228-kopylov-evgeniy-nikiforovich-1911",
+      "name": "Евгений Никифорович Копылов",
+      "birth": "02.03.1911",
+      "bio": "Родился 17.02.1911 ст.ст., крещён 19.02; мать Анисия Дометиева. Дата смерти не установлена.",
+      "facts": [
+        {
+          "label": "Возможная смерть в 1913 году",
+          "value": "Смерть одноимённого сына Никифора 12.04.1913 ст.ст.; в записи возраст 1 год, по рождению1911 было бы 2г2м. Пока только кандидат.",
+          "evidence": [
+            "v228-kopylov-evgeniy-nikiforovich-death1913-candidate"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v228-zueva-akilina-timofeev-marriage1878"
+      ],
+      "id": "v228-zueva-akilina-pavlovna-bride1878",
+      "name": "Акилина Павловна Зуева",
+      "birth": "ок. 1856",
+      "bio": "Девица Манзурской слободы, 22 года, 08.11.1878 ст.ст. венчалась с Иоанном Тимофеевым из Карлука. Имя, отчество и возраст согласуются с Акилиной1856, но тождество не доказано. Родители не названы."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v228-zueva-akilina-timofeev-marriage1878"
+      ],
+      "id": "v228-timofeev-ioann-timofeevich-groom1878",
+      "name": "Иоанн Тимофеевич Тимофеев",
+      "birth": "ок. 1860",
+      "aliases": [
+        "Иван Тимофеевич Тимофеев"
+      ],
+      "bio": "Из Карлука, 18 лет в первом браке 08.11.1878 ст.ст. с Акилиной Павловой Зуевой из Манзурской слободы."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v228-zueva-paraskeva-sukhanov-marriage1895-a",
+        "v228-zueva-paraskeva-sukhanov-marriage1895-b"
+      ],
+      "id": "v228-zueva-paraskeva-pavlovna-bride1895",
+      "name": "Параскева Павловна Зуева",
+      "birth": "ок. 1860–1861",
+      "bio": "Крестьянская дочь, девица Манзурского села, 34 года, в браке 14.05.1895 ст.ст. с Петром Григорьевым Сухановым; первый брак. Возраст соответствует Параскеве1860, родители прямо не названы, тождество пока кандидатное."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v228-zueva-paraskeva-sukhanov-marriage1895-a",
+        "v228-zueva-paraskeva-sukhanov-marriage1895-b"
+      ],
+      "id": "v228-sukhanov-petr-grigoryevich-groom1895",
+      "name": "Пётр Григорьевич Суханов",
+      "birth": "ок. 1859–1860",
+      "bio": "Крестьянин Манзурской волости и селения, 35 лет в браке 14.05.1895 ст.ст. с Параскевой Павловой Зуевой. В двух копиях расходится номер брака жениха (первый или второй); не выбирать без дополнительного источника."
     }
   ],
   "relationships": [
@@ -72256,6 +72713,272 @@
       ],
       "label": "В записи рождения прямо названы родители.",
       "visualDash": false
+    },
+    {
+      "from": "v228-kopylov-mikhei-dmitrievich",
+      "to": "v228-kopylova-maria-egorovna",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v228-kopylov-nikifor-mikheevich-birth1863"
+      ],
+      "label": "Супруги названы в записи рождения Никифора.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-kopylov-mikhei-dmitrievich",
+      "to": "v228-kopylov-nikifor-mikheevich-1863",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v228-kopylov-nikifor-mikheevich-birth1863"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-kopylova-maria-egorovna",
+      "to": "v228-kopylov-nikifor-mikheevich-1863",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v228-kopylov-nikifor-mikheevich-birth1863"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v227-kopylov-nikifor-mikheevich",
+      "to": "v228-kopylova-natalia-nikiforovna-1896",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v228-kopylova-natalia-nikiforovna-1896-a"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v227-kopylova-anisia-diomidovna",
+      "to": "v228-kopylova-natalia-nikiforovna-1896",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v228-kopylova-natalia-nikiforovna-1896-a"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-kopylov-nikifor-mikheevich-demidova",
+      "to": "v228-kopylova-anisia-demidovna",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v228-kopylova-fekla-nikiforovna-birth1902",
+        "v228-kopylov-adrian-nikiforovich-birth1907"
+      ],
+      "label": "В двух записях рождения названы супруги.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-kopylov-nikifor-mikheevich-demidova",
+      "to": "v228-kopylova-fekla-nikiforovna-1902",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v228-kopylova-fekla-nikiforovna-birth1902"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-kopylova-anisia-demidovna",
+      "to": "v228-kopylova-fekla-nikiforovna-1902",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v228-kopylova-fekla-nikiforovna-birth1902"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-kopylov-nikifor-mikheevich-demidova",
+      "to": "v228-kopylov-adrian-nikiforovich-1907",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v228-kopylov-adrian-nikiforovich-birth1907"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-kopylova-anisia-demidovna",
+      "to": "v228-kopylov-adrian-nikiforovich-1907",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v228-kopylov-adrian-nikiforovich-birth1907"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-kopylov-nikifor-mikheevich-dementieva",
+      "to": "v228-kopylova-anisia-dementievna",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v228-kopylov-nikita-nikiforovich-1904-a",
+        "v228-kopylov-nikita-nikiforovich-1904-b",
+        "v228-kopylova-evdokia-nikiforovna-1906-a",
+        "v228-kopylova-evdokia-nikiforovna-1906-b"
+      ],
+      "label": "Супруги названы в метриках двух детей.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-kopylov-nikifor-mikheevich-dementieva",
+      "to": "v228-kopylov-nikita-nikiforovich-1904",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v228-kopylov-nikita-nikiforovich-1904-a"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-kopylova-anisia-dementievna",
+      "to": "v228-kopylov-nikita-nikiforovich-1904",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v228-kopylov-nikita-nikiforovich-1904-a"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-kopylov-nikifor-mikheevich-dementieva",
+      "to": "v228-kopylova-evdokia-nikiforovna-1906",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v228-kopylova-evdokia-nikiforovna-1906-a"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-kopylova-anisia-dementievna",
+      "to": "v228-kopylova-evdokia-nikiforovna-1906",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v228-kopylova-evdokia-nikiforovna-1906-a"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-kopylov-nikifor-mikheevich-dometieva",
+      "to": "v228-kopylova-anisia-dometievna",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v228-kopylov-evgeniy-nikiforovich-1911-a",
+        "v228-kopylov-evgeniy-nikiforovich-1911-b"
+      ],
+      "label": "Супруги названы в двух копиях рождения Евгения.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-kopylov-nikifor-mikheevich-dometieva",
+      "to": "v228-kopylov-evgeniy-nikiforovich-1911",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v228-kopylov-evgeniy-nikiforovich-1911-a"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-kopylova-anisia-dometievna",
+      "to": "v228-kopylov-evgeniy-nikiforovich-1911",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v228-kopylov-evgeniy-nikiforovich-1911-a"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-timofeev-ioann-timofeevich-groom1878",
+      "to": "v228-zueva-akilina-pavlovna-bride1878",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v228-zueva-akilina-timofeev-marriage1878"
+      ],
+      "label": "Брак 08.11.1878 ст.ст. (20.11 н.ст.).",
+      "visualDash": false
+    },
+    {
+      "from": "v228-sukhanov-petr-grigoryevich-groom1895",
+      "to": "v228-zueva-paraskeva-pavlovna-bride1895",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v228-zueva-paraskeva-sukhanov-marriage1895-a",
+        "v228-zueva-paraskeva-sukhanov-marriage1895-b"
+      ],
+      "label": "Брак 14.05.1895 ст.ст. (26.05 н.ст.); номер брака жениха в копиях различается.",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -83916,7 +84639,7 @@
       "kind": "archive",
       "title": "ГАИО50/3/773 ск.165 №49 жен. — Акилина Зуева, 1856",
       "url": "https://ya.ru/archive/catalog/74af7d63-c53f-461e-a3a2-90a79c8038ee/165",
-      "note": "Манзурская слобода. Рождение 30.06.1856 ст.ст. = 12.07.1856 н.ст., крещение 01.07 ст.ст. Родители Павел Гаврилов Зуев и законная жена Ксения Степанова (Сумкина). Восприемники Анастасия и Евфимий Степанов Сумкин."
+      "note": "Манзурская слобода. Рождение 30.06.1856 ст.ст. = 12.07.1856 н.ст., крещение 01.07 ст.ст. Родители Павел Гаврилов Зуев и законная жена Ксения Степанова (Сумкина). Восприемница девица Анастасия Гаврилова Зуева; имя восприемника читается Иван, полное имя неуверенно."
     },
     {
       "id": "v227-zuev-prokopiy-1859-birth",
@@ -83935,9 +84658,9 @@
     {
       "id": "v227-zuev-nestor-gavrilovich-birth1834",
       "kind": "archive",
-      "title": "ГАИО50/3/453 ск.297 №92 — Нестор Зуев, 1834",
+      "title": "ГАИО50/3/453 ск.297 №92 — Иаков (Яков) Зуев, 1834",
       "url": "https://ya.ru/archive/catalog/78269cc4-b609-498d-a70f-d308f2be5f41/297",
-      "note": "Манзурка. Родился 13.10.1834 ст.ст. = 25.10 н.ст., крещён 16.10. Родители Гавриил Софронов Зуев и Стефанида Меркурьева. Восприемники Михаил Петров Лаврентиев и девица Лукия Константинова Зуева."
+      "note": "Манзурка. Родился 13.10.1834 ст.ст. = 25.10 н.ст., крещён 16.10. Родители Гавриил Софронов Зуев и Стефанида Меркурьева. Восприемники Михаил Петров Лаврентиев и девица Лукия Константинова Зуева. Повторно прочитано: имя ребёнка Иаков, не Нестор (это соседняя запись о сыне Филиппа Тимофеева Суханова)."
     },
     {
       "id": "v227-zuev-dmitriy-gavrilovich-birth1837",
@@ -83959,6 +84682,139 @@
       "title": "ГАИО50/3/407 ск.240 №112 — Павел Зуев, 1831",
       "url": "https://ya.ru/archive/catalog/8edfdd56-9b85-45db-8331-a8c47f6cdc1d/240",
       "note": "21.08.1831 ст.ст. = 02.09 н.ст., крещён 23.08 ст.ст. Сын крестьянина Гаврилы Софронова Зуева и законной жены Марии Николаевой. Восприемники Софрон Федоров Зуев и девица Лукия, дочь Константина Зуева. Общий заголовок дела — метрическая книга Иркутского и Верхоленского уездов; приход требует окончательной сверки. Возраст 18 лет 5 месяцев к браку1850 согласуется, но тождество не доказано. Другая жена Гавриила в последующих актах требует отдельного документа о браке/смерти; Софрон не назван дедом."
+    },
+    {
+      "id": "v228-zueva-daria-1855-death",
+      "kind": "archive",
+      "title": "ГАИО50/3/754 ск.295 №31 — смерть Дарии Зуевой, 1855",
+      "url": "https://ya.ru/archive/catalog/137f70ea-a7d7-474e-a522-2044e19aa5b1/295",
+      "note": "20.03.1855 ст.ст. = 01.04 н.ст., погребена 22.03; возраст 5 дней. Совпадает с рождением 14.03 ст.ст. (приблизительный возраст 6 дней). Относится ко второй Дарии1855, не к Дарии1851."
+    },
+    {
+      "id": "v228-zuev-prokopiy-1859-death",
+      "kind": "archive",
+      "title": "ГАИО50/3/804 ск.236 №73 — смерть Прокопия Зуева, 1859",
+      "url": "https://ya.ru/archive/catalog/9c1cc534-3d5b-45a6-ae8a-8e538a1c487c/236",
+      "note": "01.08.1859 ст.ст. = 13.08 н.ст., погребён 03.08; возраст 1 месяц. Согласуется с датой рождения 03.07 ст.ст."
+    },
+    {
+      "id": "v228-kopylov-nikifor-mikheevich-birth1863",
+      "kind": "archive",
+      "title": "ГАИО50/3/863 ск.332 №56 — Никифор Копылов, 1863",
+      "url": "https://ya.ru/archive/catalog/65aad435-fbad-48a7-bd8d-00abbf116e08/332",
+      "note": "01.06.1863 ст.ст. = 13.06 н.ст., крещён 02.06. Родители крестьянин Копыловской деревни Михей Дмитриев Копылов и законная жена Мария Егорова, оба православные. Восприемники Василий Леонтьев Глызин и Ксения Ефимова Копылова. Соседний Никифор №55 сын Феодора Шишкина — другой человек. Тождество с взрослым Никифором Михеевым не доказано."
+    },
+    {
+      "id": "v228-kopylova-natalia-nikiforovna-1896-a",
+      "kind": "archive",
+      "title": "ГАИО50/9/230 ск.52 №52 — Наталья Копылова, 1896",
+      "url": "https://ya.ru/archive/catalog/7152b742-9db3-42e6-859c-05b2dc64b1c9/52",
+      "note": "22.08.1896 ст.ст. = 03.09 н.ст., крещена 25.08; крестьянин Копыловского селения Никифор Михеев Копылов и законная жена Анисия Диомидова. Восприемница Василисса Евфимова Копылова. Седовская Казанская церковь."
+    },
+    {
+      "id": "v228-kopylova-natalia-nikiforovna-1896-b",
+      "kind": "archive",
+      "title": "ГАИО50/9/519 ск.122 №52 — вторая копия рождения Натальи, 1896",
+      "url": "https://ya.ru/archive/catalog/31869913-c0e7-41c3-b8b2-0e7408912433/122",
+      "note": "Другая копия того же акта, дата 22.08.1896 ст.ст., крещение 25.08. Родители Никифор Михеев Копылов и Анисия Диомидова. Отдельного ребёнка по второй копии не создавать."
+    },
+    {
+      "id": "v228-kopylova-irina-nikiforovna-death1903",
+      "kind": "archive",
+      "title": "ГАИО50/9/521 ск.182 №10 — смерть второй Ирины Копыловой, 1903",
+      "url": "https://ya.ru/archive/catalog/14a0fcaf-4ed0-4d89-8930-cc16d466118b/182",
+      "note": "18.01.1903 ст.ст. = 31.01 н.ст., погребена 19.01; дочь Никифора Михеева Копылова, 4 года по акту, корь, Копыловское кладбище. От рождения 10.04.1899 прошло 3 года 9 месяцев; возраст согласуется с округлением. Не первая Ирина1890, умершая1894."
+    },
+    {
+      "id": "v228-kopylova-fekla-nikiforovna-birth1902",
+      "kind": "archive",
+      "title": "ГАИО50/9/521 ск.33 №58 — Фёкла Копылова, 1902",
+      "url": "https://ya.ru/archive/catalog/14a0fcaf-4ed0-4d89-8930-cc16d466118b/33",
+      "note": "10.08.1902 ст.ст. = 23.08 н.ст., крещена 11.08, отец Никифор Михеев Копылов, мать законная Анисия Демидова (буквальное написание). Восприемники Фаддей Филиппов Филиппов и Агафия Павлова Копылова; помета о выдаче свидетельства 12.05.1952, номер не установлен."
+    },
+    {
+      "id": "v228-kopylov-adrian-nikiforovich-birth1907",
+      "kind": "archive",
+      "title": "ГАИО50/9/523 ск.32 №58 — Адриан Копылов, 1907",
+      "url": "https://ya.ru/archive/catalog/b4e310c6-4262-4329-8570-7157226c0331/32",
+      "note": "11.08.1907 ст.ст. = 24.08 н.ст., крещён 12.08. Отец Никифор Михеев Копылов, законная жена Анисия Демидова. Восприемники Феодор Демидов Копылов и Анна Никифорова Копылова, родство не указано."
+    },
+    {
+      "id": "v228-kopylov-nikita-nikiforovich-1904-a",
+      "kind": "archive",
+      "title": "ГАИО50/9/230 ск.235 №51 — второй Никита Копылов, 1904",
+      "url": "https://ya.ru/archive/catalog/7152b742-9db3-42e6-859c-05b2dc64b1c9/235",
+      "note": "12.09.1904 ст.ст. = 25.09 н.ст., крещён 14.09. Отец Никифор Михеев Копылов и законная Анисия Дементиева. Восприемники Феодор Никифоров Копылов и Анна Ильина Копылова, без прямо названного родства. Не старший Никита, умерший1895."
+    },
+    {
+      "id": "v228-kopylov-nikita-nikiforovich-1904-b",
+      "kind": "archive",
+      "title": "ГАИО50/9/521 ск.253 №51 — вторая копия рождения Никиты, 1904",
+      "url": "https://ya.ru/archive/catalog/14a0fcaf-4ed0-4d89-8930-cc16d466118b/253",
+      "note": "Вторая копия того же акта. Дата, родители и отчество матери Дементиева совпадают. Не создавать дубль."
+    },
+    {
+      "id": "v228-kopylova-evdokia-nikiforovna-1906-a",
+      "kind": "archive",
+      "title": "ГАИО50/9/522 ск.112 №6 — Евдокия Копылова, 1906",
+      "url": "https://ya.ru/archive/catalog/bfd6b6e2-d6dd-4bbd-997e-64e54e961d49/112",
+      "note": "07.02.1906 ст.ст. = 20.02 н.ст., крещена 09.02; отец Никифор Михеев Копылов, мать Анисия Дементиева. Восприемники Павел Демидов Копылов и Сигклитикия Алексеева Решетникова."
+    },
+    {
+      "id": "v228-kopylova-evdokia-nikiforovna-1906-b",
+      "kind": "archive",
+      "title": "ГАИО50/9/382 ск.109 №6 — вторая копия рождения Евдокии, 1906",
+      "url": "https://ya.ru/archive/catalog/b6bd633b-cdbd-4ca6-83ef-24cdaebd0d53/109",
+      "note": "Вторая копия того же акта рождения и крещения Евдокии; мать записана Доментиева. OCR ошибочно распознал1905, рукопись и каталог1906, совпадают соседние записи. Это вариант буквального написания в двух экземплярах, не отдельная мать."
+    },
+    {
+      "id": "v228-kopylova-evdokia-nikiforovna-death1906",
+      "kind": "archive",
+      "title": "ГАИО50/9/522 ск.210 №28 — смерть Евдокии Копыловой, 1906",
+      "url": "https://ya.ru/archive/catalog/bfd6b6e2-d6dd-4bbd-997e-64e54e961d49/210",
+      "note": "05.06.1906 ст.ст. = 18.06 н.ст., погребена 07.06; дочь Никифора Михеева, 3 месяца по записи (3м29д), младенческая слабость, Копыловское кладбище."
+    },
+    {
+      "id": "v228-kopylov-evgeniy-nikiforovich-1911-a",
+      "kind": "archive",
+      "title": "ГАИО50/9/787 ск.141 №18 — Евгений Копылов, 1911",
+      "url": "https://ya.ru/archive/catalog/f8760531-2a32-4aee-8783-bdec7e09e059/141",
+      "note": "17.02.1911 ст.ст. = 02.03 н.ст., крещён 19.02; отец Никифор Михеев Копылов, мать Анисия Дометиева. Восприемники Степан Симеонов Копылов и Татьяна Алексеева Копылова."
+    },
+    {
+      "id": "v228-kopylov-evgeniy-nikiforovich-1911-b",
+      "kind": "archive",
+      "title": "ГАИО50/9/793 ск.12 №18 — вторая копия рождения Евгения, 1911",
+      "url": "https://ya.ru/archive/catalog/04f3693e-7118-4305-b673-ac06f3f6924d/12",
+      "note": "Вторая копия того же акта; подтверждает дату и буквальное отчество матери Дометиева."
+    },
+    {
+      "id": "v228-kopylov-evgeniy-nikiforovich-death1913-candidate",
+      "kind": "archive",
+      "title": "ГАИО50/9/524 ск.99 №38 — смерть Евгения Копылова, 1913 (кандидат)",
+      "url": "https://ya.ru/archive/catalog/c1767ae4-25b9-4528-8eea-a2fca6a9ad30/99",
+      "note": "12.04.1913 ст.ст. = 25.04 н.ст., погребён 13.04, отец Никифор Михеев Копылов, «от горла», Копыловское кладбище. Возраст 1 год, у Евгения1911 было бы 2г2м; тождество не доказано. Дату смерти ему окончательно не присваивать."
+    },
+    {
+      "id": "v228-zueva-akilina-timofeev-marriage1878",
+      "kind": "archive",
+      "title": "ГАИО50/9/487 ск.277 №46 — брак Иоанна Тимофеева и Акилины Зуевой, 1878",
+      "url": "https://ya.ru/archive/catalog/8897f2ef-e766-4e30-b898-b2cfe803602a/277",
+      "note": "08.11.1878 ст.ст. = 20.11 н.ст. Жених Иоанн Тимофеев Тимофеев из Карлука, 18 лет, первый брак. Невеста крестьянская дочь, девица Манзурской слободы Акилина Павлова Зуева, 22 года. OCR заголовка ошибочно указал1872, оригинал1878. Соответствует по возрасту дочери Павла1856, но родители в браке не названы, тождество не устанавливать."
+    },
+    {
+      "id": "v228-zueva-paraskeva-sukhanov-marriage1895-a",
+      "kind": "archive",
+      "title": "ГАИО50/9/724 ск.51 №23 — брак Петра Суханова и Параскевы Зуевой, 1895",
+      "url": "https://ya.ru/archive/catalog/8dbb4861-6540-440d-a44d-807e4c55c85e/51",
+      "note": "14.05.1895 ст.ст. = 26.05 н.ст. Жених крестьянин Манзурской волости и селения Пётр Григорьев Суханов, 35 лет; в этой копии второй брак. Невеста крестьянская дочь, девица Манзурского села Параскева Павлова Зуева, 34 года, первый брак. Родители не названы."
+    },
+    {
+      "id": "v228-zueva-paraskeva-sukhanov-marriage1895-b",
+      "kind": "archive",
+      "title": "ГАИО50/9/239 ск.82 №23 — вторая копия брака Петра и Параскевы, 1895",
+      "url": "https://ya.ru/archive/catalog/2a48c684-2d58-4219-8228-f6062763309a/82",
+      "note": "Вторая копия того же брака: 14.05.1895 ст.ст., Пётр Григорьев Суханов 35 и Параскева Павлова Зуева 34, оба из Манзурки. В отличие от первой копии, брак жениха назван первым, а не вторым. Противоречие не устранено. У невесты первый брак в обеих копиях."
     }
   ]
 }
