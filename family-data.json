@@ -48187,11 +48187,15 @@
       "branch": "unknown",
       "status": "documented",
       "researchGroup": "historical_kopylov_kopylovskaya_yakov1895_archive",
-      "bio": "Крестьянин деревни Копыловской. Отец Иакова в метрической записи 1895 года; законная жена Агафья Спиридоновна. Брак первым браком с Агафьей Спиридоновной Подпругиной 03.02.1889 ст. ст. (15.02 н. ст.), в возрасте 24 лет; рождение приблизительно 1864–1865. Точная дата неизвестна.",
+      "bio": "Крестьянин деревни Копыловской. Отец Иакова в метрической записи 1895 года; законная жена Агафья Спиридоновна. Брак первым браком с Агафьей Спиридоновной Подпругиной 03.02.1889 ст. ст. (15.02 н. ст.), в возрасте 24 лет; рождение приблизительно 1864–1865. Точная дата неизвестна. Отличать от другой семьи Якова Артемьева Копылова и Матроны Дмитриевой: обе пары в один день названы родителями разных детей в метрике 1904 года.",
       "evidence": [
         "v242-kopylov-yakov1895-birth",
         "v243-kopylov-yakov-agafya-marriage1889",
-        "v243-kopylov-petr-birth1889"
+        "v243-kopylov-petr-birth1889",
+        "v244-kopylov-yakov1863-birth",
+        "v244-kopylov-two-families-birth1904",
+        "v244-kopylov-two-families-birth1904-copy",
+        "v244-kopylova-anna-yakovlevna-1910-birth"
       ],
       "aliases": [
         "Иаков Артемьев Копылов"
@@ -48203,6 +48207,13 @@
           "evidence": [
             "v243-kopylov-yakov-agafya-marriage1889"
           ]
+        },
+        {
+          "label": "Кандидатный тёзка 1863 года",
+          "value": "Рождение 01.10.1863 ст. ст. у Артемия Иосифова и Пелагии Яковлевой; возраст жениха в 1889 не совпадает точно. Тождество не установлено; двух документированных Яковов Артемьевых с разными жёнами не смешивать.",
+          "evidence": [
+            "v244-kopylov-yakov1863-birth"
+          ]
         }
       ]
     },
@@ -48213,11 +48224,14 @@
       "branch": "unknown",
       "status": "documented",
       "researchGroup": "historical_kopylov_kopylovskaya_yakov1895_archive",
-      "bio": "Законная жена Якова Артемьевича Копылова, мать Иакова в метрической записи 1895 года. Брак 03.02.1889 ст. ст. (15.02 н. ст.), невесте 22 года, рождение приблизительно 1866–1867. Девичья фамилия Подпругина установлена по браку, мать — крестьянская вдова Седовского селения Мария Егоровна Подпругина. Точное рождение и личность отца не установлены.",
+      "bio": "Законная жена Якова Артемьевича Копылова, мать Иакова в метрической записи 1895 года. Брак 03.02.1889 ст. ст. (15.02 н. ст.), невесте 22 года, рождение приблизительно 1866–1867. Девичья фамилия Подпругина установлена по браку, мать — крестьянская вдова Седовского селения Мария Егоровна Подпругина. Точное рождение и личность отца не установлены. Отличать от другой семьи Якова Артемьева Копылова и Матроны Дмитриевой: обе пары в один день названы родителями разных детей в метрике 1904 года.",
       "evidence": [
         "v242-kopylov-yakov1895-birth",
         "v243-kopylov-yakov-agafya-marriage1889",
-        "v243-kopylov-petr-birth1889"
+        "v243-kopylov-petr-birth1889",
+        "v244-kopylov-two-families-birth1904",
+        "v244-kopylov-two-families-birth1904-copy",
+        "v244-kopylova-anna-yakovlevna-1910-birth"
       ],
       "aliases": [
         "Агафья Спиридонова",
@@ -48278,8 +48292,211 @@
       "researchGroup": "historical_kopylov_kopylovskaya_yakov1895_archive",
       "bio": "Копыловское. Сын Якова Артемьевича Копылова и законной жены Агафьи Спиридоновны, прямо названных в метрической записи 1889 года. Связь с основной веткой не установлена.",
       "evidence": [
-        "v243-kopylov-petr-birth1889"
+        "v243-kopylov-petr-birth1889",
+        "v244-kopylov-petr-death1889-candidate"
+      ],
+      "facts": [
+        {
+          "label": "Возможная смерть в день рождения",
+          "value": "Акт смерти 19.06.1889 ст. ст. на Петра, сына Якова Артемьева Копылова, возраст примерно 18 часов. Имя матери не названо; тождество с данной карточкой вероятно, но не установлено.",
+          "evidence": [
+            "v244-kopylov-petr-death1889-candidate"
+          ]
+        }
       ]
+    },
+    {
+      "id": "v244-kopylov-artemiy-iosifovich-father1863",
+      "name": "Артемий Иосифович Копылов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_kopylov_yakov1863_archive",
+      "bio": "Отец Якова, родившегося 1 октября 1863 ст. ст.; супруга Пелагия Яковлевна по метрической записи.",
+      "evidence": [
+        "v244-kopylov-yakov1863-birth"
+      ]
+    },
+    {
+      "id": "v244-kopylova-pelagia-yakovlevna-mother1863",
+      "name": "Пелагия Яковлевна Копылова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_kopylov_yakov1863_archive",
+      "bio": "Законная жена Артемия Иосифовича, мать Якова по акту 1863 года. Девичья фамилия неизвестна.",
+      "evidence": [
+        "v244-kopylov-yakov1863-birth"
+      ]
+    },
+    {
+      "id": "v244-kopylov-yakov-artemyevich-1863",
+      "name": "Яков Артемьевич Копылов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_kopylov_yakov1863_archive",
+      "bio": "Родился у Артемия Иосифова и Пелагии Яковлевой 01.10.1863 ст. ст. Возможное тождество со взрослыми тёзками не установлено: отдельная архивная семья.",
+      "evidence": [
+        "v244-kopylov-yakov1863-birth"
+      ],
+      "birth": "13.10.1863",
+      "dateNote": "01.10.1863 ст. ст. = 13.10.1863 н. ст."
+    },
+    {
+      "id": "v244-kopylov-vasily-yakovlevich-1904",
+      "name": "Василий Яковлевич Копылов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_kopylov_kopylovskaya_yakov1895_archive",
+      "bio": "Сын Якова Артемьевича и Агафьи Спиридоновны. Родился в Копыловском. В тот же день у другой семьи одноимённого Якова Артемьева и Матроны Дмитриевой родилась Фёкла; семьи строго раздельны. Умер в возрасте одной недели; отдельная запись о смерти подтверждена. Не мог быть взрослым тёзкой.",
+      "evidence": [
+        "v244-kopylov-two-families-birth1904",
+        "v244-kopylov-two-families-birth1904-copy",
+        "v244-kopylov-vasily-death1904"
+      ],
+      "birth": "09.08.1904",
+      "dateNote": "Рождение 27.07.1904 ст. ст. = 09.08 н. ст.; крещение 29.07 ст. ст. Смерть 03.08.1904 ст. ст. = 16.08 н. ст., погребение 05.08 ст. ст.",
+      "death": "16.08.1904"
+    },
+    {
+      "id": "v244-kopylova-anna-yakovlevna-1910",
+      "name": "Анна Яковлевна Копылова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_kopylov_kopylovskaya_yakov1895_archive",
+      "bio": "Дочь Якова Артемьевича и Агафьи Спиридоновны, по метрической записи 1910 года.",
+      "evidence": [
+        "v244-kopylova-anna-yakovlevna-1910-birth"
+      ],
+      "birth": "01.04.1910",
+      "dateNote": "Рождение 19.03.1910 ст. ст. = 01.04 н. ст.; крещение 21.03 ст. ст."
+    },
+    {
+      "id": "v244-kopylov-yakov-artemyevich-ii-matrona",
+      "name": "Яков Артемьевич Копылов (II, муж Матроны)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_kopylov_yakov_artemyev_matrona_archive",
+      "bio": "Крестьянин, законная жена Матрона Дмитриевна, родители шести детей по метрическим записям. Отдельная семья; 27.07.1904 ст. ст. в тот же день у одноимённого Якова с Агафьей Спиридоновной родился Василий. Тождество с родившимся в 1863 году также не установлено.",
+      "evidence": [
+        "v244-kopylov-two-families-birth1904",
+        "v244-kopylov-two-families-birth1904-copy",
+        "v244-matrona-maria-birth",
+        "v244-matrona-daria-birth",
+        "v244-matrona-pelagia-birth",
+        "v244-matrona-natalia-birth",
+        "v244-matrona-nikolay-birth"
+      ]
+    },
+    {
+      "id": "v244-kopylova-matrona-dmitrievna-wife",
+      "name": "Матрона Дмитриевна Копылова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_kopylov_yakov_artemyev_matrona_archive",
+      "bio": "Законная жена отдельного Якова Артемьева Копылова, мать шести детей по актам. Не Агафья Спиридоновна; девичья фамилия неизвестна.",
+      "evidence": [
+        "v244-kopylov-two-families-birth1904",
+        "v244-kopylov-two-families-birth1904-copy",
+        "v244-matrona-maria-birth",
+        "v244-matrona-daria-birth",
+        "v244-matrona-pelagia-birth",
+        "v244-matrona-natalia-birth",
+        "v244-matrona-nikolay-birth"
+      ],
+      "aliases": [
+        "Матрёна Дмитриевна Копылова"
+      ]
+    },
+    {
+      "id": "v244-kopylov-matrona-maria",
+      "name": "Мария Яковлевна Копылова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_kopylov_yakov_artemyev_matrona_archive",
+      "bio": "Ребёнок Якова Артемьевича Копылова и Матроны Дмитриевны, по оригинальной метрической записи.",
+      "evidence": [
+        "v244-matrona-maria-birth"
+      ],
+      "birth": "16.02.1899",
+      "dateNote": "Рождение 04.02.1899 ст. ст. = 16.02.1899 н. ст.; крещение 07.02 ст. ст."
+    },
+    {
+      "id": "v244-kopylov-matrona-daria",
+      "name": "Дария Яковлевна Копылова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_kopylov_yakov_artemyev_matrona_archive",
+      "bio": "Ребёнок Якова Артемьевича Копылова и Матроны Дмитриевны, по оригинальной метрической записи.",
+      "evidence": [
+        "v244-matrona-daria-birth"
+      ],
+      "birth": "29.03.1900",
+      "dateNote": "Рождение 16.03.1900 ст. ст. = 29.03.1900 н. ст.; крещение 19.03 ст. ст."
+    },
+    {
+      "id": "v244-kopylov-matrona-pelagia",
+      "name": "Пелагея Яковлевна Копылова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_kopylov_yakov_artemyev_matrona_archive",
+      "bio": "Ребёнок Якова Артемьевича Копылова и Матроны Дмитриевны, по оригинальной метрической записи.",
+      "evidence": [
+        "v244-matrona-pelagia-birth"
+      ],
+      "birth": "10.05.1903",
+      "dateNote": "Рождение 27.04.1903 ст. ст. = 10.05.1903 н. ст.; крещение 30.04 ст. ст."
+    },
+    {
+      "id": "v244-kopylov-matrona-natalia",
+      "name": "Наталия Яковлевна Копылова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_kopylov_yakov_artemyev_matrona_archive",
+      "bio": "Ребёнок Якова Артемьевича Копылова и Матроны Дмитриевны, по оригинальной метрической записи.",
+      "evidence": [
+        "v244-matrona-natalia-birth"
+      ],
+      "birth": "03.09.1905",
+      "dateNote": "Рождение 21.08.1905 ст. ст. = 03.09.1905 н. ст.; крещение 26.08 ст. ст."
+    },
+    {
+      "id": "v244-kopylov-matrona-nikolay",
+      "name": "Николай Яковлевич Копылов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_kopylov_yakov_artemyev_matrona_archive",
+      "bio": "Ребёнок Якова Артемьевича Копылова и Матроны Дмитриевны, по оригинальной метрической записи. В записи есть помета о смерти 30.07.1908 ст. ст. №27; отдельная запись пока не проверена, дата смерти как факт не внесена.",
+      "evidence": [
+        "v244-matrona-nikolay-birth"
+      ],
+      "birth": "14.02.1908",
+      "dateNote": "Рождение 01.02.1908 ст. ст. = 14.02.1908 н. ст.; крещение 03.02 ст. ст."
+    },
+    {
+      "id": "v244-kopylova-matrona-fekla1904",
+      "name": "Фёкла Яковлевна Копылова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_kopylov_yakov_artemyev_matrona_archive",
+      "bio": "Дочь Якова Артемьевича и Матроны Дмитриевны. Родилась в один день с Василием, сыном другого Якова и Агафьи Спиридоновны, что подтверждает независимость двух семей.",
+      "evidence": [
+        "v244-kopylov-two-families-birth1904",
+        "v244-kopylov-two-families-birth1904-copy"
+      ],
+      "birth": "09.08.1904",
+      "dateNote": "Рождение 27.07.1904 ст. ст. = 09.08 н. ст.; крещение 30.07 ст. ст."
     }
   ],
   "relationships": [
@@ -74839,6 +75056,276 @@
       ],
       "label": "По оригиналу метрической записи 1889 года",
       "visualDash": false
+    },
+    {
+      "from": "v244-kopylov-artemiy-iosifovich-father1863",
+      "to": "v244-kopylova-pelagia-yakovlevna-mother1863",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v244-kopylov-yakov1863-birth"
+      ],
+      "label": "По оригиналу метрической записи",
+      "visualDash": false
+    },
+    {
+      "from": "v244-kopylov-artemiy-iosifovich-father1863",
+      "to": "v244-kopylov-yakov-artemyevich-1863",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v244-kopylov-yakov1863-birth"
+      ],
+      "label": "По оригиналу метрической записи",
+      "visualDash": false
+    },
+    {
+      "from": "v244-kopylova-pelagia-yakovlevna-mother1863",
+      "to": "v244-kopylov-yakov-artemyevich-1863",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v244-kopylov-yakov1863-birth"
+      ],
+      "label": "По оригиналу метрической записи",
+      "visualDash": false
+    },
+    {
+      "from": "v242-kopylov-yakov1895-father",
+      "to": "v244-kopylov-vasily-yakovlevich-1904",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v244-kopylov-two-families-birth1904",
+        "v244-kopylov-two-families-birth1904-copy"
+      ],
+      "label": "По оригиналу метрической записи",
+      "visualDash": false
+    },
+    {
+      "from": "v242-kopylov-yakov1895-father",
+      "to": "v244-kopylova-anna-yakovlevna-1910",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v244-kopylova-anna-yakovlevna-1910-birth"
+      ],
+      "label": "По оригиналу метрической записи",
+      "visualDash": false
+    },
+    {
+      "from": "v242-kopylov-yakov1895-mother",
+      "to": "v244-kopylov-vasily-yakovlevich-1904",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v244-kopylov-two-families-birth1904",
+        "v244-kopylov-two-families-birth1904-copy"
+      ],
+      "label": "По оригиналу метрической записи",
+      "visualDash": false
+    },
+    {
+      "from": "v242-kopylov-yakov1895-mother",
+      "to": "v244-kopylova-anna-yakovlevna-1910",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v244-kopylova-anna-yakovlevna-1910-birth"
+      ],
+      "label": "По оригиналу метрической записи",
+      "visualDash": false
+    },
+    {
+      "from": "v244-kopylov-yakov-artemyevich-ii-matrona",
+      "to": "v244-kopylov-matrona-maria",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v244-matrona-maria-birth"
+      ],
+      "label": "По оригиналу метрической записи",
+      "visualDash": false
+    },
+    {
+      "from": "v244-kopylova-matrona-dmitrievna-wife",
+      "to": "v244-kopylov-matrona-maria",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v244-matrona-maria-birth"
+      ],
+      "label": "По оригиналу метрической записи",
+      "visualDash": false
+    },
+    {
+      "from": "v244-kopylov-yakov-artemyevich-ii-matrona",
+      "to": "v244-kopylov-matrona-daria",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v244-matrona-daria-birth"
+      ],
+      "label": "По оригиналу метрической записи",
+      "visualDash": false
+    },
+    {
+      "from": "v244-kopylova-matrona-dmitrievna-wife",
+      "to": "v244-kopylov-matrona-daria",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v244-matrona-daria-birth"
+      ],
+      "label": "По оригиналу метрической записи",
+      "visualDash": false
+    },
+    {
+      "from": "v244-kopylov-yakov-artemyevich-ii-matrona",
+      "to": "v244-kopylov-matrona-pelagia",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v244-matrona-pelagia-birth"
+      ],
+      "label": "По оригиналу метрической записи",
+      "visualDash": false
+    },
+    {
+      "from": "v244-kopylova-matrona-dmitrievna-wife",
+      "to": "v244-kopylov-matrona-pelagia",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v244-matrona-pelagia-birth"
+      ],
+      "label": "По оригиналу метрической записи",
+      "visualDash": false
+    },
+    {
+      "from": "v244-kopylov-yakov-artemyevich-ii-matrona",
+      "to": "v244-kopylov-matrona-natalia",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v244-matrona-natalia-birth"
+      ],
+      "label": "По оригиналу метрической записи",
+      "visualDash": false
+    },
+    {
+      "from": "v244-kopylova-matrona-dmitrievna-wife",
+      "to": "v244-kopylov-matrona-natalia",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v244-matrona-natalia-birth"
+      ],
+      "label": "По оригиналу метрической записи",
+      "visualDash": false
+    },
+    {
+      "from": "v244-kopylov-yakov-artemyevich-ii-matrona",
+      "to": "v244-kopylov-matrona-nikolay",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v244-matrona-nikolay-birth"
+      ],
+      "label": "По оригиналу метрической записи",
+      "visualDash": false
+    },
+    {
+      "from": "v244-kopylova-matrona-dmitrievna-wife",
+      "to": "v244-kopylov-matrona-nikolay",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v244-matrona-nikolay-birth"
+      ],
+      "label": "По оригиналу метрической записи",
+      "visualDash": false
+    },
+    {
+      "from": "v244-kopylov-yakov-artemyevich-ii-matrona",
+      "to": "v244-kopylova-matrona-fekla1904",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v244-kopylov-two-families-birth1904",
+        "v244-kopylov-two-families-birth1904-copy"
+      ],
+      "label": "По оригиналу метрической записи",
+      "visualDash": false
+    },
+    {
+      "from": "v244-kopylova-matrona-dmitrievna-wife",
+      "to": "v244-kopylova-matrona-fekla1904",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v244-kopylov-two-families-birth1904",
+        "v244-kopylov-two-families-birth1904-copy"
+      ],
+      "label": "По оригиналу метрической записи",
+      "visualDash": false
+    },
+    {
+      "from": "v244-kopylov-yakov-artemyevich-ii-matrona",
+      "to": "v244-kopylova-matrona-dmitrievna-wife",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v244-kopylov-two-families-birth1904",
+        "v244-kopylov-two-families-birth1904-copy",
+        "v244-matrona-maria-birth",
+        "v244-matrona-daria-birth",
+        "v244-matrona-pelagia-birth",
+        "v244-matrona-natalia-birth",
+        "v244-matrona-nikolay-birth"
+      ],
+      "label": "Законные супруги по метрическим записям детей 1899–1908; дата свадьбы неизвестна.",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -87124,6 +87611,83 @@
       "title": "ГАИО 50/9/517, скан 126, мужская запись №28 — Пётр Копылов, 1889",
       "url": "https://ya.ru/archive/catalog/bb15788c-0ba2-4a38-b413-273f8ccb688a/126",
       "note": "В Седовской Казанской церкви записан Пётр, рожден и крещён 19.06.1889 ст. ст. (01.07 н. ст.), мужская запись №28, Копыловское. Отец Яков Артемьев Копылов и законная жена Агафия Спиридонова. Восприемники: Артемий Осипов Копылов и девица Седовского селения Мария Андреева Копылова. Родство восприемников не установлено."
+    },
+    {
+      "id": "v244-kopylov-yakov1863-birth",
+      "kind": "archive",
+      "title": "ГАИО 50/3/863, скан 347, №111 — Яков Копылов, 1863",
+      "url": "https://ya.ru/archive/catalog/65aad435-fbad-48a7-bd8d-00abbf116e08/347",
+      "note": "В оригинале: рождение 01.10.1863 ст. ст. (13.10 н. ст.), отец Артемий Иосифов Копылов и законная жена Пелагия Яковлева. Сопоставление с Яковом Артемьевым, женившимся в 1889 в 24 года, допустимо только как кандидат: родившийся в октябре 1863 к дате брака имел 25 лет 4 месяца. Два самостоятельных Якова Артемьева позднее одновременно названы отцами детей с разными законными жёнами; ни с одним из них тождество не установлено."
+    },
+    {
+      "id": "v244-kopylov-two-families-birth1904",
+      "kind": "archive",
+      "title": "ГАИО 50/9/230, скан 225 — две записи рождения 27.07.1904",
+      "url": "https://ya.ru/archive/catalog/7152b742-9db3-42e6-859c-05b2dc64b1c9/225",
+      "note": "В одном листе, Копыловское: 27.07.1904 ст. ст. (09.08 н. ст.) родился Василий (мужская запись №41, крещён 29.07), отец Яков Артемьев Копылов и законная жена Агафия Спиридонова; в тот же день родилась Фёкла (женская запись №52, крещена 30.07), отец Яков Артемьев Копылов и законная жена Матрона Дмитриева. Две документально самостоятельные семьи одноимённых отцов; записи не объединять."
+    },
+    {
+      "id": "v244-kopylov-two-families-birth1904-copy",
+      "kind": "archive",
+      "title": "ГАИО 50/9/521, скан 243 — независимая копия двух записей 1904",
+      "url": "https://ya.ru/archive/catalog/14a0fcaf-4ed0-4d89-8930-cc16d466118b/243",
+      "note": "Визуально подтверждены обе записи: Василий у Якова Артемьева и Агафии Спиридоновой, Фёкла у Якова Артемьева и Матроны Дмитриевой, оба 27.07.1904 ст. ст. В записи Василия имеется помета о смерти 03.08.1904 ст. ст., №26; отдельная запись о смерти №26 подтверждена на скане 293 той же книги."
+    },
+    {
+      "id": "v244-kopylova-anna-yakovlevna-1910-birth",
+      "kind": "archive",
+      "title": "ГАИО 50/9/778А, скан 128, женская №34 — Анна Копылова, 1910",
+      "url": "https://ya.ru/archive/catalog/4b458300-fa9f-413f-b6dd-45684bccba4f/128",
+      "note": "Анна родилась 19.03.1910 ст. ст. (01.04 н. ст.), крещена 21.03, родители Яков Артемьев Копылов и Агафия Спиридонова. Восприемники Алексий Иаковлев Копылов и девица Пелагия Павлова; родство не установлено. На оригинале 1910, хотя каталог ошибочно указывает 1909."
+    },
+    {
+      "id": "v244-matrona-maria-birth",
+      "kind": "archive",
+      "title": "ГАИО 50/9/520, скан 8, женская №10 — Мария Яковлевна Копылова",
+      "url": "https://ya.ru/archive/catalog/616b38b1-f229-4a5a-82f8-594fd5e5af4b/8",
+      "note": "Копыловское. Рождение 04.02.1899 ст. ст. (16.02.1899 н. ст.), крещение 07.02 ст. ст. Родители: Яков Артемьев Копылов и законная жена Матрона Дмитриева. Не семья Агафии Спиридоновой."
+    },
+    {
+      "id": "v244-matrona-daria-birth",
+      "kind": "archive",
+      "title": "ГАИО 50/9/520, скан 108, женская №14 — Дария Яковлевна Копылова",
+      "url": "https://ya.ru/archive/catalog/616b38b1-f229-4a5a-82f8-594fd5e5af4b/108",
+      "note": "Копыловское. Рождение 16.03.1900 ст. ст. (29.03.1900 н. ст.), крещение 19.03 ст. ст. Родители: Яков Артемьев Копылов и законная жена Матрона Дмитриева. Не семья Агафии Спиридоновой."
+    },
+    {
+      "id": "v244-matrona-pelagia-birth",
+      "kind": "archive",
+      "title": "ГАИО 50/9/521, скан 128, женская №38 — Пелагея Яковлевна Копылова",
+      "url": "https://ya.ru/archive/catalog/14a0fcaf-4ed0-4d89-8930-cc16d466118b/128",
+      "note": "Копыловское. Рождение 27.04.1903 ст. ст. (10.05.1903 н. ст.), крещение 30.04 ст. ст. Родители: Яков Артемьев Копылов и законная жена Матрона Дмитриева. Не семья Агафии Спиридоновой."
+    },
+    {
+      "id": "v244-matrona-natalia-birth",
+      "kind": "archive",
+      "title": "ГАИО 50/9/522, скан 39, женская №52 — Наталия Яковлевна Копылова",
+      "url": "https://ya.ru/archive/catalog/bfd6b6e2-d6dd-4bbd-997e-64e54e961d49/39",
+      "note": "Копыловское. Рождение 21.08.1905 ст. ст. (03.09.1905 н. ст.), крещение 26.08 ст. ст. Родители: Яков Артемьев Копылов и законная жена Матрона Дмитриева. Не семья Агафии Спиридоновой."
+    },
+    {
+      "id": "v244-matrona-nikolay-birth",
+      "kind": "archive",
+      "title": "ГАИО 50/9/523, скан 114, мужская №16 — Николай Яковлевич Копылов",
+      "url": "https://ya.ru/archive/catalog/b4e310c6-4262-4329-8570-7157226c0331/114",
+      "note": "Копыловское. Рождение 01.02.1908 ст. ст. (14.02.1908 н. ст.), крещение 03.02 ст. ст. Родители: Яков Артемьев Копылов и законная жена Матрона Дмитриева. Не семья Агафии Спиридоновой. В записи есть помета о смерти 30.07.1908 ст. ст. №27; отдельная запись пока не проверена, дата смерти как факт не внесена."
+    },
+    {
+      "id": "v244-kopylov-vasily-death1904",
+      "kind": "archive",
+      "title": "ГАИО 50/9/521, скан 293, мужская запись №26 — смерть Василия Копылова, 1904",
+      "url": "https://ya.ru/archive/catalog/14a0fcaf-4ed0-4d89-8930-cc16d466118b/293",
+      "note": "Василий умер 03.08.1904 ст. ст. (16.08 н. ст.), возраст одна неделя, погребён 05.08 ст. ст. Маргинальная отметка со ссылкой на №26 на записи его рождения (ГАИО 50/9/521 скан 243) подтверждает тождество с сыном Якова Артемьева и Агафии Спиридоновой."
+    },
+    {
+      "id": "v244-kopylov-petr-death1889-candidate",
+      "kind": "archive",
+      "title": "ГАИО 50/9/517, скан 181, мужская запись №26 — возможная смерть Петра, 1889",
+      "url": "https://ya.ru/archive/catalog/bb15788c-0ba2-4a38-b413-273f8ccb688a/181",
+      "note": "В Копыловском 19.06.1889 ст. ст. умер Пётр, сын Якова Артемьева Копылова, возраст прочитан приблизительно 18 часов; похороны 25.06 ст. ст. Совпадает день рождения Петра от Агафьи (№28), но мать в акте смерти не указана и доказаны две одноименные семьи. Это вероятное совпадение, не установленная дата смерти."
     }
   ]
 }
