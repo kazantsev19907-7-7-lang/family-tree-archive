@@ -395,3 +395,7 @@ body{background:linear-gradient(180deg,#f7f1e7 0,#f2ecdf 100%);color:var(--ink)}
 .profile-portrait-open .profile-portrait-crop.family-prokopiy-20261231 img{object-view-box:inset(23% 60.5% 26.9% 16.4%);object-position:center top}
 .profile-portrait-open .profile-portrait-crop.family-evdokia-20261231 img{object-view-box:inset(15.4% 29% 34% 41%);object-position:center top}
 .profile-portrait-open .profile-portrait-crop.family-evdokia-vasiliy-20261231 img{object-view-box:inset(0% 11.5% 47% 58.3%);object-position:center top}
+
+/* Cropped previews of the two Litvinov brothers; opening the photo always shows the original. */
+.profile-portrait-open .profile-portrait-crop.family-aleksey-litvinov-20261231 img{object-view-box:inset(25% 18% 19% 28%);object-position:center top}
+.profile-portrait-open .profile-portrait-crop.family-sergey-litvinov-20261231 img{object-view-box:inset(56% 61% 16% 26.8%);object-position:center top}

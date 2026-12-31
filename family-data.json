@@ -1071,10 +1071,11 @@
       "aliases": [],
       "branch": "paternal",
       "status": "listed",
-      "bio": "Сын Прокопия и Феоктисы. Связь указана в старом дереве Кристины.",
+      "bio": "Сын Прокопия и Феоктисы. Связь указана в старом дереве Кристины. По семейному уточнению старший сын — Алексей, младший — Сергей; супруга Валентина.",
       "evidence": [
         "vgd",
-        "vgd-graph-view"
+        "vgd-graph-view",
+        "family-litvinov-vladimir-sons-20261231"
       ],
       "role": "Сын Прокопия и Феоктисы"
     },
@@ -41633,6 +41634,64 @@
         "v198-barnaul-1849-fedor-isidorov-metric"
       ],
       "birth": "08.05.1849 (ст. ст., год по публикации)"
+    },
+    {
+      "id": "litvinov-aleksey-vladimir-son",
+      "name": "Алексей Литвинов",
+      "branch": "paternal",
+      "role": "Старший сын Владимира Литвинова",
+      "status": "family",
+      "bio": "Старший сын Владимира Литвинова по семейным сведениям. Умер в возрасте 16 лет. Мать и точные даты жизни не установлены.",
+      "evidence": [
+        "family-litvinov-vladimir-sons-20261231",
+        "family-litvinov-aleksey-portrait-20261231"
+      ],
+      "documents": [
+        {
+          "title": "Алексей Литвинов — семейный портрет",
+          "src": "docs/litvinov-aleksey-family-portrait-20261231.jpg",
+          "caption": "Алексей Литвинов. Личность указана семьёй. Дата и место съёмки не установлены.",
+          "kind": "portrait",
+          "crop": "family-aleksey-litvinov-20261231"
+        }
+      ],
+      "portraitSrc": "docs/litvinov-aleksey-family-portrait-20261231.jpg",
+      "portraitTitle": "Алексей Литвинов — семейный портрет"
+    },
+    {
+      "id": "litvinov-sergey-vladimir-son",
+      "name": "Сергей Литвинов",
+      "branch": "paternal",
+      "role": "Младший сын Владимира и Валентины",
+      "status": "family",
+      "bio": "Младший сын Владимира Литвинова и Валентины по семейным сведениям. Умер; точная дата смерти не установлена.",
+      "evidence": [
+        "family-litvinov-vladimir-sons-20261231",
+        "family-litvinov-group-photo-20261231"
+      ],
+      "documents": [
+        {
+          "title": "Сергей Литвинов — семейная фотография",
+          "src": "docs/litvinov-family-group-photo-20261231.jpg",
+          "caption": "По семейной подписи. Верхний ряд слева направо: Владимир Казанцев, Валентина (жена Владимира Литвинова), дядя Василий, Валентина Зацарёная, Прокопий Семёнович Литвинов, Галина Казанцева (Литвинова). Нижний ряд слева направо: Сергей Литвинов, Владимир (Вова) Зацарёный, Вячеслав Литвинов. Дата и место съёмки не установлены.",
+          "kind": "portrait",
+          "crop": "family-sergey-litvinov-20261231"
+        }
+      ],
+      "portraitSrc": "docs/litvinov-family-group-photo-20261231.jpg",
+      "portraitTitle": "Сергей Литвинов — семейная фотография"
+    },
+    {
+      "id": "litvinov-valentina-vladimir-spouse",
+      "name": "Валентина",
+      "branch": "paternal",
+      "role": "Супруга Владимира, мать Сергея",
+      "status": "family",
+      "bio": "Супруга Владимира Литвинова и мать Сергея по семейным сведениям. Фамилия и даты жизни не установлены.",
+      "evidence": [
+        "family-litvinov-vladimir-sons-20261231",
+        "family-litvinov-group-photo-20261231"
+      ]
     }
   ],
   "relationships": [
@@ -63789,6 +63848,46 @@
       "evidence": [
         "v198-barnaul-1849-fedor-isidorov-metric"
       ]
+    },
+    {
+      "from": "vgd-13",
+      "to": "litvinov-aleksey-vladimir-son",
+      "type": "parent",
+      "status": "confirmed",
+      "evidence": [
+        "family-litvinov-vladimir-sons-20261231"
+      ],
+      "label": "Отцовство по семейному свидетельству"
+    },
+    {
+      "from": "vgd-13",
+      "to": "litvinov-sergey-vladimir-son",
+      "type": "parent",
+      "status": "confirmed",
+      "evidence": [
+        "family-litvinov-vladimir-sons-20261231"
+      ],
+      "label": "Отцовство по семейному свидетельству"
+    },
+    {
+      "from": "litvinov-valentina-vladimir-spouse",
+      "to": "litvinov-sergey-vladimir-son",
+      "type": "parent",
+      "status": "confirmed",
+      "evidence": [
+        "family-litvinov-vladimir-sons-20261231"
+      ],
+      "label": "Материнство по семейному свидетельству"
+    },
+    {
+      "from": "vgd-13",
+      "to": "litvinov-valentina-vladimir-spouse",
+      "type": "spouse",
+      "status": "confirmed",
+      "evidence": [
+        "family-litvinov-vladimir-sons-20261231"
+      ],
+      "label": "Супруги по семейному свидетельству"
     }
   ],
   "evidence": [
@@ -74007,6 +74106,18 @@
       "title": "ГААК, перепись 1917 — Никанор Титович Литвинов, Лушниково",
       "url": "https://altarchives.ru/census1917/679053615",
       "note": "Официальная карточка домохозяина; совместимость имени и местности с более поздним архивным делом, тождество пока вероятное. Полный скан не открыт."
+    },
+    {
+      "id": "family-litvinov-vladimir-sons-20261231",
+      "kind": "family",
+      "title": "Семейное уточнение о семье Владимира Литвинова · 31.12.2026",
+      "note": "Семья уточнила: у Владимира Литвинова старший сын Алексей и младший сын Сергей. Алексей умер в возрасте 16 лет, Сергей умер; точные даты смерти не указаны. Валентина — супруга Владимира и мать Сергея по семейной подписи к групповому снимку; мать Алексея не установлена."
+    },
+    {
+      "id": "family-litvinov-aleksey-portrait-20261231",
+      "kind": "family",
+      "title": "Алексей Литвинов — семейный портрет",
+      "note": "Алексей Литвинов. Личность указана семьёй. Дата и место съёмки не установлены."
     }
   ]
 }
