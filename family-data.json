@@ -42876,10 +42876,24 @@
       "confidence": "high",
       "bio": "Хомутовский крестьянин, 25 лет при первом браке 27.10.1910 ст.ст. с Дарьей Васильевной Литвинцевой. Родство с основной семьёй не установлено.",
       "evidence": [
-        "v208-latyshev-kirill-marriage1910"
+        "v208-latyshev-kirill-marriage1910",
+        "v210-latysheva-elena-birth1900-53",
+        "v210-latyshev-konstantin-afanasievich-death1900-77",
+        "v210-latysheva-anna-petrova-1903-house480"
       ],
       "researchGroup": "historical_Хомутово_Латышевы_Кирилл_1910",
-      "birth": "ок. 1885"
+      "birth": "ок. 1885",
+      "facts": [
+        {
+          "label": "Мать и вероятный отец",
+          "value": "Двор480 (1903) прямо называет матерью Анну Петрову, вдову, сына Кирилла18. В 1900 Кирилл — восприемник Елены, дочери Константина Афанасьевича и Анны Петровой; Константин умер в 1900. Брак1910, возраст25, подтверждает соответствие. Отец Кирилла в прямой метрике пока не найден.",
+          "evidence": [
+            "v210-latysheva-elena-birth1900-53",
+            "v210-latyshev-konstantin-afanasievich-death1900-77",
+            "v210-latysheva-anna-petrova-1903-house480"
+          ]
+        }
+      ]
     },
     {
       "id": "v208-latysheva-daria-vasilevna-litvintseva-1910",
@@ -42937,7 +42951,8 @@
       "evidence": [
         "v208-latyshev-georgiy-marriage1900",
         "v209-latyshev-nikifor-anisia-death1883",
-        "v209-latyshev-nikifor-adrian-death1887"
+        "v209-latyshev-nikifor-adrian-death1887",
+        "v210-latysheva-natalia-timofeevna-1903-house331"
       ],
       "researchGroup": "historical_Хомутово_Латышевы_Георгий_1900",
       "birth": "ок. 1879",
@@ -42951,6 +42966,13 @@
           "evidence": [
             "v209-latyshev-nikifor-anisia-death1883",
             "v209-latyshev-nikifor-adrian-death1887"
+          ]
+        },
+        {
+          "label": "Возможное совпадение с двором331",
+          "value": "Георгий, сын вдовы Наталии Тимофеевой, 25 лет в 1903, Хомутово, военные и их домашние. Его отчество, отец, жена не указаны; тождество не доказано.",
+          "evidence": [
+            "v210-latysheva-natalia-timofeevna-1903-house331"
           ]
         }
       ]
@@ -43727,7 +43749,8 @@
       "evidence": [
         "v209-kopylov-nikolay-child-mikhail-1896",
         "v209-kopylov-mikhail-vera-anna1918-43",
-        "v209-kopylov-mikhail-godfather1917-45"
+        "v209-kopylov-mikhail-godfather1917-45",
+        "v210-kopylov-mikhail-birth1896-copy2"
       ],
       "birth": "08.11.1896",
       "facts": [
@@ -43737,6 +43760,13 @@
           "evidence": [
             "v209-kopylov-mikhail-vera-anna1918-43",
             "v209-kopylov-mikhail-godfather1917-45"
+          ]
+        },
+        {
+          "label": "Независимая копия метрики",
+          "value": "ГАИО 50/9/230 ск.58, второй экземпляр. Не доказывает дальнейшую судьбу или связь с Валентином.",
+          "evidence": [
+            "v210-kopylov-mikhail-birth1896-copy2"
           ]
         }
       ]
@@ -43927,6 +43957,232 @@
         "v209-kopylov-mikhail-vera-anna1918-43"
       ],
       "birth": "25.09.1918"
+    },
+    {
+      "id": "v210-latyshev-konstantin-afanasievich-1855",
+      "name": "Константин Афанасьевич Латышев",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Крестьянин Хомутово, законный супруг Анны Петровны в метриках 1888 и 1900, отец Анны и Елены; умер в 45 лет 1.10.1900 ст.ст. Вероятный отец Кирилла по совокупности трёх документов, но прямой акт рождения Кирилла не найден. Не Константин Иннокентиевич, муж Ольги Васильевой.",
+      "evidence": [
+        "v210-latysheva-anna-birth1888-112",
+        "v210-latysheva-elena-birth1900-53",
+        "v210-latyshev-konstantin-afanasievich-death1900-77",
+        "v210-latysheva-anna-petrova-1903-house480"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_Кирилл_1910",
+      "birth": "ок. 1855",
+      "death": "14.10.1900",
+      "facts": [
+        {
+          "label": "Документальная цепочка",
+          "value": "В метрике рождения Елены1900 указан Кирилл Константинов как восприемник; Константин умер в 1900; в 1903 вдова Анна Петрова имеет сына Кирилла18, возраст совпадает с браком1910. Отцовство Кирилла сильно вероятно, но прямой акт отсутствует.",
+          "evidence": [
+            "v210-latysheva-elena-birth1900-53",
+            "v210-latyshev-konstantin-afanasievich-death1900-77",
+            "v210-latysheva-anna-petrova-1903-house480"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v210-latysheva-anna-petrovna-1855",
+      "name": "Анна Петровна Латышева (ок. 1855)",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Вдова первого брака, 48 лет, двор480 Хомутово в 1903. Мать Кирилла, Григория, Александра, Иоанна, Александры. Сильное соответствие жене Константина Афанасьевича из актов 1888 и 1900, однако имя мужа в исповедной росписи отсутствует. Не отождествлять с Анной Петровной, матерью Анатолия 1917.",
+      "evidence": [
+        "v210-latysheva-anna-petrova-1903-house480",
+        "v210-latysheva-anna-birth1888-112",
+        "v210-latysheva-elena-birth1900-53",
+        "v210-latyshev-konstantin-afanasievich-death1900-77"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_Кирилл_1910",
+      "birth": "ок. 1855",
+      "facts": [
+        {
+          "label": "Возможное тождество с супругой Константина Афанасьевича",
+          "value": "Совпадают имя, отчество, фамилия, село и хронология; в записи 1903 вдовство соответствует смерти Константина1900. Девичья фамилия и брак неизвестны.",
+          "evidence": [
+            "v210-latysheva-anna-birth1888-112",
+            "v210-latysheva-elena-birth1900-53",
+            "v210-latyshev-konstantin-afanasievich-death1900-77"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v210-latysheva-anna-1888",
+      "name": "Анна Константиновна Латышева",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Рождена 3.12.1888 ст.ст., крещена 7.12; оба родителя названы. Не перечислена в росписи1903, причина неизвестна.",
+      "evidence": [
+        "v210-latysheva-anna-birth1888-112"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_Кирилл_1910",
+      "birth": "15.12.1888"
+    },
+    {
+      "id": "v210-latysheva-elena-1900",
+      "name": "Елена Константиновна Латышева",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Рождена 22.05.1900 ст.ст., крещена30.05; умерла26.07 в 2 месяца, погребена27.07. Крёстный Кирилл Константинов Латышев, акт родство не называет.",
+      "evidence": [
+        "v210-latysheva-elena-birth1900-53",
+        "v210-latysheva-elena-death1900-64"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_Кирилл_1910",
+      "birth": "04.06.1900",
+      "death": "08.08.1900",
+      "facts": [
+        {
+          "label": "Смерть",
+          "value": "26.07.1900 ст.ст., 2 месяца, погребение27.07; запись смерти Кудинского села, совпадение имени, отца, возраста.",
+          "evidence": [
+            "v210-latysheva-elena-death1900-64"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v210-latyshev-house480-grigoriy",
+      "name": "Григорий Латышев",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Дитя вдовы Анны Петровой Латышевой, двор480 Хомутово, 14 лет в 1903. В росписи собственное отчество ребёнка и имя покойного мужа не названы; отцовство Константина Афанасьевича по цепочке вероятно, не утверждено.",
+      "evidence": [
+        "v210-latysheva-anna-petrova-1903-house480"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_Кирилл_1910",
+      "birth": "ок. 1889"
+    },
+    {
+      "id": "v210-latyshev-house480-aleksandr",
+      "name": "Александр Латышев",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Дитя вдовы Анны Петровой Латышевой, двор480 Хомутово, 8 лет в 1903. В росписи собственное отчество ребёнка и имя покойного мужа не названы; отцовство Константина Афанасьевича по цепочке вероятно, не утверждено.",
+      "evidence": [
+        "v210-latysheva-anna-petrova-1903-house480"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_Кирилл_1910",
+      "birth": "ок. 1895",
+      "facts": [
+        {
+          "label": "Не объединять с восприемником 1915",
+          "value": "Сходство имени и селения с Александром Константиновичем Латышевым, восприемником 1915; отдельный возможный кандидат, тождество не доказано.",
+          "evidence": [
+            "v210-latysheva-anna-petrova-1903-house480"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v210-latyshev-house480-ioann",
+      "name": "Иоанн Латышев",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Дитя вдовы Анны Петровой Латышевой, двор480 Хомутово, 6 лет в 1903. В росписи собственное отчество ребёнка и имя покойного мужа не названы; отцовство Константина Афанасьевича по цепочке вероятно, не утверждено.",
+      "evidence": [
+        "v210-latysheva-anna-petrova-1903-house480"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_Кирилл_1910",
+      "birth": "ок. 1897"
+    },
+    {
+      "id": "v210-latyshev-house480-aleksandra",
+      "name": "Александра Латышева",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Дитя вдовы Анны Петровой Латышевой, двор480 Хомутово, 11 лет в 1903. В росписи собственное отчество ребёнка и имя покойного мужа не названы; отцовство Константина Афанасьевича по цепочке вероятно, не утверждено.",
+      "evidence": [
+        "v210-latysheva-anna-petrova-1903-house480"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_Кирилл_1910",
+      "birth": "ок. 1892"
+    },
+    {
+      "id": "v210-latysheva-natalia-timofeevna-house331",
+      "name": "Наталия Тимофеевна Латышева",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Вдова первого брака, 57 лет (1903), Хомутово двор331, раздел военные и их домашние; мать Георгия, Иоанна и Алексея. Имя мужа неизвестно, с Никифором Максимовичем не объединять.",
+      "evidence": [
+        "v210-latysheva-natalia-timofeevna-1903-house331"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_двор331_1903",
+      "birth": "ок. 1846"
+    },
+    {
+      "id": "v210-latyshev-house331-georgiy",
+      "name": "Георгий Латышев",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Сын вдовы Наталии Тимофеевой Латышевой, двор331 в 1903, 25 лет; отчество не указано, имя отца неизвестно.",
+      "evidence": [
+        "v210-latysheva-natalia-timofeevna-1903-house331"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_двор331_1903",
+      "birth": "ок. 1878",
+      "facts": [
+        {
+          "label": "Кандидат на тождество",
+          "value": "Возраст близок к Георгию Никифоровичу (21 при браке 1900), военный раздел согласуется с его сословием. Жена отсутствует, отчество и отец не названы. Не объединять.",
+          "evidence": [
+            "v210-latysheva-natalia-timofeevna-1903-house331"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v210-latyshev-house331-ioann",
+      "name": "Иоанн Латышев",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Сын вдовы Наталии Тимофеевой Латышевой, двор331 в 1903, 19 лет; отчество не указано, имя отца неизвестно.",
+      "evidence": [
+        "v210-latysheva-natalia-timofeevna-1903-house331"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_двор331_1903",
+      "birth": "ок. 1884"
+    },
+    {
+      "id": "v210-latyshev-house331-aleksey",
+      "name": "Алексей Латышев",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Сын вдовы Наталии Тимофеевой Латышевой, двор331 в 1903, 14 лет; отчество не указано, имя отца неизвестно.",
+      "evidence": [
+        "v210-latysheva-natalia-timofeevna-1903-house331"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_двор331_1903",
+      "birth": "ок. 1889"
     }
   ],
   "relationships": [
@@ -67746,6 +68002,191 @@
         "v209-kopylov-mikhail-vera-anna1918-43"
       ],
       "visualDash": false
+    },
+    {
+      "from": "v210-latyshev-konstantin-afanasievich-1855",
+      "to": "v210-latysheva-anna-petrovna-1855",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v210-latysheva-anna-birth1888-112",
+        "v210-latysheva-elena-birth1900-53"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v210-latyshev-konstantin-afanasievich-1855",
+      "to": "v210-latysheva-anna-1888",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v210-latysheva-anna-birth1888-112"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v210-latysheva-anna-petrovna-1855",
+      "to": "v210-latysheva-anna-1888",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v210-latysheva-anna-birth1888-112"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v210-latyshev-konstantin-afanasievich-1855",
+      "to": "v210-latysheva-elena-1900",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v210-latysheva-elena-birth1900-53"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v210-latysheva-anna-petrovna-1855",
+      "to": "v210-latysheva-elena-1900",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v210-latysheva-elena-birth1900-53"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v210-latysheva-anna-petrovna-1855",
+      "to": "v208-latyshev-kirill-konstantinovich-1910",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v210-latysheva-anna-petrova-1903-house480"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v210-latyshev-konstantin-afanasievich-1855",
+      "to": "v208-latyshev-kirill-konstantinovich-1910",
+      "type": "parent",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "origin": "archive",
+      "label": "Сильная документальная гипотеза: метрика 1900 и исповедная роспись 1903.",
+      "evidence": [
+        "v210-latysheva-elena-birth1900-53",
+        "v210-latyshev-konstantin-afanasievich-death1900-77",
+        "v210-latysheva-anna-petrova-1903-house480"
+      ],
+      "visualDash": true
+    },
+    {
+      "from": "v210-latysheva-anna-petrovna-1855",
+      "to": "v210-latyshev-house480-grigoriy",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v210-latysheva-anna-petrova-1903-house480"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v210-latysheva-anna-petrovna-1855",
+      "to": "v210-latyshev-house480-aleksandr",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v210-latysheva-anna-petrova-1903-house480"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v210-latysheva-anna-petrovna-1855",
+      "to": "v210-latyshev-house480-ioann",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v210-latysheva-anna-petrova-1903-house480"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v210-latysheva-anna-petrovna-1855",
+      "to": "v210-latyshev-house480-aleksandra",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v210-latysheva-anna-petrova-1903-house480"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v210-latysheva-natalia-timofeevna-house331",
+      "to": "v210-latyshev-house331-georgiy",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v210-latysheva-natalia-timofeevna-1903-house331"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v210-latysheva-natalia-timofeevna-house331",
+      "to": "v210-latyshev-house331-ioann",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v210-latysheva-natalia-timofeevna-1903-house331"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v210-latysheva-natalia-timofeevna-house331",
+      "to": "v210-latyshev-house331-aleksey",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v210-latysheva-natalia-timofeevna-1903-house331"
+      ],
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -78750,6 +79191,55 @@
       "title": "ГАИО 50/9/1755 с.125 №45: Михаил Николаев восприемник",
       "url": "https://ya.ru/archive/catalog/9159642b-39ce-416f-b5aa-5fddfa2a8cd4/125",
       "note": "6.09.1917 родилась Анна, дочь Афанасия Авксентьева Копылова и Параскевы Даниловой; восприемники Михаил Николаев Копылов и Василиса Иоаннова Копылова. Тождество восприемника с Михаилами 1896/1918 не доказано."
+    },
+    {
+      "id": "v210-latysheva-anna-birth1888-112",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1882 ск.130 л.54 №112: рождение Анны Латышевой",
+      "url": "https://ya.ru/archive/catalog/dd175474-ac1b-40f2-b022-a2773df079bf/130",
+      "note": "Род. 3.12.1888 ст.ст. (15.12), кр. 7.12 (19.12); родители крестьянин Хомутовского селения Константин Афанасьев Латышев и жена Анна Петрова. Восприемники Иван Петров Петров и Анна Васильева Петрова. Оригинал: 1888, OCR ошибочно 1890."
+    },
+    {
+      "id": "v210-latysheva-elena-birth1900-53",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1897 ск.218 л.214 №53: рождение Елены Латышевой",
+      "url": "https://ya.ru/archive/catalog/aeeef6fa-2cf3-482c-a7ac-3210ab845dfd/218",
+      "note": "Род. 22.05.1900 ст.ст. (4.06), кр. 30.05 (12.06); родители Константин Афонасьев Латышев и жена Анна Петрова, Хомутово. Восприемники Кирилл Константинов Латышев и Анна Михайлова Верхозина. Сам акт не называет Кирилла братом Елены."
+    },
+    {
+      "id": "v210-latysheva-elena-death1900-64",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1897 ск.312 л.307 №64: смерть Елены Латышевой",
+      "url": "https://ya.ru/archive/catalog/aeeef6fa-2cf3-482c-a7ac-3210ab845dfd/312",
+      "note": "Ум. 26.07.1900 ст.ст. (8.08), погр.27.07 (9.08), дочь крестьянина Кудинского села Константина Афонасьева Латышева, 2 месяца. Имя, отец и возраст совпадают с метрикой рождения; место записи смерти Куда, рождения Хомутово."
+    },
+    {
+      "id": "v210-latyshev-konstantin-afanasievich-death1900-77",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1897 ск.324 л.320 №77: смерть Константина Латышева",
+      "url": "https://ya.ru/archive/catalog/aeeef6fa-2cf3-482c-a7ac-3210ab845dfd/324",
+      "note": "Ум.1.10.1900 ст.ст. (14.10), погр.3.10 (16.10), Хомутовской деревни крестьянин Константин Афанасьевич, 45 лет, ок.1855 г.р. Отношение Хомутовского волостного правления 2.10.1900 №1662; погиб при падении с телеги."
+    },
+    {
+      "id": "v210-latysheva-anna-petrova-1903-house480",
+      "kind": "archive",
+      "title": "ГАИО 50/1/7954 ск.70 л.68 двор480: вдова Анна Петрова и её дети",
+      "url": "https://ya.ru/archive/catalog/56e853c8-148d-4743-b8a5-2f8f44698874/70",
+      "note": "Исповедная роспись Кудинской церкви 1903, Хомутовские крестьяне: Анна Петрова Латышева, вдова первого брака, 48 лет; дети её Кирилл18, Григорий14, Александр8, Иоанн6, Александра11. Указаны дети вдовы, имя покойного супруга в росписи не указано. OCR 47 исправлен по оригиналу на 48."
+    },
+    {
+      "id": "v210-latysheva-natalia-timofeevna-1903-house331",
+      "kind": "archive",
+      "title": "ГАИО 50/1/7954 ск.50 л.48 двор331: вдова Наталия Тимофеева и дети",
+      "url": "https://ya.ru/archive/catalog/56e853c8-148d-4743-b8a5-2f8f44698874/50",
+      "note": "Исповедная роспись1903, Хомутово, раздел военные и их домашние. Наталия Тимофеева Латышева, вдова первого брака, 57 лет; дети её Георгий25, Иоанн19, Алексей14. Покойный муж не назван. Жена Георгия в дворе не названа; связь с Георгием Никифоровичем1900 только кандидатная."
+    },
+    {
+      "id": "v210-kopylov-mikhail-birth1896-copy2",
+      "kind": "archive",
+      "title": "ГАИО 50/9/230 ск.58: дубликат рождения Михаила Копылова 1896",
+      "url": "https://ya.ru/archive/catalog/7152b742-9db3-42e6-859c-05b2dc64b1c9/58",
+      "note": "Независимый экземпляр метрической записи рождения Михаила Николаевича Копылова 1896. Подтверждает уже имеющуюся запись 50/9/519 ск.129 №68; позднейшее тождество с механизатором или предполагаемым отцом Валентина не установлено."
     }
   ]
 }
