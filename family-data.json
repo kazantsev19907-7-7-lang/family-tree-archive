@@ -25566,7 +25566,10 @@
       "evidence": [
         "kuda-khlyzov-house245-1903",
         "v217-khlyzov-georgiy-birth1909",
-        "v217-khlyzov-ilya-godfather1907"
+        "v217-khlyzov-ilya-godfather1907",
+        "v224-khlyzov-ilya-sorokina-marriage1913",
+        "v224-khlyzov-ilya-marriage-year1913",
+        "v224-khlyzov-dmitriy-birth1914"
       ],
       "researchGroup": "historical_Куда",
       "birth": "ок. 1892",
@@ -25580,6 +25583,15 @@
           "evidence": [
             "v217-khlyzov-georgiy-birth1909",
             "v217-khlyzov-ilya-godfather1907"
+          ]
+        },
+        {
+          "label": "Вероятное продолжение биографии: брак1913, сын1914",
+          "value": "Илия Афанасьев Хлызов,22, крестьянин Куды, венчался06.10.1913 ст.ст. с Анной Петровой Сорокиной,19. Поручитель по жениху Адриан Афанасьев Хлызов, вероятно старший брат из двора245. Имя, возраст, место и поручительство поддерживают тождество с Илиёй двора245; родители жениха полностью не названы. В1914 у пары родился Дмитрий.",
+          "evidence": [
+            "v224-khlyzov-ilya-sorokina-marriage1913",
+            "v224-khlyzov-ilya-marriage-year1913",
+            "v224-khlyzov-dmitriy-birth1914"
           ]
         }
       ]
@@ -45819,11 +45831,21 @@
       "confidence": "high",
       "researchGroup": "historical_Копыловское_Николай_Александра_1920",
       "evidence": [
-        "v223-kopylov-petr-nikolayevich-birth1920"
+        "v223-kopylov-petr-nikolayevich-birth1920",
+        "v224-kopylov-innokenty-birth1918"
       ],
       "id": "v223-kopylov-nikolay-nikiforovich-1920",
       "name": "Николай Никифорович Копылов",
-      "bio": "Крестьянин села Копыловского. В рождении сына Петра17.06.1920 прямо названа законная жена Александра Николаевна. Возможное тождество с одноимённым восприемником1918 вероятно по имени и месту, но не доказано; записи оставлены отдельно. Не присваивать Евдокию женой, не связывать с Валентином."
+      "bio": "Крестьянин села Копыловского. В рождении сына Петра17.06.1920 прямо названа законная жена Александра Николаевна. Возможное тождество с одноимённым восприемником1918 вероятно по имени и месту, но не доказано; записи оставлены отдельно. Не присваивать Евдокию женой, не связывать с Валентином.",
+      "facts": [
+        {
+          "label": "Иннокентий1918 и Пётр1920",
+          "value": "В феврале1918 уже указаны Николай Никифоров Копылов и законная жена Александра Николаева, родители Иннокентия; в1920 та же пара названа родителями Петра. Евдокия Ильинична — только восприемница в другой записи октября1918, не доказанная супруга.",
+          "evidence": [
+            "v224-kopylov-innokenty-birth1918"
+          ]
+        }
+      ]
     },
     {
       "role": "Копыловское · отдельная архивная семья",
@@ -45832,11 +45854,21 @@
       "confidence": "high",
       "researchGroup": "historical_Копыловское_Николай_Александра_1920",
       "evidence": [
-        "v223-kopylov-petr-nikolayevich-birth1920"
+        "v223-kopylov-petr-nikolayevich-birth1920",
+        "v224-kopylov-innokenty-birth1918"
       ],
       "id": "v223-kopylova-aleksandra-nikolaevna-1920",
       "name": "Александра Николаевна Копылова",
-      "bio": "Законная жена Николая Никифорова Копылова из Копыловского и мать Петра в записи1920. Возраст, девичья фамилия, родители неизвестны; не объединять с Александрой Николаевной1893, не отождествлять с Евдокией Ильиничной."
+      "bio": "Законная жена Николая Никифорова Копылова из Копыловского и мать Петра в записи1920. Возраст, девичья фамилия, родители неизвестны; не объединять с Александрой Николаевной1893, не отождествлять с Евдокией Ильиничной.",
+      "facts": [
+        {
+          "label": "Иннокентий1918 и Пётр1920",
+          "value": "В феврале1918 уже указаны Николай Никифоров Копылов и законная жена Александра Николаева, родители Иннокентия; в1920 та же пара названа родителями Петра. Евдокия Ильинична — только восприемница в другой записи октября1918, не доказанная супруга.",
+          "evidence": [
+            "v224-kopylov-innokenty-birth1918"
+          ]
+        }
+      ]
     },
     {
       "role": "Копыловское · отдельная архивная семья",
@@ -45866,7 +45898,17 @@
         "v223-zuev-semyon-ilich-birth1843",
         "v223-zueva-anastasiya-gavrilovna-birth1844",
         "v223-zueva-anastasiya-month-start1844",
-        "v223-zueva-anastasiya-month-end1844"
+        "v223-zueva-anastasiya-month-end1844",
+        "v224-zuev-petr-birth1839"
+      ],
+      "facts": [
+        {
+          "label": "Документированный ребёнок 1839",
+          "value": "В первичной метрической записи 1839 назван(а) родителем Петра.",
+          "evidence": [
+            "v224-zuev-petr-birth1839"
+          ]
+        }
       ]
     },
     {
@@ -45881,7 +45923,17 @@
       "evidence": [
         "v223-zueva-anastasiya-gavrilovna-birth1844",
         "v223-zueva-anastasiya-month-start1844",
-        "v223-zueva-anastasiya-month-end1844"
+        "v223-zueva-anastasiya-month-end1844",
+        "v224-zuev-petr-birth1839"
+      ],
+      "facts": [
+        {
+          "label": "Документированный ребёнок 1839",
+          "value": "В первичной метрической записи 1839 назван(а) родителем Петра.",
+          "evidence": [
+            "v224-zuev-petr-birth1839"
+          ]
+        }
       ]
     },
     {
@@ -45911,7 +45963,17 @@
       "name": "Илья Софронович Зуев",
       "bio": "Крестьянин Манзурской слободы, супруг Стефаниды Прокопьевой, отец Симеона1843. При крещении Симеона прямо указан родной брат Ильи Гавриил Софронов Зуев. Тождество отца с ранее известным Софроном Федоровым и родство с Константином Софроновичем не доказаны.",
       "evidence": [
-        "v223-zuev-semyon-ilich-birth1843"
+        "v223-zuev-semyon-ilich-birth1843",
+        "v224-zuev-lavrentiy-birth1839"
+      ],
+      "facts": [
+        {
+          "label": "Документированный ребёнок 1839",
+          "value": "В первичной метрической записи 1839 назван(а) родителем Лаврентия.",
+          "evidence": [
+            "v224-zuev-lavrentiy-birth1839"
+          ]
+        }
       ]
     },
     {
@@ -45924,7 +45986,17 @@
       "name": "Стефанида Прокопьевна Зуева",
       "bio": "Законная жена Ильи Софронова Зуева, мать Симеона по рождению1843. Девичья фамилия и родители неизвестны. Не путать со Стефанидой Меркурьевной.",
       "evidence": [
-        "v223-zuev-semyon-ilich-birth1843"
+        "v223-zuev-semyon-ilich-birth1843",
+        "v224-zuev-lavrentiy-birth1839"
+      ],
+      "facts": [
+        {
+          "label": "Документированный ребёнок 1839",
+          "value": "В первичной метрической записи 1839 назван(а) родителем Лаврентия.",
+          "evidence": [
+            "v224-zuev-lavrentiy-birth1839"
+          ]
+        }
       ]
     },
     {
@@ -45941,6 +46013,84 @@
       "evidence": [
         "v223-zuev-semyon-ilich-birth1843"
       ]
+    },
+    {
+      "id": "v224-manzura-zuev-lavrentiy-ilich-1839",
+      "name": "Лаврентий Ильич Зуев",
+      "birth": "18.09.1839",
+      "bio": "Сын Ильи Софронова Зуева и Стефаниды Прокопьевой, Манзурская слобода, 06.09.1839 ст.ст. =18.09 н.ст. Крёстный Гавриил Софронов; братство отцов подтверждено в 1843. Брат Симеона1843. Не Лаврентий Кирикович1848. Связь с основной семьёй не установлена.",
+      "evidence": [
+        "v224-zuev-lavrentiy-birth1839"
+      ],
+      "researchGroup": "historical_manzurka",
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high"
+    },
+    {
+      "id": "v224-manzura-zuev-petr-gavrilovich-1839",
+      "name": "Пётр Гаврилович Зуев",
+      "birth": "01.10.1839",
+      "bio": "Сын Гавриила Софронова Зуева и Стефаниды Меркурьевой, Манзурская слобода, 19.09.1839 ст.ст. =01.10 н.ст.; брат Анастасии1844. Связь с основной семьёй не установлена.",
+      "evidence": [
+        "v224-zuev-petr-birth1839"
+      ],
+      "researchGroup": "historical_manzurka",
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high"
+    },
+    {
+      "id": "v224-kuda-sorokina-anna-petrovna",
+      "name": "Анна Петровна Сорокина (Хлызова)",
+      "birth": "ок. 1893–1894",
+      "bio": "Крестьянская дочь из Куды,19 лет в браке06.10.1913 ст.ст. с Илиёй Афанасьевым Хлызовым. Матерь Дмитрия1914. Родители и точная дата рождения не установлены. Связь с основной семьёй не доказана.",
+      "evidence": [
+        "v224-khlyzov-ilya-sorokina-marriage1913",
+        "v224-khlyzov-ilya-marriage-year1913",
+        "v224-khlyzov-dmitriy-birth1914"
+      ],
+      "researchGroup": "historical_Куда",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high"
+    },
+    {
+      "id": "v224-kuda-khlyzov-dmitriy-ilich-1914",
+      "name": "Дмитрий Ильич Хлызов",
+      "birth": "10.10.1914",
+      "bio": "Родился27.09.1914 ст.ст. (10.10 н.ст.), крещён02.10. Куда. Родители Илия Афанасьев Хлызов и законная жена Анна Петрова. Не выводить родство восприемников. Связь с основной семьёй не доказана.",
+      "evidence": [
+        "v224-khlyzov-dmitriy-birth1914",
+        "v224-khlyzov-ilya-sorokina-marriage1913"
+      ],
+      "researchGroup": "historical_Куда",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "aliases": [
+        "Димитрий Ильич Хлызов"
+      ]
+    },
+    {
+      "id": "v224-kopylov-innokenty-nikolayevich-1918",
+      "name": "Иннокентий Николаевич Копылов (1918)",
+      "birth": "06.02.1918",
+      "bio": "Сын Николая Никифоровича Копылова и законной жены Александры Николаевны из Копыловского. Родился06.02.1918, крещён08.02. Брат Петра1920 по одинаковой родительской паре. Не одноимённые дети Николая Прокопьевича1897/1904. Связь с основной семьёй не установлена.",
+      "evidence": [
+        "v224-kopylov-innokenty-birth1918",
+        "v223-kopylov-petr-nikolayevich-birth1920"
+      ],
+      "researchGroup": "historical_Копыловское_Николай_Александра_1920",
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "dateNote": "Дата как в церковной книге, календарный стиль не пересчитан."
     }
   ],
   "relationships": [
@@ -70849,6 +70999,127 @@
       ],
       "label": "Восприемник Гавриил прямо назван «Брат Его родной» Ильи.",
       "visualDash": false
+    },
+    {
+      "from": "v223-manzura-zuev-ilya-sofronovich",
+      "to": "v224-manzura-zuev-lavrentiy-ilich-1839",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v224-zuev-lavrentiy-birth1839"
+      ],
+      "label": "Родитель прямо назван в метрической записи рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "v223-manzura-zueva-stefanida-prokopyevna",
+      "to": "v224-manzura-zuev-lavrentiy-ilich-1839",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v224-zuev-lavrentiy-birth1839"
+      ],
+      "label": "Родитель прямо назван в метрической записи рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "v223-manzura-zuev-gavriil-sofronovich",
+      "to": "v224-manzura-zuev-petr-gavrilovich-1839",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v224-zuev-petr-birth1839"
+      ],
+      "label": "Родитель прямо назван в метрической записи рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "v223-manzura-zueva-stefanida-merkuryevna",
+      "to": "v224-manzura-zuev-petr-gavrilovich-1839",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v224-zuev-petr-birth1839"
+      ],
+      "label": "Родитель прямо назван в метрической записи рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "kuda-khlyzov-ilya-1903",
+      "to": "v224-kuda-sorokina-anna-petrovna",
+      "type": "spouse",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "origin": "archive_record",
+      "evidence": [
+        "v224-khlyzov-ilya-sorokina-marriage1913",
+        "v224-khlyzov-ilya-marriage-year1913",
+        "v224-khlyzov-dmitriy-birth1914"
+      ],
+      "label": "Брак доказан, тождество жениха с Илиёй двора245 весьма вероятно.",
+      "visualDash": true
+    },
+    {
+      "from": "kuda-khlyzov-ilya-1903",
+      "to": "v224-kuda-khlyzov-dmitriy-ilich-1914",
+      "type": "parent",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "origin": "archive_record",
+      "evidence": [
+        "v224-khlyzov-ilya-sorokina-marriage1913",
+        "v224-khlyzov-dmitriy-birth1914"
+      ],
+      "label": "Отец прямо назван в метрике, тождество с Илиёй двора245 весьма вероятно.",
+      "visualDash": true
+    },
+    {
+      "from": "v224-kuda-sorokina-anna-petrovna",
+      "to": "v224-kuda-khlyzov-dmitriy-ilich-1914",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v224-khlyzov-ilya-sorokina-marriage1913",
+        "v224-khlyzov-dmitriy-birth1914"
+      ],
+      "label": "Мать прямо указана в метрике рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "v223-kopylov-nikolay-nikiforovich-1920",
+      "to": "v224-kopylov-innokenty-nikolayevich-1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v224-kopylov-innokenty-birth1918"
+      ],
+      "label": "Родитель прямо назван в метрической записи рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "v223-kopylova-aleksandra-nikolaevna-1920",
+      "to": "v224-kopylov-innokenty-nikolayevich-1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v224-kopylov-innokenty-birth1918"
+      ],
+      "label": "Родитель прямо назван в метрической записи рождения.",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -82363,6 +82634,48 @@
       "title": "ГАИО50/3/624 ск.205 №9 — рождение Симеона и родные братья Зуевы, 1843",
       "url": "https://ya.ru/archive/catalog/da99ff69-ab44-4070-9e74-d826e0d08285/205",
       "note": "30.01.1843 ст.ст. =11.02 н.ст.; крещён31.01 ст.ст. Манзурская слобода, родители крестьянин Илия Софронов Зуев и законная жена Стефанида Прокопьева. Восприемник «Братъ Его родной Гаврило Софроновъ Зуевъ», восприемница жена Анастасия Павлова Глызина. Братство указано прямо, оригинал увеличен и проверен. Форма отчества указывает Софрона, но тождество с ранее найденным Софроном Федоровым не установлено."
+    },
+    {
+      "id": "v224-zuev-lavrentiy-birth1839",
+      "kind": "archive",
+      "title": "ГАИО50/3/539 ск.143 №62 — Лаврентий Зуев, 1839",
+      "url": "https://ya.ru/archive/catalog/c3aae4d1-cb76-49e5-93f7-3cda6bd3559c/143",
+      "note": "Манзурская слобода, родился06.09.1839 ст.ст. =18.09 н.ст., крещён07.09. Родители Илия Софронов Зуев и законная жена Стефанида Прокопьева. Восприемники Гаврило Софронов Зуев и жена Анастасия Павлова Глызина. Оригинал проверен; братство отца и Гавриила прямо подтверждено актом1843. Не Лаврентий Кирикович1848."
+    },
+    {
+      "id": "v224-zuev-petr-birth1839",
+      "kind": "archive",
+      "title": "ГАИО50/3/539 ск.144 №65 — Пётр Зуев, 1839",
+      "url": "https://ya.ru/archive/catalog/c3aae4d1-cb76-49e5-93f7-3cda6bd3559c/144",
+      "note": "Манзурская слобода, рождение19.09.1839 ст.ст. =01.10 н.ст., крещение20.09. Родители Гаврило Софронов Зуев и законная жена Стефанида Меркурьева. Восприемники Михей Михайлов Подпругин и жена Анастасия Фёдорова Седых. Оригинал родителей проверен; предыдущая строка OCR ошибочно присоединена. Не связывать восприемников без доказательства."
+    },
+    {
+      "id": "v224-khlyzov-ilya-sorokina-marriage1913",
+      "kind": "archive",
+      "title": "ГАИО50/9/1907 ск.339 №35 — брак Ильи Хлызова и Анны Сорокиной, 1913",
+      "url": "https://ya.ru/archive/catalog/454a46a6-b6fa-4b64-b1c2-17b3c9b96ae1/339",
+      "note": "Куда, 06.10.1913 ст.ст. =19.10 н.ст. Жених крестьянин Кудинского села Илия Афанасьев Хлызов,22, первым браком. Невеста крестьянская дочь девица Анна Петрова Сорокина,19. Поручители по жениху Адриан Афанасьев Хлызов и Николай Николаев Щербаков, по невесте Стефан Константинов Хлызов и Стефан Ильин Калинин. Год уточнён по соседнему листу, OCR ошибочно 1912. Оригинал визуально проверен."
+    },
+    {
+      "id": "v224-khlyzov-ilya-marriage-year1913",
+      "kind": "archive",
+      "title": "ГАИО50/9/1907 ск.340 — год и нумерация браков 1913",
+      "url": "https://ya.ru/archive/catalog/454a46a6-b6fa-4b64-b1c2-17b3c9b96ae1/340",
+      "note": "Соседний л.337 продолжает октябрьскую нумерацию №36–37 и подтверждает год1913, не1912."
+    },
+    {
+      "id": "v224-khlyzov-dmitriy-birth1914",
+      "kind": "archive",
+      "title": "ГАИО50/9/1895 ск.141 №104 — Дмитрий Хлызов, 1914",
+      "url": "https://ya.ru/archive/catalog/4bcab268-b8c8-41f7-b2ff-262c59613497/141",
+      "note": "Куда, 27.09.1914 ст.ст. =10.10 н.ст., крещение02.10 ст.ст. Родители крестьянин Илия Афанасьев Хлызов и его законная жена Анна Петрова. Восприемники Стефан Константинов Хлызов и девица Стефанида Петрова Сорокина, их родство не доказано. Другая пара на листе Адриан Феодоров Хлызов и Надежда Гаврилова, не Адриан Афанасьевич. Оригинал визуально подтверждён."
+    },
+    {
+      "id": "v224-kopylov-innokenty-birth1918",
+      "kind": "archive",
+      "title": "ГАИО50/9/1766 ск.40 №6 — Иннокентий Копылов, 1918",
+      "url": "https://ya.ru/archive/catalog/f89d9873-0581-4e69-a277-50dabc63dbe0/40",
+      "note": "Седовская Богородице-Казанская церковь. Рождение06.02.1918, крещение08.02; даты как в рукописи, стиль не пересчитывать. Отец гражданин из крестьян Копыловского села Николай Никифоров Копылов, законная супруга Александра Николаева. Родители и числа визуально сверены; OCR ошибочно 1/1. В1920 у той же пары Пётр. Не присоединять к Валентину, Иннокентию Абрамовичу1897 или Иннокентиям Николаевичам1897/1904 из другой семьи."
     }
   ]
 }
