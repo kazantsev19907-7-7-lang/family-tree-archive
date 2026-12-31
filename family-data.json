@@ -1747,7 +1747,9 @@
         "family-irina-nikonov-kopylov-20261227",
         "family-kopylov-siblings-20261227",
         "koplov-mikhail-nikolaevich-two-candidates",
-        "v208-kuret-kopylov-mikhail-death1912"
+        "v208-kuret-kopylov-mikhail-death1912",
+        "v209-kopylov-nikolay-child-mikhail-1896",
+        "v209-kopylov-mikhail-vera-anna1918-43"
       ],
       "role": "Предполагаемый отец Ирины",
       "facts": [
@@ -1910,6 +1912,14 @@
             "koplov-mikhail-nikolaevich-two-candidates",
             "family-kopylov-siblings-20261227",
             "v208-kuret-kopylov-mikhail-death1912"
+          ]
+        },
+        {
+          "label": "Две документальные архивные записи без установленной связи",
+          "value": "Михаил1896, сын Николая Прокопьевича и Марии Авксентьевны, теперь документирован в семье из 12 детей. Отдельный Михаил Николаев и Вера Прокопьева — родители Анны1918. Тождество этих Михаилов, отцовство Валентина и связь с механизатором1957/1971 не доказаны.",
+          "evidence": [
+            "v209-kopylov-nikolay-child-mikhail-1896",
+            "v209-kopylov-mikhail-vera-anna1918-43"
           ]
         }
       ],
@@ -28903,7 +28913,8 @@
         "v205-manzurka-1848-lavrenty",
         "v205-manzurka-1855-ioann",
         "v205-manzurka-1861-marfa",
-        "v208-zuev-padlutskikh-marriage1842-copy"
+        "v208-zuev-padlutskikh-marriage1842-copy",
+        "v209-padlutskikh-fedor1844-16"
       ],
       "birth": "ок. 1822",
       "facts": [
@@ -28948,6 +28959,13 @@
           "value": "Анастасия Ильина, дочь Ильи Матфеева Падлуцких.",
           "evidence": [
             "v208-zuev-padlutskikh-marriage1842-copy"
+          ]
+        },
+        {
+          "label": "Восприемничество племянника",
+          "value": "В метрике Феодора, сына Егора Ильина Падлуцких, Анастасия Ильина Зуева прямо названа восприемницей.",
+          "evidence": [
+            "v209-padlutskikh-fedor1844-16"
           ]
         }
       ],
@@ -29269,7 +29287,10 @@
         "v208-padlutskikh-death1842-december-header",
         "v208-padlutskikh-pelagia-daughter1835",
         "v208-padlutskikh-pelagia-daughter1837",
-        "v208-padlutskikh-ilya-godfather1833"
+        "v208-padlutskikh-ilya-godfather1833",
+        "v209-padlutskikh-egor-lukiya1837-97",
+        "v209-padlutskikh-marfa-marriage1826-40",
+        "v209-padlutskikh-natalia-daughter1831-1832"
       ],
       "birth": "ок. 1767",
       "death": "27.12.1842",
@@ -29296,6 +29317,15 @@
             "v208-padlutskikh-pelagia-daughter1835",
             "v208-padlutskikh-pelagia-daughter1837",
             "v208-padlutskikh-ilya-godfather1833"
+          ]
+        },
+        {
+          "label": "Позднейшие первичные свидетельства о детях",
+          "value": "Пять документированных детей: Егор, Марфа, Наталия, Пелагия, Анастасия. Связи с одной матерью всех детей нет. Уже в 1826 Илья записан крестьянином, прежняя родина/прибытие неизвестны.",
+          "evidence": [
+            "v209-padlutskikh-egor-lukiya1837-97",
+            "v209-padlutskikh-marfa-marriage1826-40",
+            "v209-padlutskikh-natalia-daughter1831-1832"
           ]
         }
       ]
@@ -42905,12 +42935,24 @@
       "confidence": "high",
       "bio": "Сын отставного солдата, Хомутово. Первый брак 1900, 21 год. В метриках детей встречается также имя Егор. Не Егор Александрович основной семьи.",
       "evidence": [
-        "v208-latyshev-georgiy-marriage1900"
+        "v208-latyshev-georgiy-marriage1900",
+        "v209-latyshev-nikifor-anisia-death1883",
+        "v209-latyshev-nikifor-adrian-death1887"
       ],
       "researchGroup": "historical_Хомутово_Латышевы_Георгий_1900",
       "birth": "ок. 1879",
       "aliases": [
         "Егор Никифорович Латышев"
+      ],
+      "facts": [
+        {
+          "label": "Кандидат на отца — не утверждать",
+          "value": "В браке 1900 Георгий Никифоров назван сыном отставного солдата. В 1883 в Кудинском приходе отставной солдат Никифор Максимов назван отцом Анисии; в 1887 Никифор Максимов из Хомутово назван отцом Адриана. Совпадение имени и статуса — зацепка, не доказательство отцовства Георгия.",
+          "evidence": [
+            "v209-latyshev-nikifor-anisia-death1883",
+            "v209-latyshev-nikifor-adrian-death1887"
+          ]
+        }
       ]
     },
     {
@@ -43110,7 +43152,8 @@
       "bio": "Дочь Ильи Матвеевича Падлуцких, прямо названа девицей и дочерью в двух метрических записях крещения 1835 и 1837. Мать и точные даты жизни не установлены.",
       "evidence": [
         "v208-padlutskikh-pelagia-daughter1835",
-        "v208-padlutskikh-pelagia-daughter1837"
+        "v208-padlutskikh-pelagia-daughter1837",
+        "v209-padlutskikh-egor-lukiya1837-97"
       ],
       "aliases": [
         "Пелагия Ильина Падлуцких"
@@ -43121,6 +43164,13 @@
           "value": "В 1837 Илья Матвеев Падлуцких и его дочь девица Пелагия названы восприемниками.",
           "evidence": [
             "v208-padlutskikh-pelagia-daughter1837"
+          ]
+        },
+        {
+          "label": "Прямое подтверждение брата",
+          "value": "Пелагия прямо названа сестрой Егора Ильина Падлуцких в рождении его дочери Лукии, 1837.",
+          "evidence": [
+            "v209-padlutskikh-egor-lukiya1837-97"
           ]
         }
       ]
@@ -43297,6 +43347,586 @@
         "v208-nikonov-nikolay-denisovich-1918-obd"
       ],
       "birth": "1918"
+    },
+    {
+      "id": "v209-padlutskikh-egor-ilich",
+      "name": "Егор Ильич Падлуцких",
+      "role": "Документированный родственник",
+      "branch": "maternal",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Крестьянин Манзурской слободы; отец Лукии и Феодора, муж Евдокии Михайловны. При крещении Лукии прямо названа сестра Егора Пелагия Ильина, которая в двух первичных актах названа дочерью Ильи Матвеева Падлуцких. Следовательно, сын Ильи; мать неизвестна.",
+      "evidence": [
+        "v209-padlutskikh-egor-lukiya1837-97",
+        "v209-padlutskikh-fedor1844-16",
+        "v209-padlutskikh-egor-witness1842-copy1",
+        "v209-padlutskikh-egor-witness1842-copy2"
+      ],
+      "aliases": [
+        "Георгий Ильич Падлуцких"
+      ],
+      "facts": [
+        {
+          "label": "Рождение Фёдора",
+          "value": "Пара вновь прямо названа родителями в 1844, Манзурская слобода; крёстная Анастасия Ильина Зуева.",
+          "evidence": [
+            "v209-padlutskikh-fedor1844-16"
+          ]
+        },
+        {
+          "label": "Противоречивое место в дубликатах",
+          "value": "В 1842 первая копия/OCR даёт Макарскую, дубль — Манзурскую. В 1844 Егор подтверждён в Манзурке. Переезд не установлен; родство с Лукой или Егором Артемьевыми не доказано.",
+          "evidence": [
+            "v209-padlutskikh-egor-witness1842-copy1",
+            "v209-padlutskikh-egor-witness1842-copy2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v209-padlutskikh-evdokia-mikhailovna",
+      "name": "Евдокия Михайловна Падлуцких",
+      "role": "Документированный родственник",
+      "branch": "maternal",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Законная жена Егора Ильина, мать Лукии и Феодора, девичья фамилия не названа.",
+      "evidence": [
+        "v209-padlutskikh-egor-lukiya1837-97",
+        "v209-padlutskikh-fedor1844-16"
+      ],
+      "facts": [
+        {
+          "label": "Рождение Фёдора",
+          "value": "Подтверждение родителей в 1844.",
+          "evidence": [
+            "v209-padlutskikh-fedor1844-16"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v209-padlutskikh-lukiya-egorovna-1837",
+      "name": "Лукия Егоровна Падлуцких",
+      "role": "Документированный родственник",
+      "branch": "maternal",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родилась 2.12.1837 ст.ст., кр.5.12, родители Егор Ильин и Евдокия Михайлова. В акте смерти того же года отец назван Георгием Ильиным; вероятная дата 22 декабря, месяц не закреплён. Не взрослая Лукия, восприемница 1864.",
+      "evidence": [
+        "v209-padlutskikh-egor-lukiya1837-97",
+        "v209-padlutskikh-lukiya-death1837-59"
+      ],
+      "birth": "14.12.1837",
+      "death": "1837",
+      "facts": [
+        {
+          "label": "Смерть младенца",
+          "value": "22-го числа, предположительно декабрь1837; месяц и возраст по оригиналу не установлены уверенно, точный день в карточке не задан.",
+          "evidence": [
+            "v209-padlutskikh-lukiya-death1837-59"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v209-padlutskikh-fedor-egorovich-1844",
+      "name": "Фёдор Егорович Падлуцких",
+      "role": "Документированный родственник",
+      "branch": "maternal",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родился 3-го, крещён 4-го в 1844 (месяц не установлен; вероятно март). Родители Егор Ильин и Евдокия Михайлова; крёстная Анастасия Ильина Зуева.",
+      "evidence": [
+        "v209-padlutskikh-fedor1844-16"
+      ],
+      "birth": "1844",
+      "aliases": [
+        "Феодор Егорович Падлуцких"
+      ]
+    },
+    {
+      "id": "v209-padlutskikh-marfa-ilinichna",
+      "name": "Марфа Ильинична Копылова (Падлуцких)",
+      "role": "Документированный родственник",
+      "branch": "maternal",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Дочь Ильи Падлуцкого прямо названа в браке 1826; супруга Павла Агафонова Копылова. Их дочь Ксения родилась в 1835, восприемники Илья Матвеев Падлуцкий и его дочь Пелагия. Мать Марфы неизвестна.",
+      "evidence": [
+        "v209-padlutskikh-marfa-marriage1826-40",
+        "v208-padlutskikh-pelagia-daughter1835"
+      ],
+      "aliases": [
+        "Марфа Ильина Падлуцких"
+      ],
+      "facts": [
+        {
+          "label": "Дочь Ксения",
+          "value": "14.01.1835 ст.ст., мать Марфа Ильина, восприемники Илья Матвеев Падлуцкий и дочь Пелагия; ещё одно подтверждение семьи.",
+          "evidence": [
+            "v208-padlutskikh-pelagia-daughter1835"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v209-kopylov-pavel-agafonovich-1826",
+      "name": "Павел Агафонович Копылов",
+      "role": "Документированный родственник",
+      "branch": "maternal",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Крестьянин, венчался с Марфой Ильиничной Падлуцких, мать их дочери Ксении 1835. Родство с ветвями современных Копыловых не установлено.",
+      "evidence": [
+        "v209-padlutskikh-marfa-marriage1826-40",
+        "v208-padlutskikh-pelagia-daughter1835"
+      ],
+      "facts": [
+        {
+          "label": "Дочь Ксения",
+          "value": "Рождение 14.01.1835 ст.ст., отец Павел Агафонов Копылов.",
+          "evidence": [
+            "v208-padlutskikh-pelagia-daughter1835"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v209-kopylova-ksenia-pavlovna-1835",
+      "name": "Ксения Павловна Копылова",
+      "role": "Документированный родственник",
+      "branch": "maternal",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родилась 14.01.1835 ст.ст., кр.16.01, родители Павел Агафонов Копылов и Марфа Ильина; восприемники Илья Матвеев Падлуцкий и его дочь девица Пелагия.",
+      "evidence": [
+        "v208-padlutskikh-pelagia-daughter1835"
+      ],
+      "birth": "26.01.1835"
+    },
+    {
+      "id": "v209-padlutskikh-natalia-ilinichna",
+      "name": "Наталия Ильинична Падлуцких",
+      "role": "Документированный родственник",
+      "branch": "maternal",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Дочь поселенца Ильи Матвеева Падлуцкого; в метрике 1831–1832 названа незамужней девицей-восприемницей. Мать и даты жизни не установлены.",
+      "evidence": [
+        "v209-padlutskikh-natalia-daughter1831-1832"
+      ],
+      "aliases": [
+        "Наталья Ильинична Падлуцких"
+      ]
+    },
+    {
+      "id": "v209-latyshev-maxim-1832",
+      "name": "Максим Латышев",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Крестьянин Хомутовского селения, отец Никифора 1832; отчество не названо, муж Устиньи Александровны.",
+      "evidence": [
+        "v209-latyshev-nikifor-maximov-birth1832-16"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_1832"
+    },
+    {
+      "id": "v209-latysheva-ustinya-alexandrovna-1832",
+      "name": "Устинья Александровна Латышева",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Законная жена Максима Латышева, мать Никифора 1832; девичья фамилия не названа.",
+      "evidence": [
+        "v209-latyshev-nikifor-maximov-birth1832-16"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_1832"
+    },
+    {
+      "id": "v209-latyshev-nikifor-maximovich-1832",
+      "name": "Никифор Максимович Латышев",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Р.3.05.1832 ст.ст., кр.10.05; родители Максим Латышев и Устинья Александрова, Хомутово. Не отождествлять с отставным солдатом только по совпадению имени.",
+      "evidence": [
+        "v209-latyshev-nikifor-maximov-birth1832-16",
+        "v209-latyshev-nikifor-maximov-book1832-header",
+        "v209-latyshev-nikifor-maximov-godfather1853",
+        "v209-latyshev-nikifor-anisia-death1883",
+        "v209-latyshev-nikifor-adrian-death1887"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_1832",
+      "birth": "15.05.1832",
+      "facts": [
+        {
+          "label": "Год метрики",
+          "value": "Титульный лист 1832 года; OCR соседней страницы ошибочно 1856.",
+          "evidence": [
+            "v209-latyshev-nikifor-maximov-book1832-header"
+          ]
+        },
+        {
+          "label": "Возможное взрослое упоминание",
+          "value": "1853, тот же ФИО и село, ожидаемый возраст около21. Тождество не доказано.",
+          "evidence": [
+            "v209-latyshev-nikifor-maximov-godfather1853"
+          ]
+        },
+        {
+          "label": "Одноимённые записи 1883 и 1887",
+          "value": "Отставной солдат Никифор Максимов в 1883 и Никифор Максимов из Хомутово в 1887 названы отцами умерших младенцев. Не доказано, что это один человек или Никифор1832.",
+          "evidence": [
+            "v209-latyshev-nikifor-anisia-death1883",
+            "v209-latyshev-nikifor-adrian-death1887"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v209-kopylov-nikolay-prokopievich-1892",
+      "name": "Николай Прокопьевич Копылов",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Николай_Мария_1892",
+      "bio": "Крестьянин Копыловского селения, 27 лет при первом браке 8.01.1892 ст.ст.; супруг Марии Авксентьевны. Отцовство по отношению к 12 детям документировано. Родство с основной семьёй не установлено.",
+      "evidence": [
+        "v209-kopylov-nikolay-maria-marriage1892-1",
+        "v209-kopylov-nikolay-child-anna-1892",
+        "v209-kopylov-nikolay-child-alexandra-1893",
+        "v209-kopylov-nikolay-child-olga-1894",
+        "v209-kopylov-nikolay-child-iustiniya-1895",
+        "v209-kopylov-nikolay-child-mikhail-1896",
+        "v209-kopylov-nikolay-child-innokenty-1897",
+        "v209-kopylov-nikolay-child-maxim-1899",
+        "v209-kopylov-nikolay-child-agrippina-1903",
+        "v209-kopylov-nikolay-child-innokenty-1904",
+        "v209-kopylov-nikolay-child-prokopiy-1907",
+        "v209-kopylov-nikolay-child-ekaterina-1910"
+      ],
+      "birth": "ок. 1864–1865"
+    },
+    {
+      "id": "v209-kopylova-maria-avksentievna-1892",
+      "name": "Мария Авксентьевна Копылова",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Николай_Мария_1892",
+      "bio": "Крестьянка Копыловского селения, 19 лет при первом браке 8.01.1892. Фамилия до брака Копылова, родители не установлены.",
+      "evidence": [
+        "v209-kopylov-nikolay-maria-marriage1892-1",
+        "v209-kopylov-nikolay-child-anna-1892",
+        "v209-kopylov-nikolay-child-alexandra-1893",
+        "v209-kopylov-nikolay-child-olga-1894",
+        "v209-kopylov-nikolay-child-iustiniya-1895",
+        "v209-kopylov-nikolay-child-mikhail-1896",
+        "v209-kopylov-nikolay-child-innokenty-1897",
+        "v209-kopylov-nikolay-child-maxim-1899",
+        "v209-kopylov-nikolay-child-agrippina-1903",
+        "v209-kopylov-nikolay-child-innokenty-1904",
+        "v209-kopylov-nikolay-child-prokopiy-1907",
+        "v209-kopylov-nikolay-child-ekaterina-1910"
+      ],
+      "birth": "ок. 1872–1873"
+    },
+    {
+      "id": "v209-kopylov-nikolay-child-anna-1892",
+      "name": "Анна Николаевна Копылова",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Николай_Мария_1892",
+      "bio": "Р. 20.01.1892 ст.ст., кр. 22.01.1892; родители Николай Прокопьевич и Мария Авксентьевна, Копыловское. Крёстные Прокопий Ильин Копылов и Евфимия Прокопьева Копылова. Год 1892; OCR ошибочно 1872.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-anna-1892"
+      ],
+      "birth": "01.02.1892"
+    },
+    {
+      "id": "v209-kopylov-nikolay-child-alexandra-1893",
+      "name": "Александра Николаевна Копылова",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Николай_Мария_1892",
+      "bio": "Р. 31.03.1893 ст.ст., кр. 02.04.1893; родители Николай Прокопьевич и Мария Авксентьевна, Копыловское. Крёстные Павел Гавриилов Копылов и Евфимия Прокопьева Копылова. Год 1893; OCR ошибочно 1878.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-alexandra-1893"
+      ],
+      "birth": "12.04.1893"
+    },
+    {
+      "id": "v209-kopylov-nikolay-child-olga-1894",
+      "name": "Ольга Николаевна Копылова",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Николай_Мария_1892",
+      "bio": "Р. 26.06.1894 ст.ст., кр. 28.06.1894; родители Николай Прокопьевич и Мария Авксентьевна, Копыловское. Отец Николай Прокопьев, мать Мария Авксентьева.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-olga-1894",
+        "v209-kopylov-nikolay-death-olga-1894"
+      ],
+      "birth": "08.07.1894",
+      "death": "15.09.1894",
+      "facts": [
+        {
+          "label": "Смерть",
+          "value": "Умер(ла) 03.09.1894 ст.ст., погребение 06.09.1894. 3 месяца, от поноса, Седовское кладбище.",
+          "evidence": [
+            "v209-kopylov-nikolay-death-olga-1894"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v209-kopylov-nikolay-child-iustiniya-1895",
+      "name": "Иустиния Николаевна Копылова",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Николай_Мария_1892",
+      "bio": "Р. 29.09.1895 ст.ст., кр. 30.09.1895; родители Николай Прокопьевич и Мария Авксентьевна, Копыловское. Крёстные Прокопий Ильин Копылов и Вера Николаева Копылова. Имеется независимая копия.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-iustiniya-1895",
+        "v209-kopylov-nikolay-copy-iustiniya-1895"
+      ],
+      "birth": "11.10.1895",
+      "facts": [
+        {
+          "label": "Дубликат метрической записи",
+          "value": "Независимый экземпляр 29.09.1895 ст.ст., родители совпадают.",
+          "evidence": [
+            "v209-kopylov-nikolay-copy-iustiniya-1895"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v209-kopylov-nikolay-child-mikhail-1896",
+      "name": "Михаил Николаевич Копылов (1896)",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Николай_Мария_1892",
+      "bio": "Р. 27.10.1896 ст.ст., кр. 29.10.1896; родители Николай Прокопьевич и Мария Авксентьевна, Копыловское. Крёстные Прокопий Ильин Копылов и Ирина Прокопьева Копылова. Не доказано тождество с взрослым Михаилом Николаевым, супругом Веры, механизатором1957/1971 или отцом Валентина; младенец-тёзка 1912 умер.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-mikhail-1896",
+        "v209-kopylov-mikhail-vera-anna1918-43",
+        "v209-kopylov-mikhail-godfather1917-45"
+      ],
+      "birth": "08.11.1896",
+      "facts": [
+        {
+          "label": "Поздние одноимённые записи",
+          "value": "Михаил Николаев в крещениях 1903/1907/1910, 1917 и в семье Веры Прокопьевой1918 — тёзки/кандидаты; взрослому восприемнику 1903 не соответствует возраст рождённого1896. Родства с Валентином и личности механизатора не доказано.",
+          "evidence": [
+            "v209-kopylov-mikhail-vera-anna1918-43",
+            "v209-kopylov-mikhail-godfather1917-45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v209-kopylov-nikolay-child-innokenty-1897",
+      "name": "Иннокентий Николаевич Копылов (1897)",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Николай_Мария_1892",
+      "bio": "Р. 05.11.1897 ст.ст., кр. 06.11.1897; родители Николай Прокопьевич и Мария Авксентьевна, Копыловское. Крёстные Прокопий Ильин Копылов и Ирина Прокопьева Копылова. Судьба неизвестна, не Иннокентий 1904.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-innokenty-1897",
+        "v209-kopylov-nikolay-copy-innokenty-1897"
+      ],
+      "birth": "17.11.1897",
+      "facts": [
+        {
+          "label": "Дубликат метрической записи",
+          "value": "Независимая копия 5.11.1897 ст.ст., родители совпадают.",
+          "evidence": [
+            "v209-kopylov-nikolay-copy-innokenty-1897"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v209-kopylov-nikolay-child-maxim-1899",
+      "name": "Максим Николаевич Копылов",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Николай_Мария_1892",
+      "bio": "Р. 08.04.1899 ст.ст., кр. 09.04.1899; родители Николай Прокопьевич и Мария Авксентьевна, Копыловское. Маргинальная помета умер 12.04.1899 №17. Крёстные Прокопий Ильин и Анна Селиверстова Копылова.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-maxim-1899"
+      ],
+      "birth": "20.04.1899",
+      "death": "24.04.1899",
+      "facts": [
+        {
+          "label": "Маргинальная помета о смерти",
+          "value": "Умер 12.04.1899 ст.ст. по помете на записи рождения, акт №17; отдельный акт смерти не просмотрен.",
+          "evidence": [
+            "v209-kopylov-nikolay-child-maxim-1899"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v209-kopylov-nikolay-child-agrippina-1903",
+      "name": "Агриппина Николаевна Копылова",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Николай_Мария_1892",
+      "bio": "Р. 11.06.1903 ст.ст., кр. 13.06.1903; родители Николай Прокопьевич и Мария Авксентьевна, Копыловское. Восприемники крестьянин Михаил Николаев Копылов и Харитина Васильева Тимофеева; Михаилу 1896 было 6 лет, вероятно другой человек.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-agrippina-1903"
+      ],
+      "birth": "24.06.1903"
+    },
+    {
+      "id": "v209-kopylov-nikolay-child-innokenty-1904",
+      "name": "Иннокентий Николаевич Копылов (1904)",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Николай_Мария_1892",
+      "bio": "Р. 22.11.1904 ст.ст., кр. 24.11.1904; родители Николай Прокопьевич и Мария Авксентьевна, Копыловское. Крёстные Филипп Гавриилов и Пелагия/Мария Абрамова Копылова, чтение разнится; не Иннокентий 1897.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-innokenty-1904",
+        "v209-kopylov-nikolay-copy-innokenty-1904",
+        "v209-kopylov-nikolay-death-innokenty-1904"
+      ],
+      "birth": "05.12.1904",
+      "facts": [
+        {
+          "label": "Дубликат метрической записи",
+          "value": "Повторная запись 22.11.1904 ст.ст.; помета умер 3.02.1906 №14.",
+          "evidence": [
+            "v209-kopylov-nikolay-copy-innokenty-1904"
+          ]
+        },
+        {
+          "label": "Смерть",
+          "value": "Умер(ла) 03.02.1906 ст.ст., погребение 05.02.1906. Возраст 1 год, от горла; Копыловское кладбище. Не приписывать смерть Иннокентию 1897.",
+          "evidence": [
+            "v209-kopylov-nikolay-death-innokenty-1904"
+          ]
+        }
+      ],
+      "death": "16.02.1906"
+    },
+    {
+      "id": "v209-kopylov-nikolay-child-prokopiy-1907",
+      "name": "Прокопий Николаевич Копылов",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Николай_Мария_1892",
+      "bio": "Р. 12.02.1907 ст.ст., кр. 14.02.1907; родители Николай Прокопьевич и Мария Авксентьевна, Копыловское. Близнец Василия. Восприемники названы в двух актах; не утверждать личность Михаила Николаева и принадлежность поздней маргинальной пометы одному из близнецов.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-prokopiy-1907"
+      ],
+      "birth": "25.02.1907"
+    },
+    {
+      "id": "v209-kopylov-nikolay-child-vasiliy-1907",
+      "name": "Василий Николаевич Копылов",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Николай_Мария_1892",
+      "bio": "Р. 12.02.1907 ст.ст., кр. 14.02.1907; родители Николай Прокопьевич и Мария Авксентьевна, Копыловское. Близнец Прокопия. Поздняя помета про Якутск требует сверки, сведения о переезде не установлены.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-prokopiy-1907"
+      ],
+      "birth": "25.02.1907"
+    },
+    {
+      "id": "v209-kopylov-nikolay-child-ekaterina-1910",
+      "name": "Екатерина Николаевна Копылова",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Николай_Мария_1892",
+      "bio": "Р. 08.11.1910 ст.ст., кр. 10.11.1910; родители Николай Прокопьевич и Мария Авксентьевна, Копыловское. Восприемники Михаил Николаев Копылов и Анастасия Зиновьева Копылова. Номер и год поздней пометы не подтверждены.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-ekaterina-1910"
+      ],
+      "birth": "21.11.1910"
+    },
+    {
+      "id": "v209-kopylov-mikhail-nikolaevich-1918-family",
+      "name": "Михаил Николаевич Копылов (1918 запись)",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Михаил_Вера_1918",
+      "bio": "Житель из крестьян Копыловского села, супруг Веры Прокопьевны, отец Анны 1918. Не отождествлять с Михаилом1896 или взрослым тёзкой в 1903/1907/1910.",
+      "evidence": [
+        "v209-kopylov-mikhail-vera-anna1918-43",
+        "v209-kopylov-mikhail-godfather1917-45"
+      ],
+      "facts": [
+        {
+          "label": "Одноимённое восприемничество 1917",
+          "value": "В Копыловском найден восприемник Михаил Николаев; тождество с этой картой не подтверждено.",
+          "evidence": [
+            "v209-kopylov-mikhail-godfather1917-45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v209-kopylova-vera-prokopievna-1918",
+      "name": "Вера Прокопьевна Копылова",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Михаил_Вера_1918",
+      "bio": "Законная жена Михаила Николаева, мать Анны1918. Девичья фамилия и родители неизвестны.",
+      "evidence": [
+        "v209-kopylov-mikhail-vera-anna1918-43"
+      ]
+    },
+    {
+      "id": "v209-kopylova-anna-mikhailovna-1918",
+      "name": "Анна Михайловна Копылова",
+      "role": "Отдельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Михаил_Вера_1918",
+      "bio": "Родилась 25.09.1918, крещена 28.09, даты как в книге. Родители Михаил Николаев и Вера Прокопьева, Копыловское.",
+      "evidence": [
+        "v209-kopylov-mikhail-vera-anna1918-43"
+      ],
+      "birth": "25.09.1918"
     }
   ],
   "relationships": [
@@ -66566,6 +67196,556 @@
         "v208-kuret-kopylov-twins1912-45-46"
       ],
       "visualDash": false
+    },
+    {
+      "from": "pablutskikh-ilya-matveevich-1842",
+      "to": "v209-padlutskikh-egor-ilich",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-padlutskikh-egor-lukiya1837-97",
+        "v208-padlutskikh-pelagia-daughter1835",
+        "v208-padlutskikh-pelagia-daughter1837"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-padlutskikh-egor-ilich",
+      "to": "v209-padlutskikh-evdokia-mikhailovna",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-padlutskikh-egor-lukiya1837-97",
+        "v209-padlutskikh-fedor1844-16"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-padlutskikh-egor-ilich",
+      "to": "v209-padlutskikh-lukiya-egorovna-1837",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-padlutskikh-egor-lukiya1837-97"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-padlutskikh-evdokia-mikhailovna",
+      "to": "v209-padlutskikh-lukiya-egorovna-1837",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-padlutskikh-egor-lukiya1837-97"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-padlutskikh-egor-ilich",
+      "to": "v209-padlutskikh-fedor-egorovich-1844",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-padlutskikh-fedor1844-16"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-padlutskikh-evdokia-mikhailovna",
+      "to": "v209-padlutskikh-fedor-egorovich-1844",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-padlutskikh-fedor1844-16"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "pablutskikh-ilya-matveevich-1842",
+      "to": "v209-padlutskikh-marfa-ilinichna",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-padlutskikh-marfa-marriage1826-40",
+        "v208-padlutskikh-pelagia-daughter1835"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-padlutskikh-marfa-ilinichna",
+      "to": "v209-kopylov-pavel-agafonovich-1826",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-padlutskikh-marfa-marriage1826-40"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-padlutskikh-marfa-ilinichna",
+      "to": "v209-kopylova-ksenia-pavlovna-1835",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v208-padlutskikh-pelagia-daughter1835"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylov-pavel-agafonovich-1826",
+      "to": "v209-kopylova-ksenia-pavlovna-1835",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v208-padlutskikh-pelagia-daughter1835"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "pablutskikh-ilya-matveevich-1842",
+      "to": "v209-padlutskikh-natalia-ilinichna",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-padlutskikh-natalia-daughter1831-1832"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-latyshev-maxim-1832",
+      "to": "v209-latysheva-ustinya-alexandrovna-1832",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-latyshev-nikifor-maximov-birth1832-16"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-latyshev-maxim-1832",
+      "to": "v209-latyshev-nikifor-maximovich-1832",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-latyshev-nikifor-maximov-birth1832-16"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-latysheva-ustinya-alexandrovna-1832",
+      "to": "v209-latyshev-nikifor-maximovich-1832",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-latyshev-nikifor-maximov-birth1832-16"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylov-nikolay-prokopievich-1892",
+      "to": "v209-kopylova-maria-avksentievna-1892",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-maria-marriage1892-1"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylov-nikolay-prokopievich-1892",
+      "to": "v209-kopylov-nikolay-child-anna-1892",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-anna-1892"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylova-maria-avksentievna-1892",
+      "to": "v209-kopylov-nikolay-child-anna-1892",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-anna-1892"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylov-nikolay-prokopievich-1892",
+      "to": "v209-kopylov-nikolay-child-alexandra-1893",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-alexandra-1893"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylova-maria-avksentievna-1892",
+      "to": "v209-kopylov-nikolay-child-alexandra-1893",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-alexandra-1893"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylov-nikolay-prokopievich-1892",
+      "to": "v209-kopylov-nikolay-child-olga-1894",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-olga-1894"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylova-maria-avksentievna-1892",
+      "to": "v209-kopylov-nikolay-child-olga-1894",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-olga-1894"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylov-nikolay-prokopievich-1892",
+      "to": "v209-kopylov-nikolay-child-iustiniya-1895",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-iustiniya-1895"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylova-maria-avksentievna-1892",
+      "to": "v209-kopylov-nikolay-child-iustiniya-1895",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-iustiniya-1895"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylov-nikolay-prokopievich-1892",
+      "to": "v209-kopylov-nikolay-child-mikhail-1896",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-mikhail-1896"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylova-maria-avksentievna-1892",
+      "to": "v209-kopylov-nikolay-child-mikhail-1896",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-mikhail-1896"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylov-nikolay-prokopievich-1892",
+      "to": "v209-kopylov-nikolay-child-innokenty-1897",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-innokenty-1897"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylova-maria-avksentievna-1892",
+      "to": "v209-kopylov-nikolay-child-innokenty-1897",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-innokenty-1897"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylov-nikolay-prokopievich-1892",
+      "to": "v209-kopylov-nikolay-child-maxim-1899",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-maxim-1899"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylova-maria-avksentievna-1892",
+      "to": "v209-kopylov-nikolay-child-maxim-1899",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-maxim-1899"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylov-nikolay-prokopievich-1892",
+      "to": "v209-kopylov-nikolay-child-agrippina-1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-agrippina-1903"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylova-maria-avksentievna-1892",
+      "to": "v209-kopylov-nikolay-child-agrippina-1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-agrippina-1903"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylov-nikolay-prokopievich-1892",
+      "to": "v209-kopylov-nikolay-child-innokenty-1904",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-innokenty-1904"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylova-maria-avksentievna-1892",
+      "to": "v209-kopylov-nikolay-child-innokenty-1904",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-innokenty-1904"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylov-nikolay-prokopievich-1892",
+      "to": "v209-kopylov-nikolay-child-prokopiy-1907",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-prokopiy-1907"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylova-maria-avksentievna-1892",
+      "to": "v209-kopylov-nikolay-child-prokopiy-1907",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-prokopiy-1907"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylov-nikolay-prokopievich-1892",
+      "to": "v209-kopylov-nikolay-child-vasiliy-1907",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-prokopiy-1907"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylova-maria-avksentievna-1892",
+      "to": "v209-kopylov-nikolay-child-vasiliy-1907",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-prokopiy-1907"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylov-nikolay-prokopievich-1892",
+      "to": "v209-kopylov-nikolay-child-ekaterina-1910",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-ekaterina-1910"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylova-maria-avksentievna-1892",
+      "to": "v209-kopylov-nikolay-child-ekaterina-1910",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-nikolay-child-ekaterina-1910"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylov-mikhail-nikolaevich-1918-family",
+      "to": "v209-kopylova-vera-prokopievna-1918",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-mikhail-vera-anna1918-43"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylov-mikhail-nikolaevich-1918-family",
+      "to": "v209-kopylova-anna-mikhailovna-1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-mikhail-vera-anna1918-43"
+      ],
+      "visualDash": false
+    },
+    {
+      "from": "v209-kopylova-vera-prokopievna-1918",
+      "to": "v209-kopylova-anna-mikhailovna-1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "По метрической записи.",
+      "evidence": [
+        "v209-kopylov-mikhail-vera-anna1918-43"
+      ],
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -71890,7 +73070,7 @@
       "id": "koplov-mikhail-nikolaevich-two-candidates",
       "kind": "research",
       "title": "Михаилы Николаевичи Копыловы: 1896 — кандидат, 1912 — исключён первичной смертью",
-      "note": "Оригиналы: ГАИО50/9/519 ск129 №68 Михаил, 27.10.1896 ОС, Николай Прокопьев Копылов + Мария Авксентиева, Копыловское, Седовская церковь https://ya.ru/archive/catalog/31869913-c0e7-41c3-b8b2-0e7408912433/129. ГАИО50/9/1728 ск136 №45–46 близнецы Павел и Михаил, 27.10.1912 ОС, Николай Ипатиев Копылов + Ирина Васильева, Куреть. Михаил 1896 остаётся непроверенным кандидатом; Михаил 1912 исключён: умер младенцем 21.12.1912 ст.ст. (03.01.1913), ГАИО50/9/1730 ск114 №29 https://ya.ru/archive/catalog/00c82bf0-372e-49d7-9d53-faff6a5bbc5d/114. Никакой связи 1912 с механизатором, упомянутым в 1957/1971, или Валентином быть не может. В районном списке 29.04.1957 №238 Михаил Николаевич Копылов Баяндаевская МТС, https://elpamayat.ru/1950-е-годы/; 08.04.1971 в летописи тракторист Михаил Николаевич Копылов колхоза им.Фрунзе Половинка, https://elpamayat.ru/летопись-баяндаевского-района/. Тождество работников и родство с Валентином/вероятными сиблингами не доказано.",
+      "note": "Оригиналы: ГАИО50/9/519 ск129 №68 Михаил, 27.10.1896 ОС, Николай Прокопьев Копылов + Мария Авксентиева, Копыловское, Седовская церковь https://ya.ru/archive/catalog/31869913-c0e7-41c3-b8b2-0e7408912433/129. ГАИО50/9/1728 ск136 №45–46 близнецы Павел и Михаил, 27.10.1912 ОС, Николай Ипатиев Копылов + Ирина Васильева, Куреть. Михаил 1896 остаётся непроверенным кандидатом; Михаил 1912 исключён: умер младенцем 21.12.1912 ст.ст. (03.01.1913), ГАИО50/9/1730 ск114 №29 https://ya.ru/archive/catalog/00c82bf0-372e-49d7-9d53-faff6a5bbc5d/114. Никакой связи 1912 с механизатором, упомянутым в 1957/1971, или Валентином быть не может. В районном списке 29.04.1957 №238 Михаил Николаевич Копылов Баяндаевская МТС, https://elpamayat.ru/1950-е-годы/; 08.04.1971 в летописи тракторист Михаил Николаевич Копылов колхоза им.Фрунзе Половинка, https://elpamayat.ru/летопись-баяндаевского-района/. Тождество работников и родство с Валентином/вероятными сиблингами не доказано. Брак родителей Михаила1896, Николая Прокопьева и Марии Авксентьевой, документально подтверждён 8.01.1892, обнаружены 12 рождений. Это не подтверждает позднюю судьбу Михаила1896. Семья Михаила Николаева и Веры Прокопьевой, дочь Анна1918, сохранена отдельно, тождество не установлено.",
       "url": "https://ya.ru/archive/catalog/1cbaf616-8869-4891-a330-d9277e049e53/136"
     },
     {
@@ -77353,6 +78533,223 @@
       "title": "ОБД Мемориал 1986270229: Николай Денисович Никонов",
       "url": "https://obd-memorial.ru/html/info.htm?id=1986270229",
       "note": "Николай Денисович Никонов, 1918 г. р., с. Хогот Эхирит-Булагатского района. Призван Слюдянским РВК. ЦАМО 8495/76116/39, строка №65, прибытие не ранее 11.09.1944; оригинал визуально подтверждён. Отдельная запись, не объединять с Николаем Дионисовичем 1904. Оригинал и карточка сохранены в частной папке; файлы не добавлены к сайту."
+    },
+    {
+      "id": "v209-padlutskikh-egor-lukiya1837-97",
+      "kind": "archive",
+      "title": "ГАИО 50/3/513, ск.423 л.428 №97: Лукия Падлуцких",
+      "url": "https://ya.ru/archive/catalog/f9c1a68c-4720-40b7-a856-0cc24b86346c/423",
+      "note": "2.12.1837 ст.ст. (14.12 н.ст.), кр.5.12 (17.12). Родители Егор Ильин Падлуцких и Евдокия Михайлова. Восприемники Ксенофонт Устинов Суханов и прямо названная сестрой отца девица Пелагия Ильина Падлуцких. Пелагия ранее прямо названа дочерью Ильи Матвеева в двух актах; доказательная цепочка отцовства Егора. Оригинал прочитан."
+    },
+    {
+      "id": "v209-padlutskikh-lukiya-death1837-59",
+      "kind": "archive",
+      "title": "ГАИО 50/3/513 ск.442 №59: смерть младенца Лукии",
+      "url": "https://ya.ru/archive/catalog/f9c1a68c-4720-40b7-a856-0cc24b86346c/442",
+      "note": "Двадцать второго числа умерла дочь младенец Лукия крестьянина Георгия Ильина Падлуцких. Декабрь 1837 вероятен по возрасту и последовательности, точный месяц и возраст не закреплены. Не взрослая Лукия Егорова Подлуцкая — восприемница 1864. Оригинал просмотрен."
+    },
+    {
+      "id": "v209-padlutskikh-fedor1844-16",
+      "kind": "archive",
+      "title": "ГАИО 50/3/640 ск.141 №16: Феодор Падлуцких",
+      "url": "https://ya.ru/archive/catalog/bd1f3f74-9602-4c2e-bf88-5e555c6e99e6/141",
+      "note": "1844, род.3-го, кр.4-го, месяц вероятно март, но не утверждён. Родители Егор Ильин Падлуцких и Евдокия Михайлова, Манзурская слобода. Восприемники Илья Софронов Зуев и Анастасия Ильина Зуева. Оригинал прочитан."
+    },
+    {
+      "id": "v209-padlutskikh-marfa-marriage1826-40",
+      "kind": "archive",
+      "title": "ГАИО 50/3/379 ск.172 №40: брак Павла Копылова и Марфы Падлуцких",
+      "url": "https://ya.ru/archive/catalog/ea40570d-210f-455b-b645-5d3e0292decb/172",
+      "note": "1826, день по предыдущей строке наиболее вероятно 4 июля ст.ст. (16.07 н.ст.). Крестьянин Павел Агафонов Копылов венчан первым браком с девицей Марфой, дочерью крестьянина Илии Падлуцкого. Поручители Алексей Терентиев, Петр Агафонов и Терентий Копыловы; их родство не утверждается. Сверен оригинал."
+    },
+    {
+      "id": "v209-padlutskikh-natalia-daughter1831-1832",
+      "kind": "archive",
+      "title": "ГАИО 50/3/413 ск.600: Наталия — дочь Ильи Падлуцкого",
+      "url": "https://ya.ru/archive/catalog/024535f1-33eb-4ffe-9614-523b91c7d795/600",
+      "note": "Том 1831–1832: восприемница прямо названа «поселенца Ильи Матфеева падлуцкаго, дочь девица Наталия». OCR ошибся в имени отца, рукопись прочитана. Точный год и дата крещения не установлены, супруг/рождение неизвестны."
+    },
+    {
+      "id": "v209-padlutskikh-egor-witness1842-copy1",
+      "kind": "archive",
+      "title": "ГАИО 50/9/3 ск.88: Егор Падлуцких поручитель",
+      "url": "https://ya.ru/archive/catalog/814fdab6-3ca0-4264-81d4-d2451d122053/88",
+      "note": "Октябрь 1842, брак Луки Артемьева Падлуцких с Александрой Яковлевой Подпругиной. OCR поручителя Егора Ильина читает Макарскую слободу; второй экземпляр прямо указывает Манзурскую. Не утверждать переселение или родство с женихом."
+    },
+    {
+      "id": "v209-padlutskikh-egor-witness1842-copy2",
+      "kind": "archive",
+      "title": "ГАИО 50/3/608 ск.503: дубль поручительства Егора",
+      "url": "https://ya.ru/archive/catalog/fd7d1ec9-ab62-4422-bbd8-21bfa55f5db0/503",
+      "note": "Дубль записи октября 1842, «Егор Ильин Подлуцких в Манзурской слободе». Егор Артемьев отдельно упомянут в Самодуровской; не считать его тождественным. Оригинал проверен."
+    },
+    {
+      "id": "v209-latyshev-nikifor-maximov-birth1832-16",
+      "kind": "archive",
+      "title": "ГАИО 50/3/417 ск.7 №16: Никифор Латышев",
+      "url": "https://ya.ru/archive/catalog/86e9d2b4-19e0-49a3-89a8-54a09f2f35f5/7",
+      "note": "3.05.1832 ст.ст. (15.05 н.ст.), кр.10.05 (22.05), родители крестьянин Хомутовского селения Максим Латышев и законная жена Устинья Александрова. Восприемники Михаил Петров и девица Наталия, дочь Ильи Латышева. Оригинал проверен."
+    },
+    {
+      "id": "v209-latyshev-nikifor-maximov-book1832-header",
+      "kind": "archive",
+      "title": "ГАИО 50/3/417 ск.2: титул Куды 1832",
+      "url": "https://ya.ru/archive/catalog/86e9d2b4-19e0-49a3-89a8-54a09f2f35f5/2",
+      "note": "Титульный лист подтверждает 1832, OCR соседнего листа ошибочно показывает 1856."
+    },
+    {
+      "id": "v209-latyshev-nikifor-maximov-godfather1853",
+      "kind": "archive",
+      "title": "ГАИО 50/3/735 ск.531 №70: Никифор Максимов Латышев восприемник",
+      "url": "https://ya.ru/archive/catalog/72e600c9-bc0b-48dd-a52d-84cd98f74465/531",
+      "note": "1853, восприемник Екатерины Мериновой — крестьянский сын Никифор Максимов Латышев из Хомутово, восприемница Васса Федотова Данщикова; не брак. Возможное совпадение с рождённым1832, не прямое доказательство."
+    },
+    {
+      "id": "v209-latyshev-nikifor-anisia-death1883",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1879 ск.519 №17: смерть Анисии, дочери Никифора Максимова",
+      "url": "https://ya.ru/archive/catalog/8a759c07-59db-4445-9ec0-fcdf55522434/519",
+      "note": "31.03.1883 ст.ст. (12.04 н.ст.), похоронена 1.04 (13.04), дочь младенец Анисия отставного солдата Никифора Максимова Латышева, от горла. Возраст не установлен. Мать не названа. Тождество отца с ребёнком1832 или отцом Георгия1879 не доказано."
+    },
+    {
+      "id": "v209-latyshev-nikifor-adrian-death1887",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1818 ск.88 №32: смерть Адриана, сына Никифора Максимова",
+      "url": "https://ya.ru/archive/catalog/4f67c360-37e4-430a-a8bd-d96b167e36fe/88",
+      "note": "6.04.1887 ст.ст. (18.04 н.ст.), погребён 7.04 (19.04); 8 мес., скарлатина; отец Никифор Максимов Латышев, Хомутово. Мать не названа. Тождество отца с отставным солдатом и ребёнком1832 не доказано."
+    },
+    {
+      "id": "v209-kopylov-nikolay-maria-marriage1892-1",
+      "kind": "archive",
+      "title": "ГАИО 50/9/518 с.47 №1: Николай Копылов и Мария Копылова",
+      "url": "https://ya.ru/archive/catalog/69df626e-b8c7-40fc-b1a0-d75e39eaf5ab/47",
+      "note": "8.01.1892 ст.ст. (20.01 н.ст.), Николай Прокопьев Копылов, 27 лет, Мария Авксентьева Копылова, 19 лет, оба крестьянские жители Копыловского селения Манзурской волости, первый брак. Родители супругов не названы в записи. Оригинал проверен."
+    },
+    {
+      "id": "v209-kopylov-nikolay-child-anna-1892",
+      "kind": "archive",
+      "title": "ГАИО 50/9/518 с.4 №8: Анна Николаевна Копылова",
+      "url": "https://ya.ru/archive/catalog/69df626e-b8c7-40fc-b1a0-d75e39eaf5ab/4",
+      "note": "Р. 20.01.1892, кр. 22.01.1892 ст.ст. Родители Николай Прокопьев Копылов и Мария Авксентьева, Копыловское. Крёстные Прокопий Ильин Копылов и Евфимия Прокопьева Копылова. Год 1892; OCR ошибочно 1872. Оригинал просмотрен."
+    },
+    {
+      "id": "v209-kopylov-nikolay-child-alexandra-1893",
+      "kind": "archive",
+      "title": "ГАИО 50/9/518 с.104 №36 (предварительно): Александра Николаевна Копылова",
+      "url": "https://ya.ru/archive/catalog/69df626e-b8c7-40fc-b1a0-d75e39eaf5ab/104",
+      "note": "Р. 31.03.1893, кр. 02.04.1893 ст.ст. Родители Николай Прокопьев Копылов и Мария Авксентьева, Копыловское. Крёстные Павел Гавриилов Копылов и Евфимия Прокопьева Копылова. Год 1893; OCR ошибочно 1878. Оригинал просмотрен."
+    },
+    {
+      "id": "v209-kopylov-nikolay-child-olga-1894",
+      "kind": "archive",
+      "title": "ГАИО 50/9/518 с.202 №36: Ольга Николаевна Копылова",
+      "url": "https://ya.ru/archive/catalog/69df626e-b8c7-40fc-b1a0-d75e39eaf5ab/202",
+      "note": "Р. 26.06.1894, кр. 28.06.1894 ст.ст. Родители Николай Прокопьев Копылов и Мария Авксентьева, Копыловское. Отец Николай Прокопьев, мать Мария Авксентьева. Оригинал просмотрен."
+    },
+    {
+      "id": "v209-kopylov-nikolay-child-iustiniya-1895",
+      "kind": "archive",
+      "title": "ГАИО 50/9/519 с.35 №57: Иустиния Николаевна Копылова",
+      "url": "https://ya.ru/archive/catalog/31869913-c0e7-41c3-b8b2-0e7408912433/35",
+      "note": "Р. 29.09.1895, кр. 30.09.1895 ст.ст. Родители Николай Прокопьев Копылов и Мария Авксентьева, Копыловское. Крёстные Прокопий Ильин Копылов и Вера Николаева Копылова. Имеется независимая копия. Оригинал просмотрен."
+    },
+    {
+      "id": "v209-kopylov-nikolay-child-mikhail-1896",
+      "kind": "archive",
+      "title": "ГАИО 50/9/519 с.129 №68: Михаил Николаевич Копылов (1896)",
+      "url": "https://ya.ru/archive/catalog/31869913-c0e7-41c3-b8b2-0e7408912433/129",
+      "note": "Р. 27.10.1896, кр. 29.10.1896 ст.ст. Родители Николай Прокопьев Копылов и Мария Авксентьева, Копыловское. Крёстные Прокопий Ильин Копылов и Ирина Прокопьева Копылова. Не доказано тождество с взрослым Михаилом Николаевым, супругом Веры, механизатором1957/1971 или отцом Валентина; младенец-тёзка 1912 умер. Оригинал просмотрен."
+    },
+    {
+      "id": "v209-kopylov-nikolay-child-innokenty-1897",
+      "kind": "archive",
+      "title": "ГАИО 50/9/519 с.201 №71: Иннокентий Николаевич Копылов (1897)",
+      "url": "https://ya.ru/archive/catalog/31869913-c0e7-41c3-b8b2-0e7408912433/201",
+      "note": "Р. 05.11.1897, кр. 06.11.1897 ст.ст. Родители Николай Прокопьев Копылов и Мария Авксентьева, Копыловское. Крёстные Прокопий Ильин Копылов и Ирина Прокопьева Копылова. Судьба неизвестна, не Иннокентий 1904. Оригинал просмотрен."
+    },
+    {
+      "id": "v209-kopylov-nikolay-child-maxim-1899",
+      "kind": "archive",
+      "title": "ГАИО 50/9/520 с.19 №24: Максим Николаевич Копылов",
+      "url": "https://ya.ru/archive/catalog/616b38b1-f229-4a5a-82f8-594fd5e5af4b/19",
+      "note": "Р. 08.04.1899, кр. 09.04.1899 ст.ст. Родители Николай Прокопьев Копылов и Мария Авксентьева, Копыловское. Маргинальная помета умер 12.04.1899 №17. Крёстные Прокопий Ильин и Анна Селиверстова Копылова. Оригинал просмотрен."
+    },
+    {
+      "id": "v209-kopylov-nikolay-child-agrippina-1903",
+      "kind": "archive",
+      "title": "ГАИО 50/9/521 с.131 №44: Агриппина Николаевна Копылова",
+      "url": "https://ya.ru/archive/catalog/14a0fcaf-4ed0-4d89-8930-cc16d466118b/131",
+      "note": "Р. 11.06.1903, кр. 13.06.1903 ст.ст. Родители Николай Прокопьев Копылов и Мария Авксентьева, Копыловское. Восприемники крестьянин Михаил Николаев Копылов и Харитина Васильева Тимофеева; Михаилу 1896 было 6 лет, вероятно другой человек. Оригинал просмотрен."
+    },
+    {
+      "id": "v209-kopylov-nikolay-child-innokenty-1904",
+      "kind": "archive",
+      "title": "ГАИО 50/9/230 с.245 №74: Иннокентий Николаевич Копылов (1904)",
+      "url": "https://ya.ru/archive/catalog/7152b742-9db3-42e6-859c-05b2dc64b1c9/245",
+      "note": "Р. 22.11.1904, кр. 24.11.1904 ст.ст. Родители Николай Прокопьев Копылов и Мария Авксентьева, Копыловское. Крёстные Филипп Гавриилов и Пелагия/Мария Абрамова Копылова, чтение разнится; не Иннокентий 1897. Оригинал просмотрен."
+    },
+    {
+      "id": "v209-kopylov-nikolay-child-prokopiy-1907",
+      "kind": "archive",
+      "title": "ГАИО 50/9/523 с.10 №16–17: близнецы Прокопий и Василий",
+      "url": "https://ya.ru/archive/catalog/b4e310c6-4262-4329-8570-7157226c0331/10",
+      "note": "Р. 12.02.1907, кр. 14.02.1907 ст.ст. Родители Николай Прокопьев Копылов и Мария Авксентьева, Копыловское. Близнец Василия. Восприемники названы в двух актах; не утверждать личность Михаила Николаева и принадлежность поздней маргинальной пометы одному из близнецов. Оригинал просмотрен. В той же паре актов родился Василий."
+    },
+    {
+      "id": "v209-kopylov-nikolay-child-ekaterina-1910",
+      "kind": "archive",
+      "title": "ГАИО 50/9/778А с.169 №77: Екатерина Николаевна Копылова",
+      "url": "https://ya.ru/archive/catalog/4b458300-fa9f-413f-b6dd-45684bccba4f/169",
+      "note": "Р. 08.11.1910, кр. 10.11.1910 ст.ст. Родители Николай Прокопьев Копылов и Мария Авксентьева, Копыловское. Восприемники Михаил Николаев Копылов и Анастасия Зиновьева Копылова. Номер и год поздней пометы не подтверждены. Оригинал просмотрен."
+    },
+    {
+      "id": "v209-kopylov-nikolay-copy-iustiniya-1895",
+      "kind": "archive",
+      "title": "ГАИО 50/9/271 с.36: дубль рождения Иустинии",
+      "url": "https://ya.ru/archive/catalog/510257d2-3715-4897-8221-79a17fccf760/36",
+      "note": "Независимый экземпляр 29.09.1895 ст.ст., родители совпадают."
+    },
+    {
+      "id": "v209-kopylov-nikolay-copy-innokenty-1897",
+      "kind": "archive",
+      "title": "ГАИО 50/9/230 с.133: дубль рождения Иннокентия 1897",
+      "url": "https://ya.ru/archive/catalog/7152b742-9db3-42e6-859c-05b2dc64b1c9/133",
+      "note": "Независимая копия 5.11.1897 ст.ст., родители совпадают."
+    },
+    {
+      "id": "v209-kopylov-nikolay-copy-innokenty-1904",
+      "kind": "archive",
+      "title": "ГАИО 50/9/521 с.261: дубль рождения Иннокентия 1904",
+      "url": "https://ya.ru/archive/catalog/14a0fcaf-4ed0-4d89-8930-cc16d466118b/261",
+      "note": "Повторная запись 22.11.1904 ст.ст.; помета умер 3.02.1906 №14."
+    },
+    {
+      "id": "v209-kopylov-nikolay-death-olga-1894",
+      "kind": "archive",
+      "title": "ГАИО 50/9/518 с.253 №38: смерть Ольги",
+      "url": "https://ya.ru/archive/catalog/69df626e-b8c7-40fc-b1a0-d75e39eaf5ab/253",
+      "note": "Умер(ла) 03.09.1894 ст.ст.; погребение 06.09.1894. 3 месяца, от поноса, Седовское кладбище. Оригинал проверен."
+    },
+    {
+      "id": "v209-kopylov-nikolay-death-innokenty-1904",
+      "kind": "archive",
+      "title": "ГАИО 50/9/522 с.196 №14: смерть Иннокентия 1904",
+      "url": "https://ya.ru/archive/catalog/bfd6b6e2-d6dd-4bbd-997e-64e54e961d49/196",
+      "note": "Умер(ла) 03.02.1906 ст.ст.; погребение 05.02.1906. Возраст 1 год, от горла; Копыловское кладбище. Не приписывать смерть Иннокентию 1897. Оригинал проверен."
+    },
+    {
+      "id": "v209-kopylov-mikhail-vera-anna1918-43",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1766 с.70 №43: Анна Михайловна Копылова",
+      "url": "https://ya.ru/archive/catalog/f89d9873-0581-4e69-a277-50dabc63dbe0/70",
+      "note": "25.09.1918, кр.28.09, даты как записано. Родители Михаил Николаев Копылов и законная жена Вера Прокопьева, граждане из крестьян Копыловского села. Восприемники Иван Дионисиев Седых и Мария Артемьева Завлядаева (фамилия предварительна). Дата визуально сверена. Тождество с Михаилом1896, восприемниками1903/1907/1910 и механизатором1957 не доказано."
+    },
+    {
+      "id": "v209-kopylov-mikhail-godfather1917-45",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1755 с.125 №45: Михаил Николаев восприемник",
+      "url": "https://ya.ru/archive/catalog/9159642b-39ce-416f-b5aa-5fddfa2a8cd4/125",
+      "note": "6.09.1917 родилась Анна, дочь Афанасия Авксентьева Копылова и Параскевы Даниловой; восприемники Михаил Николаев Копылов и Василиса Иоаннова Копылова. Тождество восприемника с Михаилами 1896/1918 не доказано."
     }
   ]
 }
