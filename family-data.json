@@ -46845,7 +46845,9 @@
       "evidence": [
         "v228-kopylov-nikifor-mikheevich-birth1863",
         "v230-kopylov-evfimiy-mikheevich-birth1853",
-        "v230-kopylov-alexander-mikheevich-birth1859"
+        "v230-kopylov-alexander-mikheevich-birth1859",
+        "v231-kopylov-terentiy-mikheevich-birth1867",
+        "v231-kopylov-terentiy-mikheevich-birth1867-copy"
       ],
       "id": "v228-kopylov-mikhei-dmitrievich",
       "name": "Михей Дмитриевич Копылов",
@@ -46861,7 +46863,9 @@
         "v228-kopylov-nikifor-mikheevich-birth1863",
         "v230-kopylov-evfimiy-mikheevich-birth1853",
         "v230-kopylov-alexander-mikheevich-birth1859",
-        "v230-kopylova-maria-egorovna-death1867"
+        "v230-kopylova-maria-egorovna-death1867",
+        "v231-kopylov-terentiy-mikheevich-birth1867",
+        "v231-kopylov-terentiy-mikheevich-birth1867-copy"
       ],
       "id": "v228-kopylova-maria-egorovna",
       "name": "Мария Егоровна Копылова",
@@ -47190,7 +47194,10 @@
         "v228-zueva-paraskeva-sukhanov-marriage1895-a",
         "v228-zueva-paraskeva-sukhanov-marriage1895-b",
         "v229-sukhanov-grigory-petrovich-birth1898",
-        "v229-sukhanov-pavel-petrovich-birth1904"
+        "v229-sukhanov-pavel-petrovich-birth1904",
+        "v231-sukhanova-anastasia-petrovna-birth1896",
+        "v231-sukhanov-petr-petrovich-birth1899",
+        "v231-sukhanov-nikolay-petrovich-birth1900"
       ],
       "id": "v228-zueva-paraskeva-pavlovna-bride1895",
       "name": "Параскева Павловна Зуева",
@@ -47207,7 +47214,10 @@
         "v228-zueva-paraskeva-sukhanov-marriage1895-a",
         "v228-zueva-paraskeva-sukhanov-marriage1895-b",
         "v229-sukhanov-grigory-petrovich-birth1898",
-        "v229-sukhanov-pavel-petrovich-birth1904"
+        "v229-sukhanov-pavel-petrovich-birth1904",
+        "v231-sukhanova-anastasia-petrovna-birth1896",
+        "v231-sukhanov-petr-petrovich-birth1899",
+        "v231-sukhanov-nikolay-petrovich-birth1900"
       ],
       "id": "v228-sukhanov-petr-grigoryevich-groom1895",
       "name": "Пётр Григорьевич Суханов",
@@ -47226,7 +47236,11 @@
         "v229-zueva-natalia-yakovlevna-birth1856",
         "v230-zueva-elizaveta-yakovlevna-birth1857",
         "v230-zueva-marfa-yakovlevna-birth1859",
-        "v230-zueva-anastasia-yakovlevna-birth1861"
+        "v230-zueva-anastasia-yakovlevna-birth1861",
+        "v231-zueva-ekaterina-yakovlevna-birth1865",
+        "v231-zueva-ekaterina-yakovlevna-death1865",
+        "v231-zueva-ekaterina-death1865-year",
+        "v231-zuev-andrey-yakovlevich-birth1869"
       ],
       "id": "v229-zuev-yakov-gavrilovich-groom1854",
       "name": "Яков Гаврилович Зуев",
@@ -47259,7 +47273,11 @@
         "v229-zueva-natalia-yakovlevna-birth1856",
         "v230-zueva-elizaveta-yakovlevna-birth1857",
         "v230-zueva-marfa-yakovlevna-birth1859",
-        "v230-zueva-anastasia-yakovlevna-birth1861"
+        "v230-zueva-anastasia-yakovlevna-birth1861",
+        "v231-zueva-ekaterina-yakovlevna-birth1865",
+        "v231-zueva-ekaterina-yakovlevna-death1865",
+        "v231-zueva-ekaterina-death1865-year",
+        "v231-zuev-andrey-yakovlevich-birth1869"
       ],
       "id": "v229-zueva-agafiya-kharlampievna-prokopyeva",
       "name": "Агафия Харлампиевна Зуева (Прокопьева)",
@@ -47446,12 +47464,22 @@
       "researchGroup": "historical_Куда",
       "evidence": [
         "v226-kuda-sorokiny-house255-excluded-1903",
-        "v230-kuda-sorokina-stefanida-petrovna-birth1900"
+        "v230-kuda-sorokina-stefanida-petrovna-birth1900",
+        "v231-kuda-sorokin-volynkina-marriage1900"
       ],
       "id": "v230-kuda-sorokin-house255-petr-kirillovich",
       "name": "Пётр Кириллович Сорокин",
       "birth": "ок. 1861",
-      "bio": "В дворе255 Куды1903, 42 года, во втором браке. Его дети Мария19, Евдокия15 и Дария11, мать не установлена. Стефанида Николаева — жена; общие дети Трофим и Стефанида."
+      "bio": "В дворе255 Куды1903, 42 года, во втором браке. Его дети Мария19, Евдокия15 и Дария11, мать не установлена. Стефанида Николаева — жена; общие дети Трофим и Стефанида.",
+      "facts": [
+        {
+          "label": "Второй брак 1900",
+          "value": "21.01.1900 ст.ст. (02.02 н.ст.) 38-летний Пётр Кириллович женился вторым браком на вдове Стефаниде Николаевне Волынкиной, 27 лет. В 1903 оба названы супругами двора255.",
+          "evidence": [
+            "v231-kuda-sorokin-volynkina-marriage1900"
+          ]
+        }
+      ]
     },
     {
       "role": "Куда · двор255, отдельная архивная семья",
@@ -47461,12 +47489,25 @@
       "researchGroup": "historical_Куда",
       "evidence": [
         "v226-kuda-sorokiny-house255-excluded-1903",
-        "v230-kuda-sorokina-stefanida-petrovna-birth1900"
+        "v230-kuda-sorokina-stefanida-petrovna-birth1900",
+        "v231-kuda-sorokin-volynkina-marriage1900"
       ],
       "id": "v230-kuda-sorokin-house255-stefanida-nikolaevna",
-      "name": "Стефанида Николаевна Сорокина",
+      "name": "Стефанида Николаевна Сорокина (Волынкина)",
       "birth": "ок. 1872",
-      "bio": "В дворе255 Куды1903, 31 год, во втором браке с Петром Кирилловым Сорокиным. Её дети от предыдущего брака Афанасий8 и Евгения5; общие дети Трофим и Стефанида. Девичья фамилия неизвестна."
+      "bio": "В дворе255 Куды1903, 31 год, во втором браке с Петром Кирилловым Сорокиным. В браке 21.01.1900 ст.ст. названа вдовой Стефанидой Николаевой Волынкиной, 27 лет; Волынкина — фамилия по первому мужу, девичья фамилия неизвестна. Её дети от предыдущего брака Афанасий8 и Евгения5; общие Трофим и Стефанида.",
+      "aliases": [
+        "Стефанида Николаевна Волынкина"
+      ],
+      "facts": [
+        {
+          "label": "Фамилия по первому браку",
+          "value": "В записи второго брака 21.01.1900 ст.ст. — вдова Стефанида Николаева Волынкина. Это фамилия по прежнему мужу, не девичья. Имя первого супруга не найдено.",
+          "evidence": [
+            "v231-kuda-sorokin-volynkina-marriage1900"
+          ]
+        }
+      ]
     },
     {
       "role": "Куда · двор255, отдельная архивная семья",
@@ -47592,6 +47633,95 @@
       "name": "Алексей Ветров (по воспитателю Иванов)",
       "birth": "ок. 1887–1888",
       "bio": "19 лет, из Талкино, в первом браке 16.02.1907 ст.ст. с Евдокией Петровой Сорокиной. «По воспитателю Иванов» — формулировка источника; не устанавливает биологического отца."
+    },
+    {
+      "role": "Копыловское · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_Копыловское_Михей_Мария_1863",
+      "evidence": [
+        "v231-kopylov-terentiy-mikheevich-birth1867",
+        "v231-kopylov-terentiy-mikheevich-birth1867-copy"
+      ],
+      "id": "v231-kopylov-terentiy-mikheevich-1867",
+      "name": "Терентий Михеевич Копылов",
+      "birth": "17.04.1867",
+      "bio": "Родился 05.04.1867 ст.ст., крещён 09.04; сын Михея Дмитриева Копылова и Марии Егоровой. Мать умерла в ноябре того же года."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v231-sukhanova-anastasia-petrovna-birth1896"
+      ],
+      "id": "v231-sukhanova-anastasia-petrovna-1896",
+      "name": "Анастасия Петровна Суханова",
+      "birth": "19.03.1896",
+      "bio": "Родилась 07.03.1896 ст.ст., крещена 09.03. Дочь Петра Григорьевича Суханова и Параскевы Павловны."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v231-sukhanov-petr-petrovich-birth1899"
+      ],
+      "id": "v231-sukhanov-petr-petrovich-1899",
+      "name": "Пётр Петрович Суханов",
+      "birth": "13.06.1899",
+      "death": "16.10.1910 (стиль не установлен)",
+      "bio": "Родился 01.06.1899 ст.ст., крещён03.06. На полях метрической записи о смерти указано «16 октября 1910 г.»; стиль даты не установлен, 29.10 н.ст. только если запись в ст.ст.; самостоятельный акт смерти не проверен."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v231-sukhanov-nikolay-petrovich-birth1900"
+      ],
+      "id": "v231-sukhanov-nikolay-petrovich-1900",
+      "name": "Николай Петрович Суханов",
+      "birth": "14.12.1900",
+      "bio": "Родился 01.12.1900 ст.ст., крещён 03.12; сын Петра Григорьевича и Параскевы Павловны."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v231-zueva-ekaterina-yakovlevna-birth1865",
+        "v231-zueva-ekaterina-yakovlevna-death1865",
+        "v231-zueva-ekaterina-death1865-year"
+      ],
+      "id": "v231-zueva-ekaterina-yakovlevna-1865",
+      "name": "Екатерина Яковлевна Зуева",
+      "birth": "03.12.1865",
+      "death": "08.12.1865",
+      "bio": "Родилась 21.11.1865 ст.ст., крещена 24.11; умерла 26.11.1865 ст.ст. в первую неделю жизни, погребена 28.11. Родители Яков Гаврилович Зуев и Агафия Харлампиевна."
+    },
+    {
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka",
+      "evidence": [
+        "v231-zuev-andrey-yakovlevich-birth1869"
+      ],
+      "id": "v231-zuev-andrey-yakovlevich-1869",
+      "name": "Андрей Яковлевич Зуев",
+      "birth": "23.08.1869",
+      "bio": "Родился 11.08.1869 ст.ст., крещён 12.08. Сын Якова Гавриловича Зуева и Агафии Харлампиевны."
     }
   ],
   "relationships": [
@@ -73790,9 +73920,10 @@
       "origin": "archive_record",
       "evidence": [
         "v226-kuda-sorokiny-house255-excluded-1903",
-        "v230-kuda-sorokina-stefanida-petrovna-birth1900"
+        "v230-kuda-sorokina-stefanida-petrovna-birth1900",
+        "v231-kuda-sorokin-volynkina-marriage1900"
       ],
-      "label": "В росписи оба во втором браке, в метрике1900 названы родителями и супругами.",
+      "label": "Второй брак обоих 21.01.1900 ст.ст. (02.02 н.ст.); супруги в дворе255 росписи1903.",
       "visualDash": false
     },
     {
@@ -73899,6 +74030,164 @@
         "v230-kuda-sorokina-vetrov-marriage1907"
       ],
       "label": "Первый брак обоих 16.02.1907 ст.ст. (01.03 н.ст.).",
+      "visualDash": false
+    },
+    {
+      "from": "v228-kopylov-mikhei-dmitrievich",
+      "to": "v231-kopylov-terentiy-mikheevich-1867",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v231-kopylov-terentiy-mikheevich-birth1867",
+        "v231-kopylov-terentiy-mikheevich-birth1867-copy"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-kopylova-maria-egorovna",
+      "to": "v231-kopylov-terentiy-mikheevich-1867",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v231-kopylov-terentiy-mikheevich-birth1867",
+        "v231-kopylov-terentiy-mikheevich-birth1867-copy"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-sukhanov-petr-grigoryevich-groom1895",
+      "to": "v231-sukhanova-anastasia-petrovna-1896",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v231-sukhanova-anastasia-petrovna-birth1896"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-zueva-paraskeva-pavlovna-bride1895",
+      "to": "v231-sukhanova-anastasia-petrovna-1896",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v231-sukhanova-anastasia-petrovna-birth1896"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-sukhanov-petr-grigoryevich-groom1895",
+      "to": "v231-sukhanov-petr-petrovich-1899",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v231-sukhanov-petr-petrovich-birth1899"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-zueva-paraskeva-pavlovna-bride1895",
+      "to": "v231-sukhanov-petr-petrovich-1899",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v231-sukhanov-petr-petrovich-birth1899"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-sukhanov-petr-grigoryevich-groom1895",
+      "to": "v231-sukhanov-nikolay-petrovich-1900",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v231-sukhanov-nikolay-petrovich-birth1900"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v228-zueva-paraskeva-pavlovna-bride1895",
+      "to": "v231-sukhanov-nikolay-petrovich-1900",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v231-sukhanov-nikolay-petrovich-birth1900"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v229-zuev-yakov-gavrilovich-groom1854",
+      "to": "v231-zueva-ekaterina-yakovlevna-1865",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v231-zueva-ekaterina-yakovlevna-birth1865"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v229-zueva-agafiya-kharlampievna-prokopyeva",
+      "to": "v231-zueva-ekaterina-yakovlevna-1865",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v231-zueva-ekaterina-yakovlevna-birth1865"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v229-zuev-yakov-gavrilovich-groom1854",
+      "to": "v231-zuev-andrey-yakovlevich-1869",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v231-zuev-andrey-yakovlevich-birth1869"
+      ],
+      "label": "В записи рождения прямо названы родители.",
+      "visualDash": false
+    },
+    {
+      "from": "v229-zueva-agafiya-kharlampievna-prokopyeva",
+      "to": "v231-zuev-andrey-yakovlevich-1869",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v231-zuev-andrey-yakovlevich-birth1869"
+      ],
+      "label": "В записи рождения прямо названы родители.",
       "visualDash": false
     }
   ],
@@ -85862,6 +86151,76 @@
       "title": "ГАИО50/9/1902 ск.79 №121 — незамужняя восприемница Евдокия Сорокина, 1907",
       "url": "https://ya.ru/archive/catalog/42a40c7b-84ab-45a0-a226-aaa565199c62/79",
       "note": "В записи №121 о рождении 23.09.1907 ст.ст. и крещении 06.10 у Николая Николаева Сорокина и Екатерины Стефановой восприемники Иван Константинов Парфентьев и крестьянская дочь девица Евдокия Петрова Сорокина. Её статус девицы указан через несколько месяцев после брака одноимённой женщины в феврале1907. Какая из двух известных Евдокий была женой Ветрова или девицей-восприемницей, не установлено."
+    },
+    {
+      "id": "v231-kuda-sorokin-volynkina-marriage1900",
+      "kind": "archive",
+      "title": "ГАИО50/9/1897 ск.264 №9 — второй брак Петра Сорокина и Стефаниды Волынкиной, 1900",
+      "url": "https://ya.ru/archive/catalog/aeeef6fa-2cf3-482c-a7ac-3210ab845dfd/264",
+      "note": "21.01.1900 ст.ст. = 02.02 н.ст. Пётр Кириллов Сорокин, 38 лет, второй брак; вдова Стефанида Николаева Волынкина, 27 лет, второй брак. Совпадает с супругами двора255 Куды1903. Волынкина — фамилия по первому мужу, не установленная девичья; имя первого супруга не указано."
+    },
+    {
+      "id": "v231-kopylov-terentiy-mikheevich-birth1867",
+      "kind": "archive",
+      "title": "ГАИО50/9/516 ск.26 №47 — Терентий Копылов, 1867",
+      "url": "https://ya.ru/archive/catalog/a5fa4a32-dc1d-4c3a-8d1f-b3e8ea756af1/26",
+      "note": "05.04.1867 ст.ст. = 17.04 н.ст., крещён 09.04. Родители Михей Дмитриев Копылов и законная супруга Мария Егорова. Восприемники Николай Васильев Копылов и девица Васса Алексеева Седых. Родство восприемников не указано. Мать умерла 23.11.1867 ст.ст.; нет указания на другую супругу."
+    },
+    {
+      "id": "v231-kopylov-terentiy-mikheevich-birth1867-copy",
+      "kind": "archive",
+      "title": "ГАИО50/9/483 ск.191 — вторая копия рождения Терентия Копылова, 1867",
+      "url": "https://ya.ru/archive/catalog/93b5ff04-3160-4d1c-8632-8d503499ccbe/191",
+      "note": "Второй экземпляр той же записи рождения 05.04.1867 ст.ст., крещения09.04. Родители Михей Дмитриев Копылов и законная супруга Мария Егорова, восприемники Николай Васильев Копылов и Васса Алексеева Седых. Заголовок OCR ошибочно1912, оригинал1867. Один ребёнок, не дубликат."
+    },
+    {
+      "id": "v231-sukhanova-anastasia-petrovna-birth1896",
+      "kind": "archive",
+      "title": "ГАИО50/9/724 ск.93 №22 — Анастасия Суханова, 1896",
+      "url": "https://ya.ru/archive/catalog/8dbb4861-6540-440d-a44d-807e4c55c85e/93",
+      "note": "07.03.1896 ст.ст. = 19.03 н.ст., крещена 09.03. Родители Пётр Григорьев Суханов и законная супруга Параскева Павлова. Восприемники Прокопий Николаев Ощепков и девица Елена Григорьева Суханова, родство не указано."
+    },
+    {
+      "id": "v231-sukhanov-petr-petrovich-birth1899",
+      "kind": "archive",
+      "title": "ГАИО50/9/731 ск.20 №32 — Пётр Суханов, 1899",
+      "url": "https://ya.ru/archive/catalog/0f143b29-cc19-42e7-ae56-b7325f6e6808/20",
+      "note": "01.06.1899 ст.ст. = 13.06 н.ст., крещён03.06. Родители Пётр Григорьев Суханов и законная супруга Параскева Павлова. Восприемники Захарий Григорьев Суханов и девица Елена Григорьева Суханова. На полях запись о смерти «16 октября 1910 г.»; календарный стиль не установлен (29.10 н.ст., если запись в ст.ст.). Отдельный акт смерти не проверен."
+    },
+    {
+      "id": "v231-sukhanov-nikolay-petrovich-birth1900",
+      "kind": "archive",
+      "title": "ГАИО50/9/731 ск.144 №104 — Николай Суханов, 1900",
+      "url": "https://ya.ru/archive/catalog/0f143b29-cc19-42e7-ae56-b7325f6e6808/144",
+      "note": "01.12.1900 ст.ст. = 14.12 н.ст., крещён03.12. Родители Пётр Григорьев Суханов и законная супруга Параскева Павлова. Восприемники Захарий Григорьев Суханов и девица Серафима Николаева Литвинова; родство не указано."
+    },
+    {
+      "id": "v231-zueva-ekaterina-yakovlevna-birth1865",
+      "kind": "archive",
+      "title": "ГАИО50/9/483 ск.38 №94 — Екатерина Зуева, 1865",
+      "url": "https://ya.ru/archive/catalog/93b5ff04-3160-4d1c-8632-8d503499ccbe/38",
+      "note": "21.11.1865 ст.ст. = 03.12 н.ст., крещена24.11. Родители Яков Гаврилов Зуев и законная супруга Агафия Харлампиева. Восприемники Гавриил Софронов Зуев и девица Дария Павлова Зуева; родство восприемников с родителями не доказано."
+    },
+    {
+      "id": "v231-zueva-ekaterina-yakovlevna-death1865",
+      "kind": "archive",
+      "title": "ГАИО50/9/483 ск.89 №124 — смерть Екатерины Зуевой, 1865",
+      "url": "https://ya.ru/archive/catalog/93b5ff04-3160-4d1c-8632-8d503499ccbe/89",
+      "note": "26.11.1865 ст.ст. = 08.12 н.ст., погребена28.11; возраст первая неделя, отец Яков Гаврилов, причина младенческая болезнь. Согласуется с датой рождения 21.11. Каталог ошибочно маркирует1866, соседний скан90 подтверждает вторую половину1865 и декабрь."
+    },
+    {
+      "id": "v231-zueva-ekaterina-death1865-year",
+      "kind": "archive",
+      "title": "ГАИО50/9/483 ск.90 — окончание 1865 года/декабрь",
+      "url": "https://ya.ru/archive/catalog/93b5ff04-3160-4d1c-8632-8d503499ccbe/90",
+      "note": "Соседний лист подтверждает календарный год второй половины1865 и начало декабря для смерти Екатерины №124 на ск.89."
+    },
+    {
+      "id": "v231-zuev-andrey-yakovlevich-birth1869",
+      "kind": "archive",
+      "title": "ГАИО50/9/484 ск.114 №77 — Андрей Зуев, 1869",
+      "url": "https://ya.ru/archive/catalog/400a6054-f1db-497e-a5c8-10354ae88de0/114",
+      "note": "11.08.1869 ст.ст. = 23.08 н.ст., крещён12.08. Родители Яков Гаврилов Зуев и законная супруга Агафия Харлампиева. Восприемники Евлампий Терентьев Копываемов и Анастасия Гаврилова Ощепкова (буквальное чтение имени первого не окончательное). Родство не указано."
     }
   ]
 }
