@@ -25428,12 +25428,28 @@
       "bio": "49 лет в росписи1903, двор245, жена Наталия Михаилова, шестеро детей; отец Иустины по сильному сопоставлению росписи и брака1906.",
       "evidence": [
         "kuda-khlyzov-house245-1903",
-        "khlyzov-afanasiy-petition-1904-1905-catalog"
+        "khlyzov-afanasiy-petition-1904-1905-catalog",
+        "v215-khlyzov-maria-birth1883",
+        "v215-khlyzov-adrian-birth1887",
+        "v215-khlyzov-nataliya-birth1902",
+        "v215-khlyzov-couple-1899"
       ],
       "researchGroup": "historical_Куда",
       "birth": "ок. 1854",
       "aliases": [
         "Афанасий Семёнович Хлызов"
+      ],
+      "facts": [
+        {
+          "label": "Новые первичные источники 1883–1902",
+          "value": "Супруги названы законными родителями Марии1883, Адриана1887, Наталии1902. Ведомость1899 указывает возраст45 и37 соответственно, роспись1903 — 49 и41. Брак, девичья фамилия Наталии и родство с Михаилом Егоровичем Парфёновым1927 не установлены.",
+          "evidence": [
+            "v215-khlyzov-maria-birth1883",
+            "v215-khlyzov-adrian-birth1887",
+            "v215-khlyzov-nataliya-birth1902",
+            "v215-khlyzov-couple-1899"
+          ]
+        }
       ]
     },
     {
@@ -25445,10 +25461,26 @@
       "confidence": "high",
       "bio": "Жена Афанасия в росписи1903, 41 год. Девичья фамилия не названа.",
       "evidence": [
-        "kuda-khlyzov-house245-1903"
+        "kuda-khlyzov-house245-1903",
+        "v215-khlyzov-maria-birth1883",
+        "v215-khlyzov-adrian-birth1887",
+        "v215-khlyzov-nataliya-birth1902",
+        "v215-khlyzov-couple-1899"
       ],
       "researchGroup": "historical_Куда",
-      "birth": "ок. 1862"
+      "birth": "ок. 1862",
+      "facts": [
+        {
+          "label": "Новые первичные источники 1883–1902",
+          "value": "Супруги названы законными родителями Марии1883, Адриана1887, Наталии1902. Ведомость1899 указывает возраст45 и37 соответственно, роспись1903 — 49 и41. Брак, девичья фамилия Наталии и родство с Михаилом Егоровичем Парфёновым1927 не установлены.",
+          "evidence": [
+            "v215-khlyzov-maria-birth1883",
+            "v215-khlyzov-adrian-birth1887",
+            "v215-khlyzov-nataliya-birth1902",
+            "v215-khlyzov-couple-1899"
+          ]
+        }
+      ]
     },
     {
       "id": "kuda-khlyzov-adrian-1903",
@@ -25457,16 +25489,26 @@
       "branch": "unknown",
       "status": "documented",
       "confidence": "high",
-      "bio": "Сын Афанасия и Наталии,15 лет в1903. Сильное сопоставление с мужем Наталии Кирилловой и отцом Валентины1910.",
+      "bio": "Сын Афанасия и Наталии,15 лет в1903. Сильное сопоставление с мужем Наталии Кирилловой и отцом Валентины1910. Точная дата рождения установлена по первичной метрике: 30.08.1887 н.ст.",
       "evidence": [
         "kuda-khlyzov-house245-1903",
         "kuda-khlyzov-valentina-birth-1910",
-        "kuda-parfenov-egor-ivanov-witness-1907-42"
+        "kuda-parfenov-egor-ivanov-witness-1907-42",
+        "v215-khlyzov-adrian-birth1887"
       ],
       "researchGroup": "historical_Куда",
-      "birth": "ок. 1888",
+      "birth": "30.08.1887",
       "aliases": [
         "Адриан Афонасиев Хлызов"
+      ],
+      "facts": [
+        {
+          "label": "Первичная запись рождения",
+          "value": "18.08.1887 ст.ст. = 30.08 н.ст., крещён26.08 = 07.09. Кудинская Троицкая церковь, Афанасий Симеонов Хлызов и законная жена Наталия Михаилова. Восприемники уволенный в запас рядовой Илия Иоаннов Рукавишников и Наталия Евстафиева Рукавишникова.",
+          "evidence": [
+            "v215-khlyzov-adrian-birth1887"
+          ]
+        }
       ]
     },
     {
@@ -25493,13 +25535,23 @@
       "branch": "unknown",
       "status": "documented",
       "confidence": "high",
-      "bio": "Дочь Афанасия и Наталии,20 лет в1903. Одноимённая восприемница Валентины1910 согласуется с окружением.",
+      "bio": "Дочь Афанасия и Наталии,20 лет в1903. Одноимённая восприемница Валентины1910 согласуется с окружением. Точная дата рождения установлена по первичной метрике: 29.07.1883 н.ст.",
       "evidence": [
         "kuda-khlyzov-house245-1903",
-        "kuda-khlyzov-valentina-birth-1910"
+        "kuda-khlyzov-valentina-birth-1910",
+        "v215-khlyzov-maria-birth1883"
       ],
       "researchGroup": "historical_Куда",
-      "birth": "ок. 1883"
+      "birth": "29.07.1883",
+      "facts": [
+        {
+          "label": "Первичная запись рождения",
+          "value": "17.07.1883 ст.ст. = 29.07 н.ст., крещена20.07 = 01.08. Кудинское село: Афонасий Семенов Хлызов и законная жена Наталия Михайлова. Восприемники Димитрий Андреев Загоскин и Александра Александрова Данилова (фамилии предварительное чтение). Год подтверждён заголовком ск.475, OCR 1887 ошибочен. Возраст20 в дворе245 (1903) согласуется.",
+          "evidence": [
+            "v215-khlyzov-maria-birth1883"
+          ]
+        }
+      ]
     },
     {
       "id": "kuda-khlyzov-anna-1903",
@@ -25522,12 +25574,22 @@
       "branch": "unknown",
       "status": "documented",
       "confidence": "high",
-      "bio": "Дочь Афанасия и Наталии,10 месяцев в1903; точная дата рождения неизвестна.",
+      "bio": "Дочь Афанасия и Наталии, родилась 01.09.1902 ст.ст., крещена08.09. Возраст10 месяцев в1903, двор245. Дальнейшая судьба неизвестна.",
       "evidence": [
-        "kuda-khlyzov-house245-1903"
+        "kuda-khlyzov-house245-1903",
+        "v215-khlyzov-nataliya-birth1902"
       ],
       "researchGroup": "historical_Куда",
-      "birth": "ок. 1902–1903"
+      "birth": "14.09.1902",
+      "facts": [
+        {
+          "label": "Первичная запись рождения",
+          "value": "01.09.1902 ст.ст. = 14.09 н.ст., крещена08.09 = 21.09. Кудинская Троицкая церковь, Афонасий Семенов Хлызов и законная жена Наталия Михайлова. Восприемники Николай Гавриилов Рукавишников и Мария Ильина Калинина. Поздняя помета о свидетельстве 1931 №489, чтение года/номера предварительное; не доказывает судьбу.",
+          "evidence": [
+            "v215-khlyzov-nataliya-birth1902"
+          ]
+        }
+      ]
     },
     {
       "id": "kuda-khlyzov-nataliya-kirillovna-1910",
@@ -28987,7 +29049,11 @@
         "v205-manzurka-1848-lavrenty",
         "v205-manzurka-1855-ioann",
         "v205-manzurka-1861-marfa",
-        "v208-zuev-padlutskikh-marriage1842-copy"
+        "v208-zuev-padlutskikh-marriage1842-copy",
+        "v215-zuev-mikhail-birth1832",
+        "v215-zuev-gavriil-birth1838",
+        "v215-zuev-lukiya-marriage1843",
+        "v215-zuev-konstantin-death1857"
       ],
       "birth": "ок. 1821",
       "facts": [
@@ -29033,6 +29099,16 @@
           "value": "Та же дата и возраст, фамилия невесты через отца Падлуцких.",
           "evidence": [
             "v208-zuev-padlutskikh-marriage1842-copy"
+          ]
+        },
+        {
+          "label": "Отдельная документированная семья Константина Софронова",
+          "value": "Манзурка: Константин Софронов, законная жена Дария Федотова, сыновья Михаил1832 и Гавриил1838, дочь Лукия по браку1843. Близкие имя/место и позднейшие поручители поддерживают исследовательскую версию, однако в браке Кирика1842 его отец не назван по полному имени, прямой мост не установлен. Отдельная архивная семья, родительская линия не проведена.",
+          "evidence": [
+            "v215-zuev-mikhail-birth1832",
+            "v215-zuev-gavriil-birth1838",
+            "v215-zuev-lukiya-marriage1843",
+            "v215-zuev-konstantin-death1857"
           ]
         }
       ],
@@ -44729,6 +44805,109 @@
           ]
         }
       ]
+    },
+    {
+      "id": "v215-manzura-zuev-konstantin-sofronovich",
+      "name": "Константин Софронович Зуев",
+      "role": "Манзурская слобода · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Отец Михаила1832 и Гавриила1838, супруг Дарии Федотовой, отец Лукии по её браку1843. Умер1857,65 лет; точный месяц не установлен. Возможное отцовство Кирика около1821 пока не подтверждено.",
+      "evidence": [
+        "v215-zuev-mikhail-birth1832",
+        "v215-zuev-gavriil-birth1838",
+        "v215-zuev-lukiya-marriage1843",
+        "v215-zuev-konstantin-death1857",
+        "v215-zuev-lukiya-birth1821"
+      ],
+      "researchGroup": "historical_manzura_zuev_konstantin_family",
+      "death": "1857",
+      "birth": "ок. 1792"
+    },
+    {
+      "id": "v215-manzura-zueva-daria-fedotovna",
+      "name": "Дария Федотовна Зуева",
+      "role": "Манзурская слобода · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Законная жена Константина Софронова, мать Михаила1832 и Гавриила1838. Девичья фамилия и дата брака неизвестны. Материнство Лукии не доказано.",
+      "evidence": [
+        "v215-zuev-mikhail-birth1832",
+        "v215-zuev-gavriil-birth1838"
+      ],
+      "researchGroup": "historical_manzura_zuev_konstantin_family",
+      "aliases": [
+        "Дарья Федотовна Зуева"
+      ]
+    },
+    {
+      "id": "v215-manzura-zueva-lukiya-konstantinovna",
+      "name": "Лукия Константиновна Зуева",
+      "role": "Манзурская слобода · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Дочь Константина Софронова Зуева,22 года при браке1843 с Петром Гавриловым Корниловым. Сильное совпадение с рождением12.12.1821 ст.ст. у Константина Зуева; в записи мать не названа. Девица Лукия названа дочерью Зуева и восприемницей Михаила1832.",
+      "evidence": [
+        "v215-zuev-lukiya-birth1821",
+        "v215-zuev-mikhail-birth1832",
+        "v215-zuev-lukiya-marriage1843"
+      ],
+      "researchGroup": "historical_manzura_zuev_konstantin_family",
+      "dateNote": "Дата рождения по сильному сопоставлению метрики1821 с браком1843; отчество отца в метрике1821 отсутствует.",
+      "aliases": [
+        "Лукья Константиновна Зуева"
+      ],
+      "birth": "24.12.1821"
+    },
+    {
+      "id": "v215-manzura-zuev-mikhail-konstantinovich-1832",
+      "name": "Михаил Константинович Зуев",
+      "role": "Манзурская слобода · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родился06.11.1832 ст.ст., крещён08.11, Манзурская Введенская церковь. Родители Константин Софронов и Дария Федотова. Одноимённый жених1854 (22 года) — сильный кандидат, но тождество не доказано.",
+      "evidence": [
+        "v215-zuev-mikhail-birth1832",
+        "zuev-mikhail-konstantinov-marriage1854-research"
+      ],
+      "researchGroup": "historical_manzura_zuev_konstantin_family",
+      "birth": "18.11.1832"
+    },
+    {
+      "id": "v215-manzura-zuev-gavriil-konstantinovich-1838",
+      "name": "Гавриил Константинович Зуев",
+      "role": "Манзурская слобода · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родился и крещён26.03.1838 ст.ст., сын Константина Софронова и Дарии Федотовой. Одноимённый жених1861,22 года — возможное совпадение, требует проверки.",
+      "evidence": [
+        "v215-zuev-gavriil-birth1838",
+        "zuev-gavriil-konstantinov-marriage1861-research"
+      ],
+      "researchGroup": "historical_manzura_zuev_konstantin_family",
+      "birth": "07.04.1838"
+    },
+    {
+      "id": "v215-argun-kornilov-petr-gavrilovich-1843",
+      "name": "Пётр Гаврилович Корнилов",
+      "role": "Аргунская деревня · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Крестьянин Аргунской деревни,19 лет при первом браке1843 с Лукией, дочерью Константина Софронова Зуева. Не соединён с другими Корниловыми без родительского акта.",
+      "evidence": [
+        "v215-zuev-lukiya-marriage1843"
+      ],
+      "researchGroup": "historical_manzura_zuev_konstantin_family",
+      "aliases": [
+        "Пётр Гавриилович Корнилов"
+      ],
+      "birth": "ок. 1824"
     }
   ],
   "relationships": [
@@ -54593,7 +54772,11 @@
       "confidence": "high",
       "origin": "archive_record",
       "evidence": [
-        "kuda-khlyzov-house245-1903"
+        "kuda-khlyzov-house245-1903",
+        "v215-khlyzov-maria-birth1883",
+        "v215-khlyzov-adrian-birth1887",
+        "v215-khlyzov-nataliya-birth1902",
+        "v215-khlyzov-couple-1899"
       ]
     },
     {
@@ -54661,7 +54844,8 @@
       "confidence": "high",
       "origin": "archive_record",
       "evidence": [
-        "kuda-khlyzov-house245-1903"
+        "kuda-khlyzov-house245-1903",
+        "v215-khlyzov-adrian-birth1887"
       ]
     },
     {
@@ -54672,7 +54856,8 @@
       "confidence": "high",
       "origin": "archive_record",
       "evidence": [
-        "kuda-khlyzov-house245-1903"
+        "kuda-khlyzov-house245-1903",
+        "v215-khlyzov-adrian-birth1887"
       ]
     },
     {
@@ -54705,7 +54890,8 @@
       "confidence": "high",
       "origin": "archive_record",
       "evidence": [
-        "kuda-khlyzov-house245-1903"
+        "kuda-khlyzov-house245-1903",
+        "v215-khlyzov-maria-birth1883"
       ]
     },
     {
@@ -54716,7 +54902,8 @@
       "confidence": "high",
       "origin": "archive_record",
       "evidence": [
-        "kuda-khlyzov-house245-1903"
+        "kuda-khlyzov-house245-1903",
+        "v215-khlyzov-maria-birth1883"
       ]
     },
     {
@@ -54773,7 +54960,8 @@
       "confidence": "high",
       "origin": "archive_record",
       "evidence": [
-        "kuda-khlyzov-house245-1903"
+        "kuda-khlyzov-house245-1903",
+        "v215-khlyzov-nataliya-birth1902"
       ]
     },
     {
@@ -54784,7 +54972,8 @@
       "confidence": "high",
       "origin": "archive_record",
       "evidence": [
-        "kuda-khlyzov-house245-1903"
+        "kuda-khlyzov-house245-1903",
+        "v215-khlyzov-nataliya-birth1902"
       ]
     },
     {
@@ -68896,6 +69085,99 @@
         "v167-manzura-ioann-1874-birth-copy2"
       ],
       "visualDash": false
+    },
+    {
+      "to": "v215-manzura-zueva-daria-fedotovna",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v215-zuev-mikhail-birth1832",
+        "v215-zuev-gavriil-birth1838"
+      ],
+      "label": "По метрической записи.",
+      "visualDash": false,
+      "from": "v215-manzura-zuev-konstantin-sofronovich"
+    },
+    {
+      "to": "v215-manzura-zueva-lukiya-konstantinovna",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v215-zuev-lukiya-marriage1843",
+        "v215-zuev-lukiya-birth1821"
+      ],
+      "label": "По метрической записи.",
+      "visualDash": false,
+      "from": "v215-manzura-zuev-konstantin-sofronovich"
+    },
+    {
+      "to": "v215-manzura-zuev-mikhail-konstantinovich-1832",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v215-zuev-mikhail-birth1832"
+      ],
+      "label": "По метрической записи.",
+      "visualDash": false,
+      "from": "v215-manzura-zuev-konstantin-sofronovich"
+    },
+    {
+      "to": "v215-manzura-zuev-mikhail-konstantinovich-1832",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v215-zuev-mikhail-birth1832"
+      ],
+      "label": "По метрической записи.",
+      "visualDash": false,
+      "from": "v215-manzura-zueva-daria-fedotovna"
+    },
+    {
+      "to": "v215-manzura-zuev-gavriil-konstantinovich-1838",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v215-zuev-gavriil-birth1838"
+      ],
+      "label": "По метрической записи.",
+      "visualDash": false,
+      "from": "v215-manzura-zuev-konstantin-sofronovich"
+    },
+    {
+      "to": "v215-manzura-zuev-gavriil-konstantinovich-1838",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v215-zuev-gavriil-birth1838"
+      ],
+      "label": "По метрической записи.",
+      "visualDash": false,
+      "from": "v215-manzura-zueva-daria-fedotovna"
+    },
+    {
+      "to": "v215-argun-kornilov-petr-gavrilovich-1843",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v215-zuev-lukiya-marriage1843"
+      ],
+      "label": "По метрической записи.",
+      "visualDash": false,
+      "from": "v215-manzura-zueva-lukiya-konstantinovna"
     }
   ],
   "evidence": [
@@ -80026,6 +80308,69 @@
       "title": "ГАИО 50/3/361 ск.290: Фёдор, сын Варфоломея Титова, 1820 (кандидат)",
       "url": "https://ya.ru/archive/catalog/b5f15aa4-1de6-46c6-b547-434fee1f016f/290",
       "note": "В ранней записи 1820 Фёдор назван сыном Варфоломея Титова; архивный контекст недостаточен для определения личности Варфоломея. Не связывать с Иустинией как братом или с известным кандидатом отца."
+    },
+    {
+      "id": "v215-khlyzov-maria-birth1883",
+      "kind": "archive",
+      "title": "ГАИО50/9/1879 ск.476 л.34 №66 — Мария Хлызова, 1883",
+      "url": "https://ya.ru/archive/catalog/8a759c07-59db-4445-9ec0-fcdf55522434/476",
+      "note": "17.07.1883 ст.ст. = 29.07 н.ст., крещена20.07 = 01.08. Кудинское село: Афонасий Семенов Хлызов и законная жена Наталия Михайлова. Восприемники Димитрий Андреев Загоскин и Александра Александрова Данилова (фамилии предварительное чтение). Год подтверждён заголовком ск.475, OCR 1887 ошибочен. Возраст20 в дворе245 (1903) согласуется."
+    },
+    {
+      "id": "v215-khlyzov-adrian-birth1887",
+      "kind": "archive",
+      "title": "ГАИО50/9/1818 ск.43 л.41 №84 — Адриан Хлызов, 1887",
+      "url": "https://ya.ru/archive/catalog/4f67c360-37e4-430a-a8bd-d96b167e36fe/43",
+      "note": "18.08.1887 ст.ст. = 30.08 н.ст., крещён26.08 = 07.09. Кудинская Троицкая церковь, Афанасий Симеонов Хлызов и законная жена Наталия Михаилова. Восприемники уволенный в запас рядовой Илия Иоаннов Рукавишников и Наталия Евстафиева Рукавишникова."
+    },
+    {
+      "id": "v215-khlyzov-nataliya-birth1902",
+      "kind": "archive",
+      "title": "ГАИО50/9/1899 ск.124 л.54 №95 — Наталия Хлызова, 1902",
+      "url": "https://ya.ru/archive/catalog/93847989-dd7d-499b-b10e-94355897b448/124",
+      "note": "01.09.1902 ст.ст. = 14.09 н.ст., крещена08.09 = 21.09. Кудинская Троицкая церковь, Афонасий Семенов Хлызов и законная жена Наталия Михайлова. Восприемники Николай Гавриилов Рукавишников и Мария Ильина Калинина. Поздняя помета о свидетельстве 1931 №489, чтение года/номера предварительное; не доказывает судьбу."
+    },
+    {
+      "id": "v215-khlyzov-couple-1899",
+      "kind": "archive",
+      "title": "ГАИО50/2/84 ск.198 строки244–245 — супруги Хлызовы, 1899",
+      "url": "https://ya.ru/archive/catalog/7a250917-a937-401d-addc-bc64ce3a72b0/198",
+      "note": "Кудинская Троицкая церковь, ведомость не бывших у исповеди и причастия 1899: Афанасий Семенов Хлызов45, жена Наталия Михаилова37. Оба отмечены отсутствовавшими 10 лет. Возрасты соответствуют росписи1903. Это не полная семейная роспись; заголовок ск.195."
+    },
+    {
+      "id": "v215-zuev-lukiya-birth1821",
+      "kind": "archive",
+      "title": "ГАИО50/3/363 ск.587 №65 — Лукия, рождение 1821",
+      "url": "https://ya.ru/archive/catalog/a1523f96-c231-4e4a-b3d0-8be472538c52/587",
+      "note": "12.12.1821 ст.ст. = 24.12 н.ст., крещена13.12. У крестьянина Константина Зуева родилась дочь Лукия. Мать и отчество отца не названы. Восприемники Афанасий Подпругин (предварительно) и Матрона Софронова Зуева. Локализация Манзурка вероятна; совпадение с невестой1843 поддержано свидетельством о дочери Лукие в метрике1832."
+    },
+    {
+      "id": "v215-zuev-mikhail-birth1832",
+      "kind": "archive",
+      "title": "ГАИО50/3/413 ск.601 №102 — Михаил Зуев, 1832",
+      "url": "https://ya.ru/archive/catalog/024535f1-33eb-4ffe-9614-523b91c7d795/601",
+      "note": "06.11.1832 ст.ст. = 18.11 н.ст., крещён08.11. Манзурская Введенская церковь. Родители крестьянин Константин Софронов Зуев и законная жена Дария Федотова. Восприемники Григорий Козьмин Евдокимов и дочь Зуева девица Лукия. Год подтверждён титулом ск.589."
+    },
+    {
+      "id": "v215-zuev-gavriil-birth1838",
+      "kind": "archive",
+      "title": "ГАИО50/3/521 ск.405 — Гавриил Зуев, 1838",
+      "url": "https://ya.ru/archive/catalog/88464464-cb3c-435e-9bb0-840935f8f57e/405",
+      "note": "26.03.1838 ст.ст. = 07.04 н.ст., крещён26.03. Константин Софронов Зуев и законная жена Дария Федотова. Восприемники Илья Софронов Зуев и Прасковья Софронова Литвинова; их родство с отцом не установлено."
+    },
+    {
+      "id": "v215-zuev-lukiya-marriage1843",
+      "kind": "archive",
+      "title": "ГАИО50/3/624 ск.259 №35 — Лукия Зуева и Пётр Корнилов, 1843",
+      "url": "https://ya.ru/archive/catalog/da99ff69-ab44-4070-9e74-d826e0d08285/259",
+      "note": "Манзурка, 11-е число 1843 (месяц не установлен). Девица Лукия Константинова, дочь крестьянина Константина Софронова Зуева,22 года; жених Пётр Гаврилов Корнилов19, крестьянин Аргунской деревни, первый брак."
+    },
+    {
+      "id": "v215-zuev-konstantin-death1857",
+      "kind": "archive",
+      "title": "ГАИО50/3/787 ск.295 №65 — Константин Софронов Зуев, смерть1857",
+      "url": "https://ya.ru/archive/catalog/6845e5d9-db08-4fd0-9244-916c5fd310e1/295",
+      "note": "Манзурская слобода, 1857, крестьянин Константин Софронов Зуев,65 лет, умер12-го, погребён14-го, «от старости». Месяц не подтверждён; год рождения около1792."
     }
   ]
 }
