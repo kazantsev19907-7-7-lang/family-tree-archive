@@ -1289,7 +1289,8 @@
         "parfenov-mikhail-ao-1972-059",
         "parfenov-mikhail-ao-1974-023",
         "parfenov-mikhail-ao-1975-026",
-        "parfenov-mikhail-ao-1988-079"
+        "parfenov-mikhail-ao-1988-079",
+        "family-parfenov-couple-portraits-20261231"
       ],
       "role": "Отец Анатолия",
       "facts": [
@@ -1489,8 +1490,17 @@
           "sourceUrl": "https://i.irklib.ru/s/HRONP/?I=%D0%90004940/1988/79",
           "caption": "В пункте сбора молока в деревне Куда, колхоз «Путь Ильича», механиком назван Михаил Егорович Парфенов; все пять сотрудников указаны ветеранами труда и пенсионерами. Снимок подписан именами других работников, не Михаила. Упоминание выделено цветом; исходная вырезка сохранена отдельно.",
           "kind": "scan"
+        },
+        {
+          "title": "Михаил Егорович Парфёнов — семейный портрет (справа)",
+          "src": "docs/parfenov-maria-mikhail-family-portraits-20261231.jpg",
+          "caption": "На одном снимке два отдельных портрета: слева Мария Егоровна Парфёнова (Латышева), справа Михаил Егорович Парфёнов. Личности указаны семьёй. Дата и место съёмки неизвестны.",
+          "kind": "portrait",
+          "crop": "family-parfenov-mikhail-new"
         }
-      ]
+      ],
+      "portraitSrc": "docs/parfenov-maria-mikhail-family-portraits-20261231.jpg",
+      "portraitTitle": "Михаил Егорович Парфёнов — семейный портрет (справа)"
     },
     {
       "id": "vgd-18",
@@ -1520,7 +1530,8 @@
         "parfenova-maria-ao-1973-decree",
         "parfenova-maria-vsp-1973-246",
         "parfenova-maria-ao-1978-126",
-        "parfenova-maria-ao-1979-007"
+        "parfenova-maria-ao-1979-007",
+        "family-parfenov-couple-portraits-20261231"
       ],
       "role": "Мать Анатолия",
       "death": "2010-е?",
@@ -1665,8 +1676,17 @@
           "sourceUrl": "https://i.irklib.ru/s/HRONP/?I=%D0%90004940/1973/113",
           "caption": "Крупная вырезка той же газетной публикации; Мария Егоровна, доярка колхоза «Путь Ильича», награждена орденом «Знак Почета». Упоминание выделено цветом; исходная вырезка сохранена отдельно.",
           "kind": "scan"
+        },
+        {
+          "title": "Мария Егоровна Парфёнова — семейный портрет (слева)",
+          "src": "docs/parfenov-maria-mikhail-family-portraits-20261231.jpg",
+          "caption": "На одном снимке два отдельных портрета: слева Мария Егоровна Парфёнова (Латышева), справа Михаил Егорович Парфёнов. Личности указаны семьёй. Дата и место съёмки неизвестны.",
+          "kind": "portrait",
+          "crop": "family-parfenova-maria-new"
         }
-      ]
+      ],
+      "portraitSrc": "docs/parfenov-maria-mikhail-family-portraits-20261231.jpg",
+      "portraitTitle": "Мария Егоровна Парфёнова — семейный портрет (слева)"
     },
     {
       "id": "vgd-19",
@@ -21407,7 +21427,8 @@
         "koplov-mts-r19-payroll-inventory",
         "family-irina-voice-transcripts-20261227",
         "family-irina-testimony-20261229-martyshenko",
-        "nikonov-mikhail-1979-election-newspaper"
+        "nikonov-mikhail-1979-election-newspaper",
+        "family-nikonov-mikhail-photo-20261231"
       ],
       "facts": [
         {
@@ -21519,8 +21540,17 @@
           "sourceUrl": "https://elpamayat.ru/1950-е-годы/",
           "caption": "Снимок выдержки открытой районной публикации (НЕ факсимиле архивного дела). Решение №237 от 29.04.1957; №157; ГАИО, Усть-Ордынский филиал, Р-64/1/143, л. 8–64. Вероятное тождество.",
           "kind": "scan"
+        },
+        {
+          "title": "Михаил Михайлович Никонов (дядя Коля) — семейная фотография",
+          "src": "docs/nikonov-mikhail-family-portrait-20261231.jpg",
+          "caption": "Личность указана семьёй. Дата и место съёмки неизвестны.",
+          "kind": "portrait",
+          "crop": "family-nikonov-mikhail-new"
         }
-      ]
+      ],
+      "portraitSrc": "docs/nikonov-mikhail-family-portrait-20261231.jpg",
+      "portraitTitle": "Михаил Михайлович Никонов (дядя Коля) — семейная фотография"
     },
     {
       "id": "valentina-nikonova-adoptive",
@@ -28667,7 +28697,8 @@
         "kartseva-ulyana-ao-1986",
         "kartseva-ulyana-vsibpr-1986",
         "family-mikhail-anisiya",
-        "family-parfenov-one-sister-name-conflict-20261230"
+        "family-parfenov-one-sister-name-conflict-20261230",
+        "family-kartseva-ulyana-photo-20261231"
       ],
       "facts": [
         {
@@ -28737,8 +28768,17 @@
           "sourceUrl": "https://i.irklib.ru/web/?LNG=&C21COM=2&I21DBN=HRONP_FULLTEXT&P21DBN=HRONP&Image_file_name=%5Cpdf%5Cj%5Cvsibpr%5C1986%5Cvsibpr%5F1986%5F066%2Epdf&Image_file_mfn=1597955&IMAGE_FILE_DOWNLOAD=1#page=3",
           "caption": "Переработанный очерк того же автора о Хомутово, повторное упоминание Ульяны Егоровны. Упоминание выделено цветом; исходная вырезка сохранена отдельно.",
           "kind": "scan"
+        },
+        {
+          "title": "Ульяна Егоровна Карцева (Анисия Егоровна) — семейная фотография",
+          "src": "docs/kartseva-ulyana-anisia-family-group-20261231.jpg",
+          "caption": "На переднем плане слева, сестра Михаила Егоровича Парфёнова; по семейной подписи Анисия Егоровна. Остальные люди не опознаны. Дата и место съёмки неизвестны.",
+          "kind": "portrait",
+          "crop": "family-kartseva-ulyana-new"
         }
-      ]
+      ],
+      "portraitSrc": "docs/kartseva-ulyana-anisia-family-group-20261231.jpg",
+      "portraitTitle": "Ульяна Егоровна Карцева (Анисия Егоровна) — семейная фотография"
     },
     {
       "id": "unknown-child-of-ulyana-kartseva",
@@ -74118,6 +74158,24 @@
       "kind": "family",
       "title": "Алексей Литвинов — семейный портрет",
       "note": "Алексей Литвинов. Личность указана семьёй. Дата и место съёмки не установлены."
+    },
+    {
+      "id": "family-nikonov-mikhail-photo-20261231",
+      "kind": "family",
+      "title": "Михаил Михайлович Никонов — семейная фотография",
+      "note": "Семья подписала снимок: Михаил Михайлович Никонов (дядя Коля). Дата и место съёмки неизвестны."
+    },
+    {
+      "id": "family-kartseva-ulyana-photo-20261231",
+      "kind": "family",
+      "title": "Ульяна (Анисия) Егоровна Карцева — семейная фотография",
+      "note": "По семейной подписи на переднем плане слева Анисия Егоровна — сестра Михаила Егоровича Парфёнова. В существующей карточке её имя по газете Ульяна; все варианты сохранены. Остальные люди не опознаны."
+    },
+    {
+      "id": "family-parfenov-couple-portraits-20261231",
+      "kind": "family",
+      "title": "Мария и Михаил Парфёновы — семейные портреты",
+      "note": "Слева Мария Егоровна Парфёнова (Латышева), справа Михаил Егорович Парфёнов — по семейной подписи. Два портрета сфотографированы вместе. Дата и место съёмки неизвестны."
     }
   ]
 }
