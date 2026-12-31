@@ -28814,7 +28814,13 @@
         "v205-manzurka-1861-marfa",
         "v217-zuev-maria-birth1869",
         "v217-zuev-lyubov-birth1878",
-        "v217-zuev-iosif-birth1880"
+        "v217-zuev-iosif-birth1880",
+        "v218-zuev-natalya-birth1872",
+        "v218-zuev-ilya-birth1875",
+        "v218-zuev-vasiliy-birth1876",
+        "v218-zuev-ioann-birth1877",
+        "v218-zuev-ilya-birth1883",
+        "v218-zuev-vasiliy-birth1884"
       ],
       "facts": [
         {
@@ -28849,6 +28855,24 @@
             "v217-zuev-lyubov-birth1878",
             "v217-zuev-iosif-birth1880"
           ]
+        },
+        {
+          "label": "Ещё четверо детей по метрическим книгам 1872–1877",
+          "value": "Наталья26.09.1872, Илья22.07.1875, Василий12.09.1876, Иоанн28.09.1877 н.ст. Родителями названы Василий Кириков/Кириаков и Матрона Яковлева. Новые одноимённые записи 1883 и1884 называют отца Кирилов, тождество пары не доказано, отдельные архивные записи.",
+          "evidence": [
+            "v218-zuev-natalya-birth1872",
+            "v218-zuev-ilya-birth1875",
+            "v218-zuev-vasiliy-birth1876",
+            "v218-zuev-ioann-birth1877"
+          ]
+        },
+        {
+          "label": "Кандидатные рождения 1883–1884",
+          "value": "В 1883 и1884 записаны Илья и Василий у Василия Кирилова и Матроны Яковлевой. Не соединять с данной парой и не отождествлять с детьми1875 и1876 без независимого документа.",
+          "evidence": [
+            "v218-zuev-ilya-birth1883",
+            "v218-zuev-vasiliy-birth1884"
+          ]
         }
       ]
     },
@@ -28869,7 +28893,13 @@
         "kornilov-petr-birth1842-candidate-date",
         "v217-zuev-maria-birth1869",
         "v217-zuev-lyubov-birth1878",
-        "v217-zuev-iosif-birth1880"
+        "v217-zuev-iosif-birth1880",
+        "v218-zuev-natalya-birth1872",
+        "v218-zuev-ilya-birth1875",
+        "v218-zuev-vasiliy-birth1876",
+        "v218-zuev-ioann-birth1877",
+        "v218-zuev-ilya-birth1883",
+        "v218-zuev-vasiliy-birth1884"
       ],
       "facts": [
         {
@@ -28896,6 +28926,24 @@
             "v217-zuev-maria-birth1869",
             "v217-zuev-lyubov-birth1878",
             "v217-zuev-iosif-birth1880"
+          ]
+        },
+        {
+          "label": "Ещё четверо детей по метрическим книгам 1872–1877",
+          "value": "Наталья26.09.1872, Илья22.07.1875, Василий12.09.1876, Иоанн28.09.1877 н.ст. Родителями названы Василий Кириков/Кириаков и Матрона Яковлева. Новые одноимённые записи 1883 и1884 называют отца Кирилов, тождество пары не доказано, отдельные архивные записи.",
+          "evidence": [
+            "v218-zuev-natalya-birth1872",
+            "v218-zuev-ilya-birth1875",
+            "v218-zuev-vasiliy-birth1876",
+            "v218-zuev-ioann-birth1877"
+          ]
+        },
+        {
+          "label": "Кандидатные рождения 1883–1884",
+          "value": "В 1883 и1884 записаны Илья и Василий у Василия Кирилова и Матроны Яковлевой. Не соединять с данной парой и не отождествлять с детьми1875 и1876 без независимого документа.",
+          "evidence": [
+            "v218-zuev-ilya-birth1883",
+            "v218-zuev-vasiliy-birth1884"
           ]
         }
       ]
@@ -45089,6 +45137,279 @@
           ]
         }
       ]
+    },
+    {
+      "id": "v218-manzura-zuev-sofron",
+      "name": "Софрон Зуев",
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Крестьянин, отец Пераскевы по метрической записи Манзурки1802; в 1821 Прасковья снова указана дочерью Софрона. Одноимённый супруг Ксении назван в1798, соответствие семьи вероятно; отчество Софрона неизвестно. Родство с Константином Софроновым, Ильёй Софроновым и Кириком не доказано.",
+      "evidence": [
+        "v218-zuev-praskovya-birth1802",
+        "v218-zuev-praskovya-godmother1821",
+        "v218-zuev-ksenia-wife1798"
+      ],
+      "researchGroup": "historical_manzura_zuev_sofron_family",
+      "aliases": [
+        "Сафрон Зуев"
+      ]
+    },
+    {
+      "id": "v218-manzura-zueva-ksenia",
+      "name": "Ксения Зуева",
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Приведена в записи1798 как жена крестьянина Софрона Зуева и восприемница Ефимии. Совпадение с Софроном, отцом Прасковьи1802, вероятно по месту и окружению. Девичья фамилия, точные даты и материнство детей не установлены.",
+      "evidence": [
+        "v218-zuev-ksenia-wife1798"
+      ],
+      "researchGroup": "historical_manzura_zuev_sofron_family"
+    },
+    {
+      "id": "v218-manzura-zueva-praskovya-sofronovna-1802",
+      "name": "Прасковья Софроновна Зуева",
+      "role": "Манзурка · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родилась18.10.1802 ст.ст. в Манзурской Введенской церкви, дочь Софрона Зуева. В1821 девица Прасковья, дочь Софрона, названа восприемницей Алексея Седых; это сильное совпадение с актом1802. Мать не названа. Не отождествлять с Прасковьей Литвиновой1838 без брачного или иного прямого акта.",
+      "evidence": [
+        "v218-zuev-praskovya-birth1802",
+        "v218-zuev-praskovya-godmother1821"
+      ],
+      "researchGroup": "historical_manzura_zuev_sofron_family",
+      "aliases": [
+        "Параскева Софроновна Зуева",
+        "Пераскева Софронова Зуева"
+      ],
+      "birth": "30.10.1802"
+    },
+    {
+      "id": "v218-manzura-zueva-natalya-vasilievna-1872",
+      "name": "Наталья Васильевна Зуева",
+      "birth": "26.09.1872",
+      "branch": "maternal",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Сестра Александра Васильевича Зуева",
+      "bio": "14.09.1872 ст.ст. =26.09 н.ст., крещена15.09. Манзурская слобода; Василий Кириаков Зуев и Матрёна Яковлева. Восприемники Григорий Зуев и Евдокия Васильева Зуева; родство не установлено. Месяц по последовательности листов562–565.",
+      "evidence": [
+        "v218-zuev-natalya-birth1872",
+        "zuev-vasily-kiriakov-marriage-1867"
+      ],
+      "facts": [
+        {
+          "label": "Первичная метрическая запись рождения",
+          "value": "14.09.1872 ст.ст. =26.09 н.ст., крещена15.09. Манзурская слобода; Василий Кириаков Зуев и Матрёна Яковлева. Восприемники Григорий Зуев и Евдокия Васильева Зуева; родство не установлено. Месяц по последовательности листов562–565.",
+          "evidence": [
+            "v218-zuev-natalya-birth1872"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v218-manzura-zuev-ilya-vasilievich-1875",
+      "name": "Илья Васильевич Зуев",
+      "birth": "22.07.1875",
+      "branch": "maternal",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Брат Александра Васильевича Зуева",
+      "bio": "10.07.1875 ст.ст. =22.07 н.ст., крещён13.07. Манзурская слобода; Василий Кириков Зуев и Матрёна Яковлева. Восприемники Григорий Кириков Зуев и Фёкла Кирикова Зуева, степень родства не названа. Не отождествлять с Ильёй1883 без документа.",
+      "evidence": [
+        "v218-zuev-ilya-birth1875",
+        "zuev-vasily-kiriakov-marriage-1867"
+      ],
+      "facts": [
+        {
+          "label": "Первичная метрическая запись рождения",
+          "value": "10.07.1875 ст.ст. =22.07 н.ст., крещён13.07. Манзурская слобода; Василий Кириков Зуев и Матрёна Яковлева. Восприемники Григорий Кириков Зуев и Фёкла Кирикова Зуева, степень родства не названа. Не отождествлять с Ильёй1883 без документа.",
+          "evidence": [
+            "v218-zuev-ilya-birth1875"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v218-manzura-zuev-vasiliy-vasilievich-1876",
+      "name": "Василий Васильевич Зуев",
+      "birth": "12.09.1876",
+      "branch": "maternal",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Брат Александра Васильевича Зуева",
+      "bio": "31.08.1876 ст.ст. =12.09 н.ст., крещён02.09. Манзурская слобода; Василий Кириков Зуев и Матрона Яковлева. Восприемники Иван Иванов Воробьёв из Полосковского участка и Фёкла Кирикова Зуева; степень родства не названа. Не отождествлять с Василием1884 без документа.",
+      "evidence": [
+        "v218-zuev-vasiliy-birth1876",
+        "zuev-vasily-kiriakov-marriage-1867"
+      ],
+      "facts": [
+        {
+          "label": "Первичная метрическая запись рождения",
+          "value": "31.08.1876 ст.ст. =12.09 н.ст., крещён02.09. Манзурская слобода; Василий Кириков Зуев и Матрона Яковлева. Восприемники Иван Иванов Воробьёв из Полосковского участка и Фёкла Кирикова Зуева; степень родства не названа. Не отождествлять с Василием1884 без документа.",
+          "evidence": [
+            "v218-zuev-vasiliy-birth1876"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v218-manzura-zuev-ioann-vasilievich-1877",
+      "name": "Иоанн Васильевич Зуев",
+      "birth": "28.09.1877",
+      "branch": "maternal",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Брат Александра Васильевича Зуева",
+      "bio": "16.09.1877 ст.ст. =28.09 н.ст., крещён18.09. Манзурская слобода; Василий Кириаков Зуев и Матрёна Яковлева. Восприемники Григорий Кириаков и Евгения Константинова Зуева.",
+      "evidence": [
+        "v218-zuev-ioann-birth1877",
+        "zuev-vasily-kiriakov-marriage-1867"
+      ],
+      "facts": [
+        {
+          "label": "Первичная метрическая запись рождения",
+          "value": "16.09.1877 ст.ст. =28.09 н.ст., крещён18.09. Манзурская слобода; Василий Кириаков Зуев и Матрёна Яковлева. Восприемники Григорий Кириаков и Евгения Константинова Зуева.",
+          "evidence": [
+            "v218-zuev-ioann-birth1877"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v218-manzura-zuev-ilya-vasilievich-1883-candidate",
+      "name": "Илья Васильевич Зуев",
+      "birth": "31.07.1883",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Манзурка · отдельная архивная запись, тождество семьи проверяется",
+      "bio": "19.07.1883 ст.ст. =31.07 н.ст., крещён21.07. Манзурка; родители Василий Кирилов Зуев и законная жена Матрона Яковлева. Восприемники Назарий Тимофеев Рогалев и Агриппина Аггеева Рогалева. Отчество отца в записи Кирилов, не Кириков. Совпадение с родительской парой1875 вероятно, но не доказано, одноимённый ребёнок1875 отдельный.",
+      "evidence": [
+        "v218-zuev-ilya-birth1883"
+      ],
+      "facts": [
+        {
+          "label": "Первичная метрическая запись рождения",
+          "value": "19.07.1883 ст.ст. =31.07 н.ст., крещён21.07. Манзурка; родители Василий Кирилов Зуев и законная жена Матрона Яковлева. Восприемники Назарий Тимофеев Рогалев и Агриппина Аггеева Рогалева. Отчество отца в записи Кирилов, не Кириков. Совпадение с родительской парой1875 вероятно, но не доказано, одноимённый ребёнок1875 отдельный.",
+          "evidence": [
+            "v218-zuev-ilya-birth1883"
+          ]
+        }
+      ],
+      "researchGroup": "historical_manzura_zuev_kirilov_1883_1884"
+    },
+    {
+      "id": "v218-manzura-zuev-vasiliy-vasilievich-1884-candidate",
+      "name": "Василий Васильевич Зуев",
+      "birth": "09.08.1884",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Манзурка · отдельная архивная запись, тождество семьи проверяется",
+      "bio": "28.07.1884 ст.ст. =09.08 н.ст., крещён31.07. Манзурка; родители Василий Кирилов Зуев и законная жена Матрона Яковлева, восприемники Назарий Тимофеев Рогалев и Агриппина Аггеева Рогалева. Отчество отца Кирилов; иной акт рождения, не объединять с Василием1876. Тождество семьи с Василием Кириаковичем пока не доказано.",
+      "evidence": [
+        "v218-zuev-vasiliy-birth1884"
+      ],
+      "facts": [
+        {
+          "label": "Первичная метрическая запись рождения",
+          "value": "28.07.1884 ст.ст. =09.08 н.ст., крещён31.07. Манзурка; родители Василий Кирилов Зуев и законная жена Матрона Яковлева, восприемники Назарий Тимофеев Рогалев и Агриппина Аггеева Рогалева. Отчество отца Кирилов; иной акт рождения, не объединять с Василием1876. Тождество семьи с Василием Кириаковичем пока не доказано.",
+          "evidence": [
+            "v218-zuev-vasiliy-birth1884"
+          ]
+        }
+      ],
+      "researchGroup": "historical_manzura_zuev_kirilov_1883_1884"
+    },
+    {
+      "id": "v218-kuda-khlyzov-semen-fedorovich",
+      "name": "Семён Фёдорович Хлызов",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Крестьянин Кудинского села, законный супруг Марии Адамовны, отец Константина1850, Михаила1856 и Анны1857. Точные даты жизни и брак неизвестны. Отцовство Афанасия Семёновича Хлызова около1854 не доказано.",
+      "evidence": [
+        "v218-khlyzov-konstantin-birth1850",
+        "v218-khlyzov-mikhail-birth1856",
+        "v218-khlyzova-anna-birth1857",
+        "v218-khlyzov-mikhail-death1856",
+        "v218-khlyzova-anna-death1857"
+      ],
+      "researchGroup": "historical_kuda_khlyzov_semen_mariya_family",
+      "aliases": [
+        "Симеон Фёдорович Хлызов"
+      ]
+    },
+    {
+      "id": "v218-kuda-khlyzova-mariya-adamovna",
+      "name": "Мария Адамовна Хлызова",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Законная жена Семёна Фёдорова Хлызова в трёх метриках1850–1857, мать Константина, Михаила и Анны. Девичья фамилия и даты жизни неизвестны.",
+      "evidence": [
+        "v218-khlyzov-konstantin-birth1850",
+        "v218-khlyzov-mikhail-birth1856",
+        "v218-khlyzova-anna-birth1857"
+      ],
+      "researchGroup": "historical_kuda_khlyzov_semen_mariya_family",
+      "aliases": [
+        "Марья Адамова Хлызова"
+      ]
+    },
+    {
+      "id": "v218-kuda-khlyzov-konstantin-semenovich-1850",
+      "name": "Константин Семёнович Хлызов",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родился18.05.1850 ст.ст., крещён21.05, Куда. Родители Семён Фёдоров и Мария Адамова. Дальнейшая судьба неизвестна.",
+      "evidence": [
+        "v218-khlyzov-konstantin-birth1850"
+      ],
+      "researchGroup": "historical_kuda_khlyzov_semen_mariya_family",
+      "birth": "30.05.1850"
+    },
+    {
+      "id": "v218-kuda-khlyzov-mikhail-semenovich-1856",
+      "name": "Михаил Семёнович Хлызов",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родился29.05.1856 ст.ст., крещён01.06, Куда, сын Семёна Фёдорова и Марии Адамовой. Сильное совпадение с записью смерти22.09.1856 ст.ст. в младенчестве по отцу, месту и возрасту.",
+      "evidence": [
+        "v218-khlyzov-mikhail-birth1856",
+        "v218-khlyzov-mikhail-death1856"
+      ],
+      "researchGroup": "historical_kuda_khlyzov_semen_mariya_family",
+      "death": "04.10.1856",
+      "birth": "10.06.1856"
+    },
+    {
+      "id": "v218-kuda-khlyzova-anna-semenovna-1857",
+      "name": "Анна Семёновна Хлызова",
+      "role": "Куда · отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родилась25.07.1857 ст.ст., крещена28.07, Куда. Дочь Семёна Фёдорова и Марии Адамовой. Умерла в августе1857 по старому стилю,2½ недели; точный день не установлен.",
+      "evidence": [
+        "v218-khlyzova-anna-birth1857",
+        "v218-khlyzova-anna-death1857"
+      ],
+      "researchGroup": "historical_kuda_khlyzov_semen_mariya_family",
+      "death": "08.1857",
+      "dateNote": "Смерть: август1857 ст.ст.; точный день в оригинале неразборчив, дата в новом стиле не установлена.",
+      "birth": "06.08.1857"
     }
   ],
   "relationships": [
@@ -69489,6 +69810,230 @@
       ],
       "label": "По первичной метрической записи рождения.",
       "visualDash": false
+    },
+    {
+      "from": "v218-manzura-zuev-sofron",
+      "to": "v218-manzura-zueva-praskovya-sofronovna-1802",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v218-zuev-praskovya-birth1802",
+        "v218-zuev-praskovya-godmother1821"
+      ],
+      "label": "Отец назван в двух метрических актах.",
+      "visualDash": false
+    },
+    {
+      "from": "v218-manzura-zuev-sofron",
+      "to": "v218-manzura-zueva-ksenia",
+      "type": "spouse",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "origin": "archive_record",
+      "evidence": [
+        "v218-zuev-ksenia-wife1798"
+      ],
+      "label": "Ксения названа женой Софрона в 1798; тождество этого Софрона с отцом Прасковьи1802 вероятно, не доказано.",
+      "visualDash": true
+    },
+    {
+      "from": "zuev-vasily-kiriakovich-1845",
+      "to": "v218-manzura-zueva-natalya-vasilievna-1872",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v218-zuev-natalya-birth1872"
+      ],
+      "label": "По первичной метрической записи рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "zueva-matrona-yakovlevna-kornilova-1847",
+      "to": "v218-manzura-zueva-natalya-vasilievna-1872",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v218-zuev-natalya-birth1872"
+      ],
+      "label": "По первичной метрической записи рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "zuev-vasily-kiriakovich-1845",
+      "to": "v218-manzura-zuev-ilya-vasilievich-1875",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v218-zuev-ilya-birth1875"
+      ],
+      "label": "По первичной метрической записи рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "zueva-matrona-yakovlevna-kornilova-1847",
+      "to": "v218-manzura-zuev-ilya-vasilievich-1875",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v218-zuev-ilya-birth1875"
+      ],
+      "label": "По первичной метрической записи рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "zuev-vasily-kiriakovich-1845",
+      "to": "v218-manzura-zuev-vasiliy-vasilievich-1876",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v218-zuev-vasiliy-birth1876"
+      ],
+      "label": "По первичной метрической записи рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "zueva-matrona-yakovlevna-kornilova-1847",
+      "to": "v218-manzura-zuev-vasiliy-vasilievich-1876",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v218-zuev-vasiliy-birth1876"
+      ],
+      "label": "По первичной метрической записи рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "zuev-vasily-kiriakovich-1845",
+      "to": "v218-manzura-zuev-ioann-vasilievich-1877",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v218-zuev-ioann-birth1877"
+      ],
+      "label": "По первичной метрической записи рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "zueva-matrona-yakovlevna-kornilova-1847",
+      "to": "v218-manzura-zuev-ioann-vasilievich-1877",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v218-zuev-ioann-birth1877"
+      ],
+      "label": "По первичной метрической записи рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "v218-kuda-khlyzov-semen-fedorovich",
+      "to": "v218-kuda-khlyzova-mariya-adamovna",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v218-khlyzov-konstantin-birth1850",
+        "v218-khlyzov-mikhail-birth1856",
+        "v218-khlyzova-anna-birth1857"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v218-kuda-khlyzov-semen-fedorovich",
+      "to": "v218-kuda-khlyzov-konstantin-semenovich-1850",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v218-khlyzov-konstantin-birth1850"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v218-kuda-khlyzova-mariya-adamovna",
+      "to": "v218-kuda-khlyzov-konstantin-semenovich-1850",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v218-khlyzov-konstantin-birth1850"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v218-kuda-khlyzov-semen-fedorovich",
+      "to": "v218-kuda-khlyzov-mikhail-semenovich-1856",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v218-khlyzov-mikhail-birth1856"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v218-kuda-khlyzova-mariya-adamovna",
+      "to": "v218-kuda-khlyzov-mikhail-semenovich-1856",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v218-khlyzov-mikhail-birth1856"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v218-kuda-khlyzov-semen-fedorovich",
+      "to": "v218-kuda-khlyzova-anna-semenovna-1857",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v218-khlyzova-anna-birth1857"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v218-kuda-khlyzova-mariya-adamovna",
+      "to": "v218-kuda-khlyzova-anna-semenovna-1857",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v218-khlyzova-anna-birth1857"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -80738,6 +81283,104 @@
       "title": "ГАИО50/9/488 ск.19 №27 — Иосиф Зуев, 1880",
       "url": "https://ya.ru/archive/catalog/002bb8f7-ea61-45d2-b6c8-574890ede5a6/19",
       "note": "01.04.1880 ст.ст. =13.04 н.ст., крещён03.04 ст.ст. Манзурская слобода, Василий Кириаков Зуев и законная жена Матрона Яковлева. Восприемники Иустин Андреев Андреев из Аргунской и Евдокия Евстафиева; родство не установлено. Год1880 подтверждён титулом ск.3, обложка1880–1881, OCR1870 ошибочно."
+    },
+    {
+      "id": "v218-zuev-praskovya-birth1802",
+      "kind": "archive",
+      "title": "ГАИО50/3/231 ск.10 №41 — дочь Софрона Зуева Пераскева, 1802",
+      "url": "https://ya.ru/archive/catalog/ceb636c9-1190-40eb-bf56-dfc8e01dff4a/10",
+      "note": "Манзурская Введенская церковь. 18.10.1802 ст.ст. = 30.10 н.ст., женская запись41. У крестьянина Софрона Зуева родилась дочь Пераскева. Мать не названа, отчество отца не указано. Восприемники Прохор Огнев и жена смотрителя Ивана Налётова Татьяна (фамилия предварительно)."
+    },
+    {
+      "id": "v218-zuev-praskovya-godmother1821",
+      "kind": "archive",
+      "title": "ГАИО50/3/363 ск.581 — Прасковья, дочь Софрона Зуева, 1821",
+      "url": "https://ya.ru/archive/catalog/a1523f96-c231-4e4a-b3d0-8be472538c52/581",
+      "note": "Апрель1821, точная дата не подтверждена. При рождении Алексея у Петра Михайлова Седых восприемники Иван Григорьев Седых и «крестьянина Софрона Зуева дочь девица параскева». Это сильное повторное совпадение с рождением1802, отсутствие брака на момент записи. Тождество с восприемницей Прасковьей Софроновой Литвиновой1838 пока не доказано."
+    },
+    {
+      "id": "v218-zuev-ksenia-wife1798",
+      "kind": "archive",
+      "title": "ГАИО50/3/223 ск.175 — Ксения, жена Софрона Зуева, 1798",
+      "url": "https://ya.ru/archive/catalog/7c44b974-353e-4e45-a75f-8d5626963166/175",
+      "note": "1798, точная дата не проверена. При рождении Ефимии у крестьянина Семена Ал(ы)зина восприемница записана «крестьянина софрона зуева жена Ѯенія», восприемник Захар Ощепков. Привязка к манзурскому Софрону из поздних актов вероятна по окружению, но не установлена независимо. Не доказано материнство Прасковьи, Константина или Ильи."
+    },
+    {
+      "id": "v218-zuev-natalya-birth1872",
+      "kind": "archive",
+      "title": "ГАИО50/3/982 ск.565 №81 — Наталья Зуева, 1872",
+      "url": "https://ya.ru/archive/catalog/526aa8a6-5963-402a-9212-02a158c85281/565",
+      "note": "14.09.1872 ст.ст. =26.09 н.ст., крещена15.09. Манзурская слобода; Василий Кириаков Зуев и Матрёна Яковлева. Восприемники Григорий Зуев и Евдокия Васильева Зуева; родство не установлено. Месяц по последовательности листов562–565."
+    },
+    {
+      "id": "v218-zuev-ilya-birth1875",
+      "kind": "archive",
+      "title": "ГАИО50/9/486 ск.153 №70 — Илья Зуев, 1875",
+      "url": "https://ya.ru/archive/catalog/a1ebb125-e786-4c88-9762-cb82e5d6120c/153",
+      "note": "10.07.1875 ст.ст. =22.07 н.ст., крещён13.07. Манзурская слобода; Василий Кириков Зуев и Матрёна Яковлева. Восприемники Григорий Кириков Зуев и Фёкла Кирикова Зуева, степень родства не названа. Не отождествлять с Ильёй1883 без документа."
+    },
+    {
+      "id": "v218-zuev-vasiliy-birth1876",
+      "kind": "archive",
+      "title": "ГАИО50/9/486 ск.253 №75 — Василий Зуев, 1876",
+      "url": "https://ya.ru/archive/catalog/a1ebb125-e786-4c88-9762-cb82e5d6120c/253",
+      "note": "31.08.1876 ст.ст. =12.09 н.ст., крещён02.09. Манзурская слобода; Василий Кириков Зуев и Матрона Яковлева. Восприемники Иван Иванов Воробьёв из Полосковского участка и Фёкла Кирикова Зуева; степень родства не названа. Не отождествлять с Василием1884 без документа."
+    },
+    {
+      "id": "v218-zuev-ioann-birth1877",
+      "kind": "archive",
+      "title": "ГАИО50/9/487 ск.60 №83 — Иоанн Зуев, 1877",
+      "url": "https://ya.ru/archive/catalog/8897f2ef-e766-4e30-b898-b2cfe803602a/60",
+      "note": "16.09.1877 ст.ст. =28.09 н.ст., крещён18.09. Манзурская слобода; Василий Кириаков Зуев и Матрёна Яковлева. Восприемники Григорий Кириаков и Евгения Константинова Зуева."
+    },
+    {
+      "id": "v218-zuev-ilya-birth1883",
+      "kind": "archive",
+      "title": "ГАИО50/9/490 ск.48 №70 — Илья Зуев, 1883",
+      "url": "https://ya.ru/archive/catalog/1c30f437-4e1f-4dd8-80a7-d6556b951f5a/48",
+      "note": "19.07.1883 ст.ст. =31.07 н.ст., крещён21.07. Манзурка; родители Василий Кирилов Зуев и законная жена Матрона Яковлева. Восприемники Назарий Тимофеев Рогалев и Агриппина Аггеева Рогалева. Отчество отца в записи Кирилов, не Кириков. Совпадение с родительской парой1875 вероятно, но не доказано, одноимённый ребёнок1875 отдельный."
+    },
+    {
+      "id": "v218-zuev-vasiliy-birth1884",
+      "kind": "archive",
+      "title": "ГАИО50/9/490 ск.212 №89 — Василий Зуев, 1884",
+      "url": "https://ya.ru/archive/catalog/1c30f437-4e1f-4dd8-80a7-d6556b951f5a/212",
+      "note": "28.07.1884 ст.ст. =09.08 н.ст., крещён31.07. Манзурка; родители Василий Кирилов Зуев и законная жена Матрона Яковлева, восприемники Назарий Тимофеев Рогалев и Агриппина Аггеева Рогалева. Отчество отца Кирилов; иной акт рождения, не объединять с Василием1876. Тождество семьи с Василием Кириаковичем пока не доказано."
+    },
+    {
+      "id": "v218-khlyzov-konstantin-birth1850",
+      "kind": "archive",
+      "title": "ГАИО50/3/694 ск.21 л.40 №47 — Константин Хлызов, 1850",
+      "url": "https://ya.ru/archive/catalog/d92ab4f6-9d89-4a59-b8ee-00ae6f1f586e/21",
+      "note": "18.05.1850 ст.ст. =30.05 н.ст., крещён21.05 =02.06. Кудинская слобода, Семён Фёдоров Хлызов и законная жена Марья Адамова, православные. Месяц по ск.20. Восприемники Афанасий Александров Ощерин и девица Феодосия, дочь Фёдора Хлызова; родство с отцом не доказано."
+    },
+    {
+      "id": "v218-khlyzov-mikhail-birth1856",
+      "kind": "archive",
+      "title": "ГАИО50/3/768 ск.717 л.702 №39 — Михаил Хлызов, рождение1856",
+      "url": "https://ya.ru/archive/catalog/370a9fe5-d040-4a01-9e91-2fb8b593df6b/717",
+      "note": "29.05.1856 ст.ст. =10.06 н.ст., крещён01.06 =13.06. Кудинское село, Семён Фёдоров Хлызов и законная жена Мария Адамова. Восприемники Фёдор Петров Рукавишников и Татьяна, дочь Стефана Волынкина."
+    },
+    {
+      "id": "v218-khlyzov-mikhail-death1856",
+      "kind": "archive",
+      "title": "ГАИО50/3/768 ск.789 №53 — Михаил Хлызов, смерть1856",
+      "url": "https://ya.ru/archive/catalog/370a9fe5-d040-4a01-9e91-2fb8b593df6b/789",
+      "note": "22.09.1856 ст.ст. =04.10 н.ст., погребён24.09 =06.10. Кудинского крестьянина Семена Хлызова сын Михаил, возраст несколько месяцев (цифра не вполне разборчива); от младенческой. Имя/отец/село/возраст соответствуют метрике рождения мая1856."
+    },
+    {
+      "id": "v218-khlyzova-anna-birth1857",
+      "kind": "archive",
+      "title": "ГАИО50/3/790 ск.23 л.22 №58 — Анна Хлызова, рождение1857",
+      "url": "https://ya.ru/archive/catalog/32a0caee-dc38-4608-a10e-a27c5965d28f/23",
+      "note": "25.07.1857 ст.ст. =06.08 н.ст., крещена28.07 =09.08. Куда, Семён Фёдоров Хлызов и законная жена Мария Адамова. Месяц по наступающему заголовку августа. Восприемники Фёдор Яковлев Бегинин (предварительное чтение) и Пелагия Адамова, жена Александра Безъязыкова; сестринство с Марией не установлено."
+    },
+    {
+      "id": "v218-khlyzova-anna-death1857",
+      "kind": "archive",
+      "title": "ГАИО50/3/790 ск.63 №47 — Анна Хлызова, смерть1857",
+      "url": "https://ya.ru/archive/catalog/32a0caee-dc38-4608-a10e-a27c5965d28f/63",
+      "note": "Август1857, точный день не установлен (повторительные штрихи неясны), Кудинского крестьянина Семена Федорова Хлызова дочь младенец Анна,2½ недели, от младенческой. Месяц подтверждён заголовком предыдущего ск.62. Имя, полное имя отца и возраст соответствуют рождению июля1857."
     }
   ]
 }
