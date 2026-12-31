@@ -720,7 +720,7 @@
     if(keys.includes("lushnikovo")&&g.nodes.some(p=>p.researchGroup==="historical_lushnikovo"))return "lushnikovo";
     return keys.length?"multi_"+keys.sort().join("_"):"other";
   }
-  const V202_ARCHIVE_TITLES={talmen_r677_анисимовский:"Анисимовский сельсовет · ГААК Р-677",talmen_r677_загайновский:"Загайновский сельсовет · ГААК Р-677",talmen_r677_казанцевский:"Казанцевский сельсовет · ГААК Р-677","talmen_r677_ново-троицкий":"Ново-Троицкий сельсовет · ГААК Р-677",talmen_r677_тальменский_район:"Тальменский район · ГААК Р-677",kalman_1917:"Калманское · перепись 1917",okulovo_1917:"Окуловское · перепись 1917",barnaul_udartsov_1849:"Барнаул · Ударцовы, 1849"};
+  const V202_ARCHIVE_TITLES={kopylovo_avraam_family:"Копыловское · семья Авраамия",kopylov_prokopiy_1915:"Копыловы · семья Прокопия, 1915",kopylovo_grigory_1900_record:"Копыловское · Григорий, отдельная запись 1900",kopylovo_afanasiy_1901_record:"Копыловское · Афанасий, отдельная запись 1901",talmen_r677_анисимовский:"Анисимовский сельсовет · ГААК Р-677",talmen_r677_загайновский:"Загайновский сельсовет · ГААК Р-677",talmen_r677_казанцевский:"Казанцевский сельсовет · ГААК Р-677","talmen_r677_ново-троицкий":"Ново-Троицкий сельсовет · ГААК Р-677",talmen_r677_тальменский_район:"Тальменский район · ГААК Р-677",kalman_1917:"Калманское · перепись 1917",okulovo_1917:"Окуловское · перепись 1917",barnaul_udartsov_1849:"Барнаул · Ударцовы, 1849"};
   function archivePlaceTitle(key){
     if(key==="lushnikovo")return "Лушниково";
     if(Object.hasOwn(V202_ARCHIVE_TITLES,key))return V202_ARCHIVE_TITLES[key];

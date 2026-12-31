@@ -28544,7 +28544,8 @@
         "zuev-vasily-birth1844",
         "family-zuev-gulyaev-parents-20261228",
         "zuev-mikhail-konstantinov-marriage1854-research",
-        "zuev-gavriil-konstantinov-marriage1861-research"
+        "zuev-gavriil-konstantinov-marriage1861-research",
+        "v205-manzurka-1861-marfa"
       ],
       "facts": [
         {
@@ -28562,6 +28563,13 @@
             "zuev-vasily-kiriakov-marriage-1867",
             "zuev-mikhail-konstantinov-marriage1854-research",
             "zuev-gavriil-konstantinov-marriage1861-research"
+          ]
+        },
+        {
+          "label": "Восприемник с совпадающим именем",
+          "value": "В метрике рождения Марфы Зуевой 1861 указан Василий Кирилов Зуев из Манзурского. Совпадает с именем и местом известного сына; дополнительное подтверждение варианта Кирик/Кирилл. Само по себе крёстное родство не устанавливает биологическое.",
+          "evidence": [
+            "v205-manzurka-1861-marfa"
           ]
         }
       ]
@@ -28813,7 +28821,10 @@
         "zuev-vasily-birth1844",
         "zuev-kirik-anastasiya-marriage1842",
         "zuev-mikhail-konstantinov-marriage1854-research",
-        "zuev-gavriil-konstantinov-marriage1861-research"
+        "zuev-gavriil-konstantinov-marriage1861-research",
+        "v205-manzurka-1848-lavrenty",
+        "v205-manzurka-1855-ioann",
+        "v205-manzurka-1861-marfa"
       ],
       "birth": "ок. 1821",
       "facts": [
@@ -28832,7 +28843,31 @@
             "zuev-mikhail-konstantinov-marriage1854-research",
             "zuev-gavriil-konstantinov-marriage1861-research"
           ]
+        },
+        {
+          "label": "Рождение ребёнка",
+          "value": "Родился 9.09.1848 ст. ст., крещён 12.09; сын Кирика Константинова Зуева и Анастасии Ильиной.",
+          "evidence": [
+            "v205-manzurka-1848-lavrenty"
+          ]
+        },
+        {
+          "label": "Рождение ребёнка",
+          "value": "Мужская запись №50, родился 23-го, крещён 24-го, месяц неизвестен. Родители Кирилл Константинов Зуев и Анастасия Зуева; та же пара по селению и именам родителей.",
+          "evidence": [
+            "v205-manzurka-1855-ioann"
+          ]
+        },
+        {
+          "label": "Рождение ребёнка",
+          "value": "Родилась 1.09.1861 ст. ст., крещена 3.09; отец указан как Кирилл Константинов, мать Анастасия Ильина. Восприемник Василий Кирилов Зуев.",
+          "evidence": [
+            "v205-manzurka-1861-marfa"
+          ]
         }
+      ],
+      "aliases": [
+        "Кирилл Константинович Зуев"
       ]
     },
     {
@@ -28844,7 +28879,10 @@
       "bio": "В метрике рождения Василия 20 декабря 1844 года по старому стилю (1 января 1845 по новому) в Манзуре названа «Анастасия Ильина». Возраст 20 лет при браке 12.07.1842 ст. ст. Год рождения вычислен приблизительно.",
       "evidence": [
         "zuev-vasily-birth1844",
-        "zuev-kirik-anastasiya-marriage1842"
+        "zuev-kirik-anastasiya-marriage1842",
+        "v205-manzurka-1848-lavrenty",
+        "v205-manzurka-1855-ioann",
+        "v205-manzurka-1861-marfa"
       ],
       "birth": "ок. 1822",
       "facts": [
@@ -28860,6 +28898,27 @@
           "value": "Невеста названа дочерью крестьянина из поселенцов Ильи Матфеева. Его фамилия читается предварительно как Паблуцких, возможен вариант Павлуцких.",
           "evidence": [
             "zuev-kirik-anastasiya-marriage1842"
+          ]
+        },
+        {
+          "label": "Рождение ребёнка",
+          "value": "Родился 9.09.1848 ст. ст., крещён 12.09; сын Кирика Константинова Зуева и Анастасии Ильиной.",
+          "evidence": [
+            "v205-manzurka-1848-lavrenty"
+          ]
+        },
+        {
+          "label": "Рождение ребёнка",
+          "value": "Мужская запись №50, родился 23-го, крещён 24-го, месяц неизвестен. Родители Кирилл Константинов Зуев и Анастасия Зуева; та же пара по селению и именам родителей.",
+          "evidence": [
+            "v205-manzurka-1855-ioann"
+          ]
+        },
+        {
+          "label": "Рождение ребёнка",
+          "value": "Родилась 1.09.1861 ст. ст., крещена 3.09; отец указан как Кирилл Константинов, мать Анастасия Ильина. Восприемник Василий Кирилов Зуев.",
+          "evidence": [
+            "v205-manzurka-1861-marfa"
           ]
         }
       ],
@@ -41731,6 +41790,540 @@
       "evidence": [
         "family-litvinov-vladimir-sons-20261231",
         "family-litvinov-group-photo-20261231"
+      ]
+    },
+    {
+      "id": "v205-manzurka-zuev-lavrenty-1848",
+      "name": "Лаврентий Кирикович Зуев",
+      "role": "Ребёнок Кирика и Анастасии",
+      "branch": "maternal",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родился 9.09.1848 ст. ст., крещён 12.09; сын Кирика Константинова Зуева и Анастасии Ильиной.",
+      "evidence": [
+        "v205-manzurka-1848-lavrenty"
+      ],
+      "birth": "21.09.1848"
+    },
+    {
+      "id": "v205-manzurka-zuev-ioann-1855",
+      "name": "Иоанн Кириллович Зуев",
+      "role": "Ребёнок Кирика и Анастасии",
+      "branch": "maternal",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Мужская запись №50, родился 23-го, крещён 24-го, месяц неизвестен. Родители Кирилл Константинов Зуев и Анастасия Зуева; та же пара по селению и именам родителей.",
+      "evidence": [
+        "v205-manzurka-1855-ioann"
+      ],
+      "birth": "1855",
+      "aliases": [
+        "Иван Кириллович Зуев"
+      ]
+    },
+    {
+      "id": "v205-manzurka-zueva-marfa-1861",
+      "name": "Марфа Кирилловна Зуева",
+      "role": "Ребёнок Кирика и Анастасии",
+      "branch": "maternal",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родилась 1.09.1861 ст. ст., крещена 3.09; отец указан как Кирилл Константинов, мать Анастасия Ильина. Восприемник Василий Кирилов Зуев.",
+      "evidence": [
+        "v205-manzurka-1861-marfa"
+      ],
+      "birth": "13.09.1861"
+    },
+    {
+      "id": "v205-latysheva-anna-petrovna-1917",
+      "name": "Анна Петровна Латышева",
+      "role": "Самостоятельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Крестьянская девица Хомутовской волости, мать Анатолия. Родство с другими Латышевыми не установлено.",
+      "evidence": [
+        "v205-khomutovo-latyshev-1917-33"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_1917"
+    },
+    {
+      "id": "v205-latyshev-anatoliy-1917",
+      "name": "Анатолий Латышев",
+      "role": "Самостоятельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Род. 3.10 ст. ст. (16.10 н. ст.), кр. 25.11 ст. ст. Мать Анна Петрова, отец неизвестен; фамилия дана по матери, в записи только имя.",
+      "evidence": [
+        "v205-khomutovo-latyshev-1917-33"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_1917",
+      "birth": "16.10.1917"
+    },
+    {
+      "id": "v205-latyshev-ivan-petrovich-1917",
+      "name": "Иван Петрович Латышев",
+      "role": "Самостоятельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Крестьянин Хомутовской волости, восприемник Анатолия и подписавший запись. Биологическое родство не установлено.",
+      "evidence": [
+        "v205-khomutovo-latyshev-1917-33"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_1917"
+    },
+    {
+      "id": "v205-latyshev-petr-mikhailovich-1920",
+      "name": "Пётр Михайлович Латышев",
+      "role": "Самостоятельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Крестьянин Хомутовской деревни, муж Татьяны Никифоровны. Ни связь с Анной и Иваном Петровичами 1917, ни с семьёй Кирилла не установлена.",
+      "evidence": [
+        "v205-khomutovo-latyshev-1920-24"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_1920"
+    },
+    {
+      "id": "v205-latysheva-tatiana-nikiforovna-1920",
+      "name": "Татьяна Никифоровна Латышева",
+      "role": "Самостоятельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Законная жена Петра Михайловича, мать Марии; девичья фамилия неизвестна.",
+      "evidence": [
+        "v205-khomutovo-latyshev-1920-24"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_1920"
+    },
+    {
+      "id": "v205-latysheva-maria-petrovna-1920",
+      "name": "Мария Петровна Латышева",
+      "role": "Самостоятельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Р. 7.02.1920, кр. 9.02.1920, как записано. Родители Пётр Михайлович и Татьяна Никифоровна. Не Мария Егоровна.",
+      "evidence": [
+        "v205-khomutovo-latyshev-1920-24"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_1920",
+      "birth": "07.02.1920"
+    },
+    {
+      "id": "v205-latyshev-nikolai-dmitrievich-1920",
+      "name": "Николай Дмитриевич Латышев",
+      "role": "Самостоятельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Восприемник Марии Петровны; родственная связь не установлена.",
+      "evidence": [
+        "v205-khomutovo-latyshev-1920-24"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_1920"
+    },
+    {
+      "id": "v205-latysheva-vera-ivanovna-1920",
+      "name": "Вера Ивановна Латышева",
+      "role": "Самостоятельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Девица, восприемница Марии Петровны; родственная связь не установлена.",
+      "evidence": [
+        "v205-khomutovo-latyshev-1920-24"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_1920"
+    },
+    {
+      "id": "v205-latyshev-ivan-innokentyevich-1920",
+      "name": "Иван Иннокентьевич Латышев",
+      "role": "Самостоятельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Крестьянин Хомутова, муж Анны Кирилловны.",
+      "evidence": [
+        "v205-khomutovo-latyshev-1920-kirill"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_1920"
+    },
+    {
+      "id": "v205-latysheva-anna-kirillovna-1920",
+      "name": "Анна Кирилловна Латышева",
+      "role": "Самостоятельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Законная жена Ивана; девичья фамилия неизвестна.",
+      "evidence": [
+        "v205-khomutovo-latyshev-1920-kirill"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_1920"
+    },
+    {
+      "id": "v205-latyshev-kirill-ivanovich-1920",
+      "name": "Кирилл Иванович Латышев",
+      "role": "Самостоятельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родился в феврале 1920; точный день не установлен. Родители Иван Иннокентьевич и Анна Кирилловна.",
+      "evidence": [
+        "v205-khomutovo-latyshev-1920-kirill"
+      ],
+      "researchGroup": "historical_Хомутово_Латышевы_1920",
+      "birth": "02.1920"
+    },
+    {
+      "id": "v205-kuda-parfenov-fedor-gavrilovich-1920",
+      "name": "Фёдор Гаврилович Парфёнов",
+      "role": "Самостоятельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Крестьянин Куды, восприемник в 1920. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v205-kuda-parfenov-1920-witness31"
+      ],
+      "researchGroup": "historical_Куда"
+    },
+    {
+      "id": "v205-latyshev-ivan-nikolaevich-1924",
+      "name": "Иван Николаевич Латышев",
+      "role": "Самостоятельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Хомутово; прокурор Калганского района 1961–1966, ветеран. Отец по источнику не идентифицирован.",
+      "evidence": [
+        "v205-latyshev-ivan-nikolaevich-biography"
+      ],
+      "researchGroup": "historical_Хомутово",
+      "birth": "28.09.1924",
+      "death": "28.12.2000"
+    },
+    {
+      "id": "v205-latyshev-roman-stepanovich-1931",
+      "name": "Роман Степанович Латышев",
+      "role": "Самостоятельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Хомутово; работал в колхозе с 10 лет, награждён за доблестный труд по мемориальной биографии. Родственная связь не установлена.",
+      "evidence": [
+        "v205-latyshev-roman-stepanovich-biography"
+      ],
+      "researchGroup": "historical_Хомутово",
+      "birth": "01.10.1931",
+      "death": "18.09.2004"
+    },
+    {
+      "id": "v205-litvinov-mikhail-semyonovich-1903",
+      "name": "Михаил Семёнович Литвинов",
+      "role": "Самостоятельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "1903 г. р.; призван Тальменским РВК, погиб 22.09.1944. Место рождения в базе — Курычанский с/с, Алтайский край. Не объединять с сыном Семёна Спиридоновича из Лушниково 1917: родство не доказано.",
+      "evidence": [
+        "v205-obd-litvinov-mikhail-54153255"
+      ],
+      "researchGroup": "historical_Исток",
+      "birth": "1903",
+      "death": "22.09.1944"
+    },
+    {
+      "id": "v205-litvinova-pavlina-dmitrievna-1944",
+      "name": "Павлина Дмитриевна Литвинова",
+      "role": "Самостоятельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Супруга Михаила Семёновича; указана в 1944, посёлок Исток. Девичья фамилия и родство с другими Литвиновыми неизвестны.",
+      "evidence": [
+        "v205-obd-litvinov-mikhail-54153255"
+      ],
+      "researchGroup": "historical_Исток"
+    },
+    {
+      "id": "v205-karluk-belyaev-vasily-alexandrovich-chair",
+      "name": "Василий Александрович Беляев",
+      "role": "Самостоятельная архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Назначен председателем колхоза им. Чапаева в Карлуке в годы войны. Не доказано родство с Евдокией Петровной.",
+      "evidence": [
+        "v205-karluk-belyaev-kolkhoz-history"
+      ],
+      "researchGroup": "historical_Карлук"
+    },
+    {
+      "id": "v204-kopylov-avksentiy-matveevich",
+      "name": "Авксентий Матвеевич Копылов",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylovo_avraam_family",
+      "role": "Копыловское · архивная семья",
+      "bio": "Отец Авраамия по метрической записи 1864. Факт родства с основной семьёй не установлен.",
+      "evidence": [
+        "v204-kopylov-source-avraam1864"
+      ],
+      "aliases": [
+        "Авксентий Матвеев Копылов"
+      ]
+    },
+    {
+      "id": "v204-kopylov-evdokia-alekseevna",
+      "name": "Евдокия Алексеевна Копылова",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylovo_avraam_family",
+      "role": "Копыловское · архивная семья",
+      "bio": "Мать Авраамия по метрической записи 1864. Девичья фамилия не установлена. Факт родства с основной семьёй не установлен.",
+      "evidence": [
+        "v204-kopylov-source-avraam1864"
+      ]
+    },
+    {
+      "id": "v204-kopylov-avraam1864",
+      "name": "Авраамий Авксентьевич Копылов",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylovo_avraam_family",
+      "role": "Копыловское · архивная семья",
+      "bio": "Родился 23.08.1864 ст. ст., крещён 25.08. Родители установлены метрическим актом. 20.01.1885 ст. ст. венчался с Анастасией Зиновьевной Копыловой, оба из Копыловского селения. В 1907 поручителем указан Аврам Авксентьев рядом со взрослым Афанасием Авксентьевым (возможные, но не доказанные братья). В 1915 Аврам Авксентьев записан восприемником Симеона; это не доказывает отцовство Прокопия. Акты 1900 (Григорий) и 1901 (Афанасий) сохранены как отдельные записи из-за конфликта дат, не присоединены к этому семейству. Не отождествлён с Авраамием Алексеевым из записи 1899. Факт родства с основной семьёй не установлен.",
+      "evidence": [
+        "v204-kopylov-source-avraam1864",
+        "v204-kopylov-source-marriage1885",
+        "v204-kopylov-source-maria1888",
+        "v204-kopylov-source-sergey1892",
+        "v204-kopylov-source-evdokia1895",
+        "v204-kopylov-source-innokenty1897",
+        "v204-kopylov-source-afanasiy1901",
+        "v204-kopylov-source-petr1906",
+        "v204-kopylov-source-petr1906-duplicate",
+        "v204-kopylov-source-marriage1907-witness",
+        "v204-kopylov-source-simeon1915",
+        "v204-kopylov-source-grigory1900-conflict"
+      ],
+      "birth": "04.09.1864",
+      "dateNote": "23.08.1864 ст. ст. = 04.09.1864 н. ст.",
+      "aliases": [
+        "Аврам Авксентьев Копылов",
+        "Авраам Авксентьев Копылов"
+      ]
+    },
+    {
+      "id": "v204-kopylov-anastasia-zinovievna",
+      "name": "Анастасия Зиновьевна Копылова",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylovo_avraam_family",
+      "role": "Копыловское · архивная семья",
+      "bio": "Невеста, 21 год, из Копыловского селения по браку 20.01.1885 ст. ст. Возможная запись её рождения 20.12.1863 ст. ст., крещение 22.12; совпадают имя, возраст и место, но тождество не доказано. Родители в кандидатной записи: Зиновий Иванович и Анастасия Михайловна. Акты Григория 1900 и Афанасия 1901 не присоединены к семье до разрешения конфликта дат. Факт родства с основной семьёй не установлен.",
+      "evidence": [
+        "v204-kopylov-source-marriage1885",
+        "v204-kopylov-source-anastasia1863-candidate",
+        "v204-kopylov-source-maria1888",
+        "v204-kopylov-source-sergey1892",
+        "v204-kopylov-source-evdokia1895",
+        "v204-kopylov-source-innokenty1897",
+        "v204-kopylov-source-afanasiy1901",
+        "v204-kopylov-source-petr1906",
+        "v204-kopylov-source-petr1906-duplicate",
+        "v204-kopylov-source-grigory1900-conflict"
+      ],
+      "birth": "ок. 1863–1864",
+      "dateNote": "21 год при браке 20.01.1885 ст. ст. Кандидатная дата 20.12.1863 ст. ст. (= 01.01.1864 н. ст.) не принята как установленная."
+    },
+    {
+      "id": "v204-kopylov-zinoviy-ivanovich",
+      "name": "Зиновий Иванович Копылов",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylovo_avraam_family",
+      "role": "Копыловское · архивная версия",
+      "bio": "Отец девочки Анастасии в метрической записи 20.12.1863 ст. ст. Её тождество с супругой Авраамия 1885 вероятно, но не доказано. Факт родства с основной семьёй не установлен.",
+      "evidence": [
+        "v204-kopylov-source-anastasia1863-candidate"
+      ]
+    },
+    {
+      "id": "v204-kopylov-anastasia-mikhailovna",
+      "name": "Анастасия Михайловна Копылова",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylovo_avraam_family",
+      "role": "Копыловское · архивная версия",
+      "bio": "Мать девочки Анастасии в метрической записи 20.12.1863 ст. ст.; девичья фамилия неизвестна. Не доказано, что эта мать девочки 1863 — также мать супруги Авраамия. Факт родства с основной семьёй не установлен.",
+      "evidence": [
+        "v204-kopylov-source-anastasia1863-candidate"
+      ]
+    },
+    {
+      "id": "v204-kopylov-maria1888",
+      "name": "Мария Авраамовна Копылова",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylovo_avraam_family",
+      "role": "Копыловское · архивная семья",
+      "bio": "Метрическая запись рождения 19.07.1888 ст. ст. Называет родителями Авраама Копылова и Анастасию Зиновьеву. Факт родства с основной семьёй не установлен.",
+      "evidence": [
+        "v204-kopylov-source-maria1888"
+      ],
+      "birth": "31.07.1888",
+      "dateNote": "19.07.1888 ст. ст. = 31.07.1888 н. ст."
+    },
+    {
+      "id": "v204-kopylov-sergey1892",
+      "name": "Сергей Авраамович Копылов",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylovo_avraam_family",
+      "role": "Копыловское · архивная семья",
+      "bio": "Метрическая запись рождения 25.09.1892 ст. ст. Называет родителями Авраама Копылова и Анастасию Зиновьеву. Факт родства с основной семьёй не установлен.",
+      "evidence": [
+        "v204-kopylov-source-sergey1892"
+      ],
+      "birth": "07.10.1892",
+      "dateNote": "25.09.1892 ст. ст. = 07.10.1892 н. ст."
+    },
+    {
+      "id": "v204-kopylov-evdokia1895",
+      "name": "Евдокия Авраамовна Копылова",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylovo_avraam_family",
+      "role": "Копыловское · архивная семья",
+      "bio": "Метрическая запись рождения 03.08.1895 ст. ст. Называет родителями Авраама Копылова и Анастасию Зиновьеву. Факт родства с основной семьёй не установлен.",
+      "evidence": [
+        "v204-kopylov-source-evdokia1895"
+      ],
+      "birth": "15.08.1895",
+      "dateNote": "03.08.1895 ст. ст. = 15.08.1895 н. ст."
+    },
+    {
+      "id": "v204-kopylov-innokenty1897",
+      "name": "Иннокентий Авраамович Копылов",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylovo_avraam_family",
+      "role": "Копыловское · архивная семья",
+      "bio": "Метрическая запись рождения 14.11.1897 ст. ст. Называет родителями Авраама Копылова и Анастасию Зиновьеву. Возможно, тот же Иннокентий записан восприемником №33 в 1915; тождество не доказано. Факт родства с основной семьёй не установлен.",
+      "evidence": [
+        "v204-kopylov-source-innokenty1897",
+        "v204-kopylov-source-innokenty1915-sponsor"
+      ],
+      "birth": "26.11.1897",
+      "dateNote": "14.11.1897 ст. ст. = 26.11.1897 н. ст."
+    },
+    {
+      "id": "v204-kopylov-afanasiy1901",
+      "name": "Афанасий Авраамович Копылов",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylovo_afanasiy_1901_record",
+      "role": "Отдельная запись · конфликт дат",
+      "bio": "Метрическая запись рождения 10.01.1901 ст. ст. Называет родителями Авраама Копылова и Анастасию Зиновьеву. Родительские имена совпадают, но Григорий в отдельном акте 23.09.1900 ст. ст. записан всего за 109 дней до этого рождения; отец там назван Авраамом Аксеновым. Поэтому тождество родителей с супругами 1885 не утверждается без проверки. Взрослый поручитель Афанасий Авксентьев в 1907 — другая персона. Факт родства с основной семьёй не установлен.",
+      "evidence": [
+        "v204-kopylov-source-afanasiy1901",
+        "v204-kopylov-source-grigory1900-conflict"
+      ],
+      "birth": "23.01.1901",
+      "dateNote": "10.01.1901 ст. ст. = 23.01.1901 н. ст."
+    },
+    {
+      "id": "v204-kopylov-petr1906",
+      "name": "Пётр Авраамович Копылов",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylovo_avraam_family",
+      "role": "Копыловское · архивная семья",
+      "bio": "Метрическая запись рождения 06.10.1906 ст. ст. Называет родителями Авраама Копылова и Анастасию Зиновьеву. Подтверждён вторым экземпляром. Восприемница Екатерина Авраамовна; её родство не установлено. Факт родства с основной семьёй не установлен.",
+      "evidence": [
+        "v204-kopylov-source-petr1906",
+        "v204-kopylov-source-petr1906-duplicate"
+      ],
+      "birth": "19.10.1906",
+      "dateNote": "06.10.1906 ст. ст. = 19.10.1906 н. ст."
+    },
+    {
+      "id": "v204-kopylov-grigory1900",
+      "name": "Григорий Авраамович Копылов",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylovo_grigory_1900_record",
+      "role": "Отдельная запись · конфликт дат",
+      "bio": "Рождение 23.09.1900 ст. ст., №76. Родители названы Авраам Аксенов Копылов и Анастасия Зиновьева. До рождения Афанасия 10.01.1901 ст. ст. всего 109 дней. Поэтому отдельно сохранён как архивная персона без связи с парой из брака 1885; возможное совпадение имён не является доказательством. Факт родства с основной семьёй не установлен.",
+      "evidence": [
+        "v204-kopylov-source-grigory1900-conflict",
+        "v204-kopylov-source-afanasiy1901"
+      ],
+      "birth": "06.10.1900",
+      "dateNote": "23.09.1900 ст. ст. = 06.10.1900 н. ст."
+    },
+    {
+      "id": "v204-kopylov-prokopiy-avramovich",
+      "name": "Прокопий Аврамович Копылов",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylov_prokopiy_1915",
+      "role": "Архивная семья · 1915",
+      "bio": "Отец Симеона в метрическом акте 1915; мать ребёнка — Дарья Трофимовна. Аврам Авксентьев и Евдокия Аврамова — восприемники ребёнка; это не доказательство отцовства Аврама по отношению к Прокопию. Не смешивать с Прокопием Фёдоровичем. Факт родства с основной семьёй не установлен.",
+      "evidence": [
+        "v204-kopylov-source-simeon1915"
+      ]
+    },
+    {
+      "id": "v204-kopylov-darya-trofimovna",
+      "name": "Дарья Трофимовна Копылова",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylov_prokopiy_1915",
+      "role": "Архивная семья · 1915",
+      "bio": "Мать Симеона по метрическому акту 1915; отцом назван Прокопий Аврамович. Девичья фамилия неизвестна. Факт родства с основной семьёй не установлен.",
+      "evidence": [
+        "v204-kopylov-source-simeon1915"
+      ]
+    },
+    {
+      "id": "v204-kopylov-simeon1915",
+      "name": "Симеон Прокопьевич Копылов",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylov_prokopiy_1915",
+      "role": "Архивная семья · 1915",
+      "bio": "Родился 30.08.1915 ст. ст., крещён 02.09. Родители Прокопий Аврамович и Дарья Трофимовна. Восприемники Аврам Авксентьев и Евдокия Аврамова; их точное родство не установлено. Факт родства с основной семьёй не установлен.",
+      "evidence": [
+        "v204-kopylov-source-simeon1915"
+      ],
+      "birth": "12.09.1915",
+      "dateNote": "30.08.1915 ст. ст. = 12.09.1915 н. ст.",
+      "aliases": [
+        "Семён Прокопьевич Копылов"
       ]
     }
   ],
@@ -63928,6 +64521,383 @@
         "family-litvinov-vladimir-sons-20261231"
       ],
       "label": "Супруги по семейному свидетельству"
+    },
+    {
+      "to": "v205-manzurka-zuev-lavrenty-1848",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "Документальная запись.",
+      "evidence": [
+        "v205-manzurka-1848-lavrenty"
+      ],
+      "visualDash": false,
+      "from": "zuev-kirik-konstantinovich-manzura"
+    },
+    {
+      "to": "v205-manzurka-zuev-lavrenty-1848",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "Документальная запись.",
+      "evidence": [
+        "v205-manzurka-1848-lavrenty"
+      ],
+      "visualDash": false,
+      "from": "zueva-anastasiya-ilinichna-manzura"
+    },
+    {
+      "to": "v205-manzurka-zuev-ioann-1855",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "Документальная запись.",
+      "evidence": [
+        "v205-manzurka-1855-ioann"
+      ],
+      "visualDash": false,
+      "from": "zuev-kirik-konstantinovich-manzura"
+    },
+    {
+      "to": "v205-manzurka-zuev-ioann-1855",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "Документальная запись.",
+      "evidence": [
+        "v205-manzurka-1855-ioann"
+      ],
+      "visualDash": false,
+      "from": "zueva-anastasiya-ilinichna-manzura"
+    },
+    {
+      "to": "v205-manzurka-zueva-marfa-1861",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "Документальная запись.",
+      "evidence": [
+        "v205-manzurka-1861-marfa"
+      ],
+      "visualDash": false,
+      "from": "zuev-kirik-konstantinovich-manzura"
+    },
+    {
+      "to": "v205-manzurka-zueva-marfa-1861",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "Документальная запись.",
+      "evidence": [
+        "v205-manzurka-1861-marfa"
+      ],
+      "visualDash": false,
+      "from": "zueva-anastasiya-ilinichna-manzura"
+    },
+    {
+      "to": "v205-latyshev-anatoliy-1917",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "Документальная запись.",
+      "evidence": [
+        "v205-khomutovo-latyshev-1917-33"
+      ],
+      "visualDash": false,
+      "from": "v205-latysheva-anna-petrovna-1917"
+    },
+    {
+      "to": "v205-latysheva-tatiana-nikiforovna-1920",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "Документальная запись.",
+      "evidence": [
+        "v205-khomutovo-latyshev-1920-24"
+      ],
+      "visualDash": false,
+      "from": "v205-latyshev-petr-mikhailovich-1920"
+    },
+    {
+      "to": "v205-latysheva-maria-petrovna-1920",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "Документальная запись.",
+      "evidence": [
+        "v205-khomutovo-latyshev-1920-24"
+      ],
+      "visualDash": false,
+      "from": "v205-latyshev-petr-mikhailovich-1920"
+    },
+    {
+      "to": "v205-latysheva-maria-petrovna-1920",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "Документальная запись.",
+      "evidence": [
+        "v205-khomutovo-latyshev-1920-24"
+      ],
+      "visualDash": false,
+      "from": "v205-latysheva-tatiana-nikiforovna-1920"
+    },
+    {
+      "to": "v205-latysheva-anna-kirillovna-1920",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "Документальная запись.",
+      "evidence": [
+        "v205-khomutovo-latyshev-1920-kirill"
+      ],
+      "visualDash": false,
+      "from": "v205-latyshev-ivan-innokentyevich-1920"
+    },
+    {
+      "to": "v205-latyshev-kirill-ivanovich-1920",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "Документальная запись.",
+      "evidence": [
+        "v205-khomutovo-latyshev-1920-kirill"
+      ],
+      "visualDash": false,
+      "from": "v205-latyshev-ivan-innokentyevich-1920"
+    },
+    {
+      "to": "v205-latyshev-kirill-ivanovich-1920",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "Документальная запись.",
+      "evidence": [
+        "v205-khomutovo-latyshev-1920-kirill"
+      ],
+      "visualDash": false,
+      "from": "v205-latysheva-anna-kirillovna-1920"
+    },
+    {
+      "to": "v205-litvinova-pavlina-dmitrievna-1944",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "label": "Документальная запись.",
+      "evidence": [
+        "v205-obd-litvinov-mikhail-54153255"
+      ],
+      "visualDash": false,
+      "from": "v205-litvinov-mikhail-semyonovich-1903"
+    },
+    {
+      "from": "v204-kopylov-avksentiy-matveevich",
+      "to": "v204-kopylov-avraam1864",
+      "type": "parent",
+      "status": "confirmed",
+      "label": "Отец по метрической записи 1864",
+      "evidence": [
+        "v204-kopylov-source-avraam1864"
+      ],
+      "origin": "archive_record"
+    },
+    {
+      "from": "v204-kopylov-evdokia-alekseevna",
+      "to": "v204-kopylov-avraam1864",
+      "type": "parent",
+      "status": "confirmed",
+      "label": "Мать по метрической записи 1864",
+      "evidence": [
+        "v204-kopylov-source-avraam1864"
+      ],
+      "origin": "archive_record"
+    },
+    {
+      "from": "v204-kopylov-avraam1864",
+      "to": "v204-kopylov-anastasia-zinovievna",
+      "type": "spouse",
+      "status": "confirmed",
+      "label": "Брак 20.01.1885 ст. ст.",
+      "evidence": [
+        "v204-kopylov-source-marriage1885"
+      ],
+      "origin": "archive_record"
+    },
+    {
+      "from": "v204-kopylov-zinoviy-ivanovich",
+      "to": "v204-kopylov-anastasia-zinovievna",
+      "type": "parent",
+      "status": "hypothesis",
+      "label": "Вероятная идентификация девочки из акта 1863 с невестой 1885; родство не доказано",
+      "evidence": [
+        "v204-kopylov-source-anastasia1863-candidate",
+        "v204-kopylov-source-marriage1885"
+      ],
+      "origin": "archive_candidate",
+      "confidence": "low"
+    },
+    {
+      "from": "v204-kopylov-anastasia-mikhailovna",
+      "to": "v204-kopylov-anastasia-zinovievna",
+      "type": "parent",
+      "status": "hypothesis",
+      "label": "Вероятная идентификация девочки из акта 1863 с невестой 1885; родство не доказано",
+      "evidence": [
+        "v204-kopylov-source-anastasia1863-candidate",
+        "v204-kopylov-source-marriage1885"
+      ],
+      "origin": "archive_candidate",
+      "confidence": "low"
+    },
+    {
+      "from": "v204-kopylov-avraam1864",
+      "to": "v204-kopylov-maria1888",
+      "type": "parent",
+      "status": "confirmed",
+      "label": "Отец по метрической записи",
+      "evidence": [
+        "v204-kopylov-source-maria1888"
+      ],
+      "origin": "archive_record"
+    },
+    {
+      "from": "v204-kopylov-anastasia-zinovievna",
+      "to": "v204-kopylov-maria1888",
+      "type": "parent",
+      "status": "confirmed",
+      "label": "Мать по метрической записи",
+      "evidence": [
+        "v204-kopylov-source-maria1888"
+      ],
+      "origin": "archive_record"
+    },
+    {
+      "from": "v204-kopylov-avraam1864",
+      "to": "v204-kopylov-sergey1892",
+      "type": "parent",
+      "status": "confirmed",
+      "label": "Отец по метрической записи",
+      "evidence": [
+        "v204-kopylov-source-sergey1892"
+      ],
+      "origin": "archive_record"
+    },
+    {
+      "from": "v204-kopylov-anastasia-zinovievna",
+      "to": "v204-kopylov-sergey1892",
+      "type": "parent",
+      "status": "confirmed",
+      "label": "Мать по метрической записи",
+      "evidence": [
+        "v204-kopylov-source-sergey1892"
+      ],
+      "origin": "archive_record"
+    },
+    {
+      "from": "v204-kopylov-avraam1864",
+      "to": "v204-kopylov-evdokia1895",
+      "type": "parent",
+      "status": "confirmed",
+      "label": "Отец по метрической записи",
+      "evidence": [
+        "v204-kopylov-source-evdokia1895"
+      ],
+      "origin": "archive_record"
+    },
+    {
+      "from": "v204-kopylov-anastasia-zinovievna",
+      "to": "v204-kopylov-evdokia1895",
+      "type": "parent",
+      "status": "confirmed",
+      "label": "Мать по метрической записи",
+      "evidence": [
+        "v204-kopylov-source-evdokia1895"
+      ],
+      "origin": "archive_record"
+    },
+    {
+      "from": "v204-kopylov-avraam1864",
+      "to": "v204-kopylov-innokenty1897",
+      "type": "parent",
+      "status": "confirmed",
+      "label": "Отец по метрической записи",
+      "evidence": [
+        "v204-kopylov-source-innokenty1897",
+        "v204-kopylov-source-innokenty1915-sponsor"
+      ],
+      "origin": "archive_record"
+    },
+    {
+      "from": "v204-kopylov-anastasia-zinovievna",
+      "to": "v204-kopylov-innokenty1897",
+      "type": "parent",
+      "status": "confirmed",
+      "label": "Мать по метрической записи",
+      "evidence": [
+        "v204-kopylov-source-innokenty1897",
+        "v204-kopylov-source-innokenty1915-sponsor"
+      ],
+      "origin": "archive_record"
+    },
+    {
+      "from": "v204-kopylov-avraam1864",
+      "to": "v204-kopylov-petr1906",
+      "type": "parent",
+      "status": "confirmed",
+      "label": "Отец по метрической записи",
+      "evidence": [
+        "v204-kopylov-source-petr1906",
+        "v204-kopylov-source-petr1906-duplicate"
+      ],
+      "origin": "archive_record"
+    },
+    {
+      "from": "v204-kopylov-anastasia-zinovievna",
+      "to": "v204-kopylov-petr1906",
+      "type": "parent",
+      "status": "confirmed",
+      "label": "Мать по метрической записи",
+      "evidence": [
+        "v204-kopylov-source-petr1906",
+        "v204-kopylov-source-petr1906-duplicate"
+      ],
+      "origin": "archive_record"
+    },
+    {
+      "from": "v204-kopylov-prokopiy-avramovich",
+      "to": "v204-kopylov-simeon1915",
+      "type": "parent",
+      "status": "confirmed",
+      "label": "Отец по метрической записи №67",
+      "evidence": [
+        "v204-kopylov-source-simeon1915"
+      ],
+      "origin": "archive_record"
+    },
+    {
+      "from": "v204-kopylov-darya-trofimovna",
+      "to": "v204-kopylov-simeon1915",
+      "type": "parent",
+      "status": "confirmed",
+      "label": "Мать по метрической записи №67",
+      "evidence": [
+        "v204-kopylov-source-simeon1915"
+      ],
+      "origin": "archive_record"
     }
   ],
   "evidence": [
@@ -74176,6 +75146,195 @@
       "kind": "family",
       "title": "Мария и Михаил Парфёновы — семейные портреты",
       "note": "Слева Мария Егоровна Парфёнова (Латышева), справа Михаил Егорович Парфёнов — по семейной подписи. Два портрета сфотографированы вместе. Дата и место съёмки неизвестны."
+    },
+    {
+      "id": "v205-manzurka-1848-lavrenty",
+      "kind": "archive",
+      "title": "ГАИО 50/3/674, скан 103, №74: Лаврентий Зуев",
+      "url": "https://ya.ru/archive/catalog/5c465d5a-883d-4021-b483-5cabdd0190b8/103",
+      "note": "Манзурская слобода. Родился 9 сентября, крещён 12 сентября 1848 ст. ст. Родители Кирик Константинов Зуев и Анастасия Ильина. Месяц по последовательности записей; просмотр оригинала."
+    },
+    {
+      "id": "v205-manzurka-1855-ioann",
+      "kind": "archive",
+      "title": "ГАИО 50/3/754, скан 242, №50: Иоанн Зуев",
+      "url": "https://ya.ru/archive/catalog/137f70ea-a7d7-474e-a522-2044e19aa5b1/242",
+      "note": "Манзурская слобода. Дни 23 и 24 (месяц не установлен). Родители Кирилл Константинов Зуев и законная жена Анастасия Зуева. Восприемники Илия Софронов Зуев и девица Наталия Ильина Зуева. Родство восприемников не установлено. Оригинал просмотрен."
+    },
+    {
+      "id": "v205-manzurka-1861-marfa",
+      "kind": "archive",
+      "title": "ГАИО 50/3/836, скан 30, №75: Марфа Зуева",
+      "url": "https://ya.ru/archive/catalog/06e15411-b417-4402-a74e-9ac3dc4fec9c/30",
+      "note": "Село Манзурское. Родилась 1 сентября, крещена 3 сентября 1861 ст. ст. Родители Кирилл Константинов Зуев и Анастасия Ильина. Восприемники Василий Кирилов Зуев и Авдотья Гаврилова Черепанова. Оригинал просмотрен."
+    },
+    {
+      "id": "v205-khomutovo-latyshev-1917-33",
+      "kind": "archive",
+      "title": "ГАИО 50/12/15, скан 104, л.101, №33: Анатолий",
+      "url": "https://ya.ru/archive/catalog/7cf5b3a4-0823-4b1d-a741-890bc321307d/104",
+      "note": "Р. 3.10.1917, кр. 25.11.1917 ст. ст. Мать Анна Петрова Латышева, крестьянская девица Хомутовской волости; отец не назван. Восприемник Иван Петров Латышев той же волости, подписавший запись; восприемница Стефания Антонова Новак. Родство Ивана с матерью не доказано. Оригинал просмотрен."
+    },
+    {
+      "id": "v205-khomutovo-latyshev-1920-24",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1857, скан 17, л.15, №24: Мария Латышева",
+      "url": "https://ya.ru/archive/catalog/b6a4050e-dd16-4075-9ebf-8019ebf3dd17/17",
+      "note": "Р. 7.02, кр. 9.02.1920, как записано. Родители крестьянин Хомутовской деревни Петр Михайлов Латышев и Татиана Никифорова. Восприемники Николай Димитриев Латышев и девица Вера Иоаннова Латышева. Оригинал просмотрен."
+    },
+    {
+      "id": "v205-khomutovo-latyshev-1920-kirill",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1857, скан 22, л.20: Кирилл Латышев",
+      "url": "https://ya.ru/archive/catalog/b6a4050e-dd16-4075-9ebf-8019ebf3dd17/22",
+      "note": "Февраль 1920, день не установлен: графа повреждена. Родители Иван Иннокентиев Латышев и Анна Кириллова, Хомутово. Оригинал просмотрен."
+    },
+    {
+      "id": "v205-kuda-parfenov-1920-witness31",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1857, скан 22, жен. №31: свидетель Фёдор Парфёнов",
+      "url": "https://ya.ru/archive/catalog/b6a4050e-dd16-4075-9ebf-8019ebf3dd17/22",
+      "note": "Восприемник Евдокии Игнатьевой — крестьянин Кудинского села Феодор Гавриилов Парфенов."
+    },
+    {
+      "id": "v205-latyshev-ivan-nikolaevich-biography",
+      "kind": "research",
+      "title": "Прокуратура: Иван Николаевич Латышев",
+      "url": "https://epp.genproc.gov.ru/ru/proc_75/about-the-proc/veterans-wow/participants/e5693016/",
+      "note": "28.09.1924–28.12.2000; Хомутово, ветеран, прокурор Калганского района 1961–1966. Родство не установлено."
+    },
+    {
+      "id": "v205-latyshev-roman-stepanovich-biography",
+      "kind": "research",
+      "title": "Мемориальная биография Романа Степановича Латышева",
+      "url": "https://pomni-irk.ru/book/44965_latyshev_roman_stepanovich/",
+      "note": "1.10.1931–18.09.2004; Хомутово. Работа в колхозе с 10 лет, медаль за доблестный труд по мемориальной биографии. Не отождествлять отца с известными Степанами без документа."
+    },
+    {
+      "id": "v205-obd-litvinov-mikhail-54153255",
+      "kind": "archive",
+      "title": "ЦАМО 58/18002/997: Михаил Семёнович Литвинов, донесение 1944",
+      "url": "https://obd-memorial.ru/html/info.htm?id=54153255",
+      "note": "Погиб 22.09.1944, 1903 г. р., призван Тальменским РВК в 1941. Жена Павлина Дмитриевна Литвинова, пос. Исток. Совпадение со сверстником из Лушниково 1917 не доказано."
+    },
+    {
+      "id": "v205-karluk-belyaev-kolkhoz-history",
+      "kind": "research",
+      "title": "Карлук — деревня с богатой историей, с.20–21: Василий Беляев",
+      "url": "https://kopilkaurokov.ru/fizkultura/prochee/gimnastika_v_shkolie",
+      "note": "Краеведческий текст: в годы войны Василий Александрович Беляев назначен председателем колхоза им. Чапаева вместо ушедшего на фронт Ивана Спиридоновича Борисова. Дубликат текста сохранён. Родство не установлено."
+    },
+    {
+      "id": "v205-karluk-belyaev-1929-newspaper",
+      "kind": "research",
+      "title": "Голос бедноты, №57, 15.08.1929, с.1: Беляев в Карлуке",
+      "url": "https://www.lib.tsu.ru/mminfo/2020/000400632/1929/1929_057.pdf#page=1",
+      "note": "Упоминание Беляева как маломощного середняка, связанного с машинным товариществом; полное имя неизвестно. OCR прочитан, PDF недоступен. Не связывать с карточками."
+    },
+    {
+      "id": "v205-lushnikovo-butarev-1856-transcript",
+      "kind": "research",
+      "title": "ВГД: транскрипция кассовой книги 1856, Лушникова",
+      "url": "https://forum.vgd.ru/post/686/29017/p988731.htm",
+      "note": "Степан Тимофеев Бутырев и Иван Минеев Бутырев названы поставщиками; в 1857 Бутаревы. Первичный оригинал не проверен; не добавлять новых лиц или отношений по этой транскрипции."
+    },
+    {
+      "id": "v204-kopylov-source-avraam1864",
+      "kind": "archive",
+      "title": "ГАИО 50/3/874, ск.203 №71 · рождение Авраамия Копылова",
+      "url": "https://ya.ru/archive/catalog/fbe0fc2f-546c-4b52-8a91-57ed551a99e7/203",
+      "note": "Оригинал метрического акта прочитан. Рождение 23.08.1864 ст. ст., крещение 25.08.1864 ст. ст. Родители: Авксентий Матвеевич Копылов и Евдокия Алексеевна."
+    },
+    {
+      "id": "v204-kopylov-source-marriage1885",
+      "kind": "archive",
+      "title": "ГАИО 50/9/489, ск.245 №25 · брак Авраамия и Анастасии Копыловых",
+      "url": "https://ya.ru/archive/catalog/cd76d866-bc17-4506-b7cc-aeae52fa8db1/245",
+      "note": "Оригинал метрического акта прочитан. Венчание 20.01.1885 ст. ст. (01.02 н. ст.). Жених Авраамий Авксентьевич Копылов, 20 лет; невеста Анастасия Зиновьевна Копылова, 21 год. Оба из Копыловского селения."
+    },
+    {
+      "id": "v204-kopylov-source-anastasia1863-candidate",
+      "kind": "archive",
+      "title": "ГАИО 50/3/863, ск.355 №141 · рождение Анастасии Копыловой (кандидат)",
+      "url": "https://ya.ru/archive/catalog/65aad435-fbad-48a7-bd8d-00abbf116e08/355",
+      "note": "Оригинал метрического акта прочитан. Рождение 20.12.1863 ст. ст. (01.01.1864 н. ст.), крещение 22.12.1863 ст. ст. Родители: Зиновий Иванович Копылов и Анастасия Михайловна. Отождествление девочки с невестой 1885 вероятно по имени, возрасту и месту, но не доказано."
+    },
+    {
+      "id": "v204-kopylov-source-maria1888",
+      "kind": "archive",
+      "title": "ГАИО 50/9/517, ск.31 №45 · акт о рождении: Мария Авраамовна Копылова",
+      "url": "https://ya.ru/archive/catalog/bb15788c-0ba2-4a38-b413-273f8ccb688a/31",
+      "note": "Оригинал метрического акта прочитан. Рождение 19.07.1888 ст. ст. Родители указаны как Авраам Копылов и Анастасия Зиновьева; семья Авраамия Авксентьевича и Анастасии Зиновьевны."
+    },
+    {
+      "id": "v204-kopylov-source-sergey1892",
+      "kind": "archive",
+      "title": "ГАИО 50/9/518, ск.35 №59 · акт о рождении: Сергей Авраамович Копылов",
+      "url": "https://ya.ru/archive/catalog/69df626e-b8c7-40fc-b1a0-d75e39eaf5ab/35",
+      "note": "Оригинал метрического акта прочитан. Рождение 25.09.1892 ст. ст. Родители указаны как Авраам Копылов и Анастасия Зиновьева; семья Авраамия Авксентьевича и Анастасии Зиновьевны."
+    },
+    {
+      "id": "v204-kopylov-source-evdokia1895",
+      "kind": "archive",
+      "title": "ГАИО 50/9/271, ск.30 №46 · акт о рождении: Евдокия Авраамовна Копылова",
+      "url": "https://ya.ru/archive/catalog/510257d2-3715-4897-8221-79a17fccf760/30",
+      "note": "Оригинал метрического акта прочитан. Рождение 03.08.1895 ст. ст. Родители указаны как Авраам Копылов и Анастасия Зиновьева; семья Авраамия Авксентьевича и Анастасии Зиновьевны."
+    },
+    {
+      "id": "v204-kopylov-source-innokenty1897",
+      "kind": "archive",
+      "title": "ГАИО 50/9/230, ск.135 №75 · акт о рождении: Иннокентий Авраамович Копылов",
+      "url": "https://ya.ru/archive/catalog/7152b742-9db3-42e6-859c-05b2dc64b1c9/135",
+      "note": "Оригинал метрического акта прочитан. Рождение 14.11.1897 ст. ст. Родители указаны как Авраам Копылов и Анастасия Зиновьева; семья Авраамия Авксентьевича и Анастасии Зиновьевны."
+    },
+    {
+      "id": "v204-kopylov-source-afanasiy1901",
+      "kind": "archive",
+      "title": "ГАИО 50/9/230, ск.195 №2 · акт о рождении: Афанасий Авраамович Копылов",
+      "url": "https://ya.ru/archive/catalog/7152b742-9db3-42e6-859c-05b2dc64b1c9/195",
+      "note": "Оригинал метрического акта прочитан. Рождение 10.01.1901 ст. ст. Родители указаны как Авраам Копылов и Анастасия Зиновьева; тождество этой пары с супругами из брака 1885 требует сверки из-за близости дат рождения Григория (23.09.1900 ст. ст.) и Афанасия (10.01.1901 ст. ст.)."
+    },
+    {
+      "id": "v204-kopylov-source-petr1906",
+      "kind": "archive",
+      "title": "ГАИО 50/9/522, ск.150–151 №61 · акт о рождении: Пётр Авраамович Копылов",
+      "url": "https://ya.ru/archive/catalog/bfd6b6e2-d6dd-4bbd-997e-64e54e961d49/151",
+      "note": "Оригинал метрического акта прочитан. Рождение 06.10.1906 ст. ст. Родители указаны как Авраам Копылов и Анастасия Зиновьева; семья Авраамия Авксентьевича и Анастасии Зиновьевны. Запись на развороте ск.150–151. Восприемница Екатерина Авраамовна; её родство с родителями не указано."
+    },
+    {
+      "id": "v204-kopylov-source-petr1906-duplicate",
+      "kind": "archive",
+      "title": "ГАИО 50/9/382, ск.145 · Пётр Копылов, второй экземпляр",
+      "url": "https://ya.ru/archive/catalog/b6bd633b-cdbd-4ca6-83ef-24cdaebd0d53/145",
+      "note": "Оригинал метрического акта прочитан. Второй экземпляр акта 06.10.1906 ст. ст. Это тот же ребёнок, не отдельная персона."
+    },
+    {
+      "id": "v204-kopylov-source-simeon1915",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1754, ск.162 №67 · рождение Симеона Копылова",
+      "url": "https://ya.ru/archive/catalog/470bdedc-9a9b-4f16-8678-c5d57e2f8eaf/162",
+      "note": "Оригинал метрического акта прочитан. Рождение 30.08.1915 ст. ст., крещение 02.09.1915 ст. ст. Родители Прокопий Аврамович и Дарья Трофимовна. Восприемники Аврам Авксентьев и Евдокия Аврамова. Восприемничество не доказывает, что Аврам является отцом Прокопия."
+    },
+    {
+      "id": "v204-kopylov-source-innokenty1915-sponsor",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1271, ск.27 №33 · Иннокентий, восприемник",
+      "url": "https://ya.ru/archive/catalog/37adb127-c3b4-4239-acc3-51d2c80ff166/27",
+      "note": "Оригинал метрического акта прочитан. Восприемник Иннокентий; возможно, Иннокентий Авраамович из записи 1897. Тождество требует подтверждения; восприемничество не устанавливает родство с ребёнком."
+    },
+    {
+      "id": "v204-kopylov-source-marriage1907-witness",
+      "kind": "archive",
+      "title": "ГАИО 50/9/523, ск.58 №4 · поручители Аврам и Афанасий",
+      "url": "https://ya.ru/archive/catalog/b4e310c6-4262-4329-8570-7157226c0331/58",
+      "note": "Оригинал метрического акта прочитан. В брачной записи 1907 года №4 поручители Аврам Авксентьев и взрослый Афанасий Авксентьев. Возможно братья, но в записи родство не названо. Афанасий-поручитель не равен ребёнку Афанасию 1901."
+    },
+    {
+      "id": "v204-kopylov-source-grigory1900-conflict",
+      "kind": "archive",
+      "title": "ГАИО 50/9/520, ск.138 №76 · рождение Григория Копылова (конфликт)",
+      "url": "https://ya.ru/archive/catalog/616b38b1-f229-4a5a-82f8-594fd5e5af4b/138",
+      "note": "Оригинал метрического акта прочитан. Рождение 23.09.1900 ст. ст. Родители буквально: Авраам Аксенов Копылов и Анастасия Зиновьева. Между этим актом и рождением Афанасия 10.01.1901 ст. ст. — 109 дней. Не отождествлять матери и отцов до проверки."
     }
   ]
 }
