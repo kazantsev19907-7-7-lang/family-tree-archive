@@ -22709,10 +22709,20 @@
       "birth": "ок. 1874",
       "bio": "Сын Георгия и Параскевы, 29 лет.",
       "evidence": [
-        "karluk-geo-household818-1903"
+        "karluk-geo-household818-1903",
+        "v262-belyaev-maria-birth1911"
       ],
       "archiveCandidateGroup": "karluk_belyaev",
-      "displayAsMainFamily": true
+      "displayAsMainFamily": true,
+      "facts": [
+        {
+          "label": "Одноимённый отец в Карлуке",
+          "value": "Димитрий Егоров из акта 1911 может совпадать, однако супруга и отцовство не установлены; отдельные карточки.",
+          "evidence": [
+            "v262-belyaev-maria-birth1911"
+          ]
+        }
+      ]
     },
     {
       "id": "karluk-geo-innokenty",
@@ -22833,10 +22843,20 @@
       "birth": "ок. 1888",
       "bio": "Дочь Георгия и Параскевы, 15 лет (Иулиания).",
       "evidence": [
-        "karluk-geo-household818-1903"
+        "karluk-geo-household818-1903",
+        "v262-belyaeva-varvara-birth1911"
       ],
       "archiveCandidateGroup": "karluk_belyaev",
-      "displayAsMainFamily": true
+      "displayAsMainFamily": true,
+      "facts": [
+        {
+          "label": "Возможное совпадение имени",
+          "value": "Иулиания Георгиева Беляева — мать Варвары по акту 1911; родство/тождество не установлено.",
+          "evidence": [
+            "v262-belyaeva-varvara-birth1911"
+          ]
+        }
+      ]
     },
     {
       "id": "karluk-geo-paraskeva-twin1",
@@ -49238,11 +49258,13 @@
       "branch": "unknown",
       "status": "documented",
       "researchGroup": "historical_svinin_biryulka_kazakova1797",
-      "bio": "Крестьянин Бирюльской слободы. 08.01.1797 ст. ст. (19.01 н. ст.) венчался в Манзурке первым браком с Анной Ивановной Казаковой. Тождество с Мироном из записей 1817 и 1829 не установлено.",
+      "bio": "Крестьянин Бирюльской слободы, 08.01.1797 ст. ст. венчался первым браком с Анной Ильиничной Казаковой в Манзурке. Тождество с другими Миронами не доказано.",
       "evidence": [
         "v250-svinin-miron-kazakova-marriage1797-candidate",
         "v251-svinina-maria-larionovna-birth1797",
-        "v251-svinina-anna-wife-miron-sponsor1820"
+        "v251-svinina-anna-wife-miron-sponsor1820",
+        "v262-svinin-miron-kazakova-marriage1797-second-original",
+        "v262-svinina-anna-ilyina-death1831-32"
       ],
       "facts": [
         {
@@ -49257,22 +49279,41 @@
           "value": "В Манзурке 08.01.1820 ст. ст. восприемница Анна прямо названа женой Мирона Свиньина. Имена супругов повторяются в документах 1797 и 1820; тождество с конкретной парой не установлено, не подтверждает материнство детей записи 1817.",
           "evidence": [
             "v251-svinina-anna-wife-miron-sponsor1820"
+          ]
+        },
+        {
+          "label": "Исправление чтения второго экземпляра",
+          "value": "Отец Анны — Илья Казаков; прежнее чтение Иван исправлено по двум первичным экземплярам.",
+          "evidence": [
+            "v250-svinin-miron-kazakova-marriage1797-candidate",
+            "v262-svinin-miron-kazakova-marriage1797-second-original"
+          ]
+        },
+        {
+          "label": "Сильное сопоставление брака и смерти",
+          "value": "1797 брак Мирона Свиньина и Анны Ильиной; в записи о смерти Анны Ильиной названа жена Мирона Ульянова Свиньина. Совпадение имён и отчества после исправления чтения существенно усиливает отождествление, но карточки пока сохранены отдельно; год смерти не установлен.",
+          "evidence": [
+            "v250-svinin-miron-kazakova-marriage1797-candidate",
+            "v262-svinin-miron-kazakova-marriage1797-second-original",
+            "v262-svinina-anna-ilyina-death1831-32"
           ]
         }
       ]
     },
     {
       "id": "v250-svinina-anna-ivanovna-kazakova1797",
-      "name": "Анна Ивановна Свиньина (Казакова)",
+      "name": "Анна Ильинична Свиньина (Казакова)",
       "role": "Участник архивной семьи",
       "branch": "unknown",
       "status": "documented",
       "researchGroup": "historical_svinin_biryulka_kazakova1797",
-      "bio": "Дочь Ивана Казакова. Вышла замуж за Мирона Свиньина 08.01.1797 ст. ст. (19.01 н. ст.). Не установлено, что она мать детей Мирона из записи 1817.",
+      "bio": "Дочь Ильи Казакова; супруг Мирон Свиньин, брак 08.01.1797 ст. ст. (19.01 н. ст.). Второй оригинал подтверждает чтение отца Илья. Материнство детей других актов не доказано.",
       "evidence": [
         "v250-svinin-miron-kazakova-marriage1797-candidate",
         "v251-svinina-maria-larionovna-birth1797",
-        "v251-svinina-anna-wife-miron-sponsor1820"
+        "v251-svinina-anna-wife-miron-sponsor1820",
+        "v262-svinin-miron-kazakova-marriage1797-second-original",
+        "v262-svinina-anna-ilyina-death1831-32"
       ],
       "facts": [
         {
@@ -49288,19 +49329,47 @@
           "evidence": [
             "v251-svinina-anna-wife-miron-sponsor1820"
           ]
+        },
+        {
+          "label": "Исправление чтения второго экземпляра",
+          "value": "Отец Анны — Илья Казаков; прежнее чтение Иван исправлено по двум первичным экземплярам.",
+          "evidence": [
+            "v250-svinin-miron-kazakova-marriage1797-candidate",
+            "v262-svinin-miron-kazakova-marriage1797-second-original"
+          ]
+        },
+        {
+          "label": "Сильное сопоставление брака и смерти",
+          "value": "1797 брак Мирона Свиньина и Анны Ильиной; в записи о смерти Анны Ильиной названа жена Мирона Ульянова Свиньина. Совпадение имён и отчества после исправления чтения существенно усиливает отождествление, но карточки пока сохранены отдельно; год смерти не установлен.",
+          "evidence": [
+            "v250-svinin-miron-kazakova-marriage1797-candidate",
+            "v262-svinin-miron-kazakova-marriage1797-second-original",
+            "v262-svinina-anna-ilyina-death1831-32"
+          ]
         }
       ]
     },
     {
       "id": "v250-kazakov-ivan-father1797",
-      "name": "Иван Казаков",
+      "name": "Илья Казаков",
       "role": "Участник архивной семьи",
       "branch": "unknown",
       "status": "documented",
       "researchGroup": "historical_svinin_biryulka_kazakova1797",
-      "bio": "Крестьянин; отец невесты Анны Ивановны Казаковой прямо назван в брачном акте 1797.",
+      "bio": "Крестьянин, отец Анны Ильиничны Казаковой в брачном акте 1797, второй оригинал подтверждает чтение Илья.",
       "evidence": [
-        "v250-svinin-miron-kazakova-marriage1797-candidate"
+        "v250-svinin-miron-kazakova-marriage1797-candidate",
+        "v262-svinin-miron-kazakova-marriage1797-second-original"
+      ],
+      "facts": [
+        {
+          "label": "Исправление чтения второго экземпляра",
+          "value": "Отец Анны — Илья Казаков; прежнее чтение Иван исправлено по двум первичным экземплярам.",
+          "evidence": [
+            "v250-svinin-miron-kazakova-marriage1797-candidate",
+            "v262-svinin-miron-kazakova-marriage1797-second-original"
+          ]
+        }
       ]
     },
     {
@@ -52224,7 +52293,17 @@
       "bio": "Отец Феодосии в документе 1837; вероятно тот же Мирон из записи рождения 1815. Другие одноимённые лица сохраняются отдельно.",
       "evidence": [
         "v261-svinina-feodosia-marriage1837",
-        "v261-svinina-feodosia-birth1815"
+        "v261-svinina-feodosia-birth1815",
+        "v262-svinina-anna-ilyina-death1831-32"
+      ],
+      "facts": [
+        {
+          "label": "Одноимённый супруг",
+          "value": "В записи о смерти Анны Ильиной назван муж Мирон Ульянов Свиньин. Возможное совпадение с отцом Феодосии, но тождество не доказано.",
+          "evidence": [
+            "v262-svinina-anna-ilyina-death1831-32"
+          ]
+        }
       ]
     },
     {
@@ -52339,6 +52418,501 @@
         "zuev-vasily-kiriakov-marriage-1867",
         "v219-zuev-ilya-death1875",
         "v219-zuev-ioann-death1877"
+      ]
+    },
+    {
+      "id": "v262-belyaev-maria-father1911",
+      "name": "Димитрий Егорович Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_maria1911",
+      "bio": "Отец ребёнка в метрической записи 1911, Карлук.",
+      "evidence": [
+        "v262-belyaev-maria-birth1911"
+      ]
+    },
+    {
+      "id": "v262-belyaev-maria-mother1911",
+      "name": "Феодосия Егоровна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_maria1911",
+      "bio": "Законная жена, мать ребёнка в метрической записи 1911. Девичья фамилия неизвестна.",
+      "evidence": [
+        "v262-belyaev-maria-birth1911"
+      ]
+    },
+    {
+      "id": "v262-belyaev-maria-child1911",
+      "name": "Мария Димитриевна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_maria1911",
+      "bio": "06.02.1911 ст.ст. =19.02 н.ст., крещ.18.02=03.03; Димитрий Егоров Беляев, законная жена Феодосия Егорова. Восприемники Михаил Егоров Фёдоров, Анна Васильева Беляева.",
+      "evidence": [
+        "v262-belyaev-maria-birth1911"
+      ],
+      "birth": "19.02.1911"
+    },
+    {
+      "id": "v262-belyaev-konstantin-father1911",
+      "name": "Афанасий Васильевич Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_konstantin1911",
+      "bio": "Отец ребёнка в метрической записи 1911, Карлук.",
+      "evidence": [
+        "v262-belyaev-konstantin-birth1911"
+      ]
+    },
+    {
+      "id": "v262-belyaev-konstantin-mother1911",
+      "name": "Анна Гаврииловна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_konstantin1911",
+      "bio": "Законная жена, мать ребёнка в метрической записи 1911. Девичья фамилия неизвестна.",
+      "evidence": [
+        "v262-belyaev-konstantin-birth1911"
+      ]
+    },
+    {
+      "id": "v262-belyaev-konstantin-child1911",
+      "name": "Константин Афанасьевич Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_konstantin1911",
+      "bio": "10.05.1911 ст.ст. =23.05 н.ст., крещ.19.05=01.06; Афонасий Василиев Беляев, жена Анна Гавриилова. Восприемники Иоанн Георгиев Беляев, Мария Петрова Дядькина.",
+      "evidence": [
+        "v262-belyaev-konstantin-birth1911"
+      ],
+      "birth": "23.05.1911"
+    },
+    {
+      "id": "v262-belyaeva-iuliania-georgievna1911",
+      "name": "Иулиания Георгиевна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaeva_varvara1911",
+      "bio": "Мать Варвары, отец ребёнка не назван. Тождество с Ульяной Георгиевной из других записей не доказано.",
+      "evidence": [
+        "v262-belyaeva-varvara-birth1911"
+      ]
+    },
+    {
+      "id": "v262-belyaeva-varvara1911",
+      "name": "Варвара Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaeva_varvara1911",
+      "bio": "Дочь Иулиании Георгиевой; отец не назван.",
+      "evidence": [
+        "v262-belyaeva-varvara-birth1911"
+      ],
+      "birth": "15.12.1911"
+    },
+    {
+      "id": "v262-belyaev-ivan-vasilievich-father1911",
+      "name": "Иван Васильевич Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaeva_ekaterina1911",
+      "bio": "Отец умершей младенцем Екатерины, Карлук.",
+      "evidence": [
+        "v262-belyaeva-ekaterina-death1911"
+      ]
+    },
+    {
+      "id": "v262-belyaeva-ekaterina-ivanovna1911",
+      "name": "Екатерина Ивановна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaeva_ekaterina1911",
+      "bio": "Умерла младенцем, 9 месяцев, 06.08.1911 ст.ст.; мать не установлена. Не Екатерина 1913.",
+      "evidence": [
+        "v262-belyaeva-ekaterina-death1911"
+      ],
+      "death": "19.08.1911"
+    },
+    {
+      "id": "v262-svinin-miron-ulyanovich-husband-anna",
+      "name": "Мирон Ульянович Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_svinin_miron_anna_ilyina",
+      "bio": "Муж Анны Ильиной по оригиналу записи о её смерти. Одноимённые лица из других актов сохранены отдельно.",
+      "evidence": [
+        "v262-svinina-anna-ilyina-death1831-32",
+        "v250-svinin-miron-kazakova-marriage1797-candidate",
+        "v262-svinin-miron-kazakova-marriage1797-second-original"
+      ],
+      "facts": [
+        {
+          "label": "Сильное сопоставление брака и смерти",
+          "value": "1797 брак Мирона Свиньина и Анны Ильиной; в записи о смерти Анны Ильиной названа жена Мирона Ульянова Свиньина. Совпадение имён и отчества после исправления чтения существенно усиливает отождествление, но карточки пока сохранены отдельно; год смерти не установлен.",
+          "evidence": [
+            "v250-svinin-miron-kazakova-marriage1797-candidate",
+            "v262-svinin-miron-kazakova-marriage1797-second-original",
+            "v262-svinina-anna-ilyina-death1831-32"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v262-svinina-anna-ilyina",
+      "name": "Анна Ильинична Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_svinin_miron_anna_ilyina",
+      "bio": "Жена Мирона Ульянова. Умерла 2 октября ст.ст., 57 лет; точный год записи не установлен. Сильное совпадение с Анной Ильиной Казаковой из 1797; подтверждение личности ещё не завершено.",
+      "evidence": [
+        "v262-svinina-anna-ilyina-death1831-32",
+        "v250-svinin-miron-kazakova-marriage1797-candidate",
+        "v262-svinin-miron-kazakova-marriage1797-second-original"
+      ],
+      "facts": [
+        {
+          "label": "Сильное сопоставление брака и смерти",
+          "value": "1797 брак Мирона Свиньина и Анны Ильиной; в записи о смерти Анны Ильиной названа жена Мирона Ульянова Свиньина. Совпадение имён и отчества после исправления чтения существенно усиливает отождествление, но карточки пока сохранены отдельно; год смерти не установлен.",
+          "evidence": [
+            "v250-svinin-miron-kazakova-marriage1797-candidate",
+            "v262-svinin-miron-kazakova-marriage1797-second-original",
+            "v262-svinina-anna-ilyina-death1831-32"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v262-svinina-kondraty-wife-ulyana1762",
+      "name": "Ульяна Прокопьевна Свиньина (Попова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "60 лет по ревизии 1762. Дочь Прокопия Попова по л.752об, жена Кондратия. Встречная запись л.805 называет сестрой Ивана Прокопьева Рудых; сохраняем конфликт фамилии, не объединяем отцов.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762",
+        "v262-svinina-ulyana-prokopievna-rudykh-1762"
+      ]
+    },
+    {
+      "id": "v262-popov-prokopy-father-ulyana1762",
+      "name": "Прокопий Попов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "Отец Ульяны по л.752об; Бирюльская слобода. В л.805 встречная запись указывает фамилию Рудых, тождество не установлено.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762",
+        "v262-svinina-ulyana-prokopievna-rudykh-1762"
+      ]
+    },
+    {
+      "id": "v262-svinin-yakov-kondratievich1762",
+      "name": "Яков Кондратьевич Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "11 лет в 1748, 29 лет в 1762. Сын Кондратия.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762",
+        "v260-svinin-three-brothers-revision1748"
+      ]
+    },
+    {
+      "id": "v262-svinina-darya-vasilievna-kazakova1762",
+      "name": "Дарья Васильевна Свиньина (Казакова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "30 лет. Жена Якова, дочь разночинца Василия Казакова Манзурской слободы.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v262-kazakov-vasiliy-father-darya1762",
+      "name": "Василий Казаков",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "Разночинец Манзурской слободы, отец Дарьи.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v262-svinina-melaneya-yakovlevna1762",
+      "name": "Меланея Яковлевна Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "7 лет в ревизии 1762. Дочь Якова. Мать прямо не указана.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v262-svinina-kseniya-yakovlevna1762",
+      "name": "Ксения Яковлевна Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "4 лет в ревизии 1762. Дочь Якова. Мать прямо не указана.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v262-svinin-moisey-kondratievich1762",
+      "name": "Моисей Кондратьевич Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "8 лет по прежней ревизии; умер1762. Сын Кондратия.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762",
+        "v260-svinin-three-brothers-revision1748"
+      ],
+      "death": "1762"
+    },
+    {
+      "id": "v262-svinina-irina-ageevna-chernakova1762",
+      "name": "Ирина Агеевна Свиньина (Чернакова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "24 года. Жена Моисея, дочь Агея Иванова Чернакова.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762",
+        "v262-chernakov-agey-daughter-irina1762"
+      ]
+    },
+    {
+      "id": "v262-chernakov-agey-ivanovich1762",
+      "name": "Агей Иванович Чернаков",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "Отец Ирины Агеевой Чернаковой.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762",
+        "v262-chernakov-agey-daughter-irina1762"
+      ]
+    },
+    {
+      "id": "v262-svinin-ivan-moiseevich1762",
+      "name": "Иван Моисеевич Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "3 года по ревизии 1762. Сын Моисея. Мать прямо не указана.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v262-svinin-mitrofan-moiseevich1762",
+      "name": "Митрофан Моисеевич Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "6 месяцев по ревизии 1762. Сын Моисея. Мать прямо не указана.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v262-svinin-ivan-kondratievich1747",
+      "name": "Иван Кондратьевич Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "5 лет в прежней ревизии, указан умершим в1747. Сын Кондратия. Несогласованность даты с названием ревизии сохранена.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762",
+        "v260-svinin-three-brothers-revision1748"
+      ],
+      "death": "1747"
+    },
+    {
+      "id": "v262-svinina-fekla-kondratievna1762",
+      "name": "Фекла Кондратьевна Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "32 года по ревизии 1762, дочь Кондратия.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v262-svinina-darya-dmitrievna-dranishnikova1762",
+      "name": "Дарья Дмитриевна Свиньина (Дранишникова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "42 года по ревизии 1762, жена Павла, дочь Дмитрия Дранишникова.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v262-dranishnikov-dmitriy-father-darya1762",
+      "name": "Дмитрий Дранишников",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "Отец Дарьи Дмитриевой по опубликованной расшифровке 1762.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v262-svinin-ilya-pavlovich1762",
+      "name": "Илья Павлович Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "22 года в ревизии 1762. 3 года по ревизии 1748. Сын Павла. Мать прямо не указана.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762",
+        "v260-svinin-three-brothers-revision1748"
+      ]
+    },
+    {
+      "id": "v262-svinin-perfilij-pavlovich1762",
+      "name": "Перфилей Павлович Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "12 лет в ревизии 1762. Сын Павла. Мать прямо не указана.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v262-svinin-yakov-pavlovich1762",
+      "name": "Яков Павлович Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "2 года в ревизии 1762. Сын Павла. Мать прямо не указана.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v262-svinin-efim-pavlovich1762",
+      "name": "Ефим Павлович Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "6 месяцев в ревизии 1762. Сын Павла. Мать прямо не указана.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v262-svinin-paraskeva-pavlovna1762",
+      "name": "Параскева Павловна Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "20 лет в ревизии 1762. Дочь Павла. Мать прямо не указана.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v262-svinin-fedora-pavlovna1762",
+      "name": "Федора Павловна Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "17 лет в ревизии 1762. Дочь Павла. Мать прямо не указана.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v262-svinin-anna-pavlovna1762",
+      "name": "Анна Павловна Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "7 лет в ревизии 1762. Дочь Павла. Мать прямо не указана.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
       ]
     }
   ],
@@ -79561,9 +80135,10 @@
       "confidence": "high",
       "origin": "historical_study",
       "evidence": [
-        "v250-svinin-miron-kazakova-marriage1797-candidate"
+        "v250-svinin-miron-kazakova-marriage1797-candidate",
+        "v262-svinin-miron-kazakova-marriage1797-second-original"
       ],
-      "label": "Первый брак 08.01.1797 ст. ст. (19.01 н. ст.)",
+      "label": "По двум первичным экземплярам брачной записи.",
       "visualDash": false
     },
     {
@@ -79574,9 +80149,10 @@
       "confidence": "high",
       "origin": "historical_study",
       "evidence": [
-        "v250-svinin-miron-kazakova-marriage1797-candidate"
+        "v250-svinin-miron-kazakova-marriage1797-candidate",
+        "v262-svinin-miron-kazakova-marriage1797-second-original"
       ],
-      "label": "Отец невесты назван в брачном акте 1797",
+      "label": "По двум первичным экземплярам брачной записи.",
       "visualDash": false
     },
     {
@@ -81811,6 +82387,427 @@
         "v261-zueva-anna-birth1870"
       ],
       "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v262-belyaev-maria-father1911",
+      "to": "v262-belyaev-maria-mother1911",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v262-belyaev-maria-birth1911"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v262-belyaev-maria-father1911",
+      "to": "v262-belyaev-maria-child1911",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v262-belyaev-maria-birth1911"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v262-belyaev-maria-mother1911",
+      "to": "v262-belyaev-maria-child1911",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v262-belyaev-maria-birth1911"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v262-belyaev-konstantin-father1911",
+      "to": "v262-belyaev-konstantin-mother1911",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v262-belyaev-konstantin-birth1911"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v262-belyaev-konstantin-father1911",
+      "to": "v262-belyaev-konstantin-child1911",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v262-belyaev-konstantin-birth1911"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v262-belyaev-konstantin-mother1911",
+      "to": "v262-belyaev-konstantin-child1911",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v262-belyaev-konstantin-birth1911"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v262-belyaeva-iuliania-georgievna1911",
+      "to": "v262-belyaeva-varvara1911",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v262-belyaeva-varvara-birth1911"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v262-belyaev-ivan-vasilievich-father1911",
+      "to": "v262-belyaeva-ekaterina-ivanovna1911",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v262-belyaeva-ekaterina-death1911"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v262-svinin-miron-ulyanovich-husband-anna",
+      "to": "v262-svinina-anna-ilyina",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v262-svinina-anna-ilyina-death1831-32"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-kondraty-gurievich-revisions",
+      "to": "v262-svinina-kondraty-wife-ulyana1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v262-popov-prokopy-father-ulyana1762",
+      "to": "v262-svinina-kondraty-wife-ulyana1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-kondraty-gurievich-revisions",
+      "to": "v262-svinin-yakov-kondratievich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762",
+        "v260-svinin-three-brothers-revision1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v262-svinin-yakov-kondratievich1762",
+      "to": "v262-svinina-darya-vasilievna-kazakova1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v262-kazakov-vasiliy-father-darya1762",
+      "to": "v262-svinina-darya-vasilievna-kazakova1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v262-svinin-yakov-kondratievich1762",
+      "to": "v262-svinina-melaneya-yakovlevna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v262-svinin-yakov-kondratievich1762",
+      "to": "v262-svinina-kseniya-yakovlevna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-kondraty-gurievich-revisions",
+      "to": "v262-svinin-moisey-kondratievich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762",
+        "v260-svinin-three-brothers-revision1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v262-svinin-moisey-kondratievich1762",
+      "to": "v262-svinina-irina-ageevna-chernakova1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v262-chernakov-agey-ivanovich1762",
+      "to": "v262-svinina-irina-ageevna-chernakova1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762",
+        "v262-chernakov-agey-daughter-irina1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v262-svinin-moisey-kondratievich1762",
+      "to": "v262-svinin-ivan-moiseevich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v262-svinin-moisey-kondratievich1762",
+      "to": "v262-svinin-mitrofan-moiseevich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-kondraty-gurievich-revisions",
+      "to": "v262-svinin-ivan-kondratievich1747",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762",
+        "v260-svinin-three-brothers-revision1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-kondraty-gurievich-revisions",
+      "to": "v262-svinina-fekla-kondratievna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-pavel-gurievich-revisions",
+      "to": "v262-svinina-darya-dmitrievna-dranishnikova1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v262-dranishnikov-dmitriy-father-darya1762",
+      "to": "v262-svinina-darya-dmitrievna-dranishnikova1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-pavel-gurievich-revisions",
+      "to": "v262-svinin-ilya-pavlovich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762",
+        "v260-svinin-three-brothers-revision1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-pavel-gurievich-revisions",
+      "to": "v262-svinin-perfilij-pavlovich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-pavel-gurievich-revisions",
+      "to": "v262-svinin-yakov-pavlovich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-pavel-gurievich-revisions",
+      "to": "v262-svinin-efim-pavlovich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-pavel-gurievich-revisions",
+      "to": "v262-svinin-paraskeva-pavlovna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-pavel-gurievich-revisions",
+      "to": "v262-svinin-fedora-pavlovna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-pavel-gurievich-revisions",
+      "to": "v262-svinin-anna-pavlovna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
       "visualDash": false
     }
   ],
@@ -94353,9 +95350,9 @@
     {
       "id": "v250-svinin-miron-kazakova-marriage1797-candidate",
       "kind": "archive",
-      "title": "ГАИО 50/6/8, скан 183 — брак Мирона Свиньина и Анны Ивановой Казаковой, 1797",
+      "title": "ГАИО 50/6/8, ск.183 — брак Мирона Свиньина и Анны Ильиной Казаковой, 1797",
       "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/183",
-      "note": "08.01.1797 ст. ст. = 19.01 н. ст., Манзурка. Крестьянин Мирон Свиньин из Бирюльской слободы и Анна, дочь крестьянина Ивана Казакова, первый брак. Тождество с Мироном 1817/1829 и материнство Анны не установлены. Сам брак и отцовство Ивана документированы; отдельная семья Бирюльской слободы."
+      "note": "08.01.1797 ст. ст. =19.01 н. ст., Манзурка. Крестьянин Мирон Свиньин из Бирюльской слободы и Анна, дочь крестьянина Ильи Казакова, первый брак. Отцовство Ильи подтверждено вторым экземпляром (ГАИО 50/3/222 ск.81). Предыдущее чтение Иван оказалось ошибочным. Тождество с Мироном 1817/1829 и материнство Анны не установлены."
     },
     {
       "id": "v251-zuev-evstafiy-birth1795",
@@ -94922,7 +95919,7 @@
       "kind": "research",
       "title": "РГАДА 350/2/1059, л.752об.–753об. — братья Свиньины, семья Макара (расшифровка 1762)",
       "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
-      "note": "Манзурская слобода. Кондратей Гурьев Свиньин записан 38, умер 1762, его братья Макар40 и Павел44. У Макара жена Ирина Григорьева49, дочь Григория Рыкова из Бирюльской слободы; дети Алексей26, Иван5 (рекрут1759), Агей15, Ульян13, Петр5, Стефанида18, Хеврония9, Евдокия7 и Ирина2. У Алексея жена Лукерья Савина28 (дочь Савы Дорожева), дочь Домна1. Материнство детей прямо не указано. Оригинал не проверен."
+      "note": "Манзурская слобода. Кондратей Гурьев Свиньин записан 38, умер 1762, его братья Макар40 и Павел44. У Макара жена Ирина Григорьева49, дочь Григория Рыкова из Бирюльской слободы; дети Алексей26, Иван5 (рекрут1759), Агей15, Ульян13, Петр5, Стефанида18, Хеврония9, Евдокия7 и Ирина2. У Алексея жена Лукерья Савина28 (дочь Савы Дорожева), дочь Домна1. Материнство детей прямо не указано. Оригинал не проверен. Семья Кондратия: жена Ульяна Прокопьева60, дочь Прокопия Попова; сын Яков29, жена Дарья Васильева30 дочь Василия Казакова, дети Меланея7 и Ксения4; сын Моисей8 (возраст прежней ревизии), умер1762, жена Ирина Агеева Чернакова24 (отец Агей Иванов Чернаков), дети Иван3 и Митрофан6мес.; сын Иван5 (прежний возраст), умер1747; дочь Фекла32. Павел44, жена Дарья Дмитриева Дранишникова42, дети Илья22, Перфилей12, Яков2, Ефим6мес., Параскева20, Федора17, Анна7. Материнство детей прямо не указано."
     },
     {
       "id": "v260-svinin-three-brothers-revision1748",
@@ -94986,6 +95983,62 @@
       "title": "ГАИО 50/9/484, ск.208 — рождение Анна Зуевой",
       "url": "https://ya.ru/archive/catalog/400a6054-f1db-497e-a5c8-10354ae88de0/208",
       "note": "Манзурка. Рождение 29.08.1870 ст.ст. =10.09.1870 н.ст., крещена 30.08 ст.ст. Василий Кирилов Зуев и законная жена Матрона Яковлева. Вариант отчества подтверждается парными метрическими актами других детей."
+    },
+    {
+      "id": "v262-belyaev-maria-birth1911",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1906, ск.71 — №12, Мария",
+      "url": "https://ya.ru/archive/catalog/bcbab804-e9a1-48bb-98d0-6ebc96985790/71",
+      "note": "Карлук. 06.02.1911 ст.ст. =19.02 н.ст., крещ.18.02=03.03; Димитрий Егоров Беляев, законная жена Феодосия Егорова. Восприемники Михаил Егоров Фёдоров, Анна Васильева Беляева. Одноимённые лица из других записей не объединены."
+    },
+    {
+      "id": "v262-belyaev-konstantin-birth1911",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1906, ск.222 — №58, Константин",
+      "url": "https://ya.ru/archive/catalog/bcbab804-e9a1-48bb-98d0-6ebc96985790/222",
+      "note": "Карлук. 10.05.1911 ст.ст. =23.05 н.ст., крещ.19.05=01.06; Афонасий Василиев Беляев, жена Анна Гавриилова. Восприемники Иоанн Георгиев Беляев, Мария Петрова Дядькина. Одноимённые лица из других записей не объединены."
+    },
+    {
+      "id": "v262-belyaeva-varvara-birth1911",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1906, ск.119, №101 — Варвара",
+      "url": "https://ya.ru/archive/catalog/bcbab804-e9a1-48bb-98d0-6ebc96985790/119",
+      "note": "Карлук. 02.12.1911 ст.ст. =15.12 н.ст., крещ.03.12=16.12. Мать Иулиания Георгиева Беляева, отец не назван. Восприемники Александр Иннокентиев Малых, Екатерина Феодорова Беляева."
+    },
+    {
+      "id": "v262-belyaeva-ekaterina-death1911",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1906, ск.353, №61 — смерть Екатерины",
+      "url": "https://ya.ru/archive/catalog/bcbab804-e9a1-48bb-98d0-6ebc96985790/353",
+      "note": "Карлук. Екатерина, дочь Ивана Василиева Беляева, умерла 06.08.1911 ст.ст. =19.08 н.ст., погребена07.08=20.08, возраст 9 месяцев. Мать не названа."
+    },
+    {
+      "id": "v262-svinina-anna-ilyina-death1831-32",
+      "kind": "archive",
+      "title": "ГАИО 50/3/413, ск.616 — смерть Анны Ильиной Свиньиной",
+      "url": "https://ya.ru/archive/catalog/024535f1-33eb-4ffe-9614-523b91c7d795/616",
+      "note": "02 октября ст.ст. (14.10 н.ст.), год 1831/1832 пока не определён. Жена Мирона Ульянова Свиньина Анна Ильина, 57 лет. Сильное совпадение с Анной Ильиной Казаковой из брака 1797 после проверки второго оригинала; карточки сохраняются отдельно."
+    },
+    {
+      "id": "v262-svinina-ulyana-prokopievna-rudykh-1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.805 — встречная роспись Ульяны Прокопьевой",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Бирюльская слобода. Ульяна60 — сестра Ивана Прокопьева Рудых, замужем за Кондратеем Свиньиным Манзуры. На л.752об отец жены Кондратеевы записан Прокопий Попов; конфликт фамилий. Тождество отцов не установлено. Опубликованная расшифровка; оригинал не проверен."
+    },
+    {
+      "id": "v262-chernakov-agey-daughter-irina1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.751 — Агей Иванов Чернаков",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Встречная роспись называет отца Ирины Агеевой Чернаковой. Опубликованная расшифровка; оригинал не проверен."
+    },
+    {
+      "id": "v262-svinin-miron-kazakova-marriage1797-second-original",
+      "kind": "archive",
+      "title": "ГАИО 50/3/222, ск.81 — второй оригинал брака Мирона Свиньина 1797",
+      "url": "https://ya.ru/archive/catalog/398056c0-6db4-4579-9147-2929448c4fd3/81",
+      "note": "08.01.1797 ст. ст. =19.01 н. ст. Второй первичный экземпляр чётко называет отца Анны Илью Казакова; увеличение первого экземпляра также подтверждает Илью. Прежнее ошибочное чтение Иван исправлено."
     }
   ]
 }
