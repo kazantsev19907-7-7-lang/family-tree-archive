@@ -48665,7 +48665,8 @@
         "v247-zuev-pelageya-birth1838-act58",
         "v248-zuev-maximov-ogneva-marriage1826",
         "v248-zuev-maximov-tatarinova-marriage1851",
-        "v248-zueva-elena-birth1863"
+        "v248-zueva-elena-birth1863",
+        "v249-zuev-yakov-birth1800"
       ],
       "facts": [
         {
@@ -48674,6 +48675,13 @@
           "evidence": [
             "v248-zuev-maximov-ogneva-marriage1826",
             "v248-zuev-maximov-tatarinova-marriage1851"
+          ]
+        },
+        {
+          "label": "Кандидат даты рождения 1800",
+          "value": "В Манзурке Иаков, сын Максима Зуева, родился 25.11.1800 ст. ст. (07.12 н. ст.). Имя, отчество и география согласуются, но 48 лет в брачном акте 1851 не совпадают; тождество не доказано. Отдельная архивная карточка.",
+          "evidence": [
+            "v249-zuev-yakov-birth1800"
           ]
         }
       ]
@@ -48729,7 +48737,8 @@
       "evidence": [
         "v247-zuev-pelageya-birth1838-act59",
         "v248-zuev-matfeev-svinina-marriage1829",
-        "v248-zuev-matfeev-kopylova-marriage1826-candidate"
+        "v248-zuev-matfeev-kopylova-marriage1826-candidate",
+        "v249-zuev-timofey-birth1828"
       ],
       "facts": [
         {
@@ -48737,6 +48746,13 @@
           "value": "Венчание 14.02.1826 ст. ст.: одноимённый Яков Матфеев Зуев первым браком с Марией Семеновой Копыловой, дочерью умершего Семена. Место не указано; отождествление с Полосковским Яковом не доказано.",
           "evidence": [
             "v248-zuev-matfeev-kopylova-marriage1826-candidate"
+          ]
+        },
+        {
+          "label": "Кандидат отцовства в Манзурке, 1828",
+          "value": "Яков Матфеев Зуев записан отцом Тимофея 3 июня 1828 в Манзурке. Возможное тождество с Полосковским Яковом, но пока не доказано; отдельная архивная карточка.",
+          "evidence": [
+            "v249-zuev-timofey-birth1828"
           ]
         }
       ]
@@ -48861,6 +48877,99 @@
       "evidence": [
         "v248-zuev-matfeev-svinina-marriage1829"
       ]
+    },
+    {
+      "id": "v249-zuev-yakov-matfeev-manzurka1828",
+      "name": "Яков Матфеевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_yakov_matfeev_manzurka_1828",
+      "bio": "Назван отцом Тимофея в акте рождения 1828 года, Манзурка. Возможное тождество с женихом 1826/1829 и Яковом Матфеевичем Полосковской деревни по записи дочери 1838; доказательства тождества пока недостаточны, карточки раздельны.",
+      "evidence": [
+        "v249-zuev-timofey-birth1828"
+      ]
+    },
+    {
+      "id": "v249-zuev-timofey-yakovlevich-1828",
+      "name": "Тимофей Яковлевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_yakov_matfeev_manzurka_1828",
+      "bio": "Сын Якова Матфеевича Зуева, родился и крещён в Манзурке 03.06.1828 ст. ст. Мать неизвестна. Возможная смерть через 12 дней, пока не установленный факт.",
+      "evidence": [
+        "v249-zuev-timofey-birth1828",
+        "v249-zuev-timofey-death1828-candidate"
+      ],
+      "birth": "15.06.1828",
+      "dateNote": "Рождение и крещение 03.06.1828 ст. ст. = 15.06.1828 н. ст.",
+      "facts": [
+        {
+          "label": "Возможная смерть",
+          "value": "В акте смерти 15.06.1828 ст. ст. указан Тимофей, сын Якова Зуева, 2 недели. Хорошее совпадение, но отчество отца и имя матери отсутствуют, тождество не доказано.",
+          "evidence": [
+            "v249-zuev-timofey-death1828-candidate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v249-zuev-maxim-manzurka1800",
+      "name": "Максим Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_maxim_manzurka1800",
+      "bio": "Назван отцом Иакова в оригинальной записи рождения 1800 года, Манзурка. Отчество и супруга не установлены.",
+      "evidence": [
+        "v249-zuev-yakov-birth1800"
+      ]
+    },
+    {
+      "id": "v249-zuev-yakov-maximovich-1800",
+      "name": "Иаков Максимович Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_maxim_manzurka1800",
+      "bio": "Родился в Манзурке 25.11.1800 ст. ст. от Максима Зуева. Возможно тот же Яков Максимович из брачных записей 1826 и 1851, но возраст жениха в 1851 расходится с этой метрикой; тождество не доказано.",
+      "evidence": [
+        "v249-zuev-yakov-birth1800"
+      ],
+      "birth": "07.12.1800",
+      "dateNote": "Рождение 25.11.1800 ст. ст. = 07.12.1800 н. ст.",
+      "aliases": [
+        "Яков Максимович Зуев"
+      ]
+    },
+    {
+      "id": "v249-khomutovo-egor-ivanovich-merinov",
+      "name": "Егор Иванович Меринов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_khomutovo_merinov_kazankova_1920",
+      "bio": "Землероб; в 1920 году холост, житель Хомутово. Брак с Татьяной Семёновной Казанковой 28.08.1920. Родство с основным деревом не установлено.",
+      "evidence": [
+        "v249-khomutovo-merinov-kazankova-marriage1920"
+      ],
+      "birth": "15.02.1902",
+      "dateNote": "Дата буквально указана в брачном акте 1920 года; календарный стиль не установлен."
+    },
+    {
+      "id": "v249-khomutovo-tatiana-semenovna-kazankova",
+      "name": "Татьяна Семёновна Меринова (Казанкова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_khomutovo_merinov_kazankova_1920",
+      "bio": "Землеробка; в 1920 году незамужняя, жительница Хомутово. Вышла замуж за Егора Ивановича Меринова 28.08.1920, супруги выбрали фамилию Мериновы. Родство с основной семьёй Казанцевых не установлено.",
+      "evidence": [
+        "v249-khomutovo-merinov-kazankova-marriage1920"
+      ],
+      "birth": "08.01.1901",
+      "dateNote": "Дата буквально указана в брачном акте 1920 года; календарный стиль не установлен."
     }
   ],
   "relationships": [
@@ -75956,6 +76065,45 @@
       ],
       "label": "Отец невесты прямо назван в акте 1829",
       "visualDash": false
+    },
+    {
+      "from": "v249-zuev-yakov-matfeev-manzurka1828",
+      "to": "v249-zuev-timofey-yakovlevich-1828",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v249-zuev-timofey-birth1828"
+      ],
+      "label": "Отец прямо назван в оригинале 1828 года",
+      "visualDash": false
+    },
+    {
+      "from": "v249-zuev-maxim-manzurka1800",
+      "to": "v249-zuev-yakov-maximovich-1800",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v249-zuev-yakov-birth1800"
+      ],
+      "label": "Отец прямо назван в оригинале 1800 года",
+      "visualDash": false
+    },
+    {
+      "from": "v249-khomutovo-egor-ivanovich-merinov",
+      "to": "v249-khomutovo-tatiana-semenovna-kazankova",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v249-khomutovo-merinov-kazankova-marriage1920"
+      ],
+      "label": "По брачному акту №11 от 28.08.1920",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -88437,6 +88585,34 @@
       "title": "ГАИО 50/3/379, скан 170, №21 — возможный первый брак Якова Матфеева Зуева, 1826",
       "url": "https://ya.ru/archive/catalog/ea40570d-210f-455b-b645-5d3e0292decb/170",
       "note": "14.02.1826 ст. ст. = 26.02 н. ст. Яков Матфеев Зуев первым браком с Марией Семеновой, дочерью умершего Семена Копылова. Населенный пункт внутри прихода не указан. Вероятно, первый брак Якова из акта 1829, но тождество не установлено; действительные связи с Полосковской семьёй пока не добавлены."
+    },
+    {
+      "id": "v249-zuev-timofey-birth1828",
+      "kind": "archive",
+      "title": "ГАИО 50/3/390, скан 518, мужская №70 — Тимофей Яковлев Зуев, 1828",
+      "url": "https://ya.ru/archive/catalog/74163930-0790-4c59-b1e4-4abe5f32f46b/518",
+      "note": "Манзурка. Тимофей родился и крещён 03.06.1828 ст. ст. = 15.06.1828 н. ст. Отец Яков Матфеев Зуев; восприемник Матвей Зуев. Мать в акте не установлена."
+    },
+    {
+      "id": "v249-zuev-timofey-death1828-candidate",
+      "kind": "archive",
+      "title": "ГАИО 50/3/390, скан 535 — возможная смерть Тимофея Яковлева Зуева, 1828",
+      "url": "https://ya.ru/archive/catalog/74163930-0790-4c59-b1e4-4abe5f32f46b/535",
+      "note": "15.06.1828 ст. ст. умер Тимофей, сын Якова Зуева, 2 недели. Имя, отец и возраст согласуются с рождением 03.06, но отчество отца и мать отсутствуют; смерть не установлена точно. В отдельной записи 05.06 умерла Мавра, жена Якова Зуева, 23 года; не Мария, отчество мужа неизвестно. Не отождествлять и не приписывать материнство."
+    },
+    {
+      "id": "v249-zuev-yakov-birth1800",
+      "kind": "archive",
+      "title": "ГАИО 50/3/226, скан 188 — Иаков Максимов Зуев, 1800",
+      "url": "https://ya.ru/archive/catalog/9384175c-77be-494b-a3e1-2b83ee956ae5/188",
+      "note": "Манзурка, Введенская церковь (титул скан183). 25.11.1800 ст. ст. = 07.12.1800 н. ст. Отец Максим Зуев, мать не установлена. Восприемники Григорий Зуев и Евдокия, дочь Игнатия Глызина. Возможный кандидат взрослого Якова Максимовича, но возраст 48 в 1851 расходится с рождением 1800."
+    },
+    {
+      "id": "v249-khomutovo-merinov-kazankova-marriage1920",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1806, скан 28, №11 — брак Егора Иванова Меринова и Татьяны Семёновой Казанковой, 1920",
+      "url": "https://ya.ru/archive/catalog/44a46f36-3a41-4496-b30a-89a2b0c784b2/28",
+      "note": "28.08.1920, Хомутово. Жених Егор Иванов Меринов, землероб, холост; рождение в акте 15.02.1902, «Кн. мет.22». Невеста Татьяна Семёнова Казанкова, землеробка, девица; дата рождения в акте 08.01.1901, «Кн. мет.6». Оба приняли фамилию Мериновы. Календарный стиль дат не установлен."
     }
   ]
 }
