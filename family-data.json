@@ -22275,7 +22275,8 @@
       "status": "documented",
       "evidence": [
         "boyanov-anna-birth-1797",
-        "boyanova-anna-marriage-1827-candidate"
+        "boyanova-anna-marriage-1827-candidate",
+        "v263-bayanova-praskovya-birth1821"
       ],
       "birth": "24.12.1797",
       "facts": [
@@ -22284,6 +22285,13 @@
           "value": "6 ноября 1827 ст. ст. = 18 ноября н. ст. Анна, дочь Карпа Боянова, венчалась с хомутовским посельщиком Семёном Михайловым. Возраст не назван; это вероятная, но не доказанная идентификация Анны 1797.",
           "evidence": [
             "boyanova-anna-marriage-1827-candidate"
+          ]
+        },
+        {
+          "label": "Возможное совпадение в 1821",
+          "value": "В Хомутово восприемница прямо названа девица Анна, дочь Карпа Баянова; согласуется с рождением 1797, но запись не содержит возраста и не устанавливает родство с Афанасием Трофимовым.",
+          "evidence": [
+            "v263-bayanova-praskovya-birth1821"
           ]
         }
       ]
@@ -49258,13 +49266,14 @@
       "branch": "unknown",
       "status": "documented",
       "researchGroup": "historical_svinin_biryulka_kazakova1797",
-      "bio": "Крестьянин Бирюльской слободы, 08.01.1797 ст. ст. венчался первым браком с Анной Ильиничной Казаковой в Манзурке. Тождество с другими Миронами не доказано.",
+      "bio": "Крестьянин Бирюльской слободы, 18.01.1797 ст. ст. венчался первым браком с Анной Ильиничной Казаковой в Манзурке. Тождество с другими Миронами не доказано.",
       "evidence": [
         "v250-svinin-miron-kazakova-marriage1797-candidate",
         "v251-svinina-maria-larionovna-birth1797",
         "v251-svinina-anna-wife-miron-sponsor1820",
         "v262-svinin-miron-kazakova-marriage1797-second-original",
-        "v262-svinina-anna-ilyina-death1831-32"
+        "v262-svinina-anna-ilyina-death1831-32",
+        "v263-svinin-miron-ulyanov-death1839"
       ],
       "facts": [
         {
@@ -49296,6 +49305,21 @@
             "v250-svinin-miron-kazakova-marriage1797-candidate",
             "v262-svinin-miron-kazakova-marriage1797-second-original",
             "v262-svinina-anna-ilyina-death1831-32"
+          ]
+        },
+        {
+          "label": "Уточнение даты брака",
+          "value": "18.01.1797 ст.ст. =29.01 н.ст., №2. Второй экземпляр: «того ж» после №1 18 генваря; прежнее чтение 8 января исправлено.",
+          "evidence": [
+            "v250-svinin-miron-kazakova-marriage1797-candidate",
+            "v262-svinin-miron-kazakova-marriage1797-second-original"
+          ]
+        },
+        {
+          "label": "Возможная смерть Мирона Ульянова (1839)",
+          "value": "В Полосковской деревне умер Мирон Ульянов Свинин, 66 лет. Полное имя и возраст согласуются с отдельными актами 1793–1837; однако тождество с конкретными карточками пока не установлено.",
+          "evidence": [
+            "v263-svinin-miron-ulyanov-death1839"
           ]
         }
       ]
@@ -49307,7 +49331,7 @@
       "branch": "unknown",
       "status": "documented",
       "researchGroup": "historical_svinin_biryulka_kazakova1797",
-      "bio": "Дочь Ильи Казакова; супруг Мирон Свиньин, брак 08.01.1797 ст. ст. (19.01 н. ст.). Второй оригинал подтверждает чтение отца Илья. Материнство детей других актов не доказано.",
+      "bio": "Дочь Ильи Казакова; супруг Мирон Свиньин, брак 18.01.1797 ст. ст. (29.01 н. ст.). Второй оригинал подтверждает чтение отца Илья. Материнство детей других актов не доказано.",
       "evidence": [
         "v250-svinin-miron-kazakova-marriage1797-candidate",
         "v251-svinina-maria-larionovna-birth1797",
@@ -49345,6 +49369,14 @@
             "v250-svinin-miron-kazakova-marriage1797-candidate",
             "v262-svinin-miron-kazakova-marriage1797-second-original",
             "v262-svinina-anna-ilyina-death1831-32"
+          ]
+        },
+        {
+          "label": "Уточнение даты брака",
+          "value": "18.01.1797 ст.ст. =29.01 н.ст., №2. Второй экземпляр: «того ж» после №1 18 генваря; прежнее чтение 8 января исправлено.",
+          "evidence": [
+            "v250-svinin-miron-kazakova-marriage1797-candidate",
+            "v262-svinin-miron-kazakova-marriage1797-second-original"
           ]
         }
       ]
@@ -52294,7 +52326,8 @@
       "evidence": [
         "v261-svinina-feodosia-marriage1837",
         "v261-svinina-feodosia-birth1815",
-        "v262-svinina-anna-ilyina-death1831-32"
+        "v262-svinina-anna-ilyina-death1831-32",
+        "v263-svinin-miron-ulyanov-death1839"
       ],
       "facts": [
         {
@@ -52302,6 +52335,13 @@
           "value": "В записи о смерти Анны Ильиной назван муж Мирон Ульянов Свиньин. Возможное совпадение с отцом Феодосии, но тождество не доказано.",
           "evidence": [
             "v262-svinina-anna-ilyina-death1831-32"
+          ]
+        },
+        {
+          "label": "Возможная смерть Мирона Ульянова (1839)",
+          "value": "В Полосковской деревне умер Мирон Ульянов Свинин, 66 лет. Полное имя и возраст согласуются с отдельными актами 1793–1837; однако тождество с конкретными карточками пока не установлено.",
+          "evidence": [
+            "v263-svinin-miron-ulyanov-death1839"
           ]
         }
       ]
@@ -52430,7 +52470,18 @@
       "researchGroup": "historical_karluk_belyaev_maria1911",
       "bio": "Отец ребёнка в метрической записи 1911, Карлук.",
       "evidence": [
-        "v262-belyaev-maria-birth1911"
+        "v262-belyaev-maria-birth1911",
+        "v263-belyaeva-antonina-birth1912"
+      ],
+      "facts": [
+        {
+          "label": "Вариант отчества и рождение Антонины",
+          "value": "В 1912 оба родителя названы Георгиев/Георгиева, в 1911 Егоров/Егорова. Оба имени и место совпадают, имена Егор и Георгий — варианты. Не объединено с другими одноимёнными лицами.",
+          "evidence": [
+            "v263-belyaeva-antonina-birth1912",
+            "v262-belyaev-maria-birth1911"
+          ]
+        }
       ]
     },
     {
@@ -52443,7 +52494,18 @@
       "researchGroup": "historical_karluk_belyaev_maria1911",
       "bio": "Законная жена, мать ребёнка в метрической записи 1911. Девичья фамилия неизвестна.",
       "evidence": [
-        "v262-belyaev-maria-birth1911"
+        "v262-belyaev-maria-birth1911",
+        "v263-belyaeva-antonina-birth1912"
+      ],
+      "facts": [
+        {
+          "label": "Вариант отчества и рождение Антонины",
+          "value": "В 1912 оба родителя названы Георгиев/Георгиева, в 1911 Егоров/Егорова. Оба имени и место совпадают, имена Егор и Георгий — варианты. Не объединено с другими одноимёнными лицами.",
+          "evidence": [
+            "v263-belyaeva-antonina-birth1912",
+            "v262-belyaev-maria-birth1911"
+          ]
+        }
       ]
     },
     {
@@ -52566,7 +52628,8 @@
       "evidence": [
         "v262-svinina-anna-ilyina-death1831-32",
         "v250-svinin-miron-kazakova-marriage1797-candidate",
-        "v262-svinin-miron-kazakova-marriage1797-second-original"
+        "v262-svinin-miron-kazakova-marriage1797-second-original",
+        "v263-svinin-miron-ulyanov-death1839"
       ],
       "facts": [
         {
@@ -52576,6 +52639,13 @@
             "v250-svinin-miron-kazakova-marriage1797-candidate",
             "v262-svinin-miron-kazakova-marriage1797-second-original",
             "v262-svinina-anna-ilyina-death1831-32"
+          ]
+        },
+        {
+          "label": "Возможная смерть Мирона Ульянова (1839)",
+          "value": "В Полосковской деревне умер Мирон Ульянов Свинин, 66 лет. Полное имя и возраст согласуются с отдельными актами 1793–1837; однако тождество с конкретными карточками пока не установлено.",
+          "evidence": [
+            "v263-svinin-miron-ulyanov-death1839"
           ]
         }
       ]
@@ -52913,6 +52983,165 @@
       "bio": "7 лет в ревизии 1762. Дочь Павла. Мать прямо не указана.",
       "evidence": [
         "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v263-bayanov-afanasiy-trofimovich1821",
+      "name": "Афанасий Трофимович Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bayanov_afanasiy1821",
+      "bio": "Отец Прасковьи по метрике Хомутово 1821. Родство с другими Баяновыми не установлено.",
+      "evidence": [
+        "v263-bayanova-praskovya-birth1821"
+      ]
+    },
+    {
+      "id": "v263-bayanova-praskovya-afanasievna1821",
+      "name": "Прасковья Афанасьевна Баянова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bayanov_afanasiy1821",
+      "bio": "Родилась 23.10.1821 ст.ст. =04.11 н.ст., крещена 28.10. Дочь Афанасия Трофимова, мать не указана.",
+      "evidence": [
+        "v263-bayanova-praskovya-birth1821"
+      ],
+      "birth": "04.11.1821"
+    },
+    {
+      "id": "v263-bayanov-vlas-afanasievich1838",
+      "name": "Влас Афанасьевич Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bayanov_vlas1838",
+      "bio": "Крестьянин, отец Иоанна и девицы Веры по первичной записи 1838. Возможное родство с Афанасием Трофимовым по отчеству не установлено.",
+      "evidence": [
+        "v263-bayanov-ioann-birth1838",
+        "v263-bayanov-harlampiy-birth1838"
+      ],
+      "facts": [
+        {
+          "label": "Возможная дочь Ефросиния",
+          "value": "В том же приходе 09.02.1838 в записи о Харлампии восприемницей названа девица Ефросиния, дочь Власа Баянова. Вероятно тот же Влас, но отчество не указано; родство не утверждается.",
+          "evidence": [
+            "v263-bayanov-harlampiy-birth1838"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v263-bayanova-irina-filippovna1838",
+      "name": "Ирина Филипповна Баянова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bayanov_vlas1838",
+      "bio": "Законная жена Власа, мать Иоанна. Девичья фамилия неизвестна. Материнство Веры не установлено.",
+      "evidence": [
+        "v263-bayanov-ioann-birth1838"
+      ]
+    },
+    {
+      "id": "v263-bayanov-ioann-vlasievich1838",
+      "name": "Иоанн Власиевич Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bayanov_vlas1838",
+      "bio": "Родился 27.03.1838 ст.ст., крещ.29.03. Харат.",
+      "evidence": [
+        "v263-bayanov-ioann-birth1838"
+      ],
+      "birth": "08.04.1838"
+    },
+    {
+      "id": "v263-bayanova-vera-vlasievna1838",
+      "name": "Вера Власиевна Баянова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bayanov_vlas1838",
+      "bio": "Девица, дочь Власа; восприемница Иоанна. Мать не указана.",
+      "evidence": [
+        "v263-bayanov-ioann-birth1838"
+      ]
+    },
+    {
+      "id": "v263-bayanov-karp1838",
+      "name": "Карп Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bayanov_karp1838",
+      "bio": "Отец Харлампия в Харате; одноимённый Карп из Куды сохранён отдельно.",
+      "evidence": [
+        "v263-bayanov-harlampiy-birth1838"
+      ]
+    },
+    {
+      "id": "v263-bayanova-agripina-ivanovna1838",
+      "name": "Агрипина Ивановна Баянова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bayanov_karp1838",
+      "bio": "Законная жена Карпа, мать Харлампия. Девичья фамилия неизвестна.",
+      "evidence": [
+        "v263-bayanov-harlampiy-birth1838"
+      ]
+    },
+    {
+      "id": "v263-bayanov-harlampiy-karpovich1838",
+      "name": "Харлампий Карпович Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bayanov_karp1838",
+      "bio": "Родился 09.02.1838 ст.ст., крещ.14.02, Харат.",
+      "evidence": [
+        "v263-bayanov-harlampiy-birth1838"
+      ],
+      "birth": "21.02.1838"
+    },
+    {
+      "id": "v263-svinin-miron-ulyanovich-death1839",
+      "name": "Мирон Ульянович Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_svinin_miron_death1839",
+      "bio": "Крестьянин Полосковской деревни, умер 03.03.1839 ст.ст., 66 лет. Возможное совпадение с отцом Феодосии 1837 и супругом Анны Ильиной; тождество не устанавливается без дополнительной проверки.",
+      "death": "15.03.1839",
+      "evidence": [
+        "v263-svinin-miron-ulyanov-death1839"
+      ]
+    },
+    {
+      "id": "v263-belyaeva-antonina-dimitrievna1912",
+      "name": "Антонина Димитриевна Беляева",
+      "birth": "25.11.1912",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_maria1911",
+      "bio": "Родилась 12.11.1912 ст.ст., крещ.18.11. Дочь Димитрия Георгиева Беляева и Феодосии Георгиевой. Совпадение родителей с Марией 1911 по имёнам, месту и варианту Егор/Георгий.",
+      "evidence": [
+        "v263-belyaeva-antonina-birth1912",
+        "v262-belyaev-maria-birth1911"
       ]
     }
   ],
@@ -82809,6 +83038,138 @@
       ],
       "label": "По опубликованной расшифровке; оригинал не проверен",
       "visualDash": false
+    },
+    {
+      "from": "v263-bayanov-afanasiy-trofimovich1821",
+      "to": "v263-bayanova-praskovya-afanasievna1821",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v263-bayanova-praskovya-birth1821"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v263-bayanov-vlas-afanasievich1838",
+      "to": "v263-bayanova-irina-filippovna1838",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v263-bayanov-ioann-birth1838"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v263-bayanov-vlas-afanasievich1838",
+      "to": "v263-bayanov-ioann-vlasievich1838",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v263-bayanov-ioann-birth1838"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v263-bayanova-irina-filippovna1838",
+      "to": "v263-bayanov-ioann-vlasievich1838",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v263-bayanov-ioann-birth1838"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v263-bayanov-vlas-afanasievich1838",
+      "to": "v263-bayanova-vera-vlasievna1838",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v263-bayanov-ioann-birth1838"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v263-bayanov-karp1838",
+      "to": "v263-bayanova-agripina-ivanovna1838",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v263-bayanov-harlampiy-birth1838"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v263-bayanov-karp1838",
+      "to": "v263-bayanov-harlampiy-karpovich1838",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v263-bayanov-harlampiy-birth1838"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v263-bayanova-agripina-ivanovna1838",
+      "to": "v263-bayanov-harlampiy-karpovich1838",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v263-bayanov-harlampiy-birth1838"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v262-belyaev-maria-father1911",
+      "to": "v263-belyaeva-antonina-dimitrievna1912",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v263-belyaeva-antonina-birth1912",
+        "v262-belyaev-maria-birth1911"
+      ],
+      "label": "По первичной метрической записи; совпадение обоих родителей в двух актах.",
+      "visualDash": false
+    },
+    {
+      "from": "v262-belyaev-maria-mother1911",
+      "to": "v263-belyaeva-antonina-dimitrievna1912",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v263-belyaeva-antonina-birth1912",
+        "v262-belyaev-maria-birth1911"
+      ],
+      "label": "По первичной метрической записи; совпадение обоих родителей в двух актах.",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -95352,7 +95713,7 @@
       "kind": "archive",
       "title": "ГАИО 50/6/8, ск.183 — брак Мирона Свиньина и Анны Ильиной Казаковой, 1797",
       "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/183",
-      "note": "08.01.1797 ст. ст. =19.01 н. ст., Манзурка. Крестьянин Мирон Свиньин из Бирюльской слободы и Анна, дочь крестьянина Ильи Казакова, первый брак. Отцовство Ильи подтверждено вторым экземпляром (ГАИО 50/3/222 ск.81). Предыдущее чтение Иван оказалось ошибочным. Тождество с Мироном 1817/1829 и материнство Анны не установлены."
+      "note": "18.01.1797 ст. ст. =29.01 н. ст., Манзурка. Крестьянин Мирон Свиньин из Бирюльской слободы и Анна, дочь крестьянина Ильи Казакова, первый брак. Отцовство Ильи подтверждено вторым экземпляром (ГАИО 50/3/222 ск.81). Предыдущее чтение Иван оказалось ошибочным. Тождество с Мироном 1817/1829 и материнство Анны не установлены. Дата уточнена по второму экземпляру №2: «того ж» после №1 18 генваря."
     },
     {
       "id": "v251-zuev-evstafiy-birth1795",
@@ -96038,7 +96399,42 @@
       "kind": "archive",
       "title": "ГАИО 50/3/222, ск.81 — второй оригинал брака Мирона Свиньина 1797",
       "url": "https://ya.ru/archive/catalog/398056c0-6db4-4579-9147-2929448c4fd3/81",
-      "note": "08.01.1797 ст. ст. =19.01 н. ст. Второй первичный экземпляр чётко называет отца Анны Илью Казакова; увеличение первого экземпляра также подтверждает Илью. Прежнее ошибочное чтение Иван исправлено."
+      "note": "18.01.1797 ст. ст. =29.01 н. ст. Второй первичный экземпляр чётко называет отца Анны Илью Казакова; увеличение первого экземпляра также подтверждает Илью. Прежнее ошибочное чтение Иван исправлено. Дата уточнена по второму экземпляру №2: «того ж» после №1 18 генваря."
+    },
+    {
+      "id": "v263-bayanova-praskovya-birth1821",
+      "kind": "archive",
+      "title": "ГАИО 50/3/363, ск.301 л.417 — рождение Прасковьи Баяновой, 1821",
+      "url": "https://ya.ru/archive/catalog/a1523f96-c231-4e4a-b3d0-8be472538c52/301",
+      "note": "Хомутово. Афанасий Трофимов Баянов, дочь Прасковья. Родилась 23.10.1821 ст.ст. =04.11 н.ст., крещена 28.10=09.11; месяц подтверждён ск.300. Восприемники Степан Евдокимов Баянов и девица Анна, дочь Карпа Баянова. Мать не указана; восприемники не устанавливают родство с отцом."
+    },
+    {
+      "id": "v263-bayanov-ioann-birth1838",
+      "kind": "archive",
+      "title": "ГАИО 50/3/520, ск.239 л.237 — рождение Иоанна Баянова, 1838",
+      "url": "https://ya.ru/archive/catalog/86fff5d1-7e02-4aa0-8fbb-862c59d11ccc/239",
+      "note": "Харат. 27.03.1838 ст.ст. =08.04 н.ст., крещ.29.03. Влас Афанасьев Баянов (отчество подтверждено соседним актом) и законная жена Ирина Филиппова. Восприемники Гаврила Афанасьев Баянов и девица Вера, дочь Власа. Мать Веры не названа, родство Гаврилы с Власом не установлено."
+    },
+    {
+      "id": "v263-bayanov-harlampiy-birth1838",
+      "kind": "archive",
+      "title": "ГАИО 50/3/520, ск.237 — рождение Харлампия Баянова, 1838",
+      "url": "https://ya.ru/archive/catalog/86fff5d1-7e02-4aa0-8fbb-862c59d11ccc/237",
+      "note": "Харат, 09.02.1838 ст.ст. =21.02 н.ст., крещ.14.02. Родители Карп Баянов и законная жена Агрипина Иванова. Восприемница девица Ефросиния, дочь Власа Баянова. Родство с Карпом из Куды 1795 не установлено."
+    },
+    {
+      "id": "v263-svinin-miron-ulyanov-death1839",
+      "kind": "archive",
+      "title": "ГАИО 50/3/539, ск.172, муж.№7 — смерть Мирона Ульянова Свинина",
+      "url": "https://ya.ru/archive/catalog/c3aae4d1-cb76-49e5-93f7-3cda6bd3559c/172",
+      "note": "Полосковская деревня. Умер 03.03.1839 ст.ст. =15.03 н.ст., погребён 05.03=17.03, 66 лет; «натуральною». Приблизительно 1773 г.р. Буквальная форма Свининъ."
+    },
+    {
+      "id": "v263-belyaeva-antonina-birth1912",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1892, ск.190, №105 — рождение Антонины Беляевой",
+      "url": "https://ya.ru/archive/catalog/60df5ae1-e35f-46e4-9636-17350d960f12/190",
+      "note": "Карлук. 12.11.1912 ст.ст. =25.11 н.ст., крещ.18.11=01.12. Димитрий Георгиев Беляев, законная жена Феодосия Георгиева, оба православные. Восприемники Павел Петров Борисов и Александра Гавриилова Федорова. Совпадает родительская пара с записью Марии 1911 (Егоров/Георгиев — варианты одного имени)."
     }
   ]
 }
