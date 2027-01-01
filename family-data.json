@@ -6385,7 +6385,8 @@
         "karluk-natalia-godmother-1902-love",
         "v265-belyaev-andrey-birth1912",
         "v270-belyaeva-tatyana-death1915",
-        "v271-belyaeva-evdokia-birth1916"
+        "v271-belyaeva-evdokia-birth1916",
+        "v274-borisov-usova-marriage1920"
       ],
       "facts": [
         {
@@ -6439,6 +6440,13 @@
           "value": "В семье Ивана Ильина и Евдокии Иустиновой ещё одна Евдокия родилась 22.02.1916 ст.ст.; сохранены обе карточки, смерть старшей не установлена.",
           "evidence": [
             "v271-belyaeva-evdokia-birth1916"
+          ]
+        },
+        {
+          "label": "Возможное свидетельство жизни в1920",
+          "value": "В январе1920 поручитель жениха в Куде — Иван Ильич Беляев из Карлука. Известны два одноимённых Ивана, старший возможен; тождество не устанавливается.",
+          "evidence": [
+            "v274-borisov-usova-marriage1920"
           ]
         }
       ],
@@ -29741,7 +29749,9 @@
         "shoshin-vera-birth-1820-original",
         "shoshin-ivan-bolshoy-1833-witness",
         "v185-gulyaeva-vera-widow1871",
-        "v185-gulyaeva-vera-death1886-candidate"
+        "v185-gulyaeva-vera-death1886-candidate",
+        "v274-gulyaeva-kseniya-birth1860",
+        "v274-gulyaeva-kseniya-death1860"
       ],
       "facts": [
         {
@@ -29774,6 +29784,14 @@
           "evidence": [
             "v185-gulyaeva-vera-widow1871",
             "v185-gulyaeva-vera-death1886-candidate"
+          ]
+        },
+        {
+          "label": "Возможная одноимённая мать Ксении1860",
+          "value": "В Манзурке мать незаконнорождённой Ксении в 1860 названа поселенческой женой Верой Ивановой Гуляевой. Имя и место совпадают; социальное обозначение расходится с вдовой, тождество не устанавливается.",
+          "evidence": [
+            "v274-gulyaeva-kseniya-birth1860",
+            "v274-gulyaeva-kseniya-death1860"
           ]
         }
       ],
@@ -37533,7 +37551,19 @@
         "v169-gulyaev-miron-1843-birth",
         "v169-gulyaev-mikhey-1846-birth",
         "v169-gulyaev-matrona-1848-birth",
-        "v169-gulyaev-miron-1846-death"
+        "v169-gulyaev-miron-1846-death",
+        "v274-gulyaeva-kseniya-birth1860",
+        "v274-gulyaeva-kseniya-death1860"
+      ],
+      "facts": [
+        {
+          "label": "Возможная одноимённая мать Ксении1860",
+          "value": "В Манзурке мать незаконнорождённой Ксении в 1860 названа поселенческой женой Верой Ивановой Гуляевой. Имя и место совпадают; социальное обозначение расходится с вдовой, тождество не устанавливается.",
+          "evidence": [
+            "v274-gulyaeva-kseniya-birth1860",
+            "v274-gulyaeva-kseniya-death1860"
+          ]
+        }
       ]
     },
     {
@@ -41561,14 +41591,24 @@
     {
       "id": "v189-alexandr-ivanovich-bezprozvaniya-1859",
       "name": "Александр Иванович (без прозвания)",
-      "birth": "30.10.1859",
+      "birth": "30.11.1859",
       "role": "Вероятный сын Степаниды Гуляевой и Ивана Безотечества",
       "branch": "maternal",
       "status": "documented",
       "confidence": "high",
-      "bio": "18.10.1859 ст.ст. (30.10 н.ст.), крещ.19.10, Манзурская слобода. «Поселенецъ Минзурской Слободы Иванъ Григорьевъ безъ прозвания и законная Его жена Степанида Иванова». Восприемники: поселенческий сын Мирон Иванов Гуляев и поселенческая жена Анастасия Иванова Соколова. Высокое совпадение с супругами 1858, но без прямого указания её девичьей фамилии; не отождествлять Ивана с Иваном Герасимовым1869. Оригинал визуально прочитан.",
+      "bio": "18.11.1859 ст.ст. (30.11 н.ст.), крещ.19.11, Манзурская слобода. «Поселенецъ Минзурской Слободы Иванъ Григорьевъ безъ прозвания и законная Его жена Степанида Иванова». Восприемники: поселенческий сын Мирон Иванов Гуляев и поселенческая жена Анастасия Иванова Соколова. Высокое совпадение с супругами 1858, но без прямого указания её девичьей фамилии; не отождествлять Ивана с Иваном Герасимовым1869. Оригинал визуально прочитан.",
       "evidence": [
         "v189-alexandr-birth1859"
+      ],
+      "dateNote": "18.11.1859 ст.ст. =30.11 н.ст., крещён19.11, месяц подтверждён ск.200; прежнее чтение октября исправлено.",
+      "facts": [
+        {
+          "label": "Уточнение месяца рождения",
+          "value": "18.11.1859 ст.ст. =30.11 н.ст., крещён19.11, месяц подтверждён ск.200; прежнее чтение октября исправлено.",
+          "evidence": [
+            "v189-alexandr-birth1859"
+          ]
+        }
       ]
     },
     {
@@ -41710,7 +41750,18 @@
       "bio": "Крестьянин Карлука, супруг Александры Степановны, отец Константина по метрике 1919. Родители не установлены. Также родители Петра, родившегося 24 июня 1920.",
       "evidence": [
         "karluk-belyaev-adrian-konstantin-birth-1919",
-        "karluk-belyaev-adrian-petr-birth-1920"
+        "karluk-belyaev-adrian-petr-birth-1920",
+        "v274-belyaev-petr-adrianovich-civil-birth1920"
+      ],
+      "facts": [
+        {
+          "label": "Дополнительная гражданская запись рождения1920",
+          "value": "Пётр родился8 июля1920, 6 утра, Карлук, второй ребёнок Андриана Петровича26 и Александры Степановой24. Церковная дата 24 июня (стиль не установлен); если старый стиль, 7 июля, расхождение один день. Свидетельство выдано1932, не смерть.",
+          "evidence": [
+            "v274-belyaev-petr-adrianovich-civil-birth1920",
+            "karluk-belyaev-adrian-petr-birth-1920"
+          ]
+        }
       ]
     },
     {
@@ -41725,7 +41776,18 @@
       "bio": "Законная жена Адриана Петровича Беляева, мать Константина. Возможное тождество с Александрой из двора820, но девичья фамилия и родители не названы. Также родители Петра, родившегося 24 июня 1920.",
       "evidence": [
         "karluk-belyaev-adrian-konstantin-birth-1919",
-        "karluk-belyaev-adrian-petr-birth-1920"
+        "karluk-belyaev-adrian-petr-birth-1920",
+        "v274-belyaev-petr-adrianovich-civil-birth1920"
+      ],
+      "facts": [
+        {
+          "label": "Дополнительная гражданская запись рождения1920",
+          "value": "Пётр родился8 июля1920, 6 утра, Карлук, второй ребёнок Андриана Петровича26 и Александры Степановой24. Церковная дата 24 июня (стиль не установлен); если старый стиль, 7 июля, расхождение один день. Свидетельство выдано1932, не смерть.",
+          "evidence": [
+            "v274-belyaev-petr-adrianovich-civil-birth1920",
+            "karluk-belyaev-adrian-petr-birth-1920"
+          ]
+        }
       ]
     },
     {
@@ -42012,10 +42074,21 @@
       "confidence": "high",
       "bio": "Родился 24 июня 1920, крещён 29 июня, сын Адриана Петровича Беляева и Александры. Восприемник Иван Петрович Беляев.",
       "evidence": [
-        "karluk-belyaev-adrian-petr-birth-1920"
+        "karluk-belyaev-adrian-petr-birth-1920",
+        "v274-belyaev-petr-adrianovich-civil-birth1920"
       ],
       "birth": "24.06.1920",
-      "dateNote": "Дата приведена как в источнике; календарный стиль поздней метрической книги не установлен."
+      "dateNote": "Дата приведена как в источнике; календарный стиль поздней метрической книги не установлен.",
+      "facts": [
+        {
+          "label": "Дополнительная гражданская запись рождения1920",
+          "value": "Пётр родился8 июля1920, 6 утра, Карлук, второй ребёнок Андриана Петровича26 и Александры Степановой24. Церковная дата 24 июня (стиль не установлен); если старый стиль, 7 июля, расхождение один день. Свидетельство выдано1932, не смерть.",
+          "evidence": [
+            "v274-belyaev-petr-adrianovich-civil-birth1920",
+            "karluk-belyaev-adrian-petr-birth-1920"
+          ]
+        }
+      ]
     },
     {
       "id": "v192-andreev-ferapont1845",
@@ -49314,7 +49387,17 @@
       "researchGroup": "historical_karluk_belyaev_nikolay_vasiliy1921",
       "bio": "Отец младенца Василия по записи о смерти сына 31.01.1921 в Карлуке. Сам заявил о смерти; родство с основным деревом не установлено.",
       "evidence": [
-        "v250-karluk-belyaev-vasiliy-death1921"
+        "v250-karluk-belyaev-vasiliy-death1921",
+        "v274-belyaev-vasiliy-birth1920"
+      ],
+      "facts": [
+        {
+          "label": "Документированная семья в 1920",
+          "value": "В записи рождения Василия отец Николай Георгиевич, жена Евдокия Николаева. Сильное совпадение с Николаем Егоровичем из акта смерти1921.",
+          "evidence": [
+            "v274-belyaev-vasiliy-birth1920"
+          ]
+        }
       ]
     },
     {
@@ -49324,13 +49407,24 @@
       "branch": "unknown",
       "status": "documented",
       "researchGroup": "historical_karluk_belyaev_nikolay_vasiliy1921",
-      "bio": "Младенец 1920 года рождения, умер 31.01.1921 в Карлуке от простуды. В акте заявителем и отцом назван Николай Егорович Беляев. Мать не установлена.",
+      "bio": "Родился вероятно06.04.1920, крещён12.04; в церковном акте Николай Георгиев и Евдокия Николаева, в гражданском акте смерти Николай Егорович. Умер31.01.1921 Карлук, младенец1920 г.р.; совпадение сильное, мать не указана в смерти.",
       "evidence": [
-        "v250-karluk-belyaev-vasiliy-death1921"
+        "v250-karluk-belyaev-vasiliy-death1921",
+        "v274-belyaev-vasiliy-birth1920"
       ],
-      "birth": "1920",
+      "birth": "06.04.1920",
       "death": "31.01.1921",
-      "dateNote": "Даты по записи гражданского состояния, точный день рождения не указан."
+      "dateNote": "06.04.1920 как в церковном акте (стиль не установлен), сильно совпадает с умершим 31.01.1921 младенцем; сопоставление по имени, отцу и месту.",
+      "facts": [
+        {
+          "label": "Сильное сопоставление рождения и смерти",
+          "value": "06.04.1920, отец Николай Георгиев, мать Евдокия Николаева; смерть31.01.1921, отец Николай Егорович. Имя ребёнка, место и год совпадают; имя отца имеет вариант Георгий/Егор. Тождество высоковероятное, не абсолютное.",
+          "evidence": [
+            "v274-belyaev-vasiliy-birth1920",
+            "v250-karluk-belyaev-vasiliy-death1921"
+          ]
+        }
+      ]
     },
     {
       "id": "v250-karluk-belyaeva-maria-1921",
@@ -56144,9 +56238,20 @@
       "evidence": [
         "v271-gulyaev-chernakova-marriage1885",
         "v273-gulyaev-miron-rykova-marriage1864",
-        "v273-gulyaev-innokenty-birth1866"
+        "v273-gulyaev-innokenty-birth1866",
+        "v274-gulyaev-innokenty-birth1866-second-copy"
       ],
-      "birth": "02.12.1866"
+      "birth": "02.12.1866",
+      "facts": [
+        {
+          "label": "Второй метрический экземпляр рождения",
+          "value": "Вторая копия №139 подтверждает дату и родителей; то же событие.",
+          "evidence": [
+            "v274-gulyaev-innokenty-birth1866-second-copy",
+            "v273-gulyaev-innokenty-birth1866"
+          ]
+        }
+      ]
     },
     {
       "id": "v271-gulyaeva-fekla-savvinichna-chernakova1885",
@@ -56829,7 +56934,8 @@
       "evidence": [
         "v273-gulyaev-miron-rykova-marriage1864",
         "v273-gulyaev-innokenty-birth1866",
-        "gulyaev-vasily-solomonida-marriage1872-candidate"
+        "gulyaev-vasily-solomonida-marriage1872-candidate",
+        "v189-alexandr-birth1859"
       ],
       "facts": [
         {
@@ -56837,6 +56943,13 @@
           "value": "Мирон Иванов Гуляев поручитель на браке Василия Гуляева1872. Совпадает имя и место; родство и тождество ещё не установлены.",
           "evidence": [
             "gulyaev-vasily-solomonida-marriage1872-candidate"
+          ]
+        },
+        {
+          "label": "Возможное свидетельство до брака",
+          "value": "18.11.1859 восприемник Александра Иванова без прозвания — поселенческий сын Мирон Иванов Гуляев. Совпадает имя и социальный контекст, но тождество и родство не установлены.",
+          "evidence": [
+            "v189-alexandr-birth1859"
           ]
         }
       ]
@@ -57005,7 +57118,17 @@
       "researchGroup": "historical_latysh_gavriil_family_ww1",
       "bio": "Мать Гавриила Андреевича по официальному справочнику; материнство братьев отдельно не утверждается.",
       "evidence": [
-        "v273-latyshev-gavriil-andreevich-ww1"
+        "v273-latyshev-gavriil-andreevich-ww1",
+        "v274-latysheva-paraskeva-inventory1915-16"
+      ],
+      "facts": [
+        {
+          "label": "Указатель прошения1915–1916",
+          "value": "В описи ГАИО120/1 д.32 названа Парасковья Константиновна Латышева. Вариант имени Параскева/Парасковья; оригинал прошения не открыт.",
+          "evidence": [
+            "v274-latysheva-paraskeva-inventory1915-16"
+          ]
+        }
       ]
     },
     {
@@ -57031,7 +57154,17 @@
       "researchGroup": "historical_latysh_gavriil_family_ww1",
       "bio": "Брат Гавриила Андреевича, 40 лет. Отчество в записи не указано.",
       "evidence": [
-        "v273-latyshev-gavriil-andreevich-ww1"
+        "v273-latyshev-gavriil-andreevich-ww1",
+        "v274-latysheva-paraskeva-inventory1915-16"
+      ],
+      "facts": [
+        {
+          "label": "Приблизительный возраст",
+          "value": "40 лет в период1915–1916; ориентировочно 1875–76 г.р., точная дата не установлена.",
+          "evidence": [
+            "v274-latysheva-paraskeva-inventory1915-16"
+          ]
+        }
       ]
     },
     {
@@ -57059,6 +57192,144 @@
       "bio": "Стрелок, Хомутово, Георгиевская медаль 4 степени. Не отождествлён с Иваном, братом Гавриила.",
       "evidence": [
         "v273-latyshev-ivan-prokofievich-ww1"
+      ]
+    },
+    {
+      "id": "v274-gulyaev-melania-mironovna1868",
+      "name": "Мелания Мироновна Гуляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_gulyaev_chernakova1885",
+      "bio": "Родился/родилась 31.12.1868 ст.ст.; сын/дочь Мирона Иванова и Елены Афанасьевой.",
+      "evidence": [
+        "v274-gulyaev-melania-birth1868",
+        "v273-gulyaev-miron-rykova-marriage1864"
+      ],
+      "birth": "12.01.1869"
+    },
+    {
+      "id": "v274-gulyaev-miron-mironovich1879",
+      "name": "Мирон Миронович Гуляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_gulyaev_chernakova1885",
+      "bio": "Родился/родилась 12.08.1879 ст.ст.; сын/дочь Мирона Иванова и Елены Афанасьевой.",
+      "evidence": [
+        "v274-gulyaev-miron-birth1879",
+        "v273-gulyaev-miron-rykova-marriage1864"
+      ],
+      "birth": "24.08.1879"
+    },
+    {
+      "id": "v274-gulyaeva-vera-ivanovna1860",
+      "name": "Вера Ивановна Гуляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_gulyaeva_vera_kseniya1860",
+      "bio": "Поселенческая жена, мать Ксении по акту1860. Ранее и позже Вера названа вдовой; тождество с другими Верами не доказано.",
+      "evidence": [
+        "v274-gulyaeva-kseniya-birth1860",
+        "v274-gulyaeva-kseniya-death1860"
+      ]
+    },
+    {
+      "id": "v274-gulyaeva-kseniya1860",
+      "name": "Ксения Гуляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_gulyaeva_vera_kseniya1860",
+      "bio": "Незаконнорождённая дочь Веры Ивановой, родилась28.01.1860 ст.ст., умерла14.03.1860 ст.ст., 6 недель. Отец не назван.",
+      "evidence": [
+        "v274-gulyaeva-kseniya-birth1860",
+        "v274-gulyaeva-kseniya-death1860"
+      ],
+      "birth": "09.02.1860",
+      "death": "26.03.1860"
+    },
+    {
+      "id": "v274-martynenko-fedot-school1919",
+      "name": "Федот Мартыненко",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_martynenko_school1919",
+      "bio": "В местном историческом материале упомянут владелец дома, в котором размещалась первая школа1919. Точное селение и родство неизвестны.",
+      "evidence": [
+        "v274-martynenko-fedot-school1919"
+      ]
+    },
+    {
+      "id": "v274-borisov-usova-groom1920",
+      "name": "Пётр Иоаннович Борисов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_borisov_usova1920",
+      "bio": "Кудинская книга 1920, 26.01.1920, стиль даты не установлен. Пётр Иоаннов Борисов31, Карлук, Мария Андреева Усова30, Грановское. Поручители жениха Пётр Иванович Дядькин и Иван Ильич Беляев, Карлук; родство не установлено.",
+      "evidence": [
+        "v274-borisov-usova-marriage1920"
+      ]
+    },
+    {
+      "id": "v274-borisov-usova-bride1920",
+      "name": "Мария Андреевна Борисова (Усова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_borisov_usova1920",
+      "bio": "Кудинская книга 1920, 26.01.1920, стиль даты не установлен. Пётр Иоаннов Борисов31, Карлук, Мария Андреева Усова30, Грановское. Поручители жениха Пётр Иванович Дядькин и Иван Ильич Беляев, Карлук; родство не установлено.",
+      "evidence": [
+        "v274-borisov-usova-marriage1920"
+      ]
+    },
+    {
+      "id": "v274-latyshev-parfenova-groom1920",
+      "name": "Фёдор Сергеевич Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_latyshev_parfenova1920",
+      "bio": "Кудинская книга 1920, 24.01.1920, стиль даты не установлен. Фёдор Сергеев Латышев24 из Хомутово + Александра Стефанова Парфенова18 из Куды, оба православные, жених первым браком.",
+      "evidence": [
+        "v274-latyshev-parfenova-marriage1920"
+      ]
+    },
+    {
+      "id": "v274-latyshev-parfenova-bride1920",
+      "name": "Александра Стефановна Латышева (Парфёнова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_latyshev_parfenova1920",
+      "bio": "Кудинская книга 1920, 24.01.1920, стиль даты не установлен. Фёдор Сергеев Латышев24 из Хомутово + Александра Стефанова Парфенова18 из Куды, оба православные, жених первым браком.",
+      "evidence": [
+        "v274-latyshev-parfenova-marriage1920"
+      ]
+    },
+    {
+      "id": "v274-belyaeva-evdokia-nikolaevna1920",
+      "name": "Евдокия Николаевна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_nikolay_vasiliy1921",
+      "bio": "Законная жена Николая Георгиева, мать Василия по рождению1920. Вероятно, тот же ребёнок, умерший1921; мать в акте смерти не указана. Девичья фамилия неизвестна.",
+      "evidence": [
+        "v274-belyaev-vasiliy-birth1920"
       ]
     }
   ],
@@ -90166,6 +90437,124 @@
       ],
       "label": "По официальной книге памяти; первичный архивный документ не открыт.",
       "visualDash": false
+    },
+    {
+      "from": "v273-gulyaev-miron-ivanovich1864",
+      "to": "v274-gulyaev-melania-mironovna1868",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v274-gulyaev-melania-birth1868"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v273-gulyaeva-elena-afanasievna-rykova1864",
+      "to": "v274-gulyaev-melania-mironovna1868",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v274-gulyaev-melania-birth1868"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v273-gulyaev-miron-ivanovich1864",
+      "to": "v274-gulyaev-miron-mironovich1879",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v274-gulyaev-miron-birth1879"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v273-gulyaeva-elena-afanasievna-rykova1864",
+      "to": "v274-gulyaev-miron-mironovich1879",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v274-gulyaev-miron-birth1879"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v274-gulyaeva-vera-ivanovna1860",
+      "to": "v274-gulyaeva-kseniya1860",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v274-gulyaeva-kseniya-birth1860",
+        "v274-gulyaeva-kseniya-death1860"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v274-borisov-usova-groom1920",
+      "to": "v274-borisov-usova-bride1920",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v274-borisov-usova-marriage1920"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v274-latyshev-parfenova-groom1920",
+      "to": "v274-latyshev-parfenova-bride1920",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v274-latyshev-parfenova-marriage1920"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v250-karluk-belyaev-nikolay-egorovich-1921",
+      "to": "v274-belyaeva-evdokia-nikolaevna1920",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "archive",
+      "evidence": [
+        "v274-belyaev-vasiliy-birth1920"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v274-belyaeva-evdokia-nikolaevna1920",
+      "to": "v250-karluk-belyaev-vasiliy-1920",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "archive",
+      "evidence": [
+        "v274-belyaev-vasiliy-birth1920"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -99782,7 +100171,7 @@
       "id": "v189-alexandr-birth1859",
       "kind": "archive",
       "title": "ГАИО 50/3/804 ск202 №102 · Александр, сын Ивана Григорьева и Степаниды Ивановой",
-      "note": "18.10.1859 ст.ст. (30.10 н.ст.), крещ.19.10, Манзурская слобода. «Поселенецъ Минзурской Слободы Иванъ Григорьевъ безъ прозвания и законная Его жена Степанида Иванова». Восприемники: поселенческий сын Мирон Иванов Гуляев и поселенческая жена Анастасия Иванова Соколова. Высокое совпадение с супругами 1858, но без прямого указания её девичьей фамилии; не отождествлять Ивана с Иваном Герасимовым1869. Оригинал визуально прочитан.",
+      "note": "18.11.1859 ст.ст. (30.11 н.ст.), крещ.19.11, Манзурская слобода. «Поселенецъ Минзурской Слободы Иванъ Григорьевъ безъ прозвания и законная Его жена Степанида Иванова». Восприемники: поселенческий сын Мирон Иванов Гуляев и поселенческая жена Анастасия Иванова Соколова. Высокое совпадение с супругами 1858, но без прямого указания её девичьей фамилии; не отождествлять Ивана с Иваном Герасимовым1869. Оригинал визуально прочитан. Месяц ноябрь подтверждён ск.200, прежнее чтение октября исправлено.",
       "url": "https://ya.ru/archive/catalog/9c1cc534-3d5b-45a6-ae8a-8e538a1c487c/202"
     },
     {
@@ -103984,6 +104373,83 @@
       "title": "ГАИО Книга памяти Первой мировой, часть1 Л.pdf, PDF с.4 №36",
       "url": "https://disk.yandex.ru/d/3Tfu2skY7UAzQA",
       "note": "Иван Прокофьевич Латышев, с. Хомутово, стрелок 9 роты 3 батальона 12 Финляндского стрелкового полка, Георгиевская медаль 4 степени №561526. ГАИО25/30/113 (оц631) л.172об. Отчество не Андреевич, не брат Гавриила."
+    },
+    {
+      "id": "v274-gulyaev-melania-birth1868",
+      "kind": "archive",
+      "title": "ГАИО 50/9/484, ск.82 — рождение Мелания Гуляевых",
+      "url": "https://ya.ru/archive/catalog/400a6054-f1db-497e-a5c8-10354ae88de0/82",
+      "note": "Рождение 31.12.1868 ст.ст. =12.01.1869 н.ст., крещ. 01.01.1869 ст.ст. Родители Мирон Иванов Гуляев и Елена Афанасьева, Манзурка."
+    },
+    {
+      "id": "v274-gulyaev-miron-birth1879",
+      "kind": "archive",
+      "title": "ГАИО 50/9/487, ск.401 — рождение Мирон Гуляевых",
+      "url": "https://ya.ru/archive/catalog/8897f2ef-e766-4e30-b898-b2cfe803602a/401",
+      "note": "Рождение 12.08.1879 ст.ст. =24.08.1879 н.ст., крещ. 13.08 ст.ст. Родители Мирон Иванов Гуляев и Елена Афанасьева, Манзурка."
+    },
+    {
+      "id": "v274-gulyaev-innokenty-birth1866-second-copy",
+      "kind": "archive",
+      "title": "ГАИО 50/9/483, ск.135, №139 — второе метрическое свидетельство рождения Иннокентия",
+      "url": "https://ya.ru/archive/catalog/93b5ff04-3160-4d1c-8632-8d503499ccbe/135",
+      "note": "Второй экземпляр той же записи: 20.11.1866 ст.ст., крещён22.11, Мирон Иванов Гуляев и Елена Афанасьева."
+    },
+    {
+      "id": "v274-gulyaeva-kseniya-birth1860",
+      "kind": "archive",
+      "title": "ГАИО 50/3/819, ск.172, жен.№13 — рождение Ксении Гуляевой",
+      "url": "https://ya.ru/archive/catalog/8be7f22a-d9eb-401c-be7f-9a6aef90abfe/172",
+      "note": "28.01.1860 ст.ст. =09.02 н.ст., крещ.31.01. Незаконнорождённая дочь поселенческой жены Веры Ивановой Гуляевой, Манзурка. Восприемники поселенец Ефим Непомнящий и поселенческая жена Пелагия Иванова Безотечества."
+    },
+    {
+      "id": "v274-gulyaeva-kseniya-death1860",
+      "kind": "archive",
+      "title": "ГАИО 50/3/819, ск.232, жен.№28 — смерть Ксении Гуляевой",
+      "url": "https://ya.ru/archive/catalog/8be7f22a-d9eb-401c-be7f-9a6aef90abfe/232",
+      "note": "14.03.1860 ст.ст. =26.03, погребена16.03, 6 недель. Дочь Веры Ивановой; имя, возраст и мать совпадают с рождением."
+    },
+    {
+      "id": "v274-martynenko-fedot-school1919",
+      "kind": "research",
+      "title": "Электронная память Баяндаевского района — Васильевская СОШ",
+      "url": "https://elpamayat.ru/%D0%BC%D1%83%D0%BD%D0%B8%D1%86%D0%B8%D0%BF%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-%D0%B1%D1%8E%D0%B4%D0%B6%D0%B5%D1%82%D0%BD%D0%BE%D0%B5-%D0%BE%D0%B1%D1%89%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2/",
+      "note": "Местная историческая статья указывает: первая школа основана в1919 и размещалась в доме Федота Мартыненко. Статья описывает несколько деревень, название конкретной деревни в этом абзаце отсутствует. Родство с семьёй не установлено."
+    },
+    {
+      "id": "v274-latysheva-paraskeva-inventory1915-16",
+      "kind": "research",
+      "title": "ГАИО, опись фонда120/1, PDF стр.5, рукоп.л.3, д.32",
+      "url": "https://гаио.рф/resources/funds/%D0%A4.%20120/F_120_1_OP-multi-page.pdf",
+      "note": "Официальная опись: прошение Латышевой Парасковьи Константиновны, 1915–1916. Подтверждает вариант имени Параскева/Парасковья в книге памяти; само прошение закрыто. Возраст Ивана40 относится к периоду1915–16."
+    },
+    {
+      "id": "v274-borisov-usova-marriage1920",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1835, ск.134 — №24, Борисов и Усова",
+      "url": "https://ya.ru/archive/catalog/ecb66c6b-09af-4d95-96be-c1eb78aa09ff/134",
+      "note": "Кудинская книга 1920, 26.01.1920, стиль даты не установлен. Пётр Иоаннов Борисов31, Карлук, Мария Андреева Усова30, Грановское. Поручители жениха Пётр Иванович Дядькин и Иван Ильич Беляев, Карлук; родство не установлено."
+    },
+    {
+      "id": "v274-latyshev-parfenova-marriage1920",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1835, ск.133 — №19, Латышев и Парфёнова",
+      "url": "https://ya.ru/archive/catalog/ecb66c6b-09af-4d95-96be-c1eb78aa09ff/133",
+      "note": "Кудинская книга 1920, 24.01.1920, стиль даты не установлен. Фёдор Сергеев Латышев24 из Хомутово + Александра Стефанова Парфенова18 из Куды, оба православные, жених первым браком."
+    },
+    {
+      "id": "v274-belyaev-vasiliy-birth1920",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1835, ск.144, №41 — рождение Василия Беляева",
+      "url": "https://ya.ru/archive/catalog/ecb66c6b-09af-4d95-96be-c1eb78aa09ff/144",
+      "note": "Карлук, 06.04.1920 родился, 12.04 крещён (стиль даты не установлен); Николай Георгиев Беляев и жена Евдокия Николаева; восприемники Георгий Иннокентиев Борисов и девица Марфа Алексеева Беляева. Сильное совпадение с умершим младенцем1921, отец Николай Егоров (вариант имени Георгий), место совпадает."
+    },
+    {
+      "id": "v274-belyaev-petr-adrianovich-civil-birth1920",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1806, ск.361, акт32 — гражданская запись рождения Петра Беляева",
+      "url": "https://ya.ru/archive/catalog/44a46f36-3a41-4496-b30a-89a2b0c784b2/361",
+      "note": "8 июля1920, 6 утра, Карлук. Отец Андриан Петрович Беляев, земледелец26 лет, мать Александра Степанова24; второй ребёнок. Свидетельство выдано9.02.1932 (не смерть). Церковная запись 24.06.1920, если старый стиль, 07.07; расхождение на день, стиль не установлен."
     }
   ]
 }
