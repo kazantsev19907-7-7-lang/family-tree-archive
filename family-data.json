@@ -22110,10 +22110,20 @@
       "evidence": [
         "karluk-belyaev-household-820-1903",
         "karluk-derevin-maria-birth-1918",
-        "karluk-belyaev-adrian-konstantin-birth-1919"
+        "karluk-belyaev-adrian-konstantin-birth-1919",
+        "v268-borisov-vasiliy-birth1914"
       ],
       "archiveCandidateGroup": "karluk_belyaev",
-      "displayAsMainFamily": true
+      "displayAsMainFamily": true,
+      "facts": [
+        {
+          "label": "Одноимённая восприемница 1914",
+          "value": "Александра Стефанова Беляева названа восприемницей Василия Борисова. Тождество не доказано.",
+          "evidence": [
+            "v268-borisov-vasiliy-birth1914"
+          ]
+        }
+      ]
     },
     {
       "id": "boyanov-pavel-mikhailovich-1900",
@@ -52485,7 +52495,25 @@
         "v261-zueva-anna-birth1870",
         "zuev-vasily-kiriakov-marriage-1867",
         "v219-zuev-ilya-death1875",
-        "v219-zuev-ioann-death1877"
+        "v219-zuev-ioann-death1877",
+        "v268-rykov-zueva-marriage1896",
+        "v268-rykov-grigoriy-birth1899"
+      ],
+      "facts": [
+        {
+          "label": "Кандидат в невесты 1896",
+          "value": "Анна Васильева Зуева25 вышла за Григория Феодорова Рыкова 10.01.1896 ст.ст. В августе1870 в Манзурском приходе родились две одноимённые девочки, тождество не установлено.",
+          "evidence": [
+            "v268-rykov-zueva-marriage1896"
+          ]
+        },
+        {
+          "label": "Две одноимённые женщины в 1899",
+          "value": "В одном акте 1899 жена Анна Васильева Рыкова и девица Анна Васильева Зуева. Не установлено, какая была дочерью Василия Кириакова; не присваивать брачное имя.",
+          "evidence": [
+            "v268-rykov-grigoriy-birth1899"
+          ]
+        }
       ]
     },
     {
@@ -53623,7 +53651,17 @@
       "researchGroup": "historical_karluk_belyaev_nikolay1912",
       "bio": "Отец ребёнка в метрическом акте 1912. Тождество с другими одноимёнными лицами не установлено.",
       "evidence": [
-        "v265-belyaev-nikolay-birth1912"
+        "v265-belyaev-nikolay-birth1912",
+        "v268-belyaeva-alexandra-death1914"
+      ],
+      "facts": [
+        {
+          "label": "Возможное совпадение отца в 1914",
+          "value": "В записи смерти 1914 указан одноимённый отец, Карлук; мать не указана и тождество не установлено.",
+          "evidence": [
+            "v268-belyaeva-alexandra-death1914"
+          ]
+        }
       ]
     },
     {
@@ -53862,7 +53900,17 @@
       "researchGroup": "historical_karluk_belyaev_vasiliy1913",
       "bio": "Отец ребёнка в метрическом акте 1913. Тождество с другими одноимёнными лицами не установлено.",
       "evidence": [
-        "v266-belyaev-vasiliy-birth1913"
+        "v266-belyaev-vasiliy-birth1913",
+        "v268-belyaeva-anna-death1914"
+      ],
+      "facts": [
+        {
+          "label": "Возможное совпадение отца в 1914",
+          "value": "В записи смерти 1914 указан одноимённый отец, Карлук; мать не указана и тождество не установлено.",
+          "evidence": [
+            "v268-belyaeva-anna-death1914"
+          ]
+        }
       ]
     },
     {
@@ -54488,7 +54536,17 @@
       "researchGroup": "historical_bayanov_trofim1791",
       "bio": "Крестьянин, первый брак 07.02.1791 ст.ст. Возможный отец Афанасия Трофимова из акта1820, но родство не доказано.",
       "evidence": [
-        "v267-bayanov-trofim-maria-marriage1791"
+        "v267-bayanov-trofim-maria-marriage1791",
+        "v268-bayanov-filip-death1798"
+      ],
+      "facts": [
+        {
+          "label": "Возможный ребёнок Филипп",
+          "value": "В 1798 умер младенец Филипп, сын Трофима Баянова в Куде. Тождество отца не доказано, отдельные карточки.",
+          "evidence": [
+            "v268-bayanov-filip-death1798"
+          ]
+        }
       ]
     },
     {
@@ -54516,6 +54574,278 @@
       "evidence": [
         "v267-bayanov-trofim-maria-marriage1791"
       ]
+    },
+    {
+      "id": "v268-bayanov-trofim-father-filip1798",
+      "name": "Трофим Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bayanov_trofim_filip1798",
+      "bio": "Отец Филиппа, умершего в 1798 в Куде. Возможное совпадение с Трофимом Михайловым 1791, но тождество не установлено.",
+      "evidence": [
+        "v268-bayanov-filip-death1798"
+      ]
+    },
+    {
+      "id": "v268-bayanov-filip-trofimovich1798",
+      "name": "Филипп Трофимович Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bayanov_trofim_filip1798",
+      "bio": "Умер 05.12.1798 ст.ст., младенец, возраст 2 (единица неясна). Мать не указана.",
+      "evidence": [
+        "v268-bayanov-filip-death1798"
+      ],
+      "death": "16.12.1798"
+    },
+    {
+      "id": "v268-rykov-grigoriy-feodorovich1896",
+      "name": "Григорий Фёдорович Рыков",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_rykov_zueva1896",
+      "bio": "21 год при венчании 10.01.1896 ст.ст., первый брак.",
+      "evidence": [
+        "v268-rykov-zueva-marriage1896"
+      ]
+    },
+    {
+      "id": "v268-rykova-anna-vasilievna-zueva1896",
+      "name": "Анна Васильевна Рыкова (Зуева)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_rykov_zueva1896",
+      "bio": "25 лет при венчании 10.01.1896 ст.ст. Первый брак. Две одноимённые девочки родились в августе1870; родительская семья не установлена.",
+      "evidence": [
+        "v268-rykov-zueva-marriage1896"
+      ]
+    },
+    {
+      "id": "v268-belyaev-arkadiy-afanasievich1914",
+      "name": "Аркадий Афанасьевич Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_konstantin1911",
+      "bio": "Родился 19.01.1914 ст.ст., умер 10.05.1914 ст.ст. в младенчестве; сын Афанасия Васильева и Анны Гавриловой, Карлук. Родительская пара совпадает с Константином1911.",
+      "evidence": [
+        "v268-belyaev-arkadiy-birth1914",
+        "v268-belyaev-arkadiy-death1914",
+        "v262-belyaev-konstantin-birth1911"
+      ],
+      "birth": "01.02.1914",
+      "death": "23.05.1914"
+    },
+    {
+      "id": "v268-belyaev-alexandra-father1914",
+      "name": "Иоанн Георгиевич Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaeva_alexandra1914",
+      "bio": "Отец по записи смерти дочери. Тождество с другими одноимёнными лицами не установлено.",
+      "evidence": [
+        "v268-belyaeva-alexandra-death1914"
+      ]
+    },
+    {
+      "id": "v268-belyaeva-alexandra-child1914",
+      "name": "Александра Иоанновна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaeva_alexandra1914",
+      "bio": "Карлук, умерла 16.12.1914 ст.ст. =29.12, погребена18.12=31.12, 8 месяцев, от кашля. Дочь Иоанна Георгиева Беляева, мать не указана.",
+      "evidence": [
+        "v268-belyaeva-alexandra-death1914"
+      ],
+      "death": "29.12.1914"
+    },
+    {
+      "id": "v268-belyaev-anna-father1914",
+      "name": "Пётр Иванович Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaeva_anna1914",
+      "bio": "Отец по записи смерти дочери. Тождество с другими одноимёнными лицами не установлено.",
+      "evidence": [
+        "v268-belyaeva-anna-death1914"
+      ]
+    },
+    {
+      "id": "v268-belyaeva-anna-child1914",
+      "name": "Анна Петровна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaeva_anna1914",
+      "bio": "Карлук, умерла 18.12.1914 ст.ст. =31.12, погребена20.12=02.01.1915, 12 лет, от дифтерита. Дочь Петра Иванова Беляева, мать не указана.",
+      "evidence": [
+        "v268-belyaeva-anna-death1914"
+      ],
+      "death": "31.12.1914"
+    },
+    {
+      "id": "v268-belyaeva-ekaterina-stepanova1914",
+      "name": "Екатерина Стефановна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaeva_ekaterina1914",
+      "bio": "Вдова, умерла в 80 лет 24.03.1914 ст.ст., Карлук. Семейные связи не установлены.",
+      "evidence": [
+        "v268-belyaeva-ekaterina-stepanova-death1914"
+      ],
+      "death": "06.04.1914"
+    },
+    {
+      "id": "v268-borisov-ivan-feodorovich1914",
+      "name": "Иван Фёдорович Борисов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_borisov_ivan1914",
+      "bio": "Отец Василия в метрической записи.",
+      "evidence": [
+        "v268-borisov-vasiliy-birth1914"
+      ]
+    },
+    {
+      "id": "v268-borisova-iustiniya-dimitrievna1914",
+      "name": "Иустиния Димитриевна Борисова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_borisov_ivan1914",
+      "bio": "Жена Ивана, мать Василия. Девичья фамилия неизвестна.",
+      "evidence": [
+        "v268-borisov-vasiliy-birth1914"
+      ]
+    },
+    {
+      "id": "v268-borisov-vasiliy-ivanovich1914",
+      "name": "Василий Иванович Борисов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_borisov_ivan1914",
+      "bio": "Родился 28.12.1913 ст.ст., крещён 05.01.1914 ст.ст.",
+      "evidence": [
+        "v268-borisov-vasiliy-birth1914"
+      ],
+      "birth": "10.01.1914"
+    },
+    {
+      "id": "v268-rykov-grigoriy-grigorievich1899",
+      "name": "Григорий Григорьевич Рыков",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_rykov_zueva1896",
+      "bio": "Родился 18.11.1899 ст.ст., сын Григория Феодорова и Анны Васильевой; родительская пара совпадает с браком 1896.",
+      "evidence": [
+        "v268-rykov-grigoriy-birth1899",
+        "v268-rykov-zueva-marriage1896"
+      ],
+      "birth": "30.11.1899"
+    },
+    {
+      "id": "v268-bayanov-petr-mikhailovich1791",
+      "name": "Пётр Михайлович Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bayanov_petr_pelagiya1791",
+      "bio": "Венчался первым браком 18.05.1791 ст.ст.",
+      "evidence": [
+        "v268-bayanov-petr-pelagiya-marriage1791"
+      ]
+    },
+    {
+      "id": "v268-bayanova-pelagiya-ivanovna1791",
+      "name": "Пелагия Ивановна Баянова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bayanov_petr_pelagiya1791",
+      "bio": "Падчерица Трофима из Оёка, девица, вышла замуж за Петра. Биологический отец не установлен.",
+      "evidence": [
+        "v268-bayanov-petr-pelagiya-marriage1791"
+      ]
+    },
+    {
+      "id": "v268-trofim-stepfather-pelagiya1791",
+      "name": "Трофим (фамилия предположительно Безтавернов)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bayanov_petr_pelagiya1791",
+      "bio": "Крестьянин Оёка, отчим Пелагии Ивановой, не биологический отец. Фамилия в рукописи неясна.",
+      "evidence": [
+        "v268-bayanov-petr-pelagiya-marriage1791"
+      ]
+    },
+    {
+      "id": "v268-kozankov-georgiy-feodorovich1914",
+      "name": "Георгий Фёдорович Козанков",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kozankov_georgiy_fedorov1914",
+      "bio": "Отец Анны, Хомутово; в рукописи вариант Козенков/Козанков. Не установлен в родственниках Казанцевых Карлука.",
+      "evidence": [
+        "v268-kozankova-anna-birth1914"
+      ]
+    },
+    {
+      "id": "v268-kozankova-alexandra-andreevna1914",
+      "name": "Александра Андреевна Козанкова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kozankov_georgiy_fedorov1914",
+      "bio": "Законная жена Георгия, мать Анны. Девичья фамилия неизвестна.",
+      "evidence": [
+        "v268-kozankova-anna-birth1914"
+      ]
+    },
+    {
+      "id": "v268-kozankova-anna-georgievna1914",
+      "name": "Анна Георгиевна Козанкова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kozankov_georgiy_fedorov1914",
+      "bio": "Родилась 07.12.1914 ст.ст., крещена 26.12. Хомутово; вариант Козенкова.",
+      "evidence": [
+        "v268-kozankova-anna-birth1914"
+      ],
+      "birth": "20.12.1914"
     }
   ],
   "relationships": [
@@ -85680,6 +86010,214 @@
       ],
       "label": "По первичной метрической записи.",
       "visualDash": false
+    },
+    {
+      "from": "v268-bayanov-trofim-father-filip1798",
+      "to": "v268-bayanov-filip-trofimovich1798",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v268-bayanov-filip-death1798"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v268-rykov-grigoriy-feodorovich1896",
+      "to": "v268-rykova-anna-vasilievna-zueva1896",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v268-rykov-zueva-marriage1896"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v262-belyaev-konstantin-father1911",
+      "to": "v268-belyaev-arkadiy-afanasievich1914",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v268-belyaev-arkadiy-birth1914"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v262-belyaev-konstantin-mother1911",
+      "to": "v268-belyaev-arkadiy-afanasievich1914",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v268-belyaev-arkadiy-birth1914"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v268-belyaev-alexandra-father1914",
+      "to": "v268-belyaeva-alexandra-child1914",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v268-belyaeva-alexandra-death1914"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v268-belyaev-anna-father1914",
+      "to": "v268-belyaeva-anna-child1914",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v268-belyaeva-anna-death1914"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v268-borisov-ivan-feodorovich1914",
+      "to": "v268-borisova-iustiniya-dimitrievna1914",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v268-borisov-vasiliy-birth1914"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v268-borisov-ivan-feodorovich1914",
+      "to": "v268-borisov-vasiliy-ivanovich1914",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v268-borisov-vasiliy-birth1914"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v268-borisova-iustiniya-dimitrievna1914",
+      "to": "v268-borisov-vasiliy-ivanovich1914",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v268-borisov-vasiliy-birth1914"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v268-rykov-grigoriy-feodorovich1896",
+      "to": "v268-rykov-grigoriy-grigorievich1899",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v268-rykov-grigoriy-birth1899"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v268-rykova-anna-vasilievna-zueva1896",
+      "to": "v268-rykov-grigoriy-grigorievich1899",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v268-rykov-grigoriy-birth1899"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v268-bayanov-petr-mikhailovich1791",
+      "to": "v268-bayanova-pelagiya-ivanovna1791",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v268-bayanov-petr-pelagiya-marriage1791"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v268-trofim-stepfather-pelagiya1791",
+      "to": "v268-bayanova-pelagiya-ivanovna1791",
+      "type": "step_parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v268-bayanov-petr-pelagiya-marriage1791"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v268-kozankov-georgiy-feodorovich1914",
+      "to": "v268-kozankova-alexandra-andreevna1914",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v268-kozankova-anna-birth1914"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v268-kozankov-georgiy-feodorovich1914",
+      "to": "v268-kozankova-anna-georgievna1914",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v268-kozankova-anna-birth1914"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v268-kozankova-alexandra-andreevna1914",
+      "to": "v268-kozankova-anna-georgievna1914",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v268-kozankova-anna-birth1914"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -99099,6 +99637,83 @@
       "title": "ГАИО 50/7/35, ск.170, №15 — брак Трофима Баянова",
       "url": "https://ya.ru/archive/catalog/df30dc26-7277-4162-9057-9243dfe0f0c9/170",
       "note": "Куда, 07.02.1791 ст.ст. =18.02 н.ст. Трофим Михайлов Баянов первым браком с девицей Марией, дочерью умершего Осипа из Куятской слободы. Чтение фамилии отца «Витезев» предварительное."
+    },
+    {
+      "id": "v268-bayanov-filip-death1798",
+      "kind": "archive",
+      "title": "ГАИО 50/3/223, ск.116, муж.№57 — смерть Филиппа Баянова",
+      "url": "https://ya.ru/archive/catalog/7c44b974-353e-4e45-a75f-8d5626963166/116",
+      "note": "Куда, 05.12.1798 ст.ст. =16.12 н.ст. Младенец Филипп, сын Трофима Баянова. Возраст — число2, единица неясна. Мать не указана. Возможное совпадение отца с Трофимом Михайловым 1791, пока не доказано."
+    },
+    {
+      "id": "v268-rykov-zueva-marriage1896",
+      "kind": "archive",
+      "title": "ГАИО 50/9/724, ск.132, №7 — брак Григория Рыкова и Анны Зуевой",
+      "url": "https://ya.ru/archive/catalog/8dbb4861-6540-440d-a44d-807e4c55c85e/132",
+      "note": "Манзурка, 10.01.1896 ст.ст. =22.01 н.ст. Григорий Феодоров Рыков21 и Анна Васильева Зуева25, оба первым браком. Две одноимённые девочки родились в августе 1870; тождество не доказано."
+    },
+    {
+      "id": "v268-belyaev-arkadiy-birth1914",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1895, ск.84, №16 — рождение Аркадия Беляева",
+      "url": "https://ya.ru/archive/catalog/4bcab268-b8c8-41f7-b2ff-262c59613497/84",
+      "note": "19.01.1914 ст.ст. =01.02, крещ.26.01=08.02. Афанасий Васильев и Анна Гаврилова Беляевы, Карлук. Восприемники Стефан Ильин Беляев и Анна Васильева Беляева."
+    },
+    {
+      "id": "v268-belyaev-arkadiy-death1914",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1895, ск.198, №41 — смерть Аркадия Беляева",
+      "url": "https://ya.ru/archive/catalog/4bcab268-b8c8-41f7-b2ff-262c59613497/198",
+      "note": "10.05.1914 ст.ст. =23.05 н.ст., погребён 12.05=25.05, 4 месяца, отец Афанасий Васильев Беляев. Возраст, отец и место совпадают с рождением."
+    },
+    {
+      "id": "v268-belyaeva-alexandra-death1914",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1895, ск.230 — №74, Александра",
+      "url": "https://ya.ru/archive/catalog/4bcab268-b8c8-41f7-b2ff-262c59613497/230",
+      "note": "Карлук, умерла 16.12.1914 ст.ст. =29.12, погребена18.12=31.12, 8 месяцев, от кашля. Дочь Иоанна Георгиева Беляева, мать не указана."
+    },
+    {
+      "id": "v268-belyaeva-anna-death1914",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1895, ск.231 — №76, Анна",
+      "url": "https://ya.ru/archive/catalog/4bcab268-b8c8-41f7-b2ff-262c59613497/231",
+      "note": "Карлук, умерла 18.12.1914 ст.ст. =31.12, погребена20.12=02.01.1915, 12 лет, от дифтерита. Дочь Петра Иванова Беляева, мать не указана."
+    },
+    {
+      "id": "v268-belyaeva-ekaterina-stepanova-death1914",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1895, ск.192, №11 — смерть Екатерины Беляевой",
+      "url": "https://ya.ru/archive/catalog/4bcab268-b8c8-41f7-b2ff-262c59613497/192",
+      "note": "Карлук, вдова Екатерина Стефанова Беляева, 80 лет. Умерла 24.03.1914 ст.ст. =06.04, погребена27.03=09.04. Имя мужа не указано."
+    },
+    {
+      "id": "v268-borisov-vasiliy-birth1914",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1895, ск.75, №3 — рождение Василия Борисова",
+      "url": "https://ya.ru/archive/catalog/4bcab268-b8c8-41f7-b2ff-262c59613497/75",
+      "note": "28.12.1913 ст.ст. =10.01.1914, крещ.05.01.1914 ст.ст. =18.01. Иван Феодоров Борисов, жена Иустиния Димитриева. Восприемница Александра Стефанова Беляева. Год рукописи 1914, OCR1904 ошибочен."
+    },
+    {
+      "id": "v268-rykov-grigoriy-birth1899",
+      "kind": "archive",
+      "title": "ГАИО 50/9/731, ск.45, муж.№70 — рождение Григория Рыкова",
+      "url": "https://ya.ru/archive/catalog/0f143b29-cc19-42e7-ae56-b7325f6e6808/45",
+      "note": "Манзурка, 18.11.1899 ст.ст. =30.11, крещ.19.11. Григорий Феодоров Рыков и законная жена Анна Васильева. Восприемники Григорий Лукин Белоусов и девица Анна Васильева Зуева. Две Анны одновременно: жена и девица."
+    },
+    {
+      "id": "v268-bayanov-petr-pelagiya-marriage1791",
+      "kind": "archive",
+      "title": "ГАИО 50/7/35, ск.170, №21 — брак Петра Баянова",
+      "url": "https://ya.ru/archive/catalog/df30dc26-7277-4162-9057-9243dfe0f0c9/170",
+      "note": "Куда, 18.05.1791 ст.ст. =29.05 н.ст. Пётр Михайлов Баянов первым браком с девицей Пелагией Ивановой, падчерицей крестьянина Трофима из Оёка. Чтение фамилии отчима Безтавернов/Безтаварнов предварительное. Родство Петра с одноимённым Трофимом Михайловым не установлено."
+    },
+    {
+      "id": "v268-kozankova-anna-birth1914",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1895, ск.158, №115 — рождение Анны Козанковой",
+      "url": "https://ya.ru/archive/catalog/4bcab268-b8c8-41f7-b2ff-262c59613497/158",
+      "note": "Хомутово. 07.12.1914 ст.ст. =20.12 н.ст., крещена 26.12 ст.ст. =08.01.1915. Георгий Феодоров Козанков и законная жена Александра Андреева. Вариант написания Козенков/Козанков; выдача свидетельства отмечена 02.12.1941."
     }
   ]
 }
