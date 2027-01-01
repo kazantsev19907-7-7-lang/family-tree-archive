@@ -690,7 +690,9 @@
       "evidence": [
         "vgd",
         "vgd-graph-view",
-        "family-udarcev-grigory-spouse-alexandr-marriages-20261226"
+        "family-udarcev-grigory-spouse-alexandr-marriages-20261226",
+        "v269-talmenka-milk-plant-fund-r96",
+        "v269-talmenka-milk-plant-inventory1l"
       ],
       "role": "Мать Александра Ударцева",
       "facts": [
@@ -699,6 +701,14 @@
           "value": "Супруга Григория и мать Александра по семейному уточнению 26.12.2026: имя Мария возможно Матрона/Матрёна либо другое необычное имя, точность не установлена. Архивный акт отсутствует.",
           "evidence": [
             "family-udarcev-grigory-spouse-alexandr-marriages-20261226"
+          ]
+        },
+        {
+          "label": "Новый архивный ориентир маслосырзавода",
+          "value": "В районе выявлен фонд Р-96 и опись 1-Л, содержащие документы закрытых предприятий, включая историю маслосырзавода. Это не персональная запись Марии и не подтверждение связи с Героем Советского Союза. Личное трудоустройство не установлено.",
+          "evidence": [
+            "v269-talmenka-milk-plant-fund-r96",
+            "v269-talmenka-milk-plant-inventory1l"
           ]
         }
       ]
@@ -28459,7 +28469,9 @@
         "v173-zuev-formulary-1918-heading",
         "v173-khogot-post-1911",
         "v173-khogot-post-1915",
-        "v173-khogot-post-1916"
+        "v173-khogot-post-1916",
+        "v269-zuev-alexander-conscription-candidate",
+        "v269-zuev-alexander-vasilievich-witness1918"
       ],
       "facts": [
         {
@@ -28553,6 +28565,20 @@
             "v173-khogot-post-1911",
             "v173-khogot-post-1915",
             "v173-khogot-post-1916"
+          ]
+        },
+        {
+          "label": "Возможное призывное дело",
+          "value": "Официальный каталог ГАИО 70/6/720 содержит тёзку — Александра Васильевича Зуева. Дело из 7 листов. Возраст/место пока неизвестны, тождество не устанавливается без оригинала.",
+          "evidence": [
+            "v269-zuev-alexander-conscription-candidate"
+          ]
+        },
+        {
+          "label": "Вероятное упоминание в 1918",
+          "value": "В Черемхово поручителем жениха в 1918 назван Александр Васильев Зуев из Манзурской волости. Полное имя и волость совпадают, но личность, постоянное проживание и родство с молодожёнами не установлены.",
+          "evidence": [
+            "v269-zuev-alexander-vasilievich-witness1918"
           ]
         }
       ],
@@ -49311,7 +49337,8 @@
         "v251-svinina-anna-wife-miron-sponsor1820",
         "v262-svinin-miron-kazakova-marriage1797-second-original",
         "v262-svinina-anna-ilyina-death1831-32",
-        "v263-svinin-miron-ulyanov-death1839"
+        "v263-svinin-miron-ulyanov-death1839",
+        "v269-manzurka-parish-inventory1832"
       ],
       "facts": [
         {
@@ -49359,6 +49386,14 @@
           "evidence": [
             "v263-svinin-miron-ulyanov-death1839"
           ]
+        },
+        {
+          "label": "Уточнение года кандидатного акта",
+          "value": "Смерть Анны Ильиной 02.10.1832 ст.ст. по по-приходской описи. Тождество с супругой 1797 не присваивается автоматически.",
+          "evidence": [
+            "v262-svinina-anna-ilyina-death1831-32",
+            "v269-manzurka-parish-inventory1832"
+          ]
         }
       ]
     },
@@ -49375,7 +49410,8 @@
         "v251-svinina-maria-larionovna-birth1797",
         "v251-svinina-anna-wife-miron-sponsor1820",
         "v262-svinin-miron-kazakova-marriage1797-second-original",
-        "v262-svinina-anna-ilyina-death1831-32"
+        "v262-svinina-anna-ilyina-death1831-32",
+        "v269-manzurka-parish-inventory1832"
       ],
       "facts": [
         {
@@ -49415,6 +49451,14 @@
           "evidence": [
             "v250-svinin-miron-kazakova-marriage1797-candidate",
             "v262-svinin-miron-kazakova-marriage1797-second-original"
+          ]
+        },
+        {
+          "label": "Уточнение года кандидатного акта",
+          "value": "Смерть Анны Ильиной 02.10.1832 ст.ст. по по-приходской описи. Тождество с супругой 1797 не присваивается автоматически.",
+          "evidence": [
+            "v262-svinina-anna-ilyina-death1831-32",
+            "v269-manzurka-parish-inventory1832"
           ]
         }
       ]
@@ -50989,7 +51033,18 @@
       "bio": "Отец Анны Ульяновой в опубликованной расшифровке ревизии. Одноимённый десятский Хомутовской трети назван в 1763; тождество не доказано.",
       "evidence": [
         "v256-khomutovo-kozongov-stepan-latysheva-revision1762",
-        "v256-khomutovo-officers-1763-transcript"
+        "v256-khomutovo-officers-1763-transcript",
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "facts": [
+        {
+          "label": "Возможное совпадение с Ульяном Леонтьевым",
+          "value": "В л.169 Хомутово Ульян Леонтьев72; в том же разделе записана Анна, выданная за Степана Козонкова, но пунктуация росписи не однозначна. Отдельные карточки сохранены до проверки.",
+          "evidence": [
+            "v269-latyshev-leontev-brothers-revision1762",
+            "v256-khomutovo-latyshevy-anna-revision1762"
+          ]
+        }
       ]
     },
     {
@@ -52695,7 +52750,8 @@
         "v262-svinina-anna-ilyina-death1831-32",
         "v250-svinin-miron-kazakova-marriage1797-candidate",
         "v262-svinin-miron-kazakova-marriage1797-second-original",
-        "v263-svinin-miron-ulyanov-death1839"
+        "v263-svinin-miron-ulyanov-death1839",
+        "v269-manzurka-parish-inventory1832"
       ],
       "facts": [
         {
@@ -52713,6 +52769,14 @@
           "evidence": [
             "v263-svinin-miron-ulyanov-death1839"
           ]
+        },
+        {
+          "label": "Уточнение года кандидатного акта",
+          "value": "Смерть Анны Ильиной 02.10.1832 ст.ст. по по-приходской описи. Тождество с супругой 1797 не присваивается автоматически.",
+          "evidence": [
+            "v262-svinina-anna-ilyina-death1831-32",
+            "v269-manzurka-parish-inventory1832"
+          ]
         }
       ]
     },
@@ -52724,11 +52788,12 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_svinin_miron_anna_ilyina",
-      "bio": "Жена Мирона Ульянова. Умерла 2 октября ст.ст., 57 лет; точный год записи не установлен. Сильное совпадение с Анной Ильиной Казаковой из 1797; подтверждение личности ещё не завершено.",
+      "bio": "Жена Мирона Ульянова. Умерла 2 октября ст.ст., 57 лет. Год 1832 подтверждается по-приходской описью дела 50/3/413, годовая шапка раздела пока не найдена. Сильное совпадение с Анной Ильиной Казаковой из 1797; карточки отдельно.",
       "evidence": [
         "v262-svinina-anna-ilyina-death1831-32",
         "v250-svinin-miron-kazakova-marriage1797-candidate",
-        "v262-svinin-miron-kazakova-marriage1797-second-original"
+        "v262-svinin-miron-kazakova-marriage1797-second-original",
+        "v269-manzurka-parish-inventory1832"
       ],
       "facts": [
         {
@@ -52739,8 +52804,18 @@
             "v262-svinin-miron-kazakova-marriage1797-second-original",
             "v262-svinina-anna-ilyina-death1831-32"
           ]
+        },
+        {
+          "label": "Уточнение года смерти",
+          "value": "02.10 ст.ст. =14.10; год 1832 по по-приходской описи, не по годовой шапке оригинального раздела.",
+          "evidence": [
+            "v262-svinina-anna-ilyina-death1831-32",
+            "v269-manzurka-parish-inventory1832"
+          ]
         }
-      ]
+      ],
+      "death": "14.10.1832",
+      "dateNote": "02.10 ст.ст. =14.10; год 1832 по по-приходской описи, не по годовой шапке оригинального раздела."
     },
     {
       "id": "v262-svinina-kondraty-wife-ulyana1762",
@@ -53235,7 +53310,19 @@
       "bio": "Родилась 12.11.1912 ст.ст., крещ.18.11. Дочь Димитрия Георгиева Беляева и Феодосии Георгиевой. Совпадение родителей с Марией 1911 по имёнам, месту и варианту Егор/Георгий.",
       "evidence": [
         "v263-belyaeva-antonina-birth1912",
-        "v262-belyaev-maria-birth1911"
+        "v262-belyaev-maria-birth1911",
+        "v269-belyaeva-antonina-death1915"
+      ],
+      "death": "24.03.1915",
+      "facts": [
+        {
+          "label": "Смерть в 1915",
+          "value": "Умерла 11.03.1915 ст.ст. =24.03, возраст2 года. Совпадают отец, место и возраст с записью о рождении 1912.",
+          "evidence": [
+            "v269-belyaeva-antonina-death1915",
+            "v263-belyaeva-antonina-birth1912"
+          ]
+        }
       ]
     },
     {
@@ -54846,6 +54933,735 @@
         "v268-kozankova-anna-birth1914"
       ],
       "birth": "20.12.1914"
+    },
+    {
+      "id": "v269-belyaev-vasiliy-georgievich1915",
+      "name": "Василий Георгиевич Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_bakhmatova1915",
+      "bio": "20 лет, первый брак 11.05.1915 ст.ст., Карлук. Родство с двором818 не доказано.",
+      "evidence": [
+        "v269-belyaev-bakhmatova-marriage1915"
+      ]
+    },
+    {
+      "id": "v269-belyaeva-varvara-grigorievna-bakhmatova1915",
+      "name": "Варвара Григорьевна Беляева (Бахматова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_bakhmatova1915",
+      "bio": "19 лет, первый брак 11.05.1915 ст.ст., Карлук.",
+      "evidence": [
+        "v269-belyaev-bakhmatova-marriage1915"
+      ]
+    },
+    {
+      "id": "v269-latyshev-ivan-leontievich1748",
+      "name": "Иван Леонтьевич Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "59 лет по ревизии 1748, 74 лет в ревизии 1762. Прямо назван в группе пяти братьев Леонтьевых. Вероятное отцовство Леонтия из списка умерших не установлено напрямую.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748",
+        "v269-latyshev-leontev-brothers-revision1762",
+        "v269-latyshev-leontiy-deceased1748"
+      ]
+    },
+    {
+      "id": "v269-latyshev-ulyan-leontievich1748",
+      "name": "Ульян Леонтьевич Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "57 лет по ревизии 1748, 72 лет в ревизии 1762. Прямо назван в группе пяти братьев Леонтьевых. Вероятное отцовство Леонтия из списка умерших не установлено напрямую.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748",
+        "v269-latyshev-leontev-brothers-revision1762",
+        "v269-latyshev-leontiy-deceased1748"
+      ]
+    },
+    {
+      "id": "v269-latyshev-kozma-leontievich1748",
+      "name": "Козма Леонтьевич Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "47 лет по ревизии 1748, 62 лет в ревизии 1762. Прямо назван в группе пяти братьев Леонтьевых. Вероятное отцовство Леонтия из списка умерших не установлено напрямую.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748",
+        "v269-latyshev-leontev-brothers-revision1762",
+        "v269-latyshev-leontiy-deceased1748"
+      ]
+    },
+    {
+      "id": "v269-latyshev-aleksey-leontievich1748",
+      "name": "Алексей Леонтьевич Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "31 лет по ревизии 1748, умер1751, возраст указан прежний. Прямо назван в группе пяти братьев Леонтьевых. Вероятное отцовство Леонтия из списка умерших не установлено напрямую.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748",
+        "v269-latyshev-leontev-brothers-revision1762",
+        "v269-latyshev-leontiy-deceased1748"
+      ],
+      "death": "1751"
+    },
+    {
+      "id": "v269-latyshev-andrey-leontievich1748",
+      "name": "Андрей Леонтьевич Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "25 лет по ревизии 1748, 40 лет в ревизии 1762. Прямо назван в группе пяти братьев Леонтьевых. Вероятное отцовство Леонтия из списка умерших не установлено напрямую.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748",
+        "v269-latyshev-leontev-brothers-revision1762",
+        "v269-latyshev-leontiy-deceased1748"
+      ]
+    },
+    {
+      "id": "v269-latyshev-leontiy-deceased1748",
+      "name": "Леонтий Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "Числится умершим в ревизии1748. Возможный отец братьев Леонтьевых; прямой отцовской связи не установлено.",
+      "evidence": [
+        "v269-latyshev-leontiy-deceased1748",
+        "v269-latyshev-leontev-brothers-revision1748"
+      ]
+    },
+    {
+      "id": "v269-latyshev-matrona-fedorovna-wife-ivan1762",
+      "name": "Матрёна Фёдоровна Латышева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "70 лет по записи, жена Ивана Леонтьева, умерла1759.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "death": "1759"
+    },
+    {
+      "id": "v269-latyshev-nastasya-ivanovna1762",
+      "name": "Настасья Ивановна Латышева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "40 лет по ревизии1762. Дочь указанного отца; мать прямо не названа. Выдана за Матвея Колмакова.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-matfei-kolmakov1762",
+      "name": "Матвей Колмаков",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "Муж Настасьи Ивановой, рубрика семейного состава 1762.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-marya-ivanovna-wife-ulyan1762",
+      "name": "Марья Ивановна Латышева (Фокина)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "60 лет, жена Ульяна Леонтьева, дочь Ивана Фокина. Материнство детей прямо не указано.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-ivan-fokin1762",
+      "name": "Иван Фокин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "Отец Марьи Ивановой.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-ivan-ulyanovich-elder1762",
+      "name": "Иван Ульянович Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "42 года по ревизии1762. 27 лет по ревизии1748. Сын указанного отца; мать прямо не названа. ",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748",
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-efim-ulyanovich1762",
+      "name": "Ефим Ульянович Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "38 лет по ревизии1762. 23 года по ревизии1748. Сын указанного отца; мать прямо не названа. ",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748",
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-ivan-ulyanovich-younger1762",
+      "name": "Иван Ульянович Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "34 года по ревизии1762. 19 лет по ревизии1748. Сын указанного отца; мать прямо не названа. ",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748",
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-oksinya-andreevna-wife-ivan1762",
+      "name": "Оксинья Андреевна Латышева (Кривошеина)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "46 лет, жена старшего Ивана Ульянова, дочь Андрея Кривошеина.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-andrey-krivoshein1762",
+      "name": "Андрей Кривошеин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "Отец Оксиньи Андреевой.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-irina-gavrilovna-wife-efim1762",
+      "name": "Ирина Гавриловна Латышева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "40 лет, жена Ефима Ульянова.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-ivan-efimovich1762",
+      "name": "Иван Ефимович Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "16 лет по ревизии1762. 20 недель по ревизии1748. Сын указанного отца; мать прямо не названа. ",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748",
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-nikolay-efimovich1762",
+      "name": "Николай Ефимович Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "10 лет по ревизии1762. Сын указанного отца; мать прямо не названа. ",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-leontiy-efimovich1762",
+      "name": "Леонтий Ефимович Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "8 лет по ревизии1762. Сын указанного отца; мать прямо не названа. ",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-stepan-efimovich1762",
+      "name": "Степан Ефимович Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "6 месяцев по ревизии1762. Сын указанного отца; мать прямо не названа. ",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-efimiya-efimovna1762",
+      "name": "Ефимья Ефимовна Латышева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "15 лет по ревизии1762. Дочь указанного отца; мать прямо не названа. ",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-agafiya-efimovna1762",
+      "name": "Агафья Ефимовна Латышева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "6 лет по ревизии1762. Дочь указанного отца; мать прямо не названа. ",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-natalya-ivanovna-wife-ivan1762",
+      "name": "Наталья Ивановна Латышева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "41 год, жена младшего Ивана Ульянова.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-vasiliy-ivanovich-younger1762",
+      "name": "Василий Иванович Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "15 лет по ревизии1762. Сын указанного отца; мать прямо не названа. ",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-petr-ivanovich-younger1762",
+      "name": "Пётр Иванович Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "13 лет по ревизии1762. Сын указанного отца; мать прямо не названа. ",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-fedor-ivanovich-younger1762",
+      "name": "Фёдор Иванович Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "9 лет по ревизии1762. Сын указанного отца; мать прямо не названа. ",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-ilya-ivanovich-younger1762",
+      "name": "Илья Иванович Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "8 лет по ревизии1762. Сын указанного отца; мать прямо не названа. ",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-ulyana-ivanovna-younger1762",
+      "name": "Ульяна Ивановна Латышева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "5 лет по ревизии1762. Дочь указанного отца; мать прямо не названа. ",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-domna-ivanovna-younger1762",
+      "name": "Домна Ивановна Латышева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "4 года по ревизии1762. Дочь указанного отца; мать прямо не названа. ",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-darya-ivanovna-younger1762",
+      "name": "Дарья Ивановна Латышева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "3 года по ревизии1762. Дочь указанного отца; мать прямо не названа. ",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-palageya-ivanovna-younger1762",
+      "name": "Пелагея Ивановна Латышева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "1 неделя по ревизии1762. Дочь указанного отца; мать прямо не названа. ",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-anisiya-mokeevna-wife-kozma1762",
+      "name": "Анисья Мокеевна Латышева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "60 лет, жена Козмы Леонтьева. Материнство не установлено.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-aleksey-kozmich1762",
+      "name": "Алексей Козьмич Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "23 года прежней ревизии по ревизии1762. 23 года по ревизии1748. Сын указанного отца; мать прямо не названа. Умер1752.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748",
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "death": "1752"
+    },
+    {
+      "id": "v269-latyshev-platon-kozmich1762",
+      "name": "Платон Козьмич Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "27 лет по ревизии1762. 12 лет по ревизии1748. Сын указанного отца; мать прямо не названа. ",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748",
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-ivan-kozmich-deceased1762",
+      "name": "Иван Козьмич Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "8 лет прежней ревизии по ревизии1762. 8 лет по ревизии1748. Сын указанного отца; мать прямо не названа. Умер1741; необычная хронология по расшифровке сохранена.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748",
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "death": "1741"
+    },
+    {
+      "id": "v269-latyshev-ivan-kozmich-younger1762",
+      "name": "Иван Козьмич Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "17 лет по ревизии1762. 2 года по ревизии1748. Сын указанного отца; мать прямо не названа. ",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748",
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-nastasya-kozmichna1762",
+      "name": "Настасья Козьмична Латышева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "30 лет по ревизии1762. Дочь указанного отца; мать прямо не названа. Выдана за Фёдора Ченского.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-fedor-chenskiy1762",
+      "name": "Фёдор Ченский",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "Муж Настасьи Козьминой.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-oksinya-kozmichna1762",
+      "name": "Оксинья Козьмична Латышева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "15 лет по ревизии1762. Дочь указанного отца; мать прямо не названа. ",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-anna-andreevna-sheveleva1762",
+      "name": "Анна Андреевна Латышева (Шевелева)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "40/49 лет по встречным росписям, жена Алексея Козьмина. Дочь Андрея Ларионова Шевелева.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762",
+        "v269-latyshev-aleksey-anna-sheveleva-cross1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-andrey-larionovich-shevelev1762",
+      "name": "Андрей Ларионович Шевелев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "Отец Анны Андреевой из Оёка.",
+      "evidence": [
+        "v269-latyshev-aleksey-anna-sheveleva-cross1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-leontiy-alekseevich-kozma1762",
+      "name": "Леонтий Алексеевич Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "10 лет в ревизии1762; сын Алексея Козьмина, мать отдельно не утверждается.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762",
+        "v269-latyshev-aleksey-anna-sheveleva-cross1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-andrey-alekseevich-kozma1762",
+      "name": "Андрей Алексеевич Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "9 лет в ревизии1762; сын Алексея Козьмина, мать отдельно не утверждается.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762",
+        "v269-latyshev-aleksey-anna-sheveleva-cross1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-ulyana-alekseevna-kozma1762",
+      "name": "Ульяна Алексеевна Латышева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "15 лет в ревизии1762; дочь Алексея Козьмина, мать отдельно не утверждается.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762",
+        "v269-latyshev-aleksey-anna-sheveleva-cross1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-evdokia-petrovna-wife-platon1762",
+      "name": "Евдокия Петровна Латышева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "30 лет, жена Платона Козьмина.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-mavra-platonovna1762",
+      "name": "Мавра Платоновна Латышева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "10 лет по ревизии1762. Дочь указанного отца; мать прямо не названа. ",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-tatyana-platonovna1762",
+      "name": "Татьяна Платоновна Латышева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "6 лет по ревизии1762. Дочь указанного отца; мать прямо не названа. ",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-stepan-platonovich1762",
+      "name": "Степан Платонович Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "6 месяцев по ревизии1762. Сын указанного отца; мать прямо не названа. ",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-ustinya-grigorievna-wife-ivan1762",
+      "name": "Устинья Григорьевна Латышева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "30 лет, жена Ивана Козьмина17; возрастное расхождение сохранено.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-evdokia-ivanovna-kozma1762",
+      "name": "Евдокия Ивановна Латышева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "3 года по ревизии1762. Дочь указанного отца; мать прямо не названа. ",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
+    },
+    {
+      "id": "v269-latyshev-pelageya-ivanovna-kozma1762",
+      "name": "Пелагея Ивановна Латышева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_leontev_brothers_revisions",
+      "bio": "1 год по ревизии1762. Дочь указанного отца; мать прямо не названа. Умерла, точный год не указан.",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ]
     }
   ],
   "relationships": [
@@ -86218,6 +87034,681 @@
       ],
       "label": "По первичной метрической записи.",
       "visualDash": false
+    },
+    {
+      "from": "v269-belyaev-vasiliy-georgievich1915",
+      "to": "v269-belyaeva-varvara-grigorievna-bakhmatova1915",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v269-belyaev-bakhmatova-marriage1915"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-ivan-leontievich1748",
+      "to": "v269-latyshev-ulyan-leontievich1748",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-ivan-leontievich1748",
+      "to": "v269-latyshev-kozma-leontievich1748",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-ivan-leontievich1748",
+      "to": "v269-latyshev-aleksey-leontievich1748",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-ivan-leontievich1748",
+      "to": "v269-latyshev-andrey-leontievich1748",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-ivan-leontievich1748",
+      "to": "v269-latyshev-matrona-fedorovna-wife-ivan1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-ivan-leontievich1748",
+      "to": "v269-latyshev-nastasya-ivanovna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-nastasya-ivanovna1762",
+      "to": "v269-latyshev-matfei-kolmakov1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-ulyan-leontievich1748",
+      "to": "v269-latyshev-marya-ivanovna-wife-ulyan1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-ivan-fokin1762",
+      "to": "v269-latyshev-marya-ivanovna-wife-ulyan1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-ulyan-leontievich1748",
+      "to": "v269-latyshev-ivan-ulyanovich-elder1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748",
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-ulyan-leontievich1748",
+      "to": "v269-latyshev-efim-ulyanovich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748",
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-ulyan-leontievich1748",
+      "to": "v269-latyshev-ivan-ulyanovich-younger1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748",
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-ivan-ulyanovich-elder1762",
+      "to": "v269-latyshev-oksinya-andreevna-wife-ivan1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-andrey-krivoshein1762",
+      "to": "v269-latyshev-oksinya-andreevna-wife-ivan1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-efim-ulyanovich1762",
+      "to": "v269-latyshev-irina-gavrilovna-wife-efim1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-efim-ulyanovich1762",
+      "to": "v269-latyshev-ivan-efimovich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748",
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-efim-ulyanovich1762",
+      "to": "v269-latyshev-nikolay-efimovich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-efim-ulyanovich1762",
+      "to": "v269-latyshev-leontiy-efimovich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-efim-ulyanovich1762",
+      "to": "v269-latyshev-stepan-efimovich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-efim-ulyanovich1762",
+      "to": "v269-latyshev-efimiya-efimovna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-efim-ulyanovich1762",
+      "to": "v269-latyshev-agafiya-efimovna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-ivan-ulyanovich-younger1762",
+      "to": "v269-latyshev-natalya-ivanovna-wife-ivan1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-ivan-ulyanovich-younger1762",
+      "to": "v269-latyshev-vasiliy-ivanovich-younger1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-ivan-ulyanovich-younger1762",
+      "to": "v269-latyshev-petr-ivanovich-younger1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-ivan-ulyanovich-younger1762",
+      "to": "v269-latyshev-fedor-ivanovich-younger1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-ivan-ulyanovich-younger1762",
+      "to": "v269-latyshev-ilya-ivanovich-younger1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-ivan-ulyanovich-younger1762",
+      "to": "v269-latyshev-ulyana-ivanovna-younger1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-ivan-ulyanovich-younger1762",
+      "to": "v269-latyshev-domna-ivanovna-younger1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-ivan-ulyanovich-younger1762",
+      "to": "v269-latyshev-darya-ivanovna-younger1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-ivan-ulyanovich-younger1762",
+      "to": "v269-latyshev-palageya-ivanovna-younger1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-kozma-leontievich1748",
+      "to": "v269-latyshev-anisiya-mokeevna-wife-kozma1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-kozma-leontievich1748",
+      "to": "v269-latyshev-aleksey-kozmich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748",
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-kozma-leontievich1748",
+      "to": "v269-latyshev-platon-kozmich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748",
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-kozma-leontievich1748",
+      "to": "v269-latyshev-ivan-kozmich-deceased1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748",
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-kozma-leontievich1748",
+      "to": "v269-latyshev-ivan-kozmich-younger1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1748",
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-kozma-leontievich1748",
+      "to": "v269-latyshev-nastasya-kozmichna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-nastasya-kozmichna1762",
+      "to": "v269-latyshev-fedor-chenskiy1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-kozma-leontievich1748",
+      "to": "v269-latyshev-oksinya-kozmichna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-aleksey-kozmich1762",
+      "to": "v269-latyshev-anna-andreevna-sheveleva1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762",
+        "v269-latyshev-aleksey-anna-sheveleva-cross1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-andrey-larionovich-shevelev1762",
+      "to": "v269-latyshev-anna-andreevna-sheveleva1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-aleksey-anna-sheveleva-cross1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-aleksey-kozmich1762",
+      "to": "v269-latyshev-leontiy-alekseevich-kozma1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762",
+        "v269-latyshev-aleksey-anna-sheveleva-cross1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-aleksey-kozmich1762",
+      "to": "v269-latyshev-andrey-alekseevich-kozma1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762",
+        "v269-latyshev-aleksey-anna-sheveleva-cross1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-aleksey-kozmich1762",
+      "to": "v269-latyshev-ulyana-alekseevna-kozma1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762",
+        "v269-latyshev-aleksey-anna-sheveleva-cross1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-platon-kozmich1762",
+      "to": "v269-latyshev-evdokia-petrovna-wife-platon1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-platon-kozmich1762",
+      "to": "v269-latyshev-mavra-platonovna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-platon-kozmich1762",
+      "to": "v269-latyshev-tatyana-platonovna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-platon-kozmich1762",
+      "to": "v269-latyshev-stepan-platonovich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-ivan-kozmich-younger1762",
+      "to": "v269-latyshev-ustinya-grigorievna-wife-ivan1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-ivan-kozmich-younger1762",
+      "to": "v269-latyshev-evdokia-ivanovna-kozma1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v269-latyshev-ivan-kozmich-younger1762",
+      "to": "v269-latyshev-pelageya-ivanovna-kozma1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v269-latyshev-leontev-brothers-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -99426,7 +100917,7 @@
       "kind": "archive",
       "title": "ГАИО 50/3/413, ск.616 — смерть Анны Ильиной Свиньиной",
       "url": "https://ya.ru/archive/catalog/024535f1-33eb-4ffe-9614-523b91c7d795/616",
-      "note": "02 октября ст.ст. (14.10 н.ст.), год 1831/1832 пока не определён. Жена Мирона Ульянова Свиньина Анна Ильина, 57 лет. Сильное совпадение с Анной Ильиной Казаковой из брака 1797 после проверки второго оригинала; карточки сохраняются отдельно."
+      "note": "02.10.1832 ст.ст. =14.10 н.ст.; год 1832 по по-приходской описи дела (общий заголовок дела 1831–1832; годовая шапка пока не проверена). Жена Мирона Ульянова Свиньина Анна Ильина, 57 лет. Сильное совпадение с браком 1797; карточки отдельно."
     },
     {
       "id": "v262-svinina-ulyana-prokopievna-rudykh-1762",
@@ -99714,6 +101205,83 @@
       "title": "ГАИО 50/9/1895, ск.158, №115 — рождение Анны Козанковой",
       "url": "https://ya.ru/archive/catalog/4bcab268-b8c8-41f7-b2ff-262c59613497/158",
       "note": "Хомутово. 07.12.1914 ст.ст. =20.12 н.ст., крещена 26.12 ст.ст. =08.01.1915. Георгий Феодоров Козанков и законная жена Александра Андреева. Вариант написания Козенков/Козанков; выдача свидетельства отмечена 02.12.1941."
+    },
+    {
+      "id": "v269-belyaev-bakhmatova-marriage1915",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1896, ск.167, №14 — брак Василия Беляева и Варвары Бахматовой",
+      "url": "https://ya.ru/archive/catalog/f054ef48-70f5-4547-aa7b-1bee339d0d30/167",
+      "note": "Карлук, 11.05.1915 ст.ст. =24.05 н.ст. Василий Георгиевич Беляев 20 лет и Варвара Григорьевна Бахматова 19 лет, оба первым браком. Поручители жениха Михаил Иванов Шестаков, Василий Алексеев Беляев; невесты Наум Васильев и Григорий Васильев Беляевы; родство не установлено."
+    },
+    {
+      "id": "v269-latyshev-leontev-brothers-revision1748",
+      "kind": "research",
+      "title": "РГАДА 350/2/1056, л.202об. — Латышевы, ревизия 1748",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1748-д-1056",
+      "note": "Хомутово. Иван Леонтьев59 и братья Ульян57, Козма47, Алексей31, Андрей25. У Ульяна Иван27, Ефим23, Иван19; у Ефима Иван20 недель. У Козмы Алексей23, Платон12, Иван8, Иван2; у Алексея Фёдор16, Андрей3, Пётр2 недели. Опубликованная расшифровка; оригинал не проверен."
+    },
+    {
+      "id": "v269-latyshev-leontev-brothers-revision1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.169–173 — семьи Латышевых, ревизия 1762",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Хомутово. Иван74, Ульян72, Козма62, Алексей (31 прежней ревизии, умер1751), Андрей40. Семейные составы ниже на л.169–173. Возрастные аномалии сохранены; материнство детей не устанавливается без прямой записи. Оригинал не проверен. Иван74, жена Матрёна Федорова70 умерла1759, дочь Настасья40 за Матвеем Колмаковым. Ульян72, жена Марья Иванова60 дочь Ивана Фокина; сын Иван42 жена Оксинья Андреева46, отец Андрей Кривошеин. После двукратного «у Ивана» дети Василий10, Евдоким8, Еким6, Михаил30 недель, Анна30, Марья21, Дарья19, Анна13, Настасья5 — пунктуация спорна, не присвоены. Ефим38 жена Ирина Гаврилова40, дети Иван16, Николай10, Леонтий8, Степан6мес., Ефимья15, Агафья6. Иван34 жена Наталья Иванова41; дети Василий15, Пётр13, Фёдор9, Илья8, Ульяна5, Домна4, Дарья3, Пелагея1 неделя. Козма62 жена Анисья Мокеева60; сыновья Алексей умер1752, Платон27, Иван умер1741, Иван17; дочери Настасья30 за Фёдором Ченским, Оксинья15. Платон + Евдокия Петрова30 и дети Мавра10, Татьяна6, Степан6 месяцев. Иван Козьмин17 + Устинья Григорьева30, дочери Евдокия3, Пелагея1 (умерла)."
+    },
+    {
+      "id": "v269-latyshev-leontiy-deceased1748",
+      "kind": "research",
+      "title": "РГАДА 350/2/1057, л.63об., №2462 — Леонтий Латышев, список умерших",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1748-д-1057",
+      "note": "Леонтий Латышев значится умершим. Возможный отец пяти братьев Леонтьевых из л.202об.; прямого указания не найдено. Опубликованная расшифровка, оригинал не проверен."
+    },
+    {
+      "id": "v269-manzurka-parish-inventory1832",
+      "kind": "research",
+      "title": "По-приходская опись Манзурской Введенской церкви — дело 50/3/413, 1832",
+      "url": "https://rodirkutsk.ru/wp-content/uploads/2022/12/Манзурская-Введенская-церковь.pdf#page=1",
+      "note": "В по-приходской описи для Манзурки дело 50/3/413 датировано 1832. Общее название дела охватывает 1831–1832; оригинальный годовой заголовок раздела смерти пока не найден."
+    },
+    {
+      "id": "v269-zuev-alexander-conscription-candidate",
+      "kind": "research",
+      "title": "ГАИО 70/6/720 — личное дело тёзки Александра Васильевича Зуева",
+      "url": "https://ais.xn--80afqy.xn--p1ai/archive1/unit/10000497971",
+      "note": "Официальный архивный индекс: Зуев Александр Васильевич, личное дело лица, подлежавшего призыву, 7 листов, 20–27 июля. Вторичный указатель https://inv.velikie.org/archive/gaio-irkutsk/70/6/ приводит 20–27.07.1915 и «(1918 год)». Оригинал не открыт, место и возраст не указаны. Тождество с Александром 1888 не доказано."
+    },
+    {
+      "id": "v269-talmenka-milk-plant-fund-r96",
+      "kind": "research",
+      "title": "Тальменский районный архив, объединённый фонд Р-96",
+      "url": "https://altarchives.ru/stocks/441284999",
+      "note": "Фонд ликвидированных предприятий: головной Тальменский маслосырзавод 1956–1977, последующие наименования 1978–1993, предыстория с1945. Это учреждение, не персональный документ."
+    },
+    {
+      "id": "v269-talmenka-milk-plant-inventory1l",
+      "kind": "research",
+      "title": "Тальменский районный архив, опись 1-Л фонда Р-96",
+      "url": "https://altarchives.ru/inventory/465233999",
+      "note": "2682 дела, онлайн-сканов нет; сводные даты 1982–2014 не подтверждают наличие документов персонала ранних лет. Поиск по имени без оригиналов невозможен. Не доказательство трудоустройства кого-либо."
+    },
+    {
+      "id": "v269-latyshev-aleksey-anna-sheveleva-cross1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.171 и л.361 — встречная роспись Шевелевых",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Алексей Козьмин Латышев умер1752; жена Анна Андреева40/49, дочь Андрея Ларионова Шевелева из Оёка. Состав детей Леонтий10, Андрей9, Ульяна15. Возраст супруги различается по двум росписям. Опубликованная расшифровка; оригинал не проверен."
+    },
+    {
+      "id": "v269-zuev-alexander-vasilievich-witness1918",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1691, ск.47, №181 — Александр Васильев Зуев, поручитель 1918",
+      "url": "https://ya.ru/archive/catalog/6220df64-ed7f-46cc-ab64-35f483238421/47",
+      "note": "Черемховская Николаевская церковь. 22.08.1918, брак Иннокентия Константинова Госмера и Ольги Михайловой Огородниковой. Поручитель жениха «Манзурской волости Верхоленскаго уезда гр-н Александр Василіев Зуев». Имя и родная волость совпадают с Александром 1888; тождество не доказано. Календарный стиль не установлен."
+    },
+    {
+      "id": "v269-belyaeva-antonina-death1915",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1896, ск.193, №25 — смерть Антонины Беляевой",
+      "url": "https://ya.ru/archive/catalog/f054ef48-70f5-4547-aa7b-1bee339d0d30/193",
+      "note": "Карлук, умерла 11.03.1915 ст.ст. =24.03 н.ст., погребена12.03=25.03, 2 года, корь, дочь Димитрия Георгиева Беляева. Совпадает с рождением 12.11.1912 ст.ст."
     }
   ]
 }
