@@ -48767,10 +48767,20 @@
       "bio": "Законная жена Якова, мать Пелагеи по акту 1838 года. Полосковская деревня. Девичья фамилия Свиньина по акту брака 1829 года, отец Мирон Свиньин. Первый её брак.",
       "evidence": [
         "v247-zuev-pelageya-birth1838-act59",
-        "v248-zuev-matfeev-svinina-marriage1829"
+        "v248-zuev-matfeev-svinina-marriage1829",
+        "v250-svinin-vasiliy-birth1817"
       ],
       "aliases": [
         "Ирина Мироновна Свиньина"
+      ],
+      "facts": [
+        {
+          "label": "Кандидат семьи Свиньиных 1817",
+          "value": "В Манзурке в 1817 у крестьянина Мирона Свиньина родился сын Василий, восприемниками названы его же сын Зиновей и дочь Ирина. Имя/отчество и место соответствуют брачной записи Ирины 1829, но тождество и родство с этой семьёй пока не установлены; отдельные архивные карточки.",
+          "evidence": [
+            "v250-svinin-vasiliy-birth1817"
+          ]
+        }
       ]
     },
     {
@@ -48875,7 +48885,25 @@
       "researchGroup": "historical_zuev_poloskovo_matfeev_1838",
       "bio": "Крестьянин, отец Ирины Мироновны Свиньиной по её брачной записи 1829 года.",
       "evidence": [
-        "v248-zuev-matfeev-svinina-marriage1829"
+        "v248-zuev-matfeev-svinina-marriage1829",
+        "v250-svinin-vasiliy-birth1817",
+        "v250-svinin-miron-kazakova-marriage1797-candidate"
+      ],
+      "facts": [
+        {
+          "label": "Кандидат семьи Свиньиных 1817",
+          "value": "В Манзурке в 1817 у крестьянина Мирона Свиньина родился сын Василий, восприемниками названы его же сын Зиновей и дочь Ирина. Имя/отчество и место соответствуют брачной записи Ирины 1829, но тождество и родство с этой семьёй пока не установлены; отдельные архивные карточки.",
+          "evidence": [
+            "v250-svinin-vasiliy-birth1817"
+          ]
+        },
+        {
+          "label": "Возможный ранний брак",
+          "value": "В Манзурке 08.01.1797 ст. ст. Мирон Свиньин из Бирюльской слободы венчался первым браком с Анной Ивановной Казаковой. Тождество с Мироном 1829 и материнство Анны не доказаны.",
+          "evidence": [
+            "v250-svinin-miron-kazakova-marriage1797-candidate"
+          ]
+        }
       ]
     },
     {
@@ -48970,6 +48998,172 @@
       ],
       "birth": "08.01.1901",
       "dateNote": "Дата буквально указана в брачном акте 1920 года; календарный стиль не установлен."
+    },
+    {
+      "id": "v250-zuev-maxim-1804",
+      "name": "Максим Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_maxim_1804",
+      "bio": "Крестьянин, назван отцом дочери Февронии и сына Григория по записи 1804 года. Не отождествлён с Максимом, отцом Иакова в 1800.",
+      "evidence": [
+        "v250-zuev-fevronia-birth1804"
+      ]
+    },
+    {
+      "id": "v250-zueva-fevronia-maximovna-1804",
+      "name": "Феврония Максимовна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_maxim_1804",
+      "bio": "Дочь Максима Зуева; рождение в 1804 году, день 26, месяц не установлен. Брат Григорий назван восприемником.",
+      "evidence": [
+        "v250-zuev-fevronia-birth1804"
+      ],
+      "birth": "1804"
+    },
+    {
+      "id": "v250-zuev-grigory-maximovich-1804",
+      "name": "Григорий Максимович Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_maxim_1804",
+      "bio": "Сын Максима Зуева, восприемник сестры Февронии в акте 1804 года. Год рождения неизвестен.",
+      "evidence": [
+        "v250-zuev-fevronia-birth1804"
+      ]
+    },
+    {
+      "id": "v250-karluk-belyaev-nikolay-egorovich-1921",
+      "name": "Николай Егорович Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_karluk_belyaev_nikolay_vasiliy1921",
+      "bio": "Отец младенца Василия по записи о смерти сына 31.01.1921 в Карлуке. Сам заявил о смерти; родство с основным деревом не установлено.",
+      "evidence": [
+        "v250-karluk-belyaev-vasiliy-death1921"
+      ]
+    },
+    {
+      "id": "v250-karluk-belyaev-vasiliy-1920",
+      "name": "Василий Николаевич Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_karluk_belyaev_nikolay_vasiliy1921",
+      "bio": "Младенец 1920 года рождения, умер 31.01.1921 в Карлуке от простуды. В акте заявителем и отцом назван Николай Егорович Беляев. Мать не установлена.",
+      "evidence": [
+        "v250-karluk-belyaev-vasiliy-death1921"
+      ],
+      "birth": "1920",
+      "death": "31.01.1921",
+      "dateNote": "Даты по записи гражданского состояния, точный день рождения не указан."
+    },
+    {
+      "id": "v250-karluk-belyaeva-maria-1921",
+      "name": "Мария Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_karluk_belyaeva_maria1921",
+      "bio": "Ребёнок, родилась 27.07, умерла 19.08 в Карлуке. Год 1921 по контексту регистра, родство с другими Беляевыми не установлено. Родители не указаны.",
+      "evidence": [
+        "v250-karluk-belyaeva-maria-death1921"
+      ],
+      "birth": "27.07.1921",
+      "death": "19.08.1921",
+      "dateNote": "Год обеих дат (1921) по контексту регистра, не отдельному обозначению в записи."
+    },
+    {
+      "id": "v250-svinin-miron-manzurka1817",
+      "name": "Мирон Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_miron_manzurka1817",
+      "bio": "Крестьянин Манзурки. В метрической записи сына Василия названы также его сын Зиновей и дочь Ирина. Возможное совпадение с Мироном 1829 и с женихом 1797, тождество не доказано.",
+      "evidence": [
+        "v250-svinin-vasiliy-birth1817",
+        "v250-svinin-miron-kazakova-marriage1797-candidate"
+      ]
+    },
+    {
+      "id": "v250-svinin-vasiliy-mironovich-1817",
+      "name": "Василий Миронович Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_miron_manzurka1817",
+      "bio": "Сын Мирона Свиньина. Родился в Манзурке 09.04.1817 ст. ст.; восприемники старшие брат Зиновей и сестра Ирина. Мать не указана.",
+      "evidence": [
+        "v250-svinin-vasiliy-birth1817"
+      ],
+      "birth": "21.04.1817",
+      "dateNote": "Рождение 09.04.1817 ст. ст. = 21.04 н. ст.; крещение 10.04 ст. ст."
+    },
+    {
+      "id": "v250-svinin-zinovey-mironovich-1817",
+      "name": "Зиновей Миронович Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_miron_manzurka1817",
+      "bio": "Сын Мирона; восприемник брата Василия по акту рождения 1817. Дата рождения неизвестна.",
+      "evidence": [
+        "v250-svinin-vasiliy-birth1817"
+      ]
+    },
+    {
+      "id": "v250-svinina-irina-mironovna-1817",
+      "name": "Ирина Мироновна Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_miron_manzurka1817",
+      "bio": "Дочь Мирона; восприемница брата Василия в акте 1817. Вероятно, невеста Якова Матфеева Зуева в 1829, но тождество не доказано. Дата рождения неизвестна.",
+      "evidence": [
+        "v250-svinin-vasiliy-birth1817"
+      ]
+    },
+    {
+      "id": "v250-svinin-miron-biryulka1797",
+      "name": "Мирон Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_biryulka_kazakova1797",
+      "bio": "Крестьянин Бирюльской слободы. 08.01.1797 ст. ст. (19.01 н. ст.) венчался в Манзурке первым браком с Анной Ивановной Казаковой. Тождество с Мироном из записей 1817 и 1829 не установлено.",
+      "evidence": [
+        "v250-svinin-miron-kazakova-marriage1797-candidate"
+      ]
+    },
+    {
+      "id": "v250-svinina-anna-ivanovna-kazakova1797",
+      "name": "Анна Ивановна Свиньина (Казакова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_biryulka_kazakova1797",
+      "bio": "Дочь Ивана Казакова. Вышла замуж за Мирона Свиньина 08.01.1797 ст. ст. (19.01 н. ст.). Не установлено, что она мать детей Мирона из записи 1817.",
+      "evidence": [
+        "v250-svinin-miron-kazakova-marriage1797-candidate"
+      ]
+    },
+    {
+      "id": "v250-kazakov-ivan-father1797",
+      "name": "Иван Казаков",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_biryulka_kazakova1797",
+      "bio": "Крестьянин; отец невесты Анны Ивановны Казаковой прямо назван в брачном акте 1797.",
+      "evidence": [
+        "v250-svinin-miron-kazakova-marriage1797-candidate"
+      ]
     }
   ],
   "relationships": [
@@ -76104,6 +76298,110 @@
       ],
       "label": "По брачному акту №11 от 28.08.1920",
       "visualDash": false
+    },
+    {
+      "from": "v250-zuev-maxim-1804",
+      "to": "v250-zueva-fevronia-maximovna-1804",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v250-zuev-fevronia-birth1804"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v250-zuev-maxim-1804",
+      "to": "v250-zuev-grigory-maximovich-1804",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v250-zuev-fevronia-birth1804"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v250-karluk-belyaev-nikolay-egorovich-1921",
+      "to": "v250-karluk-belyaev-vasiliy-1920",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v250-karluk-belyaev-vasiliy-death1921"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v250-svinin-miron-manzurka1817",
+      "to": "v250-svinin-vasiliy-mironovich-1817",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v250-svinin-vasiliy-birth1817"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v250-svinin-miron-manzurka1817",
+      "to": "v250-svinin-zinovey-mironovich-1817",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v250-svinin-vasiliy-birth1817"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v250-svinin-miron-manzurka1817",
+      "to": "v250-svinina-irina-mironovna-1817",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v250-svinin-vasiliy-birth1817"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v250-svinin-miron-biryulka1797",
+      "to": "v250-svinina-anna-ivanovna-kazakova1797",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v250-svinin-miron-kazakova-marriage1797-candidate"
+      ],
+      "label": "Первый брак 08.01.1797 ст. ст. (19.01 н. ст.)",
+      "visualDash": false
+    },
+    {
+      "from": "v250-kazakov-ivan-father1797",
+      "to": "v250-svinina-anna-ivanovna-kazakova1797",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v250-svinin-miron-kazakova-marriage1797-candidate"
+      ],
+      "label": "Отец невесты назван в брачном акте 1797",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -88613,6 +88911,41 @@
       "title": "ГАИО 50/9/1806, скан 28, №11 — брак Егора Иванова Меринова и Татьяны Семёновой Казанковой, 1920",
       "url": "https://ya.ru/archive/catalog/44a46f36-3a41-4496-b30a-89a2b0c784b2/28",
       "note": "28.08.1920, Хомутово. Жених Егор Иванов Меринов, землероб, холост; рождение в акте 15.02.1902, «Кн. мет.22». Невеста Татьяна Семёнова Казанкова, землеробка, девица; дата рождения в акте 08.01.1901, «Кн. мет.6». Оба приняли фамилию Мериновы. Календарный стиль дат не установлен."
+    },
+    {
+      "id": "v250-zuev-fevronia-birth1804",
+      "kind": "archive",
+      "title": "ГАИО 50/6/8, скан 268 — Феврония Максимова Зуева, 1804",
+      "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/268",
+      "note": "У крестьянина Максима Зуева родилась дочь Феврония; восприемником назван сын того же Зуева Григорий. День 26, месяц неясен; год 1804 по титулу ск265. Максим записан отдельным лицом; тождество с Максимом в метрике Иакова 1800 не установлено."
+    },
+    {
+      "id": "v250-karluk-belyaev-vasiliy-death1921",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1806, скан 392, №12 — смерть Василия Беляева, 1921",
+      "url": "https://ya.ru/archive/catalog/44a46f36-3a41-4496-b30a-89a2b0c784b2/392",
+      "note": "Младенец Василий Беляев, родился в 1920 (точный день не установлен), умер 31.01.1921 в деревне Карлук от простуды. Заявитель — отец Николай Егорович Беляев, удостоверение Карлукского сельсовета. Мать не указана."
+    },
+    {
+      "id": "v250-karluk-belyaeva-maria-death1921",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1806, скан 401, №63 — смерть Марии Беляевой, 1921",
+      "url": "https://ya.ru/archive/catalog/44a46f36-3a41-4496-b30a-89a2b0c784b2/401",
+      "note": "Ребёнок Мария Беляева родилась 27.07, умерла 19.08, деревня Карлук. Год 1921 по контексту регистра. Имя заявительницы читается неуверенно; родство не указано. Родители не установлены."
+    },
+    {
+      "id": "v250-svinin-vasiliy-birth1817",
+      "kind": "archive",
+      "title": "ГАИО 50/3/339, скан 313, мужская запись №21 — Василий Миронов Свиньин, 1817",
+      "url": "https://ya.ru/archive/catalog/8819812e-e991-47fb-9cfd-ef9287ffbc09/313",
+      "note": "Манзурка, 09.04.1817 ст. ст. = 21.04 н. ст., крещён 10.04 ст. ст. Отец Мирон Свиньин. Восприемники: его сын Зиновей и его же дочь Ирина; родство троих детей с Мироном прямо названо. Мать не указана."
+    },
+    {
+      "id": "v250-svinin-miron-kazakova-marriage1797-candidate",
+      "kind": "archive",
+      "title": "ГАИО 50/6/8, скан 183 — брак Мирона Свиньина и Анны Ивановой Казаковой, 1797",
+      "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/183",
+      "note": "08.01.1797 ст. ст. = 19.01 н. ст., Манзурка. Крестьянин Мирон Свиньин из Бирюльской слободы и Анна, дочь крестьянина Ивана Казакова, первый брак. Тождество с Мироном 1817/1829 и материнство Анны не установлены. Сам брак и отцовство Ивана документированы; отдельная семья Бирюльской слободы."
     }
   ]
 }
