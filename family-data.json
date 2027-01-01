@@ -57681,7 +57681,8 @@
         "v277-belyaev-household817-confession1903",
         "v277-belyaev-afanasiy-birth1883",
         "v277-belyaev-vasiliy-boyanova-marriage1883",
-        "v277-belyaeva-akilina-death1883"
+        "v277-belyaeva-akilina-death1883",
+        "v279-belyaeva-alexandra-birth1887-competing"
       ],
       "facts": [
         {
@@ -57715,6 +57716,13 @@
             "v277-belyaeva-akilina-death1883",
             "v277-belyaev-afanasiy-birth1883",
             "v277-belyaev-vasiliy-boyanova-marriage1883"
+          ]
+        },
+        {
+          "label": "Одноимённый отец в1887 с другим отчеством жены",
+          "value": "В Карлуке отец Александры Василий Петров Беляев, жену рукопись называет предположительно Анной Гаврииловой, не Анной Григорьевой. Оставлены отдельные карточки, тождество не устанавливается.",
+          "evidence": [
+            "v279-belyaeva-alexandra-birth1887-competing"
           ]
         }
       ]
@@ -58544,7 +58552,19 @@
       "researchGroup": "historical_gulyaev_chernakova1885",
       "bio": "Родился/родилась 13.09.1898 ст.ст., крещ. 15.09; Манзурка, дочь Тимофея Миронова и Ольги Терентьевой. Восприемница Мелания Миронова [Аладугина], вероятно сестра отца; тождество не устанавливается.",
       "evidence": [
-        "v278-gulyaev-evfimiya-timofeev-birth1898"
+        "v278-gulyaev-evfimiya-timofeev-birth1898",
+        "v279-gulyaev-evfimiya-death1898"
+      ],
+      "death": "17.12.1898",
+      "facts": [
+        {
+          "label": "Подтверждённая смерть",
+          "value": "Умер(ла) 05.12.1898 ст.ст. =17.12.1898 н.ст., возраст 2 месяца. Имя, отец и возраст совпадают с рождением.",
+          "evidence": [
+            "v279-gulyaev-evfimiya-death1898",
+            "v278-gulyaev-evfimiya-timofeev-birth1898"
+          ]
+        }
       ]
     },
     {
@@ -58572,7 +58592,19 @@
       "researchGroup": "historical_gulyaev_chernakova1885",
       "bio": "Родился/родилась 18.08.1901 ст.ст., крещ. 19.08; Манзурка, дочь Тимофея Миронова и Ольги Терентьевой. ",
       "evidence": [
-        "v278-gulyaev-natalia-timofeev-birth1901"
+        "v278-gulyaev-natalia-timofeev-birth1901",
+        "v279-gulyaev-natalia-death1901"
+      ],
+      "death": "19.09.1901",
+      "facts": [
+        {
+          "label": "Подтверждённая смерть",
+          "value": "Умер(ла) 06.09.1901 ст.ст. =19.09.1901 н.ст., возраст 2 недели. Имя, отец и возраст совпадают с рождением.",
+          "evidence": [
+            "v279-gulyaev-natalia-death1901",
+            "v278-gulyaev-natalia-timofeev-birth1901"
+          ]
+        }
       ]
     },
     {
@@ -58586,7 +58618,19 @@
       "researchGroup": "historical_gulyaev_chernakova1885",
       "bio": "Родился/родилась 05.12.1903 ст.ст., крещ. 07.12; Манзурка, дочь Тимофея Миронова и Ольги Терентьевой. Восприемница Елизавета Миронова Суханова, возможное совпадение с Елизаветой1881; тождество не доказано.",
       "evidence": [
-        "v278-gulyaev-anna-timofeev-birth1903"
+        "v278-gulyaev-anna-timofeev-birth1903",
+        "v279-gulyaev-anna-death1906"
+      ],
+      "death": "01.07.1906",
+      "facts": [
+        {
+          "label": "Подтверждённая смерть",
+          "value": "Умер(ла) 18.06.1906 ст.ст. =01.07.1906 н.ст., возраст 3 года. Имя, отец и возраст совпадают с рождением.",
+          "evidence": [
+            "v279-gulyaev-anna-death1906",
+            "v278-gulyaev-anna-timofeev-birth1903"
+          ]
+        }
       ]
     },
     {
@@ -58615,7 +58659,19 @@
       "researchGroup": "historical_gulyaev_chernakova1885",
       "bio": "Родился/родилась 22.01.1908 ст.ст., крещ. 23.01; Манзурка, дочь Тимофея Миронова и Ольги Терентьевой. ",
       "evidence": [
-        "v278-gulyaev-kseniya-timofeev-birth1908"
+        "v278-gulyaev-kseniya-timofeev-birth1908",
+        "v279-gulyaev-kseniya-death1909"
+      ],
+      "death": "05.04.1909",
+      "facts": [
+        {
+          "label": "Подтверждённая смерть",
+          "value": "Умер(ла) 23.03.1909 ст.ст. =05.04.1909 н.ст., возраст 1 год. Имя, отец и возраст совпадают с рождением.",
+          "evidence": [
+            "v279-gulyaev-kseniya-death1909",
+            "v278-gulyaev-kseniya-timofeev-birth1908"
+          ]
+        }
       ]
     },
     {
@@ -58630,7 +58686,19 @@
       "bio": "Родился/родилась 24.02.1910 ст.ст., крещ. 27.02; Манзурка, сын Тимофея Миронова и Ольги Терентьевой. ",
       "evidence": [
         "v278-gulyaev-prokopiy-timofeev-birth1910",
-        "v278-gulyaev-prokopiy-timofeev-birth1910-second-copy"
+        "v278-gulyaev-prokopiy-timofeev-birth1910-second-copy",
+        "v279-gulyaev-prokopiy-death1910"
+      ],
+      "death": "04.08.1910",
+      "facts": [
+        {
+          "label": "Подтверждённая смерть",
+          "value": "Умер(ла) 22.07.1910 ст.ст. =04.08.1910 н.ст., возраст 5 месяцев. Имя, отец и возраст совпадают с рождением.",
+          "evidence": [
+            "v279-gulyaev-prokopiy-death1910",
+            "v278-gulyaev-prokopiy-timofeev-birth1910"
+          ]
+        }
       ]
     },
     {
@@ -58766,6 +58834,261 @@
         "v278-kopylov-iliya-death1916"
       ],
       "death": "27.02.1916"
+    },
+    {
+      "id": "v279-udartsev-fedot-petrovich1874",
+      "name": "Федот Петрович Ударцев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_udartsev_fedot_malakhovo1917",
+      "bio": "1874 г.р. по опубликованной выписке; официальная перепись1917 подтверждает старожила Малаховой. Семейный состав по вторичной выписке, оригиналы не открыты.",
+      "evidence": [
+        "v279-udartsev-fedot-petrovich-census1917",
+        "v279-udartsev-fedot-petrovich-secondary-family"
+      ],
+      "birth": "1874"
+    },
+    {
+      "id": "v279-udartsev-petr-evseevich1827",
+      "name": "Пётр Евсеевич Ударцев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_udartsev_fedot_malakhovo1917",
+      "bio": "Около1827 г.р., отец Федота по вторичной архивной выписке.",
+      "evidence": [
+        "v279-udartsev-fedot-petrovich-secondary-family"
+      ],
+      "birth": "ок. 1827"
+    },
+    {
+      "id": "v279-udartseva-justiana-dionisievna",
+      "name": "Юстиана Дионисьевна Ударцева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_udartsev_fedot_malakhovo1917",
+      "bio": "Мать Федота по вторичной архивной выписке. Девичья фамилия неизвестна.",
+      "evidence": [
+        "v279-udartsev-fedot-petrovich-secondary-family"
+      ]
+    },
+    {
+      "id": "v279-udartseva-agappa-timofeevna",
+      "name": "Агаппа Тимофеевна Ударцева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_udartsev_fedot_malakhovo1917",
+      "bio": "Жена Федота по вторичной архивной выписке. Девичья фамилия неизвестна.",
+      "evidence": [
+        "v279-udartsev-fedot-petrovich-secondary-family"
+      ]
+    },
+    {
+      "id": "v279-udartsev-mikhail-fedotovich1905",
+      "name": "Михаил Федотович Ударцев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_udartsev_fedot_malakhovo1917",
+      "bio": "1905 г.р., сын Федота по вторичной архивной выписке; мать конкретно не названа.",
+      "evidence": [
+        "v279-udartsev-fedot-petrovich-secondary-family"
+      ],
+      "birth": "1905"
+    },
+    {
+      "id": "v279-udartsev-fedor-fedotovich1913",
+      "name": "Фёдор Федотович Ударцев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_udartsev_fedot_malakhovo1917",
+      "bio": "1913 г.р., сын Федота по вторичной архивной выписке; мать конкретно не названа.",
+      "evidence": [
+        "v279-udartsev-fedot-petrovich-secondary-family"
+      ],
+      "birth": "1913"
+    },
+    {
+      "id": "v279-udartsev-andrey-malakhovo1917",
+      "name": "Андрей Гурьевич Ударцев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_udartsev_malakhovo_andrey1917",
+      "bio": "Учтён как отдельный глава хозяйства в официальном индексе переписи1917. Родство и домочадцы не установлены.",
+      "evidence": [
+        "v279-udartsev-andrey-malakhovo1917-index"
+      ]
+    },
+    {
+      "id": "v279-udartsev-viktor-malakhovo1917",
+      "name": "Виктор Сидорович Ударцев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_udartsev_malakhovo_viktor1917",
+      "bio": "Учтён как отдельный глава хозяйства в официальном индексе переписи1917. Родство и домочадцы не установлены.",
+      "evidence": [
+        "v279-udartsev-viktor-malakhovo1917-index"
+      ]
+    },
+    {
+      "id": "v279-udartsev-ignat-malakhovo1917",
+      "name": "Игнат Сидорович Ударцев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_udartsev_malakhovo_ignat1917",
+      "bio": "Учтён как отдельный глава хозяйства в официальном индексе переписи1917. Родство и домочадцы не установлены.",
+      "evidence": [
+        "v279-udartsev-ignat-malakhovo1917-index"
+      ]
+    },
+    {
+      "id": "v279-udartsev-nikolay-malakhovo1917",
+      "name": "Николай Гурьевич Ударцев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_udartsev_malakhovo_nikolay1917",
+      "bio": "Учтён как отдельный глава хозяйства в официальном индексе переписи1917. Родство и домочадцы не установлены.",
+      "evidence": [
+        "v279-udartsev-nikolay-malakhovo1917-index"
+      ]
+    },
+    {
+      "id": "v279-arguchintsev-innokenty-vasilievich1915",
+      "name": "Иннокентий Васильевич Аргучинцев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_arguchintsev_kopylova1915",
+      "bio": "26 лет при первом браке23.01.1915 ст.ст.",
+      "evidence": [
+        "v279-arguchintsev-kopylova-marriage1915"
+      ]
+    },
+    {
+      "id": "v279-arguchintseva-stepanida-kirillovna-kopylova1915",
+      "name": "Степанида Кирилловна Аргучинцева (Копылова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_arguchintsev_kopylova1915",
+      "bio": "25 лет при первом браке23.01.1915 ст.ст., Копыловское.",
+      "evidence": [
+        "v279-arguchintsev-kopylova-marriage1915"
+      ]
+    },
+    {
+      "id": "v279-zuev-petr-father1915",
+      "name": "Адриан Михайлович Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_zuev_adrian_petr1915",
+      "bio": "Отец ребёнка по записи смерти1915, Хогот; тождество с другими одноимёнными лицами не установлено.",
+      "evidence": [
+        "v279-zuev-petr-death1915"
+      ]
+    },
+    {
+      "id": "v279-zuev-petr-child1915",
+      "name": "Пётр Адрианович Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_zuev_adrian_petr1915",
+      "bio": "Хогот, умер20.01.1915 ст.ст. =02.02 н.ст., погребён22.01=04.02, 1½ года, сын Адриана Михайлова Зуева. Мать не указана.",
+      "evidence": [
+        "v279-zuev-petr-death1915"
+      ],
+      "death": "02.02.1915"
+    },
+    {
+      "id": "v279-kopylov-vasiliy-father1915",
+      "name": "Сергей Яковлевич Копылов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylov_sergey_vasiliy1915",
+      "bio": "Отец ребёнка по записи смерти1915, Хогот; тождество с другими одноимёнными лицами не установлено.",
+      "evidence": [
+        "v279-kopylov-vasiliy-death1915"
+      ]
+    },
+    {
+      "id": "v279-kopylov-vasiliy-child1915",
+      "name": "Василий Сергеевич Копылов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylov_sergey_vasiliy1915",
+      "bio": "Хогот, умер01.03.1915 ст.ст. =14.03 н.ст., погребён02.03=15.03, 9 недель, сын Сергея Яковлева Копылова. Мать не указана.",
+      "evidence": [
+        "v279-kopylov-vasiliy-death1915"
+      ],
+      "death": "14.03.1915"
+    },
+    {
+      "id": "v279-belyaev-vasiliy-petrovich1887",
+      "name": "Василий Петрович Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_karluk_belyaev_alexandra1887",
+      "bio": "Отец Александры в акте1887. Жена читается Анна Гавриилова, не объединять с Василием1857 и Анной Григорьевой.",
+      "evidence": [
+        "v279-belyaeva-alexandra-birth1887-competing"
+      ]
+    },
+    {
+      "id": "v279-belyaeva-anna-gavrilovna1887",
+      "name": "Анна Гаврииловна Беляева (?)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_karluk_belyaev_alexandra1887",
+      "bio": "Мать Александры в акте1887; чтение отчества предварительное. Не Анна Григорьевна Боянова без уточнения.",
+      "evidence": [
+        "v279-belyaeva-alexandra-birth1887-competing"
+      ]
+    },
+    {
+      "id": "v279-belyaeva-alexandra-vasilievna1887",
+      "name": "Александра Васильевна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_karluk_belyaev_alexandra1887",
+      "bio": "Родилась16.03.1887 ст.ст., крещена18.03, Карлук.",
+      "evidence": [
+        "v279-belyaeva-alexandra-birth1887-competing"
+      ],
+      "birth": "28.03.1887"
     }
   ],
   "relationships": [
@@ -93194,6 +93517,149 @@
       ],
       "label": "По первичной метрической записи.",
       "visualDash": false
+    },
+    {
+      "from": "v279-udartsev-petr-evseevich1827",
+      "to": "v279-udartsev-fedot-petrovich1874",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v279-udartsev-fedot-petrovich-secondary-family"
+      ],
+      "label": "По опубликованной архивной выписке; первичный документ не открыт.",
+      "visualDash": false
+    },
+    {
+      "from": "v279-udartseva-justiana-dionisievna",
+      "to": "v279-udartsev-fedot-petrovich1874",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v279-udartsev-fedot-petrovich-secondary-family"
+      ],
+      "label": "По опубликованной архивной выписке; первичный документ не открыт.",
+      "visualDash": false
+    },
+    {
+      "from": "v279-udartsev-fedot-petrovich1874",
+      "to": "v279-udartseva-agappa-timofeevna",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v279-udartsev-fedot-petrovich-secondary-family"
+      ],
+      "label": "По опубликованной архивной выписке; первичный документ не открыт.",
+      "visualDash": false
+    },
+    {
+      "from": "v279-udartsev-fedot-petrovich1874",
+      "to": "v279-udartsev-mikhail-fedotovich1905",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v279-udartsev-fedot-petrovich-secondary-family"
+      ],
+      "label": "По опубликованной архивной выписке; первичный документ не открыт.",
+      "visualDash": false
+    },
+    {
+      "from": "v279-udartsev-fedot-petrovich1874",
+      "to": "v279-udartsev-fedor-fedotovich1913",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v279-udartsev-fedot-petrovich-secondary-family"
+      ],
+      "label": "По опубликованной архивной выписке; первичный документ не открыт.",
+      "visualDash": false
+    },
+    {
+      "from": "v279-arguchintsev-innokenty-vasilievich1915",
+      "to": "v279-arguchintseva-stepanida-kirillovna-kopylova1915",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v279-arguchintsev-kopylova-marriage1915"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v279-zuev-petr-father1915",
+      "to": "v279-zuev-petr-child1915",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v279-zuev-petr-death1915"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v279-kopylov-vasiliy-father1915",
+      "to": "v279-kopylov-vasiliy-child1915",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v279-kopylov-vasiliy-death1915"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v279-belyaev-vasiliy-petrovich1887",
+      "to": "v279-belyaeva-anna-gavrilovna1887",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "archive",
+      "evidence": [
+        "v279-belyaeva-alexandra-birth1887-competing"
+      ],
+      "label": "По первичной записи; чтение отчества матери уточняется.",
+      "visualDash": false
+    },
+    {
+      "from": "v279-belyaev-vasiliy-petrovich1887",
+      "to": "v279-belyaeva-alexandra-vasilievna1887",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "archive",
+      "evidence": [
+        "v279-belyaeva-alexandra-birth1887-competing"
+      ],
+      "label": "По первичной записи; чтение отчества матери уточняется.",
+      "visualDash": false
+    },
+    {
+      "from": "v279-belyaeva-anna-gavrilovna1887",
+      "to": "v279-belyaeva-alexandra-vasilievna1887",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "archive",
+      "evidence": [
+        "v279-belyaeva-alexandra-birth1887-competing"
+      ],
+      "label": "По первичной записи; чтение отчества матери уточняется.",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -107446,6 +107912,111 @@
       "title": "ГАИО 50/8/1285, ск.27 — муж.№1, Илия",
       "url": "https://ya.ru/archive/catalog/54024b15-2989-437e-8221-8625df30e7d4/27",
       "note": "14.02.1916 ст.ст. =27.02 н.ст., погребён16.02=29.02, сын крестьянина Манзурской волости Копыловского участка Афанасия Аксенова Копылова. Возраст 4½ (единица неясна), мать не названа."
+    },
+    {
+      "id": "v279-gulyaev-evfimiya-death1898",
+      "kind": "archive",
+      "title": "ГАИО 50/9/724, ск.330, жен.№55 — смерть Евфимия Гуляевых",
+      "url": "https://ya.ru/archive/catalog/8dbb4861-6540-440d-a44d-807e4c55c85e/330",
+      "note": "05.12.1898 ст.ст. =17.12.1898 н.ст., погребён(а) 06.12 ст.ст., возраст 2 месяца. Отец Тимофей Миронов Гуляев прямо указан; совпадает с соответствующей записью рождения."
+    },
+    {
+      "id": "v279-gulyaev-natalia-death1901",
+      "kind": "archive",
+      "title": "ГАИО 50/9/731, ск.275, жен.№30 — смерть Наталия Гуляевых",
+      "url": "https://ya.ru/archive/catalog/0f143b29-cc19-42e7-ae56-b7325f6e6808/275",
+      "note": "06.09.1901 ст.ст. =19.09.1901 н.ст., погребён(а) 08.09 ст.ст., возраст 2 недели. Отец Тимофей Миронов Гуляев прямо указан; совпадает с соответствующей записью рождения."
+    },
+    {
+      "id": "v279-gulyaev-anna-death1906",
+      "kind": "archive",
+      "title": "ГАИО 50/9/382, ск.84, жен.№36 — смерть Анна Гуляевых",
+      "url": "https://ya.ru/archive/catalog/b6bd633b-cdbd-4ca6-83ef-24cdaebd0d53/84",
+      "note": "18.06.1906 ст.ст. =01.07.1906 н.ст., погребён(а) 20.06 ст.ст., возраст 3 года. Отец Тимофей Миронов Гуляев прямо указан; совпадает с соответствующей записью рождения."
+    },
+    {
+      "id": "v279-gulyaev-kseniya-death1909",
+      "kind": "archive",
+      "title": "ГАИО 50/9/768, ск.153, жен.№13 — смерть Ксения Гуляевых",
+      "url": "https://ya.ru/archive/catalog/89a37758-425c-43f8-9b01-b6a3d3bf5937/153",
+      "note": "23.03.1909 ст.ст. =05.04.1909 н.ст., погребён(а) 24.03 ст.ст., возраст 1 год. Отец Тимофей Миронов Гуляев прямо указан; совпадает с соответствующей записью рождения."
+    },
+    {
+      "id": "v279-gulyaev-prokopiy-death1910",
+      "kind": "archive",
+      "title": "ГАИО 50/9/492, ск.94, муж.№44 — смерть Прокопий Гуляевых",
+      "url": "https://ya.ru/archive/catalog/d23a804b-5ead-47b8-b987-d67eb75041b4/94",
+      "note": "22.07.1910 ст.ст. =04.08.1910 н.ст., погребён(а) 23.07 ст.ст., возраст 5 месяцев. Отец Тимофей Миронов Гуляев прямо указан; совпадает с соответствующей записью рождения."
+    },
+    {
+      "id": "v279-udartsev-fedot-petrovich-census1917",
+      "kind": "research",
+      "title": "ГААК официальный индекс переписи1917 — Федот Петрович Ударцев",
+      "url": "https://altarchives.ru/census1917/674569915",
+      "note": "Старожил, деревня Малахова, Косихинская волость, Барнаульский уезд. Официальная индексная карточка, оригинал переписного листа не открыт."
+    },
+    {
+      "id": "v279-udartsev-fedot-petrovich-secondary-family",
+      "kind": "research",
+      "title": "Опубликованная архивная выписка — семья Федота Петровича Ударцева",
+      "url": "https://ru.openlist.wiki/Ударцев_Федот_Петрович_(1874)",
+      "note": "Вторичная опубликованная историческая выписка указывает 1874 г.р., родителей Пётр Евсеев ок.1827 и Юстиана Дионисьева, жену Агаппа Тимофеева, сыновей Михаил1905 и Фёдор1913. Архивные ссылки ГААК Р603/2/1369, Р603/5/37, справки2008; оригиналы не открыты. В карточку перенесены только исторические имена и заявленные родственные роли, без иных сведений."
+    },
+    {
+      "id": "v279-udartsev-andrey-malakhovo1917-index",
+      "kind": "research",
+      "title": "ГААК официальный индекс переписи1917 — Андрей Гурьевич Ударцев",
+      "url": "https://altarchives.ru/census1917/674569855",
+      "note": "Отдельная карточка главы хозяйства, Малахова, Косихинская волость, Барнаульский уезд. Семья и родство с другими Ударцевыми не установлены; оригинал не открыт."
+    },
+    {
+      "id": "v279-udartsev-viktor-malakhovo1917-index",
+      "kind": "research",
+      "title": "ГААК официальный индекс переписи1917 — Виктор Сидорович Ударцев",
+      "url": "https://altarchives.ru/census1917/674569735",
+      "note": "Отдельная карточка главы хозяйства, Малахова, Косихинская волость, Барнаульский уезд. Семья и родство с другими Ударцевыми не установлены; оригинал не открыт."
+    },
+    {
+      "id": "v279-udartsev-ignat-malakhovo1917-index",
+      "kind": "research",
+      "title": "ГААК официальный индекс переписи1917 — Игнат Сидорович Ударцев",
+      "url": "https://altarchives.ru/census1917/674569675",
+      "note": "Отдельная карточка главы хозяйства, Малахова, Косихинская волость, Барнаульский уезд. Семья и родство с другими Ударцевыми не установлены; оригинал не открыт."
+    },
+    {
+      "id": "v279-udartsev-nikolay-malakhovo1917-index",
+      "kind": "research",
+      "title": "ГААК официальный индекс переписи1917 — Николай Гурьевич Ударцев",
+      "url": "https://altarchives.ru/census1917/674569795",
+      "note": "Отдельная карточка главы хозяйства, Малахова, Косихинская волость, Барнаульский уезд. Семья и родство с другими Ударцевыми не установлены; оригинал не открыт."
+    },
+    {
+      "id": "v279-arguchintsev-kopylova-marriage1915",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1271, ск.32, №4 — брак Аргучинцева и Копыловой",
+      "url": "https://ya.ru/archive/catalog/37adb127-c3b4-4239-acc3-51d2c80ff166/32",
+      "note": "23.01.1915 ст.ст. =05.02 н.ст. Иннокентий Васильев Аргучинцев26 и Степанида Кириллова Копылова25, Копыловское Манзурской волости, первые браки."
+    },
+    {
+      "id": "v279-zuev-petr-death1915",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1271, ск.40 — муж.№1, Пётр",
+      "url": "https://ya.ru/archive/catalog/37adb127-c3b4-4239-acc3-51d2c80ff166/40",
+      "note": "Хогот, умер20.01.1915 ст.ст. =02.02 н.ст., погребён22.01=04.02, 1½ года, сын Адриана Михайлова Зуева. Мать не указана."
+    },
+    {
+      "id": "v279-kopylov-vasiliy-death1915",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1271, ск.42 — муж.№3, Василий",
+      "url": "https://ya.ru/archive/catalog/37adb127-c3b4-4239-acc3-51d2c80ff166/42",
+      "note": "Хогот, умер01.03.1915 ст.ст. =14.03 н.ст., погребён02.03=15.03, 9 недель, сын Сергея Яковлева Копылова. Мать не указана."
+    },
+    {
+      "id": "v279-belyaeva-alexandra-birth1887-competing",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1818, ск.18 — рождение Александры Беляевой",
+      "url": "https://ya.ru/archive/catalog/4f67c360-37e4-430a-a8bd-d96b167e36fe/18",
+      "note": "Карлук, родилась16.03.1887 ст.ст. =28.03 н.ст., крещена18.03. Василий Петров Беляев, жена в рукописи выглядит «Анна Гавриилова», не Григорьева. Чтение требует ещё одного экземпляра; не объединять с семьёй Анны Бояновой."
     }
   ]
 }
