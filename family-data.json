@@ -49344,7 +49344,17 @@
       "researchGroup": "historical_zuev_matfey_1795",
       "bio": "Мать Матфея, прямо названная в записи 1795. Её отчество, супруг и материнство по отношению к Григорию не установлены.",
       "evidence": [
-        "v251-zueva-anna-birth1795"
+        "v251-zueva-anna-birth1795",
+        "v255-manzurka-zuev-revision1762-transcript"
+      ],
+      "facts": [
+        {
+          "label": "Кандидат в ревизии 1762–1764",
+          "value": "В Манзурской слободе опубликованная расшифровка ревизии называет Устинью Сергееву супругой Ивана Дмитриева Зуева; среди детей Ивана перечисляются Яков, Василий, Григорий, Ульяна и Дарья. Совпадение имени Устиньи и некоторых имён потомков с поздними метрическими актами — только зацепка. Матфея среди детей нет; тождество не доказано.",
+          "evidence": [
+            "v255-manzurka-zuev-revision1762-transcript"
+          ]
+        }
       ]
     },
     {
@@ -49961,7 +49971,9 @@
       "evidence": [
         "v253-svinin-platon-zueva-fekla-marriage1847",
         "v254-svinina-irina-platonovna-birth1854",
-        "v254-svinin-platon-sponsor1875"
+        "v254-svinin-platon-sponsor1875",
+        "v255-svinin-twins-birth1863",
+        "v255-svinina-varvara-death1864"
       ],
       "birth": "ок. 1824",
       "facts": [
@@ -49970,6 +49982,13 @@
           "value": "В 1875 в деревне Зуевой восприемником назван Платон Зиновьев Свиньин; возможное совпадение, не прямое доказательство тождества.",
           "evidence": [
             "v254-svinin-platon-sponsor1875"
+          ]
+        },
+        {
+          "label": "Место проживания в 1864",
+          "value": "Запись смерти дочери Варвары 14.02.1864 ст. ст. называет Платона Зиновьева Свиньина крестьянином деревни Зуевой.",
+          "evidence": [
+            "v255-svinina-varvara-death1864"
           ]
         }
       ]
@@ -49997,7 +50016,8 @@
       "evidence": [
         "v253-svinin-platon-zueva-fekla-marriage1847",
         "v254-svinina-irina-platonovna-birth1854",
-        "v254-petrovsky-filate-feofilakt-variant"
+        "v254-petrovsky-filate-feofilakt-variant",
+        "v255-svinin-twins-birth1863"
       ],
       "birth": "ок. 1826",
       "aliases": [
@@ -50200,6 +50220,165 @@
       ],
       "birth": "14.03.1820",
       "dateNote": "Рождение 02.03.1820 ст. ст. = 14.03 н. ст."
+    },
+    {
+      "id": "v255-zuev-ivan-dmitrievich1762",
+      "name": "Иван Дмитриевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_ivan_dmitriev_revision1762",
+      "bio": "33 года по опубликованной расшифровке ревизии Манзурской слободы 1762–1764. Женат на Устинье Сергеевой. Пять детей названы его детьми; мать этих детей прямо не указана. Оригинал пока не проверен.",
+      "evidence": [
+        "v255-manzurka-zuev-revision1762-transcript",
+        "v255-rgada-350-2-1-1059-index"
+      ],
+      "birth": "ок. 1729–1731"
+    },
+    {
+      "id": "v255-zueva-ustinia-sergeevna-cherkashenina1762",
+      "name": "Устинья Сергеевна Зуева (Черкашенина)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_ivan_dmitriev_revision1762",
+      "bio": "35 лет по расшифровке ревизии 1762–1764, жена Ивана Дмитриева, взята из семьи казака Сергея Черкашенина Верхоленского острога. Материнство детей Ивана прямо не установлено. Возможное совпадение с Устинией в записи 1795, не доказано.",
+      "evidence": [
+        "v255-manzurka-zuev-revision1762-transcript",
+        "v255-rgada-350-2-1-1059-index"
+      ],
+      "birth": "ок. 1727–1729",
+      "aliases": [
+        "Устиния Сергеевна Зуева"
+      ]
+    },
+    {
+      "id": "v255-cherkashenin-sergey-father-ustinia1762",
+      "name": "Сергей Черкашенин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_ivan_dmitriev_revision1762",
+      "bio": "Казак Верхоленского острога, отец Устиньи Сергеевой по опубликованной расшифровке ревизии. Самостоятельная карточка, оригинал пока не проверен.",
+      "evidence": [
+        "v255-manzurka-zuev-revision1762-transcript",
+        "v255-rgada-350-2-1-1059-index"
+      ]
+    },
+    {
+      "id": "v255-zuev-ivan-dmitrievich-yakov1762",
+      "name": "Яков Иванович Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_ivan_dmitriev_revision1762",
+      "bio": "Ребёнок Ивана Дмитриевича Зуева, 12 лет по опубликованной расшифровке ревизии Манзурской слободы 1762–1764. Мать прямо не указана. Оригинал не проверен.",
+      "evidence": [
+        "v255-manzurka-zuev-revision1762-transcript",
+        "v255-rgada-350-2-1-1059-index"
+      ],
+      "birth": "ок. 1750–1752"
+    },
+    {
+      "id": "v255-zuev-ivan-dmitrievich-vasiliy1762",
+      "name": "Василий Иванович Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_ivan_dmitriev_revision1762",
+      "bio": "Ребёнок Ивана Дмитриевича Зуева, 9 лет по опубликованной расшифровке ревизии Манзурской слободы 1762–1764. Мать прямо не указана. Оригинал не проверен.",
+      "evidence": [
+        "v255-manzurka-zuev-revision1762-transcript",
+        "v255-rgada-350-2-1-1059-index"
+      ],
+      "birth": "ок. 1753–1755"
+    },
+    {
+      "id": "v255-zuev-ivan-dmitrievich-grigoriy1762",
+      "name": "Григорий Иванович Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_ivan_dmitriev_revision1762",
+      "bio": "Ребёнок Ивана Дмитриевича Зуева, 7 лет по опубликованной расшифровке ревизии Манзурской слободы 1762–1764. Мать прямо не указана. Оригинал не проверен.",
+      "evidence": [
+        "v255-manzurka-zuev-revision1762-transcript",
+        "v255-rgada-350-2-1-1059-index"
+      ],
+      "birth": "ок. 1755–1757"
+    },
+    {
+      "id": "v255-zuev-ivan-dmitrievich-ulyana1762",
+      "name": "Ульяна Ивановна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_ivan_dmitriev_revision1762",
+      "bio": "Ребёнок Ивана Дмитриевича Зуева, 5 лет по опубликованной расшифровке ревизии Манзурской слободы 1762–1764. Мать прямо не указана. Оригинал не проверен.",
+      "evidence": [
+        "v255-manzurka-zuev-revision1762-transcript",
+        "v255-rgada-350-2-1-1059-index"
+      ],
+      "birth": "ок. 1757–1759"
+    },
+    {
+      "id": "v255-zuev-ivan-dmitrievich-darya1762",
+      "name": "Дарья Ивановна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_ivan_dmitriev_revision1762",
+      "bio": "Ребёнок Ивана Дмитриевича Зуева, 2 месяца по опубликованной расшифровке ревизии Манзурской слободы 1762–1764. Мать прямо не указана. Оригинал не проверен.",
+      "evidence": [
+        "v255-manzurka-zuev-revision1762-transcript",
+        "v255-rgada-350-2-1-1059-index"
+      ],
+      "birth": "ок. 1762–1764"
+    },
+    {
+      "id": "v255-svinin-nikolay-platonovich1863",
+      "name": "Николай Платонович Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_platon_zueva_fekla1847",
+      "bio": "Сын Платона Зиновьевича и Фёклы Филатовны (Феофилактова), близнец Варвары. Полосковская деревня.",
+      "evidence": [
+        "v255-svinin-twins-birth1863"
+      ],
+      "birth": "13.12.1863",
+      "dateNote": "Рождение 01.12.1863 ст. ст. = 13.12 н. ст., крещение 02.12 ст. ст."
+    },
+    {
+      "id": "v255-svinina-varvara-platonovna1863",
+      "name": "Варвара Платоновна Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_platon_zueva_fekla1847",
+      "bio": "Дочь Платона Зиновьевича и Фёклы Филатовны (Феофилактова), близнец Николая. Умерла в возрасте трёх месяцев в деревне Зуевой, подтверждено отдельной записью.",
+      "evidence": [
+        "v255-svinin-twins-birth1863",
+        "v255-svinina-varvara-death1864"
+      ],
+      "birth": "13.12.1863",
+      "death": "26.02.1864",
+      "dateNote": "Рождение 01.12.1863 ст. ст. = 13.12 н. ст.; смерть 14.02.1864 ст. ст. = 26.02 н. ст.; погребение 16.02 ст. ст."
+    },
+    {
+      "id": "v255-bayanov-vasiliy-kuda1684",
+      "name": "Василий Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_bayanov_kuda1684",
+      "bio": "В печатном издании архивных материалов за 1684 год назван целовальником Кудинской слободы, записан как Васька Баянов. В документе за ним учтены хлебные запасы. Отчество и родственники не установлены; не связывать с позднейшими однофамильцами.",
+      "evidence": [
+        "v255-kuda-bayanov-1684"
+      ],
+      "aliases": [
+        "Васька Баянов"
+      ]
     }
   ],
   "relationships": [
@@ -78056,6 +78235,159 @@
       ],
       "label": "Отец прямо назван в оригинале",
       "visualDash": false
+    },
+    {
+      "from": "v255-zuev-ivan-dmitrievich1762",
+      "to": "v255-zueva-ustinia-sergeevna-cherkashenina1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v255-manzurka-zuev-revision1762-transcript",
+        "v255-rgada-350-2-1-1059-index"
+      ],
+      "label": "Родство по опубликованной расшифровке ревизии; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v255-cherkashenin-sergey-father-ustinia1762",
+      "to": "v255-zueva-ustinia-sergeevna-cherkashenina1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v255-manzurka-zuev-revision1762-transcript",
+        "v255-rgada-350-2-1-1059-index"
+      ],
+      "label": "Родство по опубликованной расшифровке ревизии; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v255-zuev-ivan-dmitrievich1762",
+      "to": "v255-zuev-ivan-dmitrievich-yakov1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v255-manzurka-zuev-revision1762-transcript",
+        "v255-rgada-350-2-1-1059-index"
+      ],
+      "label": "Родство по опубликованной расшифровке ревизии; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v255-zuev-ivan-dmitrievich1762",
+      "to": "v255-zuev-ivan-dmitrievich-vasiliy1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v255-manzurka-zuev-revision1762-transcript",
+        "v255-rgada-350-2-1-1059-index"
+      ],
+      "label": "Родство по опубликованной расшифровке ревизии; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v255-zuev-ivan-dmitrievich1762",
+      "to": "v255-zuev-ivan-dmitrievich-grigoriy1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v255-manzurka-zuev-revision1762-transcript",
+        "v255-rgada-350-2-1-1059-index"
+      ],
+      "label": "Родство по опубликованной расшифровке ревизии; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v255-zuev-ivan-dmitrievich1762",
+      "to": "v255-zuev-ivan-dmitrievich-ulyana1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v255-manzurka-zuev-revision1762-transcript",
+        "v255-rgada-350-2-1-1059-index"
+      ],
+      "label": "Родство по опубликованной расшифровке ревизии; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v255-zuev-ivan-dmitrievich1762",
+      "to": "v255-zuev-ivan-dmitrievich-darya1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v255-manzurka-zuev-revision1762-transcript",
+        "v255-rgada-350-2-1-1059-index"
+      ],
+      "label": "Родство по опубликованной расшифровке ревизии; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v253-svinin-platon-zinovievich1847",
+      "to": "v255-svinin-nikolay-platonovich1863",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v255-svinin-twins-birth1863"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v253-svinina-fekla-filatovna-zueva1847",
+      "to": "v255-svinin-nikolay-platonovich1863",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v255-svinin-twins-birth1863",
+        "v254-petrovsky-filate-feofilakt-variant"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v253-svinin-platon-zinovievich1847",
+      "to": "v255-svinina-varvara-platonovna1863",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v255-svinin-twins-birth1863",
+        "v255-svinina-varvara-death1864"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v253-svinina-fekla-filatovna-zueva1847",
+      "to": "v255-svinina-varvara-platonovna1863",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v255-svinin-twins-birth1863",
+        "v254-petrovsky-filate-feofilakt-variant"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -90880,6 +91212,41 @@
       "title": "ГАИО 50/3/362, скан 558, №15 — Василий Зиновьев Свиньин, 1820",
       "url": "https://ya.ru/archive/catalog/3957c570-9d07-4a12-91ad-1a5019403142/558",
       "note": "02.03.1820 ст. ст. = 14.03 н. ст., сын Зиновия Свиньина. Отчество отца и мать ребёнка не указаны. Не тождественен Василию Миронову 1817; Зиновий не отождествлён с Зиновием Мироновым 1838, у которого в брачном акте указан первый брак."
+    },
+    {
+      "id": "v255-manzurka-zuev-revision1762-transcript",
+      "kind": "research",
+      "title": "РГАДА 350/2 ч.1/1059 ч.II л.770об. — Манзурская слобода, ревизия 1762–1764 (опубликованная расшифровка)",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "В опубликованной расшифровке листа 770об. указан Иван Дмитриев Зуев, 33 года, жена Устинья Сергеева, 35, дочь казака Сергея Черкашенина из Верхоленского острога; пять детей Ивана: Яков 12, Василий 9, Григорий 7, Ульяна 5, Дарья 2 месяца. Материнство Устиньи прямо не названо. Оригинальный скан не проверен."
+    },
+    {
+      "id": "v255-rgada-350-2-1-1059-index",
+      "kind": "archive",
+      "title": "РГАДА, опись фонда 350, оп.2 ч.1 — каталог дела 1059",
+      "url": "https://rgada.info/opisi/350-opis_2-1.pdf#page=151",
+      "note": "Официальный указатель архивного дела; не содержит полного текста семьи и не заменяет оригинал ревизионной записи."
+    },
+    {
+      "id": "v255-svinin-twins-birth1863",
+      "kind": "archive",
+      "title": "ГАИО 50/3/863, скан 352, №92 и №128 — близнецы Николай и Варвара Платоновы Свиньины, 1863",
+      "url": "https://ya.ru/archive/catalog/65aad435-fbad-48a7-bd8d-00abbf116e08/352",
+      "note": "Полосковская деревня, оба родились 01.12.1863 ст. ст. = 13.12 н. ст., крещены 02.12 ст. ст. Родители Платон Зиновьев Свиньин и Фёкла Феофилактова. Восприемница Акилина Зиновьева Свиньина; степень родства не указана. Повторный вариант Феофилактова согласуется с Филатовой, народной формой имени."
+    },
+    {
+      "id": "v255-svinina-varvara-death1864",
+      "kind": "archive",
+      "title": "ГАИО 50/3/874, скан 227, №9 — смерть Варвары Платоновой Свиньиной, 1864",
+      "url": "https://ya.ru/archive/catalog/fbe0fc2f-546c-4b52-8a91-57ed551a99e7/227",
+      "note": "14.02.1864 ст. ст. = 26.02 н. ст.; погребение 16.02 ст. ст., умерла Варвара, дочь младенец крестьянина Платона Зиновьева Свиньина деревни Зуевой, возраст 3 месяца. Имя, отец и возраст соответствуют близняшке 1863."
+    },
+    {
+      "id": "v255-kuda-bayanov-1684",
+      "kind": "book",
+      "title": "Материалы для истории города Иркутска XVII и XVIII столетий (1883), с.3 (PDF 9) — Василий Баянов, 1684",
+      "url": "https://www.coloniam.ru/library/ist/irkutsk/irkutsk_materialy_dlya_istorii_goroda_xvii_i_xviii_stoletiy.pdf#page=9",
+      "note": "Печатное историческое издание архивных материалов: в Кудинской слободе указан целовальник Васька Баянов, у которого было 720 пудов с полупудом ржи в составе хлебных запасов. Это историческое упоминание 1684, не доказательство родства с поздними Баяновыми."
     }
   ]
 }
