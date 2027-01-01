@@ -37891,7 +37891,18 @@
       "researchGroup": "kopylov_khogot-yakov_archive",
       "bio": "Хогот. Родители: Яков Яковлевич Копылов и Александра Павловна Копылова, по метрике. Связь с основной веткой не доказана.",
       "evidence": [
-        "khogot-1916-16"
+        "khogot-1916-16",
+        "v277-kopylova-nadezhda-death1917"
+      ],
+      "death": "22.10.1917",
+      "facts": [
+        {
+          "label": "Смерть в 1917",
+          "value": "Умерла09.10.1917 ст.ст. в возрасте1 года, дочь Иакова Иакова Копылова, Хогот. Имя, отец, место и возраст совпадают с рождением1916.",
+          "evidence": [
+            "v277-kopylova-nadezhda-death1917"
+          ]
+        }
       ]
     },
     {
@@ -52882,7 +52893,7 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_karluk_belyaev_konstantin1911",
-      "bio": "Отец ребёнка в метрической записи 1911, Карлук.",
+      "bio": "Родился14.01.1883 ст.ст., сын Василия Петрова и Акилины Ивановой. В дворе817 1903 сын первого брака20. Карлук, земледелец, в1922 указан38 лет, восьмой ребёнок Валентина. Мать установлена по первичной метрике.",
       "evidence": [
         "v262-belyaev-konstantin-birth1911",
         "v275-belyaeva-valentina-birth1922",
@@ -52890,7 +52901,11 @@
         "v275-belyaev-innokenty-death1922",
         "v275-belyaev-innokenty-death1922-second-copy",
         "v276-belyaev-vasiliy-petrov-death1922",
-        "v276-belyaev-vasiliy-petrov-death1922-second-copy"
+        "v276-belyaev-vasiliy-petrov-death1922-second-copy",
+        "v277-belyaev-innokenty-birth1902",
+        "v277-belyaev-household817-confession1903",
+        "v277-belyaev-afanasiy-birth1883",
+        "v277-belyaeva-akilina-death1883"
       ],
       "facts": [
         {
@@ -52903,7 +52918,7 @@
         },
         {
           "label": "Брат Иннокентий",
-          "value": "В акте смерти1922 заявитель прямо назван братом Афанасием Васильевым из Карлука. Полное имя и место совпадают; другого кандидата не найдено. Родители не указаны.",
+          "value": "В акте смерти1922 заявитель прямо назван братом Афанасием Васильевым из Карлука. Полное имя и место совпадают; другого кандидата не найдено. В акте смерти родители не указаны; позже установлены по рождению.",
           "evidence": [
             "v275-belyaev-innokenty-death1922",
             "v275-belyaev-innokenty-death1922-second-copy"
@@ -52916,8 +52931,40 @@
             "v276-belyaev-vasiliy-petrov-death1922",
             "v276-belyaev-vasiliy-petrov-death1922-second-copy"
           ]
+        },
+        {
+          "label": "Подтверждён общий отец братьев",
+          "value": "В рождении Иннокентия1902 отец Василий Петров, мать Анна Григорьева; его смерть1922 называет брата Афанасия, а смерть Василия1857 прямо называет сына Афанасия. Материнство Афанасия не установлено.",
+          "evidence": [
+            "v277-belyaev-innokenty-birth1902",
+            "v275-belyaev-innokenty-death1922",
+            "v276-belyaev-vasiliy-petrov-death1922"
+          ]
+        },
+        {
+          "label": "Сын первого брака",
+          "value": "В дворе817 исповеди1903 Афанасий20, холост, прямо «сын его 1 брака» Василия Петрова. Анна Григориева — мачеха, В дополнении по рождению1883 имя первой жены установлено: Акилина Иванова.",
+          "evidence": [
+            "v277-belyaev-household817-confession1903"
+          ]
+        },
+        {
+          "label": "Установлена мать",
+          "value": "Рождение 14.01.1883 ст.ст. прямо называет родителей Василия Петрова и Акилину Иванову; дата и возраст согласуются с исповедью1903.",
+          "evidence": [
+            "v277-belyaev-afanasiy-birth1883"
+          ]
+        },
+        {
+          "label": "Мать умерла в младенчестве сына",
+          "value": "Акилина Иванова умерла20.01.1883 ст.ст., спустя 6 дней после рождения Афанасия. Возраст25.",
+          "evidence": [
+            "v277-belyaeva-akilina-death1883",
+            "v277-belyaev-afanasiy-birth1883"
+          ]
         }
-      ]
+      ],
+      "birth": "26.01.1883"
     },
     {
       "id": "v262-belyaev-konstantin-mother1911",
@@ -56997,7 +57044,8 @@
         "v273-gulyaev-miron-rykova-marriage1864",
         "v273-gulyaev-innokenty-birth1866",
         "gulyaev-vasily-solomonida-marriage1872-candidate",
-        "v189-alexandr-birth1859"
+        "v189-alexandr-birth1859",
+        "v277-gulyaev-miron-death1903-candidate"
       ],
       "facts": [
         {
@@ -57012,6 +57060,13 @@
           "value": "18.11.1859 восприемник Александра Иванова без прозвания — поселенческий сын Мирон Иванов Гуляев. Совпадает имя и социальный контекст, но тождество и родство не установлены.",
           "evidence": [
             "v189-alexandr-birth1859"
+          ]
+        },
+        {
+          "label": "Возможная смерть в 1903",
+          "value": "В Манзурке умер Мирон Иванов Гуляев65, 14.07.1903 ст.ст. Возраст нашего Мирона по браку1864 был бы59–60; совпадают имена и место, но тождество не установлено. Дата смерти не присваивается.",
+          "evidence": [
+            "v277-gulyaev-miron-death1903-candidate"
           ]
         }
       ]
@@ -57520,19 +57575,21 @@
     {
       "id": "v275-belyaev-innokenty-vasilievich1922",
       "name": "Иннокентий Васильевич Беляев",
-      "birth": "22.11.1902",
+      "birth": "05.12.1902",
       "death": "27.05.1922",
       "role": "Участник архивной семьи",
       "branch": "unknown",
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_karluk_belyaev_konstantin1911",
-      "bio": "Карлук. Родился22.11.1902, умер27.05.1922, холостой. Брат Афанасий Васильев заявитель по двум копиям акта; тождество с отцом восьмерых детей очень вероятно по полному имени и месту, отдельного конкурента не найдено. Родители не указаны.",
+      "bio": "Карлук. Родился22.11.1902 ст.ст., крещён26.11; родители Василий Петров и Анна Григорьева. Умер27.05.1922, холостой; заявитель брат Афанасий Васильевич. Дата рождения и общий отец подтверждены первичными актами.",
       "evidence": [
         "v275-belyaev-innokenty-death1922",
         "v275-belyaev-innokenty-death1922-second-copy",
         "v276-belyaev-vasiliy-petrov-death1922",
-        "v276-belyaev-vasiliy-petrov-death1922-second-copy"
+        "v276-belyaev-vasiliy-petrov-death1922-second-copy",
+        "v277-belyaev-innokenty-birth1902",
+        "v277-belyaev-household817-confession1903"
       ],
       "facts": [
         {
@@ -57542,8 +57599,25 @@
             "v276-belyaev-vasiliy-petrov-death1922",
             "v276-belyaev-vasiliy-petrov-death1922-second-copy"
           ]
+        },
+        {
+          "label": "Подтверждён общий отец братьев",
+          "value": "В рождении Иннокентия1902 отец Василий Петров, мать Анна Григорьева; его смерть1922 называет брата Афанасия, а смерть Василия1857 прямо называет сына Афанасия. Материнство Афанасия не установлено.",
+          "evidence": [
+            "v277-belyaev-innokenty-birth1902",
+            "v275-belyaev-innokenty-death1922",
+            "v276-belyaev-vasiliy-petrov-death1922"
+          ]
+        },
+        {
+          "label": "Сводный брат по отцу",
+          "value": "В исповеди1903 Иннокентий6 месяцев — общий ребёнок Василия и Анны, Афанасий20 прямо сын первого брака Василия. Следовательно, братья по отцу, матери различны.",
+          "evidence": [
+            "v277-belyaev-household817-confession1903"
+          ]
         }
-      ]
+      ],
+      "dateNote": "22.11.1902 ст.ст. =05.12 н.ст.; в смерти1922 дата22.XI приведена без конвертации."
     },
     {
       "id": "v276-ivanov-ioann-alexeevich1918",
@@ -57602,7 +57676,47 @@
       "bio": "Вдовец, Карлук, родился1857, умер7 января1922. Заявитель прямо назван сын Афанасий Васильевич. Не Василий Петрович1913. Имя супруги и мать сына неизвестны.",
       "evidence": [
         "v276-belyaev-vasiliy-petrov-death1922",
-        "v276-belyaev-vasiliy-petrov-death1922-second-copy"
+        "v276-belyaev-vasiliy-petrov-death1922-second-copy",
+        "v277-belyaev-innokenty-birth1902",
+        "v277-belyaev-household817-confession1903",
+        "v277-belyaev-afanasiy-birth1883",
+        "v277-belyaev-vasiliy-boyanova-marriage1883",
+        "v277-belyaeva-akilina-death1883"
+      ],
+      "facts": [
+        {
+          "label": "Подтверждён общий отец братьев",
+          "value": "В рождении Иннокентия1902 отец Василий Петров, мать Анна Григорьева; его смерть1922 называет брата Афанасия, а смерть Василия1857 прямо называет сына Афанасия. Материнство Афанасия не установлено.",
+          "evidence": [
+            "v277-belyaev-innokenty-birth1902",
+            "v275-belyaev-innokenty-death1922",
+            "v276-belyaev-vasiliy-petrov-death1922"
+          ]
+        },
+        {
+          "label": "Состав двора817 в1903",
+          "value": "Василий47, жена Анна38, сын первого брака Афанасий20, общие дети Григорий9, Иннокентий6 месяцев, Анна. Личность отца и различие материнских линий подтверждены.",
+          "evidence": [
+            "v277-belyaev-household817-confession1903"
+          ]
+        },
+        {
+          "label": "Первый и второй брак",
+          "value": "В январе1883 жена Акилина Иванова, мать Афанасия; 02.11.1883 ст.ст. второй брак с Анной Бояновой. Дата смерти Акилины и первый брак пока не установлены.",
+          "evidence": [
+            "v277-belyaev-afanasiy-birth1883",
+            "v277-belyaev-vasiliy-boyanova-marriage1883"
+          ]
+        },
+        {
+          "label": "Смерть первой жены",
+          "value": "Акилина Иванова умерла20.01.1883 ст.ст. в 25 лет, через шесть дней после рождения Афанасия. Второй брак Василия с Анной Бояновой 02.11.1883 ст.ст.",
+          "evidence": [
+            "v277-belyaeva-akilina-death1883",
+            "v277-belyaev-afanasiy-birth1883",
+            "v277-belyaev-vasiliy-boyanova-marriage1883"
+          ]
+        }
       ]
     },
     {
@@ -58210,6 +58324,179 @@
         "v276-gulyaev-karp-birth1913"
       ],
       "birth": "24.10.1913"
+    },
+    {
+      "id": "v277-gulyaeva-elizaveta-mironovna1881",
+      "name": "Елизавета Мироновна Гуляева",
+      "birth": "28.10.1881",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_gulyaev_chernakova1885",
+      "bio": "Родилась16.10.1881 ст.ст., крещена17.10. Дочь Мирона Иванова и Елены Афанасьевой. Восприемник Иннокентий Миронов — документированный старший брат.",
+      "evidence": [
+        "v277-gulyaeva-elizaveta-birth1881",
+        "v273-gulyaev-innokenty-birth1866"
+      ]
+    },
+    {
+      "id": "v277-belyaeva-anna-grigorievna1902",
+      "name": "Анна Григорьевна Беляева (Боянова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_konstantin1911",
+      "bio": "Анна Григорьева Боянова, 18 лет при первом браке с Василием Петровым (его второй) 02.11.1883 ст.ст., дочь Григория Евдокимова Боянова из Куды. В 1903 общие дети Григорий, Иннокентий, Анна; Афанасий — сын Акилины Ивановой.",
+      "evidence": [
+        "v277-belyaev-innokenty-birth1902",
+        "v277-belyaev-household817-confession1903",
+        "v277-belyaev-vasiliy-boyanova-marriage1883"
+      ],
+      "facts": [
+        {
+          "label": "Дети второго брака",
+          "value": "Анна Григориева38, жена Василия. Общие дети Григорий, Иннокентий, Анна; Афанасий прямо назван сыном Василия от первого брака и не является сыном Анны.",
+          "evidence": [
+            "v277-belyaev-household817-confession1903"
+          ]
+        },
+        {
+          "label": "Установлена девичья фамилия и отец",
+          "value": "На первом браке1883 Анна18 названа дочерью крестьянина Куды Григория Евдокимова Боянова.",
+          "evidence": [
+            "v277-belyaev-vasiliy-boyanova-marriage1883"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v277-belyaev-grigoriy-house817-1903",
+      "name": "Григорий Васильевич Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_konstantin1911",
+      "bio": "9 лет по исповедной росписи1903, двор817, сын Василия и Анны Григорьевой.",
+      "evidence": [
+        "v277-belyaev-household817-confession1903"
+      ]
+    },
+    {
+      "id": "v277-belyaev-anna-house817-1903",
+      "name": "Анна Васильевна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_konstantin1911",
+      "bio": "Дочь Василия и Анны Григорьевой в исповедной росписи1903, двор817; возраст уточняется.",
+      "evidence": [
+        "v277-belyaev-household817-confession1903"
+      ]
+    },
+    {
+      "id": "v277-kopylova-marya-makarovna1917",
+      "name": "Марья Макаровна Копылова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylova_marya_zosima1917",
+      "bio": "Гражданка села Копыловского Манзурской волости, мать умершего младенца Зосимы.",
+      "evidence": [
+        "v277-kopylov-zosima-death1917"
+      ]
+    },
+    {
+      "id": "v277-kopylov-zosima1917",
+      "name": "Зосима (сын Марьи Копыловой)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylova_marya_zosima1917",
+      "bio": "Умер11.08.1917 ст.ст., 5 дней; мать Марья Макарова Копылова, отец не назван.",
+      "evidence": [
+        "v277-kopylov-zosima-death1917"
+      ],
+      "death": "24.08.1917"
+    },
+    {
+      "id": "v277-martynenko-vasiliy-egorovich-ww1",
+      "name": "Василий Егорович Мартыненко",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_martynenko_klepikovo_ww1",
+      "bio": "Село Клепиково Коноваловской волости Балаганского уезда. В официальной книге памяти указаны жена и четыре ребёнка; имена неизвестны, отец жены Владимир Клепиков. Родство с семьёй из Хогота не доказано.",
+      "evidence": [
+        "v277-martynenko-vasiliy-egorovich-ww1",
+        "v277-klepikov-vladimir-inventory1916",
+        "v277-martynenko-gumaniya-index1917"
+      ]
+    },
+    {
+      "id": "v277-martynenko-unnamed-wife-klepikova-ww1",
+      "name": "Жена Василия Мартыненко (имя неизвестно)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_martynenko_klepikovo_ww1",
+      "bio": "Дочь Владимира Алексеевича Клепикова по официальному справочнику. Имена жены и детей не указаны, отчество и фамилия по рождению не утверждаются.",
+      "evidence": [
+        "v277-martynenko-vasiliy-egorovich-ww1",
+        "v277-klepikov-vladimir-inventory1916"
+      ]
+    },
+    {
+      "id": "v277-klepikov-vladimir-alekseevich-ww1",
+      "name": "Владимир Алексеевич Клепиков",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_martynenko_klepikovo_ww1",
+      "bio": "60 лет; отец жены Василия Егоровича Мартыненко, заявитель прошения о пособии1916. Индекс смерти1917 — тёзка-кандидат, оригинал не открыт.",
+      "evidence": [
+        "v277-martynenko-vasiliy-egorovich-ww1",
+        "v277-klepikov-vladimir-inventory1916",
+        "v277-klepikov-vladimir-death-index1917"
+      ]
+    },
+    {
+      "id": "v277-belyaeva-akilina-ivanovna1883",
+      "name": "Акилина Ивановна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_konstantin1911",
+      "bio": "Первая жена Василия Петрова и мать Афанасия по рождению1883. Умерла25 лет 20.01.1883 ст.ст., через шесть дней после рождения Афанасия. Девичья фамилия неизвестна.",
+      "evidence": [
+        "v277-belyaev-afanasiy-birth1883",
+        "v277-belyaev-vasiliy-boyanova-marriage1883",
+        "v277-belyaev-household817-confession1903",
+        "v277-belyaeva-akilina-death1883"
+      ],
+      "death": "01.02.1883"
+    },
+    {
+      "id": "v277-boyanov-grigoriy-evdokimovich1883",
+      "name": "Григорий Евдокимович Боянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_konstantin1911",
+      "bio": "Крестьянин Кудинского села, отец Анны по её первому браку1883. Родство с известными Бояновыми не установлено.",
+      "evidence": [
+        "v277-belyaev-vasiliy-boyanova-marriage1883"
+      ]
     }
   ],
   "relationships": [
@@ -91507,13 +91794,15 @@
       "to": "v275-belyaev-innokenty-vasilievich1922",
       "type": "sibling",
       "status": "confirmed",
-      "confidence": "medium",
+      "confidence": "high",
       "origin": "archive",
       "evidence": [
         "v275-belyaev-innokenty-death1922",
-        "v275-belyaev-innokenty-death1922-second-copy"
+        "v275-belyaev-innokenty-death1922-second-copy",
+        "v277-belyaev-innokenty-birth1902",
+        "v277-belyaev-household817-confession1903"
       ],
-      "label": "Братство прямо в акте; Афанасий из Карлука идентифицирован по совпадению имени и места.",
+      "label": "Прямое родство по взаимно согласующимся первичным актам и двору817.",
       "visualDash": false
     },
     {
@@ -91560,13 +91849,16 @@
       "to": "v262-belyaev-konstantin-father1911",
       "type": "parent",
       "status": "confirmed",
-      "confidence": "medium",
+      "confidence": "high",
       "origin": "archive",
       "evidence": [
         "v276-belyaev-vasiliy-petrov-death1922",
-        "v276-belyaev-vasiliy-petrov-death1922-second-copy"
+        "v276-belyaev-vasiliy-petrov-death1922-second-copy",
+        "v277-belyaev-innokenty-birth1902",
+        "v277-belyaev-household817-confession1903",
+        "v277-belyaev-afanasiy-birth1883"
       ],
-      "label": "Сын назван прямо; Афанасий идентифицирован по полному имени и Карлуку.",
+      "label": "Прямое родство по взаимно согласующимся первичным актам и двору817.",
       "visualDash": false
     },
     {
@@ -92111,6 +92403,207 @@
       "origin": "archive",
       "evidence": [
         "v276-gulyaev-timofey-birth1875"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v273-gulyaev-miron-ivanovich1864",
+      "to": "v277-gulyaeva-elizaveta-mironovna1881",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v277-gulyaeva-elizaveta-birth1881"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v273-gulyaeva-elena-afanasievna-rykova1864",
+      "to": "v277-gulyaeva-elizaveta-mironovna1881",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v277-gulyaeva-elizaveta-birth1881"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-belyaev-vasiliy-petrovich1857",
+      "to": "v277-belyaeva-anna-grigorievna1902",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v277-belyaev-innokenty-birth1902",
+        "v277-belyaev-household817-confession1903",
+        "v277-belyaev-vasiliy-boyanova-marriage1883"
+      ],
+      "label": "Прямое родство по взаимно согласующимся первичным актам и двору817.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-belyaev-vasiliy-petrovich1857",
+      "to": "v275-belyaev-innokenty-vasilievich1922",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v277-belyaev-innokenty-birth1902",
+        "v277-belyaev-household817-confession1903"
+      ],
+      "label": "Прямое родство по взаимно согласующимся первичным актам и двору817.",
+      "visualDash": false
+    },
+    {
+      "from": "v277-belyaeva-anna-grigorievna1902",
+      "to": "v275-belyaev-innokenty-vasilievich1922",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v277-belyaev-innokenty-birth1902",
+        "v277-belyaev-household817-confession1903"
+      ],
+      "label": "Прямое родство по взаимно согласующимся первичным актам и двору817.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-belyaev-vasiliy-petrovich1857",
+      "to": "v277-belyaev-grigoriy-house817-1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v277-belyaev-household817-confession1903"
+      ],
+      "label": "Прямо названы общими детьми в исповедной росписи.",
+      "visualDash": false
+    },
+    {
+      "from": "v277-belyaeva-anna-grigorievna1902",
+      "to": "v277-belyaev-grigoriy-house817-1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v277-belyaev-household817-confession1903"
+      ],
+      "label": "Прямо названы общими детьми в исповедной росписи.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-belyaev-vasiliy-petrovich1857",
+      "to": "v277-belyaev-anna-house817-1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v277-belyaev-household817-confession1903"
+      ],
+      "label": "Прямо названы общими детьми в исповедной росписи.",
+      "visualDash": false
+    },
+    {
+      "from": "v277-belyaeva-anna-grigorievna1902",
+      "to": "v277-belyaev-anna-house817-1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v277-belyaev-household817-confession1903"
+      ],
+      "label": "Прямо названы общими детьми в исповедной росписи.",
+      "visualDash": false
+    },
+    {
+      "from": "v277-kopylova-marya-makarovna1917",
+      "to": "v277-kopylov-zosima1917",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v277-kopylov-zosima-death1917"
+      ],
+      "label": "По первичной метрической записи; отец не назван.",
+      "visualDash": false
+    },
+    {
+      "from": "v277-martynenko-vasiliy-egorovich-ww1",
+      "to": "v277-martynenko-unnamed-wife-klepikova-ww1",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v277-martynenko-vasiliy-egorovich-ww1",
+        "v277-klepikov-vladimir-inventory1916"
+      ],
+      "label": "По официальному справочнику; оригинал дела закрыт.",
+      "visualDash": false
+    },
+    {
+      "from": "v277-klepikov-vladimir-alekseevich-ww1",
+      "to": "v277-martynenko-unnamed-wife-klepikova-ww1",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v277-martynenko-vasiliy-egorovich-ww1",
+        "v277-klepikov-vladimir-inventory1916"
+      ],
+      "label": "По официальному справочнику; оригинал дела закрыт.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-belyaev-vasiliy-petrovich1857",
+      "to": "v277-belyaeva-akilina-ivanovna1883",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v277-belyaev-afanasiy-birth1883"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v277-belyaeva-akilina-ivanovna1883",
+      "to": "v262-belyaev-konstantin-father1911",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v277-belyaev-afanasiy-birth1883"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v277-boyanov-grigoriy-evdokimovich1883",
+      "to": "v277-belyaeva-anna-grigorievna1902",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v277-belyaev-vasiliy-boyanova-marriage1883"
       ],
       "label": "По первичной метрической записи.",
       "visualDash": false
@@ -106156,6 +106649,97 @@
       "title": "ГАИО 50/9/487, ск.506 — смерть Мирона Гуляева",
       "url": "https://ya.ru/archive/catalog/8897f2ef-e766-4e30-b898-b2cfe803602a/506",
       "note": "Сын Мирона Иванова Гуляева, умер02.09.1879 ст.ст. =14.09 н.ст., погребён04.09, возраст3 недели. Совпадает с рождением12.08.1879."
+    },
+    {
+      "id": "v277-gulyaeva-elizaveta-birth1881",
+      "kind": "archive",
+      "title": "ГАИО 50/9/488, ск.227, жен.№101 — рождение Елизаветы Гуляевой",
+      "url": "https://ya.ru/archive/catalog/002bb8f7-ea61-45d2-b6c8-574890ede5a6/227",
+      "note": "Манзурка, родилась16.10.1881 ст.ст. =28.10 н.ст., крещена17.10. Родители Мирон Иванов Гуляев и Елена Афанасьева. Восприемники Иннокентий Миронов Гуляев, документированный старший брат по первичным актам, и Агрипина Павлова Рогалева."
+    },
+    {
+      "id": "v277-gulyaev-miron-death1903-candidate",
+      "kind": "archive",
+      "title": "ГАИО 50/9/741, ск.191, муж.№54 — возможная смерть Мирона Гуляева",
+      "url": "https://ya.ru/archive/catalog/383ea7b0-f66e-4d10-978a-1e7babefb818/191",
+      "note": "Манзурка, Мирон Иванов Гуляев, умер14.07.1903 ст.ст. =27.07, погребён16.07, 65 лет. Возраст расходится с 20 годами при браке1864 (ожидаемо59–60). Тождество не устанавливается."
+    },
+    {
+      "id": "v277-belyaev-innokenty-birth1902",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1899, ск.139, муж.№118 — рождение Иннокентия Беляева",
+      "url": "https://ya.ru/archive/catalog/93847989-dd7d-499b-b10e-94355897b448/139",
+      "note": "Карлук, родился22.11.1902 ст.ст. =05.12 н.ст., крещён26.11=09.12. Родители крестьянин Василий Петров Беляев и жена Анна Григорьева. Восприемники Иннокентий Егоров Беляев и девица Евдокия Александрова Дядькина. Рукопись 22 ноября, OCR24 ошибочен. Дата22.XI совпадает со смертью1922; отец и брат подтверждены двумя другими актами."
+    },
+    {
+      "id": "v277-belyaev-household817-confession1903",
+      "kind": "archive",
+      "title": "ГАИО 50/1/7954, ск.117–118, двор817 — семья Василия Петрова Беляева",
+      "url": "https://ya.ru/archive/catalog/56e853c8-148d-4743-b8a5-2f8f44698874/117",
+      "note": "Карлук, исповедная роспись1903. В конце ск117 Василий Петров Беляев47; продолжение ск118 жена его Анна Григориева38, «сын его 1 брака Афанасий, хол.»20; «дети их» Григорий9, Иннокентий6 месяцев, Анна (возраст дочери уточняется). Явно Афанасий от первого брака, имя первой жены не названо. Вторая страница: https://ya.ru/archive/catalog/56e853c8-148d-4743-b8a5-2f8f44698874/118. Дворы818–820 отдельные."
+    },
+    {
+      "id": "v277-kopylova-nadezhda-death1917",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1300, ск.27, жен.№6 — смерть Надежды Копыловой",
+      "url": "https://ya.ru/archive/catalog/5c8cc3a0-4d12-49cc-861c-b087818b4468/27",
+      "note": "09.10.1917 ст.ст. =22.10 н.ст., погребена10.10=23.10, Надежда, 1 год, дочь гражданина Хогота Иакова Иакова Копылова, от кори. Соответствует рождению15.09.1916, отец и возраст совпадают."
+    },
+    {
+      "id": "v277-kopylov-zosima-death1917",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1300, ск.26, муж.№10 — смерть Зосимы",
+      "url": "https://ya.ru/archive/catalog/5c8cc3a0-4d12-49cc-861c-b087818b4468/26",
+      "note": "11.08.1917 ст.ст. =24.08, погребён12.08=25.08, Зосима, 5 дней, сын гражданки с. Копыловского Манзурской волости Марьи Макаровой Копыловой, отец не назван."
+    },
+    {
+      "id": "v277-martynenko-vasiliy-egorovich-ww1",
+      "kind": "research",
+      "title": "ГАИО Книга памяти Первой мировой, часть2 М-1.pdf, PDF с.5 №35",
+      "url": "https://disk.yandex.ru/d/3Tfu2skY7UAzQA",
+      "note": "Мартыненко Василий Егорович, с. Клепиково Коноваловской волости Балаганского уезда, жена, 4 детей, отец жены Клепиков Владимир Алексеевич60; дело ГАИО120/1/189 л.3–5об. Официальный справочник, оригинал закрыт. Имена детей и жены не указаны."
+    },
+    {
+      "id": "v277-klepikov-vladimir-inventory1916",
+      "kind": "research",
+      "title": "ГАИО, опись фонда120/1, PDF стр.17 л.15, дело189",
+      "url": "https://гаио.рф/resources/funds/%D0%A4.%20120/F_120_1_OP-multi-page.pdf#page=17",
+      "note": "Прошение о пособии Владимира Алексеевича Клепикова, 1916. Подтверждает наличие дела, не является оригиналом прошения."
+    },
+    {
+      "id": "v277-martynenko-gumaniya-index1917",
+      "kind": "research",
+      "title": "ГАИО алфавитный указатель, книга №9, 9.2.pdf стр.3 л.27 — возможная Гумания",
+      "url": "https://disk.yandex.ru/d/U71C1MWL7YTnzA",
+      "note": "Буквальная индексная строка «Марныненко Гумания Васильевна» (орфография/опечатка неясна); 1917, рождение №32 л.25 метрической книги ГАИО50/9/1629, Коноваловская церковь. Оригинал не прочитан, отец по отчеству предположительно Василий, родство не доказано. Официальный перечень https://гаио.рф/resources/alfavitki/ ."
+    },
+    {
+      "id": "v277-klepikov-vladimir-death-index1917",
+      "kind": "research",
+      "title": "ГАИО алфавитный указатель, книга №9, 9.2.pdf стр.5 л.29 — Владимир Клепиков",
+      "url": "https://disk.yandex.ru/d/U71C1MWL7YTnzA",
+      "note": "Индекс «Клепиков Владимир Алексеевич», смерть 1917, №34 л.125 ГАИО50/9/1629. Имя совпадает с заявителем прошения1916, но оригинал акта не открыт, тождество и дата смерти не установлены."
+    },
+    {
+      "id": "v277-belyaev-afanasiy-birth1883",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1879, ск.446 л.482, №7 — рождение Афанасия Беляева",
+      "url": "https://ya.ru/archive/catalog/8a759c07-59db-4445-9ec0-fcdf55522434/446",
+      "note": "Карлук, родился14.01.1883 ст.ст. =26.01 н.ст., крещён16.01=28.01. Родители Василий Петров Беляев и жена Акилина Иванова. Восприемники Андрей Иванов Малых из Урика и Дарья Павлова Немазанинова. Титул ск443 прямо 1883, OCR1887 ошибочен."
+    },
+    {
+      "id": "v277-belyaev-vasiliy-boyanova-marriage1883",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1879, ск.509, №75 — второй брак Василия Беляева",
+      "url": "https://ya.ru/archive/catalog/8a759c07-59db-4445-9ec0-fcdf55522434/509",
+      "note": "02.11.1883 ст.ст. =14.11 н.ст. Василий Петров Беляев27, второй брак; Анна18, дочь крестьянина Кудинского села Григория Евдокимова Боянова, первый брак. Номер75, OCR35 неверен."
+    },
+    {
+      "id": "v277-belyaeva-akilina-death1883",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1879, ск.514, жен.№3 — смерть Акилины Ивановой Беляевой",
+      "url": "https://ya.ru/archive/catalog/8a759c07-59db-4445-9ec0-fcdf55522434/514",
+      "note": "20.01.1883 ст.ст. =01.02 н.ст., погребена22.01=03.02, 25 лет. Жена карлуцкого крестьянина Василия Петрова Беляева Акилина Иванова, причина «от родов». Умерла через шесть дней после рождения Афанасия14.01."
     }
   ]
 }
