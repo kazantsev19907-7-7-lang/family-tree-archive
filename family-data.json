@@ -49088,7 +49088,17 @@
       "bio": "Крестьянин Манзурки. В метрической записи сына Василия названы также его сын Зиновей и дочь Ирина. Возможное совпадение с Мироном 1829 и с женихом 1797, тождество не доказано.",
       "evidence": [
         "v250-svinin-vasiliy-birth1817",
-        "v250-svinin-miron-kazakova-marriage1797-candidate"
+        "v250-svinin-miron-kazakova-marriage1797-candidate",
+        "v251-svinina-anna-wife-miron-sponsor1820"
+      ],
+      "facts": [
+        {
+          "label": "Кандидат в метрической записи 1820",
+          "value": "В Манзурке 08.01.1820 ст. ст. восприемница Анна прямо названа женой Мирона Свиньина. Имена супругов повторяются в документах 1797 и 1820; тождество с конкретной парой не установлено, не подтверждает материнство детей записи 1817.",
+          "evidence": [
+            "v251-svinina-anna-wife-miron-sponsor1820"
+          ]
+        }
       ]
     },
     {
@@ -49138,7 +49148,25 @@
       "researchGroup": "historical_svinin_biryulka_kazakova1797",
       "bio": "Крестьянин Бирюльской слободы. 08.01.1797 ст. ст. (19.01 н. ст.) венчался в Манзурке первым браком с Анной Ивановной Казаковой. Тождество с Мироном из записей 1817 и 1829 не установлено.",
       "evidence": [
-        "v250-svinin-miron-kazakova-marriage1797-candidate"
+        "v250-svinin-miron-kazakova-marriage1797-candidate",
+        "v251-svinina-maria-larionovna-birth1797",
+        "v251-svinina-anna-wife-miron-sponsor1820"
+      ],
+      "facts": [
+        {
+          "label": "Кандидат в метрической записи 1797",
+          "value": "В марте 1797 при рождении Марии Ларионовой Свиньиной восприемницей названа Анна, жена Мирона Свиньина. Совпадение имён супругов с записью венчания 1797; тождество не доказано, не устанавливает материнство детей других актов.",
+          "evidence": [
+            "v251-svinina-maria-larionovna-birth1797"
+          ]
+        },
+        {
+          "label": "Кандидат в метрической записи 1820",
+          "value": "В Манзурке 08.01.1820 ст. ст. восприемница Анна прямо названа женой Мирона Свиньина. Имена супругов повторяются в документах 1797 и 1820; тождество с конкретной парой не установлено, не подтверждает материнство детей записи 1817.",
+          "evidence": [
+            "v251-svinina-anna-wife-miron-sponsor1820"
+          ]
+        }
       ]
     },
     {
@@ -49150,7 +49178,25 @@
       "researchGroup": "historical_svinin_biryulka_kazakova1797",
       "bio": "Дочь Ивана Казакова. Вышла замуж за Мирона Свиньина 08.01.1797 ст. ст. (19.01 н. ст.). Не установлено, что она мать детей Мирона из записи 1817.",
       "evidence": [
-        "v250-svinin-miron-kazakova-marriage1797-candidate"
+        "v250-svinin-miron-kazakova-marriage1797-candidate",
+        "v251-svinina-maria-larionovna-birth1797",
+        "v251-svinina-anna-wife-miron-sponsor1820"
+      ],
+      "facts": [
+        {
+          "label": "Кандидат в метрической записи 1797",
+          "value": "В марте 1797 при рождении Марии Ларионовой Свиньиной восприемницей названа Анна, жена Мирона Свиньина. Совпадение имён супругов с записью венчания 1797; тождество не доказано, не устанавливает материнство детей других актов.",
+          "evidence": [
+            "v251-svinina-maria-larionovna-birth1797"
+          ]
+        },
+        {
+          "label": "Кандидат в метрической записи 1820",
+          "value": "В Манзурке 08.01.1820 ст. ст. восприемница Анна прямо названа женой Мирона Свиньина. Имена супругов повторяются в документах 1797 и 1820; тождество с конкретной парой не установлено, не подтверждает материнство детей записи 1817.",
+          "evidence": [
+            "v251-svinina-anna-wife-miron-sponsor1820"
+          ]
+        }
       ]
     },
     {
@@ -49164,6 +49210,251 @@
       "evidence": [
         "v250-svinin-miron-kazakova-marriage1797-candidate"
       ]
+    },
+    {
+      "id": "v251-zuev-maxim-1795",
+      "name": "Максим Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_maxim_1795",
+      "bio": "Отец Евстафия по метрической записи 1795 года; не отождествлён с Максимами 1800 и 1804.",
+      "evidence": [
+        "v251-zuev-evstafiy-birth1795"
+      ]
+    },
+    {
+      "id": "v251-zuev-evstafiy-maximovich-1795",
+      "name": "Евстафий Максимович Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_maxim_1795",
+      "bio": "Сын Максима Зуева по оригиналу 1795 года. Мать не указана.",
+      "evidence": [
+        "v251-zuev-evstafiy-birth1795"
+      ],
+      "birth": "01.03.1795",
+      "dateNote": "Рождение 18.02.1795 ст. ст. = 01.03 н. ст."
+    },
+    {
+      "id": "v251-zuev-matfey-1795",
+      "name": "Матфей Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_matfey_1795",
+      "bio": "Отец Анны, брат Григория, сын Устинии; прямые обозначения в записи 1795. Не тождествен другим Матфеям без отдельного акта.",
+      "evidence": [
+        "v251-zueva-anna-birth1795"
+      ]
+    },
+    {
+      "id": "v251-zueva-anna-matfeevna-1795",
+      "name": "Анна Матфеевна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_matfey_1795",
+      "bio": "Дочь Матфея Зуева; в записи о её рождении названы брат отца и его мать. Имя матери Анны не указано.",
+      "evidence": [
+        "v251-zueva-anna-birth1795"
+      ],
+      "birth": "19.02.1795",
+      "dateNote": "Рождение 08.02.1795 ст. ст. = 19.02 н. ст."
+    },
+    {
+      "id": "v251-zuev-grigory-brother-matfeya1795",
+      "name": "Григорий Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_matfey_1795",
+      "bio": "Брат Матфея по метрической записи о рождении Анны 1795. Родители и отчество Григория не установлены.",
+      "evidence": [
+        "v251-zueva-anna-birth1795"
+      ]
+    },
+    {
+      "id": "v251-zueva-ustiniya-mother-matfeya1795",
+      "name": "Устиния Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_matfey_1795",
+      "bio": "Мать Матфея, прямо названная в записи 1795. Её отчество, супруг и материнство по отношению к Григорию не установлены.",
+      "evidence": [
+        "v251-zueva-anna-birth1795"
+      ]
+    },
+    {
+      "id": "v251-svinin-miron-manzura1797",
+      "name": "Мирон Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_miron_kozma1797",
+      "bio": "Отец Козмы по записи 1797 в Манзурской слободе; сестра Мирона названа восприемницей. Возможное совпадение с женихом Бирюльской слободы 1797 и отцом Василия 1817; не установлено.",
+      "evidence": [
+        "v251-svinin-kozma-birth1797"
+      ]
+    },
+    {
+      "id": "v251-svinin-kozma-mironovich-1797",
+      "name": "Козма Миронович Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_miron_kozma1797",
+      "bio": "Сын Мирона Свиньина, родился 26.10.1797 ст. ст. в Манзурской слободе. Крёстная — незамужняя сестра отца. Мать неизвестна.",
+      "evidence": [
+        "v251-svinin-kozma-birth1797"
+      ],
+      "birth": "06.11.1797",
+      "dateNote": "Рождение 26.10.1797 ст. ст. = 06.11 н. ст.",
+      "aliases": [
+        "Козьма Миронович Свиньин"
+      ]
+    },
+    {
+      "id": "v251-svinina-unnamed-sister-miron1797",
+      "name": "Сестра Мирона Свиньина (имя неизвестно)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_miron_kozma1797",
+      "bio": "Незамужняя сестра Мирона Свиньина и восприемница его сына Козмы по записи 1797. Имя не указано.",
+      "evidence": [
+        "v251-svinin-kozma-birth1797"
+      ]
+    },
+    {
+      "id": "v251-svinin-mikhail-1797",
+      "name": "Михайла Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_mikhail_zinoviy1797",
+      "bio": "Отец Зиновия, прямо указан в акте 1797. Родство с Мироном Свиньиным не установлено.",
+      "evidence": [
+        "v251-svinin-zinoviy-birth1797"
+      ]
+    },
+    {
+      "id": "v251-svinin-zinoviy-mikhailovich-1797",
+      "name": "Зиновий Михайлович Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_mikhail_zinoviy1797",
+      "bio": "Сын Михайлы Свиньина. Восприемник Мирон Свиньин, степень родства не указана. Не отождествлён с Зиновием Мироновичем 1817.",
+      "evidence": [
+        "v251-svinin-zinoviy-birth1797"
+      ],
+      "birth": "06.11.1797",
+      "dateNote": "Рождение 26.10.1797 ст. ст. = 06.11 н. ст.",
+      "aliases": [
+        "Зиновей Михайлович Свиньин"
+      ]
+    },
+    {
+      "id": "v251-zuev-maxim-1805-1806",
+      "name": "Максим Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_maxim_1805_1806",
+      "bio": "Отец Ксении и Агафии по метрической записи 1805–1806. Не отождествлён с другими Максимами Зуевыми.",
+      "evidence": [
+        "v251-zuev-ksenia-agafia-1805-1806"
+      ]
+    },
+    {
+      "id": "v251-zueva-ksenia-maximovna-1805-1806",
+      "name": "Ксения Максимовна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_maxim_1805_1806",
+      "bio": "Дочь Максима Зуева, восприемница её сестра Агафия. Дата рождения повреждена или противоречива: каталог 1805, рукопись 1806, невозможное 29 февраля.",
+      "evidence": [
+        "v251-zuev-ksenia-agafia-1805-1806"
+      ],
+      "dateNote": "1805–1806, точная дата рождения не установлена."
+    },
+    {
+      "id": "v251-zueva-agafia-maximovna-1805-1806",
+      "name": "Агафия Максимовна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_maxim_1805_1806",
+      "bio": "Дочь Максима Зуева, восприемница сестры Ксении; дата рождения не установлена.",
+      "evidence": [
+        "v251-zuev-ksenia-agafia-1805-1806"
+      ]
+    },
+    {
+      "id": "v251-zuev-maxim-father-ekaterina1817",
+      "name": "Максим Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zueva_shergin_marriage1817",
+      "bio": "Крестьянин Манзурской слободы, отец Екатерины по брачной записи 1817. Тождество с другими Максимами Зуевыми не установлено.",
+      "evidence": [
+        "v251-shergin-zueva-marriage1817"
+      ]
+    },
+    {
+      "id": "v251-shergina-ekaterina-maximovna-zueva1817",
+      "name": "Екатерина Максимовна Шергина (Зуева)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zueva_shergin_marriage1817",
+      "bio": "Дочь Максима Зуева, венчалась с Лукой Шергиным 19.01.1817 ст. ст. (31.01 н. ст.), первый брак.",
+      "evidence": [
+        "v251-shergin-zueva-marriage1817"
+      ]
+    },
+    {
+      "id": "v251-shergin-luka1817",
+      "name": "Лука Шергин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zueva_shergin_marriage1817",
+      "bio": "Венчался с Екатериной Максимовной Зуевой 19.01.1817 ст. ст. (31.01 н. ст.). Возможно, одноимённый поезжанин на браке Якова Максимовича в 1826, но тождество не установлено.",
+      "evidence": [
+        "v251-shergin-zueva-marriage1817"
+      ]
+    },
+    {
+      "id": "v251-svinin-larion1797",
+      "name": "Ларион Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_larion_1797",
+      "bio": "Отец Марии по метрической записи марта 1797. Родство с другими Свиньиными пока не установлено.",
+      "evidence": [
+        "v251-svinina-maria-larionovna-birth1797"
+      ]
+    },
+    {
+      "id": "v251-svinina-maria-larionovna1797",
+      "name": "Мария Ларионовна Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_larion_1797",
+      "bio": "Дочь Лариона Свиньина, родилась в марте 1797, точный день не установлен. Восприемники Пётр Свиньин и Анна, жена Мирона; степень родства с ними не указана.",
+      "evidence": [
+        "v251-svinina-maria-larionovna-birth1797"
+      ],
+      "birth": "1797",
+      "dateNote": "Март 1797, точный день не установлен."
     }
   ],
   "relationships": [
@@ -76402,6 +76693,162 @@
       ],
       "label": "Отец невесты назван в брачном акте 1797",
       "visualDash": false
+    },
+    {
+      "from": "v251-zuev-maxim-1795",
+      "to": "v251-zuev-evstafiy-maximovich-1795",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v251-zuev-evstafiy-birth1795"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v251-zuev-matfey-1795",
+      "to": "v251-zueva-anna-matfeevna-1795",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v251-zueva-anna-birth1795"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v251-zuev-matfey-1795",
+      "to": "v251-zuev-grigory-brother-matfeya1795",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v251-zueva-anna-birth1795"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v251-zueva-ustiniya-mother-matfeya1795",
+      "to": "v251-zuev-matfey-1795",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v251-zueva-anna-birth1795"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v251-svinin-miron-manzura1797",
+      "to": "v251-svinin-kozma-mironovich-1797",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v251-svinin-kozma-birth1797"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v251-svinin-miron-manzura1797",
+      "to": "v251-svinina-unnamed-sister-miron1797",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v251-svinin-kozma-birth1797"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v251-svinin-mikhail-1797",
+      "to": "v251-svinin-zinoviy-mikhailovich-1797",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v251-svinin-zinoviy-birth1797"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v251-zuev-maxim-1805-1806",
+      "to": "v251-zueva-ksenia-maximovna-1805-1806",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v251-zuev-ksenia-agafia-1805-1806"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v251-zuev-maxim-1805-1806",
+      "to": "v251-zueva-agafia-maximovna-1805-1806",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v251-zuev-ksenia-agafia-1805-1806"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v251-zuev-maxim-father-ekaterina1817",
+      "to": "v251-shergina-ekaterina-maximovna-zueva1817",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v251-shergin-zueva-marriage1817"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v251-shergin-luka1817",
+      "to": "v251-shergina-ekaterina-maximovna-zueva1817",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v251-shergin-zueva-marriage1817"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v251-svinin-larion1797",
+      "to": "v251-svinina-maria-larionovna1797",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v251-svinina-maria-larionovna-birth1797"
+      ],
+      "label": "Отец прямо назван в оригинале",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -88946,6 +89393,62 @@
       "title": "ГАИО 50/6/8, скан 183 — брак Мирона Свиньина и Анны Ивановой Казаковой, 1797",
       "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/183",
       "note": "08.01.1797 ст. ст. = 19.01 н. ст., Манзурка. Крестьянин Мирон Свиньин из Бирюльской слободы и Анна, дочь крестьянина Ивана Казакова, первый брак. Тождество с Мироном 1817/1829 и материнство Анны не установлены. Сам брак и отцовство Ивана документированы; отдельная семья Бирюльской слободы."
+    },
+    {
+      "id": "v251-zuev-evstafiy-birth1795",
+      "kind": "archive",
+      "title": "ГАИО 50/3/221, скан 175, №18 — Евстафий Максимов Зуев, 1795",
+      "url": "https://ya.ru/archive/catalog/e2f5ba9a-3fb4-48dd-82df-979af4db9f0a/175",
+      "note": "Евстафий, сын Максима Зуева. Рождение 18.02.1795 ст. ст. = 01.03 н. ст. Мать не установлена. Максим не отождествлён с одноимёнными отцами 1800 и 1804."
+    },
+    {
+      "id": "v251-zueva-anna-birth1795",
+      "kind": "archive",
+      "title": "ГАИО 50/3/221, скан 175 — Анна Матфеева Зуева, 1795",
+      "url": "https://ya.ru/archive/catalog/e2f5ba9a-3fb4-48dd-82df-979af4db9f0a/175",
+      "note": "Рождение Анны, дочери Матфея Зуева, 08.02.1795 ст. ст. = 19.02 н. ст. В записи прямо названы брат Матфея Григорий и его мать Устиния. Материнство Устинии по отношению к Григорию не установлено; мать Анны не указана."
+    },
+    {
+      "id": "v251-svinin-kozma-birth1797",
+      "kind": "archive",
+      "title": "ГАИО 50/6/8, скан 182 — Козма Миронов Свиньин, 1797",
+      "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/182",
+      "note": "26.10.1797 ст. ст. = 06.11 н. ст., Манзурская слобода. Козма, сын Мирона Свиньина; восприемница безымянная незамужняя сестра отца. Мать ребёнка не указана. Мирон из этих записей не отождествлён с женихом Бирюльской слободы 1797 и отцом Василия 1817."
+    },
+    {
+      "id": "v251-svinin-zinoviy-birth1797",
+      "kind": "archive",
+      "title": "ГАИО 50/6/8, скан 182 — Зиновий Михайлов Свиньин, 1797",
+      "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/182",
+      "note": "26.10.1797 ст. ст. = 06.11 н. ст., соседняя запись: Зиновий, сын Михайлы Свиньина. Восприемник Мирон Свиньин, возможное совпадение с другим лицом, родство не указано. Не тождественен Зиновию Мироновичу 1817."
+    },
+    {
+      "id": "v251-zuev-ksenia-agafia-1805-1806",
+      "kind": "archive",
+      "title": "ГАИО 50/3/250, скан 468 — Ксения и Агафия Максимовы Зуевы, 1805–1806",
+      "url": "https://ya.ru/archive/catalog/67c7f355-d79f-4de1-a9bb-4a1042ce039f/468",
+      "note": "Ксения — дочь Максима Зуева; восприемница прямо названа его дочерью Агафией. Каталог указывает 1805, рукопись 1806; дата 29 февраля невозможна для обоих лет. Точный год и день рождения Ксении не установлены. Максим не отождествлён с одноимёнными отцами 1795, 1800 и 1804."
+    },
+    {
+      "id": "v251-shergin-zueva-marriage1817",
+      "kind": "archive",
+      "title": "ГАИО 50/3/339, скан 321, №4 — брак Луки Шергина и Екатерины Максимовой Зуевой, 1817",
+      "url": "https://ya.ru/archive/catalog/8819812e-e991-47fb-9cfd-ef9287ffbc09/321",
+      "note": "19.01.1817 ст. ст. = 31.01 н. ст. Первый брак Луки Шергина с Екатериной, дочерью крестьянина Максима Зуева Манзурской слободы. Лука совпадает по имени с поезжанином на браке Якова Максимова Зуева 1826; тождество и родство не доказаны."
+    },
+    {
+      "id": "v251-svinina-maria-larionovna-birth1797",
+      "kind": "archive",
+      "title": "ГАИО 50/3/222, скан 77, женская №14 — Мария Ларионова Свиньина, 1797",
+      "url": "https://ya.ru/archive/catalog/398056c0-6db4-4579-9147-2929448c4fd3/77",
+      "note": "Март 1797, дочь Лариона Свиньина Мария. Восприемники Пётр Свиньин и Анна, жена Мирона Свиньина. Это дополнительное свидетельство имени супруги Мирона, но степень родства крёстных и ребёнка не указана. Тождество с супругами 1797 и другими Миронами не доказано."
+    },
+    {
+      "id": "v251-svinina-anna-wife-miron-sponsor1820",
+      "kind": "archive",
+      "title": "ГАИО 50/3/362, скан 556 — Анна, жена Мирона Свиньина, восприемница, 1820",
+      "url": "https://ya.ru/archive/catalog/3957c570-9d07-4a12-91ad-1a5019403142/556",
+      "note": "Манзурская Введенская церковь, рождение 07.01.1820 ст. ст., крещение 08.01 ст. ст.; восприемница названа женой крестьянина Мирона Свиньина Анной. Год 1820 по титулу ск555. Совпадают имена супругов в записи брака 1797, но прямое подтверждение тождества и материнства по записям 1817/1829 отсутствует."
     }
   ]
 }
