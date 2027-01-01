@@ -6372,7 +6372,8 @@
         "karluk-ivan-child-matrona-birth",
         "v170-karluk-antonida-ivanovna-birth-1904",
         "v170-karluk-pavel-ivanovich-birth-1907",
-        "karluk-natalia-godmother-1902-love"
+        "karluk-natalia-godmother-1902-love",
+        "v265-belyaev-andrey-birth1912"
       ],
       "facts": [
         {
@@ -6405,6 +6406,13 @@
           "evidence": [
             "karluk-matrona-civil-1920-86",
             "karluk-ivan-child-matrona-birth"
+          ]
+        },
+        {
+          "label": "Одноимённый отец с другой женой",
+          "value": "В акте 1912 Иван Ильин и Пелагия Иустинова; не совпадает имя известной супруги Евдокии Иустиновны. Остаются отдельные карточки.",
+          "evidence": [
+            "v265-belyaev-andrey-birth1912"
           ]
         }
       ],
@@ -22755,10 +22763,20 @@
       "birth": "ок. 1885",
       "bio": "Сын Георгия и Параскевы, 18 лет; иной человек с отчеством Георгиевич.",
       "evidence": [
-        "karluk-geo-household818-1903"
+        "karluk-geo-household818-1903",
+        "v265-belyaev-nikolay-birth1912"
       ],
       "archiveCandidateGroup": "karluk_belyaev",
-      "displayAsMainFamily": true
+      "displayAsMainFamily": true,
+      "facts": [
+        {
+          "label": "Кандидат в акте 1912",
+          "value": "Имена отца Ивана Георгиева и восприемников Михаила Георгиева и Иулиании Георгиевой в Карлуке согласуются с двором818 1903; прямое родство не установлено.",
+          "evidence": [
+            "v265-belyaev-nikolay-birth1912"
+          ]
+        }
+      ]
     },
     {
       "id": "karluk-geo-mikhail",
@@ -52599,7 +52617,17 @@
       "researchGroup": "historical_karluk_belyaeva_ekaterina1911",
       "bio": "Отец умершей младенцем Екатерины, Карлук.",
       "evidence": [
-        "v262-belyaeva-ekaterina-death1911"
+        "v262-belyaeva-ekaterina-death1911",
+        "v265-belyaev-anisia-birth1912"
+      ],
+      "facts": [
+        {
+          "label": "Возможное совпадение отца",
+          "value": "Иван Васильев в 1912 назван отцом Анисии, жена Татьяна Иоакимова. В акте смерти Екатерины 1911 мать не названа, тождество отца не установлено.",
+          "evidence": [
+            "v265-belyaev-anisia-birth1912"
+          ]
+        }
       ]
     },
     {
@@ -52995,7 +53023,17 @@
       "researchGroup": "historical_bayanov_afanasiy1821",
       "bio": "Отец Прасковьи по метрике Хомутово 1821. Родство с другими Баяновыми не установлено.",
       "evidence": [
-        "v263-bayanova-praskovya-birth1821"
+        "v263-bayanova-praskovya-birth1821",
+        "v265-bayanov-afanasiy-tuturina-marriage1820"
+      ],
+      "facts": [
+        {
+          "label": "Брак 1820",
+          "value": "18.01.1820 ст.ст. =30.01 н.ст.; совпадают полное имя и Хомутово. Жена Матрона, дочь умершего Алексея Васильева Тутурина. Материнство Прасковьи 1821 не утверждается.",
+          "evidence": [
+            "v265-bayanov-afanasiy-tuturina-marriage1820"
+          ]
+        }
       ]
     },
     {
@@ -53085,7 +53123,17 @@
       "researchGroup": "historical_bayanov_karp1838",
       "bio": "Отец Харлампия в Харате; одноимённый Карп из Куды сохранён отдельно.",
       "evidence": [
-        "v263-bayanov-harlampiy-birth1838"
+        "v263-bayanov-harlampiy-birth1838",
+        "v265-bayanov-karp-birth1820"
+      ],
+      "facts": [
+        {
+          "label": "Возможное совпадение с Карпом 1820",
+          "value": "В том же приходе в 1820 родился Карп Герасимович; возраст в 1838 около17 лет. Тождество не доказано.",
+          "evidence": [
+            "v265-bayanov-karp-birth1820"
+          ]
+        }
       ]
     },
     {
@@ -53410,6 +53458,329 @@
       "evidence": [
         "v264-bayanov-stepan-revision1748"
       ]
+    },
+    {
+      "id": "v265-svinin-miron-father-flor1802",
+      "name": "Мирон Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_svinin_miron_flor1802",
+      "bio": "Отец Флора по рождению 1802. Тождество с другими Миронами не доказано.",
+      "evidence": [
+        "v265-svinin-flor-birth1802",
+        "v265-svinin-flor-birth1802-second-original"
+      ]
+    },
+    {
+      "id": "v265-svinin-flor-mironovich1802",
+      "name": "Флор Миронович Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_svinin_miron_flor1802",
+      "bio": "Родился 12.08.1802 ст.ст. =24.08 н.ст., сын Мирона Свиньина, мать не указана. Месяц подтверждён дублирующим оригиналом.",
+      "evidence": [
+        "v265-svinin-flor-birth1802",
+        "v265-svinin-flor-birth1802-second-original"
+      ],
+      "birth": "24.08.1802"
+    },
+    {
+      "id": "v265-svinin-miron-father-agafiya1805",
+      "name": "Мирон Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_svinin_miron_agafiya1805",
+      "bio": "Отец Агафии; в том же акте сестра Анна названа прямо. Тождество с другими Миронами не доказано.",
+      "evidence": [
+        "v265-svinina-agafiya-birth1805"
+      ]
+    },
+    {
+      "id": "v265-svinina-agafiya-mironovna1805",
+      "name": "Агафия Мироновна Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_svinin_miron_agafiya1805",
+      "bio": "Родилась 22.04.1805 ст.ст., дочь Мирона; мать неизвестна.",
+      "evidence": [
+        "v265-svinina-agafiya-birth1805"
+      ],
+      "birth": "04.05.1805"
+    },
+    {
+      "id": "v265-svinina-anna-sister-miron1805",
+      "name": "Анна Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_svinin_miron_agafiya1805",
+      "bio": "Сестра Мирона; восприемница его дочери Агафии. Не жена Мирона.",
+      "evidence": [
+        "v265-svinina-agafiya-birth1805"
+      ]
+    },
+    {
+      "id": "v265-bayanov-gerasim-father-karp1820",
+      "name": "Герасим Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bayanov_gerasim_karp1820",
+      "bio": "Отец Карпа, Харат 1820.",
+      "evidence": [
+        "v265-bayanov-karp-birth1820"
+      ]
+    },
+    {
+      "id": "v265-bayanov-karp-gerasimovich1820",
+      "name": "Карп Герасимович Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bayanov_gerasim_karp1820",
+      "bio": "Родился 13.10.1820 ст.ст., крещён в тот же день. Возможно одноимённый отец в акте 1838, но отчество того Карпа не названо; карточки отдельно.",
+      "evidence": [
+        "v265-bayanov-karp-birth1820"
+      ],
+      "birth": "25.10.1820"
+    },
+    {
+      "id": "v265-belyaev-andrey-father1912",
+      "name": "Иван Ильич Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_andrey1912",
+      "bio": "Отец ребёнка в метрическом акте 1912. Тождество с другими одноимёнными лицами не установлено.",
+      "evidence": [
+        "v265-belyaev-andrey-birth1912"
+      ]
+    },
+    {
+      "id": "v265-belyaev-andrey-mother1912",
+      "name": "Пелагия Иустиновна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_andrey1912",
+      "bio": "Законная жена, мать ребёнка по записи 1912. Девичья фамилия неизвестна.",
+      "evidence": [
+        "v265-belyaev-andrey-birth1912"
+      ]
+    },
+    {
+      "id": "v265-belyaev-andrey-child1912",
+      "name": "Андрей Иванович Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_andrey1912",
+      "bio": "15.10.1912 ст.ст. =28.10 н.ст., крещ.22.10=04.11. Иван Ильин Беляев, жена Пелагия Иустинова. Восприемники Иннокентий Петров Бахматов, Варвара Стефанова Евфимова.",
+      "evidence": [
+        "v265-belyaev-andrey-birth1912"
+      ],
+      "birth": "28.10.1912"
+    },
+    {
+      "id": "v265-belyaev-nikolay-father1912",
+      "name": "Иван Георгиевич Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_nikolay1912",
+      "bio": "Отец ребёнка в метрическом акте 1912. Тождество с другими одноимёнными лицами не установлено.",
+      "evidence": [
+        "v265-belyaev-nikolay-birth1912"
+      ]
+    },
+    {
+      "id": "v265-belyaev-nikolay-mother1912",
+      "name": "Екатерина Ивановна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_nikolay1912",
+      "bio": "Законная жена, мать ребёнка по записи 1912. Девичья фамилия неизвестна.",
+      "evidence": [
+        "v265-belyaev-nikolay-birth1912"
+      ]
+    },
+    {
+      "id": "v265-belyaev-nikolay-child1912",
+      "name": "Николай Иванович Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_nikolay1912",
+      "bio": "01.12.1912 ст.ст. =14.12 н.ст., крещ.06.12=19.12. Иван Георгиев Беляев и жена Екатерина Иванова. Восприемники Михаил Георгиев Беляев, девица Иулиания Георгиева Беляева; возможное совпадение с двором818 1903, не прямое родство.",
+      "evidence": [
+        "v265-belyaev-nikolay-birth1912"
+      ],
+      "birth": "14.12.1912"
+    },
+    {
+      "id": "v265-belyaev-anisia-father1912",
+      "name": "Иван Васильевич Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_anisia1912",
+      "bio": "Отец ребёнка в метрическом акте 1912. Тождество с другими одноимёнными лицами не установлено.",
+      "evidence": [
+        "v265-belyaev-anisia-birth1912"
+      ]
+    },
+    {
+      "id": "v265-belyaev-anisia-mother1912",
+      "name": "Татьяна Иоакимовна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_anisia1912",
+      "bio": "Законная жена, мать ребёнка по записи 1912. Девичья фамилия неизвестна.",
+      "evidence": [
+        "v265-belyaev-anisia-birth1912"
+      ]
+    },
+    {
+      "id": "v265-belyaev-anisia-child1912",
+      "name": "Анисия Ивановна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_anisia1912",
+      "bio": "15.01.1912 ст.ст. =28.01 н.ст., крещ.22.01=04.02. Иван Васильев Беляев, жена Татьяна Иоакимова. Восприемники Иван Николаев Борисов, Ксения Иванова Дядькина.",
+      "evidence": [
+        "v265-belyaev-anisia-birth1912"
+      ],
+      "birth": "28.01.1912"
+    },
+    {
+      "id": "v265-svinin-miron-father-ekaterina1805",
+      "name": "Мирон Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_svinin_miron_ekaterina1805",
+      "bio": "Отец Екатерины по записи смерти 1805. Тождество с другими Миронами не установлено.",
+      "evidence": [
+        "v265-svinina-ekaterina-death1805"
+      ]
+    },
+    {
+      "id": "v265-svinina-ekaterina-mironovna1805",
+      "name": "Екатерина Мироновна Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_svinin_miron_ekaterina1805",
+      "bio": "Умерла в возрасте одного года, 07.01.1805 ст.ст. Дочь Мирона; мать неизвестна. Не Екатерина Ульяновна.",
+      "evidence": [
+        "v265-svinina-ekaterina-death1805"
+      ],
+      "death": "19.01.1805"
+    },
+    {
+      "id": "v265-bayanova-matrona-alekseevna-tuturina1820",
+      "name": "Матрона Алексеевна Баянова (Тутурина)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bayanov_afanasiy1821",
+      "bio": "Дочь умершего Алексея Васильева Тутурина; вышла замуж за Афанасия Трофимова Баянова 18.01.1820 ст.ст. Материнство дочери Прасковьи 1821 не указано в записи рождения.",
+      "evidence": [
+        "v265-bayanov-afanasiy-tuturina-marriage1820"
+      ]
+    },
+    {
+      "id": "v265-tuturin-alexey-vasilievich1820",
+      "name": "Алексей Васильевич Тутурин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bayanov_afanasiy1821",
+      "bio": "Крестьянин Урика, умер к 18.01.1820 ст.ст.; назван отцом невесты Матроны.",
+      "evidence": [
+        "v265-bayanov-afanasiy-tuturina-marriage1820"
+      ]
+    },
+    {
+      "id": "v265-svinin-miron-father-stefan1799",
+      "name": "Мирон Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_svinin_miron_stefan1799",
+      "bio": "Отец Стефана по акту 1799. Тождество с другими Миронами не доказано.",
+      "evidence": [
+        "v265-svinin-stefan-birth1799"
+      ]
+    },
+    {
+      "id": "v265-svinin-stefan-mironovich1799",
+      "name": "Стефан Миронович Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_svinin_miron_stefan1799",
+      "bio": "Родился 29.10.1799 ст.ст., сын Мирона. Мать не указана.",
+      "evidence": [
+        "v265-svinin-stefan-birth1799"
+      ],
+      "birth": "09.11.1799"
+    },
+    {
+      "id": "v265-zuev-matfei-father-sinklitikiya1799",
+      "name": "Матфей Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_zuev_matfei_sinklitikiya1799",
+      "bio": "Отец Синклитикии, указан в метрическом акте 1799. Тождество с другими Матфеями не установлено.",
+      "evidence": [
+        "v265-zueva-sinklitikiya-birth1799"
+      ]
+    },
+    {
+      "id": "v265-zueva-sinklitikiya-matfeevna1799",
+      "name": "Синклитикия Матфеевна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_zuev_matfei_sinklitikiya1799",
+      "bio": "Родилась 06.11.1799 ст.ст., дочь Матфея. Мать неизвестна.",
+      "evidence": [
+        "v265-zueva-sinklitikiya-birth1799"
+      ],
+      "birth": "17.11.1799"
     }
   ],
   "relationships": [
@@ -83676,6 +84047,241 @@
       ],
       "label": "По опубликованной расшифровке; оригинал не проверен",
       "visualDash": false
+    },
+    {
+      "from": "v265-svinin-miron-father-flor1802",
+      "to": "v265-svinin-flor-mironovich1802",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v265-svinin-flor-birth1802",
+        "v265-svinin-flor-birth1802-second-original"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v265-svinin-miron-father-agafiya1805",
+      "to": "v265-svinina-agafiya-mironovna1805",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v265-svinina-agafiya-birth1805"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v265-svinin-miron-father-agafiya1805",
+      "to": "v265-svinina-anna-sister-miron1805",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v265-svinina-agafiya-birth1805"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v265-bayanov-gerasim-father-karp1820",
+      "to": "v265-bayanov-karp-gerasimovich1820",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v265-bayanov-karp-birth1820"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v265-belyaev-andrey-father1912",
+      "to": "v265-belyaev-andrey-mother1912",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v265-belyaev-andrey-birth1912"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v265-belyaev-andrey-father1912",
+      "to": "v265-belyaev-andrey-child1912",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v265-belyaev-andrey-birth1912"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v265-belyaev-andrey-mother1912",
+      "to": "v265-belyaev-andrey-child1912",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v265-belyaev-andrey-birth1912"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v265-belyaev-nikolay-father1912",
+      "to": "v265-belyaev-nikolay-mother1912",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v265-belyaev-nikolay-birth1912"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v265-belyaev-nikolay-father1912",
+      "to": "v265-belyaev-nikolay-child1912",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v265-belyaev-nikolay-birth1912"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v265-belyaev-nikolay-mother1912",
+      "to": "v265-belyaev-nikolay-child1912",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v265-belyaev-nikolay-birth1912"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v265-belyaev-anisia-father1912",
+      "to": "v265-belyaev-anisia-mother1912",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v265-belyaev-anisia-birth1912"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v265-belyaev-anisia-father1912",
+      "to": "v265-belyaev-anisia-child1912",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v265-belyaev-anisia-birth1912"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v265-belyaev-anisia-mother1912",
+      "to": "v265-belyaev-anisia-child1912",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v265-belyaev-anisia-birth1912"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v265-svinin-miron-father-ekaterina1805",
+      "to": "v265-svinina-ekaterina-mironovna1805",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v265-svinina-ekaterina-death1805"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v263-bayanov-afanasiy-trofimovich1821",
+      "to": "v265-bayanova-matrona-alekseevna-tuturina1820",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v265-bayanov-afanasiy-tuturina-marriage1820"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v265-tuturin-alexey-vasilievich1820",
+      "to": "v265-bayanova-matrona-alekseevna-tuturina1820",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v265-bayanov-afanasiy-tuturina-marriage1820"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v265-svinin-miron-father-stefan1799",
+      "to": "v265-svinin-stefan-mironovich1799",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v265-svinin-stefan-birth1799"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v265-zuev-matfei-father-sinklitikiya1799",
+      "to": "v265-zueva-sinklitikiya-matfeevna1799",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v265-zueva-sinklitikiya-birth1799"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -96955,6 +97561,83 @@
       "title": "РГАДА 350/2/1059, л.146–148 — Баяновы Куды, ревизия 1762",
       "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
       "note": "Состав семьи согласуется с предыдущей ревизией. Степан указан умершим в возрасте64 (в 1748 указан67, противоречие). Михаил38, жена Пелагея Ефимова24, дочь Ефима Черняева из Урика; сыновья Михаил12, Пётр10, Пётр3, дочери Татьяна2, Ксения1; Максим6 (старый возраст) умер1748. Опубликованная расшифровка; оригинал не проверен."
+    },
+    {
+      "id": "v265-svinin-flor-birth1802",
+      "kind": "archive",
+      "title": "ГАИО 50/3/231, ск.8, муж.№32 — Флор Свиньин",
+      "url": "https://ya.ru/archive/catalog/ceb636c9-1190-40eb-bf56-dfc8e01dff4a/8",
+      "note": "12.08.1802 ст.ст. =24.08 н.ст. Сын Мирона Свиньина. Мать не названа. Восприемники Аникита Глинкин и Феврония, жена Степана Высотина. Месяц уточнён по второму оригиналу."
+    },
+    {
+      "id": "v265-svinina-agafiya-birth1805",
+      "kind": "archive",
+      "title": "ГАИО 50/3/250, ск.469 — Агафия Свиньина",
+      "url": "https://ya.ru/archive/catalog/67c7f355-d79f-4de1-a9bb-4a1042ce039f/469",
+      "note": "22.04.1805 ст.ст. =04.05 н.ст., дочь Мирона Свиньина. Восприемники священник Пётр Корноков и «онаго Свиньина сестра Анна» — родство с отцом прямо названо; не жена Мирона. Мать не названа."
+    },
+    {
+      "id": "v265-bayanov-karp-birth1820",
+      "kind": "archive",
+      "title": "ГАИО 50/3/362, ск.261 — Карп Баянов",
+      "url": "https://ya.ru/archive/catalog/3957c570-9d07-4a12-91ad-1a5019403142/261",
+      "note": "Харат, 13.10.1820 ст.ст. =25.10 н.ст., крещён в тот же день. Сын Герасима Баянова. Восприемники Григорий Баянов и Феодосия, жена Власа. Мать не указана."
+    },
+    {
+      "id": "v265-belyaev-andrey-birth1912",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1892, ск.185 — №87, Андрей",
+      "url": "https://ya.ru/archive/catalog/60df5ae1-e35f-46e4-9636-17350d960f12/185",
+      "note": "Карлук. 15.10.1912 ст.ст. =28.10 н.ст., крещ.22.10=04.11. Иван Ильин Беляев, жена Пелагия Иустинова. Восприемники Иннокентий Петров Бахматов, Варвара Стефанова Евфимова."
+    },
+    {
+      "id": "v265-belyaev-nikolay-birth1912",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1892, ск.191 — №100, Николай",
+      "url": "https://ya.ru/archive/catalog/60df5ae1-e35f-46e4-9636-17350d960f12/191",
+      "note": "Карлук. 01.12.1912 ст.ст. =14.12 н.ст., крещ.06.12=19.12. Иван Георгиев Беляев и жена Екатерина Иванова. Восприемники Михаил Георгиев Беляев, девица Иулиания Георгиева Беляева; возможное совпадение с двором818 1903, не прямое родство."
+    },
+    {
+      "id": "v265-belyaev-anisia-birth1912",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1892, ск.135 — №14, Анисия",
+      "url": "https://ya.ru/archive/catalog/60df5ae1-e35f-46e4-9636-17350d960f12/135",
+      "note": "Карлук. 15.01.1912 ст.ст. =28.01 н.ст., крещ.22.01=04.02. Иван Васильев Беляев, жена Татьяна Иоакимова. Восприемники Иван Николаев Борисов, Ксения Иванова Дядькина."
+    },
+    {
+      "id": "v265-svinina-ekaterina-death1805",
+      "kind": "archive",
+      "title": "ГАИО 50/3/250, ск.475, жен.№3 — смерть Екатерины Свиньиной",
+      "url": "https://ya.ru/archive/catalog/67c7f355-d79f-4de1-a9bb-4a1042ce039f/475",
+      "note": "Манзурка, умерла 07.01.1805 ст.ст. =19.01 н.ст., возраст 1 год. Дочь Мирона Свиньина, мать не указана."
+    },
+    {
+      "id": "v265-bayanov-afanasiy-tuturina-marriage1820",
+      "kind": "archive",
+      "title": "ГАИО 50/3/362, ск.200, №4 — брак Афанасия Баянова и Матроны Тутуриной",
+      "url": "https://ya.ru/archive/catalog/3957c570-9d07-4a12-91ad-1a5019403142/200",
+      "note": "Куда, 18.01.1820 ст.ст. =30.01 н.ст. Афанасий Трофимов Баянов из Хомутово + девица Матрона, дочь умершего Алексея Васильева Тутурина из Урика. Оба первым браком. Полное имя и место совпадают с отцом Прасковьи 1821; мать ребёнка не указана в рождении."
+    },
+    {
+      "id": "v265-svinin-stefan-birth1799",
+      "kind": "archive",
+      "title": "ГАИО 50/6/8, ск.222 — рождение Стефана Свиньина, 1799",
+      "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/222",
+      "note": "29.10.1799 ст.ст. =09.11 н.ст.; год подтверждён титулом ск.216. Сын Мирона Свиньина. Восприемники Иван Свиньин и Екатерина, дочь Ульяна. Мать не названа, родство восприемников с отцом не установлено."
+    },
+    {
+      "id": "v265-zueva-sinklitikiya-birth1799",
+      "kind": "archive",
+      "title": "ГАИО 50/6/8, ск.222 — рождение Синклитикии Зуевой, 1799",
+      "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/222",
+      "note": "06.11.1799 ст.ст. =17.11 н.ст.; год подтверждён титулом ск.216. Дочь Матфея Зуева. Восприемники Григорий Зуев и вдова Егора Татьяна Копылова. Мать не названа, родство восприемников не установлено."
+    },
+    {
+      "id": "v265-svinin-flor-birth1802-second-original",
+      "kind": "archive",
+      "title": "ГАИО 50/6/8, ск.255 — второй экземпляр рождения Флора Свиньина",
+      "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/255",
+      "note": "12 августа 1802 ст.ст., последовательность дней 2/6/12 под шапкой августа. Совпадают отец Мирон Свиньин и восприемники Аникита Глинкин, Хаврония жена Степана Высотина. Уточняет ошибочное предварительное чтение июля."
     }
   ]
 }
