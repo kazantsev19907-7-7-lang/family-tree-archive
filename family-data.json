@@ -52888,7 +52888,9 @@
         "v275-belyaeva-valentina-birth1922",
         "v275-belyaeva-valentina-birth1922-second-copy",
         "v275-belyaev-innokenty-death1922",
-        "v275-belyaev-innokenty-death1922-second-copy"
+        "v275-belyaev-innokenty-death1922-second-copy",
+        "v276-belyaev-vasiliy-petrov-death1922",
+        "v276-belyaev-vasiliy-petrov-death1922-second-copy"
       ],
       "facts": [
         {
@@ -52905,6 +52907,14 @@
           "evidence": [
             "v275-belyaev-innokenty-death1922",
             "v275-belyaev-innokenty-death1922-second-copy"
+          ]
+        },
+        {
+          "label": "Отец Василий Петрович1857",
+          "value": "В двух экземплярах акта смерти прямо назван сын Афанасий Васильевич Беляев, Карлук. Совпадает полное имя и место с отцом восьмерых детей.",
+          "evidence": [
+            "v276-belyaev-vasiliy-petrov-death1922",
+            "v276-belyaev-vasiliy-petrov-death1922-second-copy"
           ]
         }
       ]
@@ -57272,9 +57282,21 @@
       "bio": "Родился/родилась 12.08.1879 ст.ст.; сын/дочь Мирона Иванова и Елены Афанасьевой.",
       "evidence": [
         "v274-gulyaev-miron-birth1879",
-        "v273-gulyaev-miron-rykova-marriage1864"
+        "v273-gulyaev-miron-rykova-marriage1864",
+        "v276-gulyaev-miron-death1879"
       ],
-      "birth": "24.08.1879"
+      "birth": "24.08.1879",
+      "death": "14.09.1879",
+      "facts": [
+        {
+          "label": "Смерть в младенчестве",
+          "value": "Умер02.09.1879 ст.ст. =14.09 н.ст., погребён04.09, 3 недели. Имя, отец и возраст совпадают с рождением12.08.",
+          "evidence": [
+            "v276-gulyaev-miron-death1879",
+            "v274-gulyaev-miron-birth1879"
+          ]
+        }
+      ]
     },
     {
       "id": "v274-gulyaeva-vera-ivanovna1860",
@@ -57508,8 +57530,686 @@
       "bio": "Карлук. Родился22.11.1902, умер27.05.1922, холостой. Брат Афанасий Васильев заявитель по двум копиям акта; тождество с отцом восьмерых детей очень вероятно по полному имени и месту, отдельного конкурента не найдено. Родители не указаны.",
       "evidence": [
         "v275-belyaev-innokenty-death1922",
-        "v275-belyaev-innokenty-death1922-second-copy"
+        "v275-belyaev-innokenty-death1922-second-copy",
+        "v276-belyaev-vasiliy-petrov-death1922",
+        "v276-belyaev-vasiliy-petrov-death1922-second-copy"
+      ],
+      "facts": [
+        {
+          "label": "Возможный общий отец",
+          "value": "Брат Афанасий прямо указан при смерти Иннокентия, а в другом акте Афанасий заявитель и сын Василия Петрова1857. Возможный отец Иннокентия; прямое отцовство Иннокентия в документах пока отсутствует.",
+          "evidence": [
+            "v276-belyaev-vasiliy-petrov-death1922",
+            "v276-belyaev-vasiliy-petrov-death1922-second-copy"
+          ]
+        }
       ]
+    },
+    {
+      "id": "v276-ivanov-ioann-alexeevich1918",
+      "name": "Иоанн Алексеевич Иванов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_khogot_ivanov_kopylova1918",
+      "bio": "19 лет при первом браке01.06.1918, чиновник Хоготовского почтово-телеграфного отделения; отец Владимира. Не связан документально с Зуевыми.",
+      "evidence": [
+        "v276-ivanov-kopylova-marriage1918",
+        "v276-ivanov-vladimir-birth1918"
+      ]
+    },
+    {
+      "id": "v276-ivanova-dariya-antonovna-kopylova1918",
+      "name": "Дария Антоновна Иванова (Копылова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_khogot_ivanov_kopylova1918",
+      "bio": "21 год в первом браке01.06.1918, жена Иоанна, мать Владимира. Не Дария Кириллова Копылова с сыном Василием1918.",
+      "evidence": [
+        "v276-ivanov-kopylova-marriage1918",
+        "v276-ivanov-vladimir-birth1918"
+      ]
+    },
+    {
+      "id": "v276-ivanov-vladimir-ioannovich1918",
+      "name": "Владимир Иоаннович Иванов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_khogot_ivanov_kopylova1918",
+      "bio": "Родился13.07.1918, крещён15.07; стиль календаря неизвестен, Хоготовская церковь. Сын Иоанна Алексеева и Дарии Антониевой.",
+      "evidence": [
+        "v276-ivanov-kopylova-marriage1918",
+        "v276-ivanov-vladimir-birth1918"
+      ],
+      "birth": "13.07.1918",
+      "dateNote": "Дата как в источнике; календарный стиль не установлен."
+    },
+    {
+      "id": "v276-belyaev-vasiliy-petrovich1857",
+      "name": "Василий Петрович Беляев",
+      "birth": "1857",
+      "death": "07.01.1922",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_konstantin1911",
+      "bio": "Вдовец, Карлук, родился1857, умер7 января1922. Заявитель прямо назван сын Афанасий Васильевич. Не Василий Петрович1913. Имя супруги и мать сына неизвестны.",
+      "evidence": [
+        "v276-belyaev-vasiliy-petrov-death1922",
+        "v276-belyaev-vasiliy-petrov-death1922-second-copy"
+      ]
+    },
+    {
+      "id": "v276-parfentyev-osip-deceased1748",
+      "name": "Осип Парфентьев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_osip_deceased1748",
+      "bio": "Числится умершим в ревизии1748; дети Андрей и Никита, внук Лазарь.",
+      "evidence": [
+        "v276-parfentyev-osip-deceased1748"
+      ]
+    },
+    {
+      "id": "v276-parfentyev-andrey-osipovich-deceased1748",
+      "name": "Андрей Осипович Парфентьев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_osip_deceased1748",
+      "bio": "Сын Осипа в разделе умерших1748. Тождество с отцами других росписей1762 не установлено.",
+      "evidence": [
+        "v276-parfentyev-osip-deceased1748"
+      ]
+    },
+    {
+      "id": "v276-parfentyev-nikita-osipovich-deceased1748",
+      "name": "Никита Осипович Парфентьев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_osip_deceased1748",
+      "bio": "Сын Осипа в разделе умерших1748. Тождество с отцами других росписей1762 не установлено.",
+      "evidence": [
+        "v276-parfentyev-osip-deceased1748"
+      ]
+    },
+    {
+      "id": "v276-parfentyev-lazar-deceased1748",
+      "name": "Лазарь Парфентьев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_osip_deceased1748",
+      "bio": "Внук Осипа в списке умерших1748; имя непосредственного отца не указано.",
+      "evidence": [
+        "v276-parfentyev-osip-deceased1748"
+      ]
+    },
+    {
+      "id": "v276-parfenov-andrey-deceased1748",
+      "name": "Андрей Парфёнов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfenov_andrey_timofey_deceased1748",
+      "bio": "В списке умерших1748, прямо назван брат Тимофей.",
+      "evidence": [
+        "v276-parfenov-andrey-timofey-deceased1748"
+      ]
+    },
+    {
+      "id": "v276-parfenov-timofey-brother-deceased1748",
+      "name": "Тимофей Парфёнов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfenov_andrey_timofey_deceased1748",
+      "bio": "В списке умерших1748, брат Андрея.",
+      "evidence": [
+        "v276-parfenov-andrey-timofey-deceased1748"
+      ]
+    },
+    {
+      "id": "v276-parfenov-petr-deceased1748",
+      "name": "Пётр Парфёнов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfenov_petr_deceased1748",
+      "bio": "Отдельная запись в списке умерших, связь с соседями не указана.",
+      "evidence": [
+        "v276-parfenov-andrey-timofey-deceased1748"
+      ]
+    },
+    {
+      "id": "v276-parfentyev-mikhail-osipovich1762",
+      "name": "Михаил Осипович Парфентьев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_mikhail_osipov1762",
+      "bio": "58 лет (возраст записи), умер1762; жена Дарья Фомина. Не устанавливать отца или братьев по совпадению отчества.",
+      "evidence": [
+        "v276-parfentyev-mikhail-osipov-family1762"
+      ],
+      "death": "1762"
+    },
+    {
+      "id": "v276-parfentyeva-darya-fominichna1762",
+      "name": "Дарья Фоминична Парфентьева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_mikhail_osipov1762",
+      "bio": "90 лет по записи, жена Михаила. Возраст противоречив, не выводить дату рождения.",
+      "evidence": [
+        "v276-parfentyev-mikhail-osipov-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyev-ivan-mikhailovich1762",
+      "name": "Иван Михайлович Парфентьев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_mikhail_osipov1762",
+      "bio": "38 лет, сын Михаила.",
+      "evidence": [
+        "v276-parfentyev-mikhail-osipov-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyeva-anna-mikhailovna1762",
+      "name": "Анна Михайловна Парфентьева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_mikhail_osipov1762",
+      "bio": "50 лет по записи, дочь Михаила; возрастная аномалия сохранена.",
+      "evidence": [
+        "v276-parfentyev-mikhail-osipov-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyeva-vasilisa-vasilievna-sagina1762",
+      "name": "Василиса Васильевна Парфентьева (Сагина)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_mikhail_osipov1762",
+      "bio": "36 лет, жена Ивана, дочь Василия Сагина.",
+      "evidence": [
+        "v276-parfentyev-mikhail-osipov-family1762"
+      ]
+    },
+    {
+      "id": "v276-sagin-vasiliy-father-vasilisa1762",
+      "name": "Василий Сагин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_mikhail_osipov1762",
+      "bio": "Отец Василисы по росписи1762.",
+      "evidence": [
+        "v276-parfentyev-mikhail-osipov-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyev-nikifor-ivanovich1762",
+      "name": "Никифор Иванович Парфентьев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_mikhail_osipov1762",
+      "bio": "16 лет по росписи, сын Ивана; мать прямо не названа.",
+      "evidence": [
+        "v276-parfentyev-mikhail-osipov-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyev-kozma-ivanovich1762",
+      "name": "Козма Иванович Парфентьев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_mikhail_osipov1762",
+      "bio": "1 лет по росписи, сын Ивана; мать прямо не названа.",
+      "evidence": [
+        "v276-parfentyev-mikhail-osipov-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyev-ivan-lazarevich1762",
+      "name": "Иван Лазаревич Парфентьев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_ivan_lazarev1762",
+      "bio": "23 года, в расшифровке назван племянником Назара и внуком Михаила, указания не согласованы. Эти связи не построены.",
+      "evidence": [
+        "v276-parfentyev-mikhail-osipov-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyeva-mavra-stepanovna1762",
+      "name": "Мавра Степановна Парфентьева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_ivan_lazarev1762",
+      "bio": "21 год, жена Ивана Лазарева.",
+      "evidence": [
+        "v276-parfentyev-mikhail-osipov-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyeva-lukerya-ivanovna1762",
+      "name": "Лукерья Ивановна Парфентьева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_ivan_lazarev1762",
+      "bio": "1 месяц, дочь Ивана; мать прямо не указана.",
+      "evidence": [
+        "v276-parfentyev-mikhail-osipov-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyev-nazar-osipovich1762",
+      "name": "Назар Осипович Парфентьев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_nazar_osipov1762",
+      "bio": "51 год по ревизии1762, не Нестер. Отцовство и братство с другими Осиповыми не установлены.",
+      "evidence": [
+        "v276-parfentyev-nazar-osipov-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyeva-ustinya-anofrievna1762",
+      "name": "Устинья Анофриевна Парфентьева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_nazar_osipov1762",
+      "bio": "50 лет, жена Назара; в формулировке «взята у Андрея Добрынина» есть противоречие имени предполагаемого отца, отцовство не устанавливается.",
+      "evidence": [
+        "v276-parfentyev-nazar-osipov-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyev-gavriil-nazarovich1762",
+      "name": "Гавриил Назарович Парфентьев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_nazar_osipov1762",
+      "bio": "15 лет, сын Назара, мать не указана.",
+      "evidence": [
+        "v276-parfentyev-nazar-osipov-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyeva-praskovya-nazarovna1762",
+      "name": "Прасковья Назаровна Парфентьева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_nazar_osipov1762",
+      "bio": "30 лет, дочь Назара; мать не указана. Муж Ларион Давыдов.",
+      "evidence": [
+        "v276-parfentyev-nazar-osipov-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyev-praskovya-husband1762",
+      "name": "Ларион Давыдов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_nazar_osipov1762",
+      "bio": "Муж Прасковья Назаровой по росписи1762.",
+      "evidence": [
+        "v276-parfentyev-nazar-osipov-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyeva-anna-nazarovna1762",
+      "name": "Анна Назаровна Парфентьева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_nazar_osipov1762",
+      "bio": "25 лет, дочь Назара; мать не указана. Муж Пётр Тарасов.",
+      "evidence": [
+        "v276-parfentyev-nazar-osipov-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyev-anna-husband1762",
+      "name": "Пётр Тарасов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_nazar_osipov1762",
+      "bio": "Муж Анна Назаровой по росписи1762.",
+      "evidence": [
+        "v276-parfentyev-nazar-osipov-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyeva-avdotya-nazarovna1762",
+      "name": "Авдотья Назаровна Парфентьева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_nazar_osipov1762",
+      "bio": "16 лет, дочь Назара; мать не указана.",
+      "evidence": [
+        "v276-parfentyev-nazar-osipov-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyev-andrey-deceased1762",
+      "name": "Андрей Парфентьев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_andrey_deceased1762",
+      "bio": "Умер к ревизии1762, отец Василия, Кондратия, Никиты. Не отождествлён с Андреем Осиповым1748.",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyeva-praskovya-mikhailovna1762",
+      "name": "Прасковья Михайловна Парфентьева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_andrey_deceased1762",
+      "bio": "Мать Василия, Кондратия, Никиты прямо названа; 50 лет по записи, умерла1759.",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ],
+      "death": "1759"
+    },
+    {
+      "id": "v276-parfentyev-vasiliy-andreevich1762",
+      "name": "Василий Андреевич Парфентьев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_andrey_deceased1762",
+      "bio": "35 лет, сын Андрея и Прасковьи Михайловой; обе роли прямо.",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyev-kondratiy-andreevich1762",
+      "name": "Кондратий Андреевич Парфентьев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_andrey_deceased1762",
+      "bio": "30 лет, сын Андрея и Прасковьи Михайловой; обе роли прямо.",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyev-nikita-andreevich1762",
+      "name": "Никита Андреевич Парфентьев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_andrey_deceased1762",
+      "bio": "21 лет, сын Андрея и Прасковьи Михайловой; обе роли прямо.",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyeva-agafiya-daughter-praskovya1762",
+      "name": "Агафья Парфентьева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_andrey_deceased1762",
+      "bio": "20 лет, дочь Прасковьи Михайловой, отцовство не указано; муж Василий Шевнин.",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ]
+    },
+    {
+      "id": "v276-shevnin-vasiliy1762",
+      "name": "Василий Шевнин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_andrey_deceased1762",
+      "bio": "Муж Агафьи.",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyeva-matrona-vasilievna1762",
+      "name": "Матрена Васильевна Парфентьева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_andrey_deceased1762",
+      "bio": "35 лет, жена Василия Андреева.",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyev-alexey-vasilievich1762",
+      "name": "Алексей Васильевич Парфентьев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_andrey_deceased1762",
+      "bio": "14 лет; сын Василия. Мать прямо не указана.",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyev-ivan-vasilievich1762",
+      "name": "Иван Васильевич Парфентьев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_andrey_deceased1762",
+      "bio": "13 лет; сын Василия. Мать прямо не указана.",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyev-fekla-vasilievna1762",
+      "name": "Фекла Васильевна Парфентьева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_andrey_deceased1762",
+      "bio": "11 лет; дочь Василия. Мать прямо не указана.",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyev-anna-vasilievna1762",
+      "name": "Анна Васильевна Парфентьева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_andrey_deceased1762",
+      "bio": "8 лет; дочь Василия. Мать прямо не указана.",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyev-fedora-vasilievna1762",
+      "name": "Федора Васильевна Парфентьева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_andrey_deceased1762",
+      "bio": "4 лет; дочь Василия. Мать прямо не указана.",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyeva-darya-fedorovna1762",
+      "name": "Дарья Фёдоровна Парфентьева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_andrey_deceased1762",
+      "bio": "30 лет, жена Кондратия.",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyeva-malanya-kondratievna1762",
+      "name": "Маланья Кондратьевна Парфентьева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_andrey_deceased1762",
+      "bio": "11 лет, дочь Кондратия, мать не указана.",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyev-nikita-deceased1762",
+      "name": "Никита Парфентьев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_nikita_deceased1762",
+      "bio": "Умер к ревизии1762, сын Евдоким; тождество с Никитой Осиповым1748 не доказано.",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ]
+    },
+    {
+      "id": "v276-parfentyev-evdokim-nikitich1762",
+      "name": "Евдоким Никитич Парфентьев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfentyev_nikita_deceased1762",
+      "bio": "33 года по ревизии1762, сын Никиты.",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ]
+    },
+    {
+      "id": "v276-gulyaev-timofey-mironovich1896",
+      "name": "Тимофей Миронович Гуляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_gulyaev_chernakova1885",
+      "bio": "Родился18.02.1875 ст.ст., крещён19.02; сын Мирона Иванова и Елены Афанасьевой. 21 год при первом браке05.04.1896 ст.ст., отец Карпа1913. Не Тимофей Иванович.",
+      "evidence": [
+        "v276-gulyaev-timofey-svinina-marriage1896",
+        "v276-gulyaev-karp-birth1913",
+        "v276-gulyaev-timofey-birth1875"
+      ],
+      "birth": "02.03.1875"
+    },
+    {
+      "id": "v276-gulyaeva-olga-terentievna-svinina1896",
+      "name": "Ольга Терентьевна Гуляева (Свинина)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_gulyaev_chernakova1885",
+      "bio": "18 лет при первом браке05.04.1896 ст.ст., из Самодуровой, мать Карпа.",
+      "evidence": [
+        "v276-gulyaev-timofey-svinina-marriage1896",
+        "v276-gulyaev-karp-birth1913"
+      ]
+    },
+    {
+      "id": "v276-gulyaev-karp-timofeevich1913",
+      "name": "Карп Тимофеевич Гуляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_gulyaev_chernakova1885",
+      "bio": "Родился11.10.1913 ст.ст., крещён13.10, Манзурка; сын Тимофея Миронова и Ольги Терентьевой.",
+      "evidence": [
+        "v276-gulyaev-timofey-svinina-marriage1896",
+        "v276-gulyaev-karp-birth1913"
+      ],
+      "birth": "24.10.1913"
     }
   ],
   "relationships": [
@@ -90815,6 +91515,605 @@
       ],
       "label": "Братство прямо в акте; Афанасий из Карлука идентифицирован по совпадению имени и места.",
       "visualDash": false
+    },
+    {
+      "from": "v276-ivanov-ioann-alexeevich1918",
+      "to": "v276-ivanova-dariya-antonovna-kopylova1918",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v276-ivanov-kopylova-marriage1918"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-ivanov-ioann-alexeevich1918",
+      "to": "v276-ivanov-vladimir-ioannovich1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v276-ivanov-vladimir-birth1918"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-ivanova-dariya-antonovna-kopylova1918",
+      "to": "v276-ivanov-vladimir-ioannovich1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v276-ivanov-vladimir-birth1918"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-belyaev-vasiliy-petrovich1857",
+      "to": "v262-belyaev-konstantin-father1911",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "archive",
+      "evidence": [
+        "v276-belyaev-vasiliy-petrov-death1922",
+        "v276-belyaev-vasiliy-petrov-death1922-second-copy"
+      ],
+      "label": "Сын назван прямо; Афанасий идентифицирован по полному имени и Карлуку.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-osip-deceased1748",
+      "to": "v276-parfentyev-andrey-osipovich-deceased1748",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-osip-deceased1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-osip-deceased1748",
+      "to": "v276-parfentyev-nikita-osipovich-deceased1748",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-osip-deceased1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-osip-deceased1748",
+      "to": "v276-parfentyev-lazar-deceased1748",
+      "type": "family_link",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-osip-deceased1748"
+      ],
+      "label": "Прямо назван внуком; промежуточный родитель не указан (расшифровка).",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfenov-andrey-deceased1748",
+      "to": "v276-parfenov-timofey-brother-deceased1748",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfenov-andrey-timofey-deceased1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-mikhail-osipovich1762",
+      "to": "v276-parfentyeva-darya-fominichna1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-mikhail-osipov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-mikhail-osipovich1762",
+      "to": "v276-parfentyev-ivan-mikhailovich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-mikhail-osipov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-mikhail-osipovich1762",
+      "to": "v276-parfentyeva-anna-mikhailovna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-mikhail-osipov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-ivan-mikhailovich1762",
+      "to": "v276-parfentyeva-vasilisa-vasilievna-sagina1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-mikhail-osipov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-sagin-vasiliy-father-vasilisa1762",
+      "to": "v276-parfentyeva-vasilisa-vasilievna-sagina1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-mikhail-osipov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-ivan-mikhailovich1762",
+      "to": "v276-parfentyev-nikifor-ivanovich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-mikhail-osipov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-ivan-mikhailovich1762",
+      "to": "v276-parfentyev-kozma-ivanovich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-mikhail-osipov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-ivan-lazarevich1762",
+      "to": "v276-parfentyeva-mavra-stepanovna1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-mikhail-osipov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-ivan-lazarevich1762",
+      "to": "v276-parfentyeva-lukerya-ivanovna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-mikhail-osipov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-nazar-osipovich1762",
+      "to": "v276-parfentyeva-ustinya-anofrievna1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-nazar-osipov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-nazar-osipovich1762",
+      "to": "v276-parfentyev-gavriil-nazarovich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-nazar-osipov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-nazar-osipovich1762",
+      "to": "v276-parfentyeva-praskovya-nazarovna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-nazar-osipov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-praskovya-husband1762",
+      "to": "v276-parfentyeva-praskovya-nazarovna1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-nazar-osipov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-nazar-osipovich1762",
+      "to": "v276-parfentyeva-anna-nazarovna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-nazar-osipov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-anna-husband1762",
+      "to": "v276-parfentyeva-anna-nazarovna1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-nazar-osipov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-nazar-osipovich1762",
+      "to": "v276-parfentyeva-avdotya-nazarovna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-nazar-osipov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-andrey-deceased1762",
+      "to": "v276-parfentyev-vasiliy-andreevich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyeva-praskovya-mikhailovna1762",
+      "to": "v276-parfentyev-vasiliy-andreevich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-andrey-deceased1762",
+      "to": "v276-parfentyev-kondratiy-andreevich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyeva-praskovya-mikhailovna1762",
+      "to": "v276-parfentyev-kondratiy-andreevich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-andrey-deceased1762",
+      "to": "v276-parfentyev-nikita-andreevich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyeva-praskovya-mikhailovna1762",
+      "to": "v276-parfentyev-nikita-andreevich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyeva-praskovya-mikhailovna1762",
+      "to": "v276-parfentyeva-agafiya-daughter-praskovya1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-shevnin-vasiliy1762",
+      "to": "v276-parfentyeva-agafiya-daughter-praskovya1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-vasiliy-andreevich1762",
+      "to": "v276-parfentyeva-matrona-vasilievna1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-vasiliy-andreevich1762",
+      "to": "v276-parfentyev-alexey-vasilievich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-vasiliy-andreevich1762",
+      "to": "v276-parfentyev-ivan-vasilievich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-vasiliy-andreevich1762",
+      "to": "v276-parfentyev-fekla-vasilievna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-vasiliy-andreevich1762",
+      "to": "v276-parfentyev-anna-vasilievna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-vasiliy-andreevich1762",
+      "to": "v276-parfentyev-fedora-vasilievna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-kondratiy-andreevich1762",
+      "to": "v276-parfentyeva-darya-fedorovna1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-kondratiy-andreevich1762",
+      "to": "v276-parfentyeva-malanya-kondratievna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-parfentyev-nikita-deceased1762",
+      "to": "v276-parfentyev-evdokim-nikitich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v276-parfentyev-andrey-nikita-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v276-gulyaev-timofey-mironovich1896",
+      "to": "v276-gulyaeva-olga-terentievna-svinina1896",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v276-gulyaev-timofey-svinina-marriage1896"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-gulyaev-timofey-mironovich1896",
+      "to": "v276-gulyaev-karp-timofeevich1913",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v276-gulyaev-karp-birth1913"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-gulyaeva-olga-terentievna-svinina1896",
+      "to": "v276-gulyaev-karp-timofeevich1913",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v276-gulyaev-karp-birth1913"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v273-gulyaev-miron-ivanovich1864",
+      "to": "v276-gulyaev-timofey-mironovich1896",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v276-gulyaev-timofey-birth1875"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v273-gulyaeva-elena-afanasievna-rykova1864",
+      "to": "v276-gulyaev-timofey-mironovich1896",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v276-gulyaev-timofey-birth1875"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -104766,6 +106065,97 @@
       "title": "ГАИО 50/9/1829, ск.268, акт72 — второй экземпляр смерти Иннокентия",
       "url": "https://ya.ru/archive/catalog/e489aefb-cc0b-4bf5-8e6c-22fdb4c8f0b4/268",
       "note": "Тот же акт; имя, даты, брат Афанасий Васильев из Карлука подтверждены."
+    },
+    {
+      "id": "v276-ivanov-kopylova-marriage1918",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1308, ск.17 л.20, №8 — брак Иоанна Иванова и Дарии Копыловой",
+      "url": "https://ya.ru/archive/catalog/78fe9ffe-c730-4f2f-853c-65870434b778/17",
+      "note": "Хогот, 01.06.1918, стиль календаря не установлен. «Гражданинъ Чиновникъ Хоготовскаго почтово-телеграфнаго отделения Іоаннъ Алексѣевъ Ивановъ»19, Дария Антонова Копылова21 из Хоготовского села/хошуна, оба первым браком. Поручители Матвей Семенов Бушков, Василий Аргучинцев; Пётр Антонович и Михаил Огнев."
+    },
+    {
+      "id": "v276-ivanov-vladimir-birth1918",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1308, ск.9 л.9, №15 — рождение Владимира Иванова",
+      "url": "https://ya.ru/archive/catalog/78fe9ffe-c730-4f2f-853c-65870434b778/9",
+      "note": "Хоготовская церковь, 13.07.1918 родился, 15.07 крещён (стиль не установлен). Почтово-телеграфный чиновник Иоанн Алексеев Иванов и законная жена Дария Антониева. Восприемники начальник почтово-телеграфного отделения Пётр Антониев Меньшанин (конкретное отделение в этой записи не названо) и Александра Матвеева Бушкова. Родство с семьёй Зуевых не установлено."
+    },
+    {
+      "id": "v276-belyaev-vasiliy-petrov-death1922",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1829, ск.260, акт31 — смерть Василия Беляева",
+      "url": "https://ya.ru/archive/catalog/e489aefb-cc0b-4bf5-8e6c-22fdb4c8f0b4/260",
+      "note": "Карлук, Василий Петров Беляев1857 г.р., вдовец, умер07.01.1922, рег10.03; от старости. Заявитель прямо «сын Беляев Афанасий Васильевич, жит. в д. Карлук». Удостоверение сельсовета10.03 №78."
+    },
+    {
+      "id": "v276-belyaev-vasiliy-petrov-death1922-second-copy",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1829, ск.146, акт31 — второй экземпляр смерти Василия",
+      "url": "https://ya.ru/archive/catalog/e489aefb-cc0b-4bf5-8e6c-22fdb4c8f0b4/146",
+      "note": "Тот же акт смерти; год рождения1857, смерть7 января1922 и сын Афанасий Васильевич подтверждены."
+    },
+    {
+      "id": "v276-parfentyev-osip-deceased1748",
+      "kind": "research",
+      "title": "РГАДА 350/2/1057, л.60об, №2348–2351 — умершие Парфентьевы",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1748-д-1057",
+      "note": "Куда. Осип Парфентьев; Андрей и Никита прямо записаны его детьми; Лазарь назван внуком, родитель Лазаря не назван. Все в разделе умерших. Не утверждать тождество с одноимёнными семьями других росписей. Опубликованная расшифровка; оригинал не проверен."
+    },
+    {
+      "id": "v276-parfenov-andrey-timofey-deceased1748",
+      "kind": "research",
+      "title": "РГАДА 350/2/1057, л.61, №2359–2361 — умершие Парфеновы",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1748-д-1057",
+      "note": "Андрей Парфеновых и его брат Тимофей, затем отдельно Пётр Парфеновых. Все в разделе умерших. Прямой связи Петра с Андреем/Тимофеем нет. Опубликованная расшифровка; оригинал не проверен."
+    },
+    {
+      "id": "v276-parfentyev-mikhail-osipov-family1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.129 — семья Михаила Осипова Парфентьева",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Михаил Осипов58, умер1762; жена Дарья Фомина90 (аномалия возраста); сын Иван38, дочь Анна50. Жена Ивана Василиса Васильева36, дочь Василия Сагина, дети Никифор16, Козма1. Возрастные аномалии сохранены; материнство детей по близости не утверждается. Иван Лазарев23 назван в разных местах племянником Назара и внуком Михаила, родство не строится. Опубликованная расшифровка; оригинал не проверен."
+    },
+    {
+      "id": "v276-parfentyev-nazar-osipov-family1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.129об — семья Назара Осипова Парфентьева",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Назар Осипов51, жена Устинья Анофриева50 (взята у Андрея Добрынина, отчество отца не согласовано), сын Гавриил15, дочери Прасковья30 за Ларионом Давыдовым, Анна25 за Петром Тарасовым, Авдотья16. Не Нестер из другого документа. Опубликованная расшифровка; оригинал не проверен."
+    },
+    {
+      "id": "v276-parfentyev-andrey-nikita-family1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.130 — семьи умерших Андрея и Никиты Парфентьевых",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "У умершего Андрея сыновья Василий35, Кондратий30, Никита21; их мать Прасковья Михайлова50 умерла1759, её дочь Агафья20 за Василием Шевниным. У Василия жена Матрена Васильева35, дети Алексей14, Иван13, Фекла11, Анна8, Федора4. У Кондратия жена Дарья Федорова30, дочь Маланья11. У умершего Никиты сын Евдоким33. Отчества умерших не названы, тождество с Осиповыми1748 не доказано. Опубликованная расшифровка; оригинал не проверен."
+    },
+    {
+      "id": "v276-gulyaev-timofey-svinina-marriage1896",
+      "kind": "archive",
+      "title": "ГАИО 50/9/724, ск.137, №21 — брак Тимофея Гуляева и Ольги Свининой",
+      "url": "https://ya.ru/archive/catalog/8dbb4861-6540-440d-a44d-807e4c55c85e/137",
+      "note": "Манзурка, 05.04.1896 ст.ст. =17.04 н.ст., Тимофей Миронов Гуляев21, Ольга Терентьева Свинина18 из Самодуровой, оба первый брак. Поручители Емелиан Павлов Алабугин, Николай Кученов, Стефан Суханов, Григорий Алабугин."
+    },
+    {
+      "id": "v276-gulyaev-karp-birth1913",
+      "kind": "archive",
+      "title": "ГАИО 50/9/797, ск.177, №75 — рождение Карпа Гуляева",
+      "url": "https://ya.ru/archive/catalog/9dcea2ad-e090-46cb-8be6-315bf68c3d08/177",
+      "note": "Манзурка, 11.10.1913 ст.ст. =24.10, крещён13.10. Тимофей Миронов Гуляев и Ольга Терентьева. Имя ребёнка из повреждённой записи1912 не устанавливается."
+    },
+    {
+      "id": "v276-gulyaev-timofey-birth1875",
+      "kind": "archive",
+      "title": "ГАИО 50/9/486, ск.126, муж.№28 — рождение Тимофея Гуляева",
+      "url": "https://ya.ru/archive/catalog/a1ebb125-e786-4c88-9762-cb82e5d6120c/126",
+      "note": "18.02.1875 ст.ст. =02.03 н.ст., крещён19.02. Родители Мирон Иванов Гуляев и Елена Афанасьева, восприемники Ефим Корнилов Кученов и Лукерия Афанасьева Кученова. Совпадает возраст21 на браке1896."
+    },
+    {
+      "id": "v276-gulyaev-miron-death1879",
+      "kind": "archive",
+      "title": "ГАИО 50/9/487, ск.506 — смерть Мирона Гуляева",
+      "url": "https://ya.ru/archive/catalog/8897f2ef-e766-4e30-b898-b2cfe803602a/506",
+      "note": "Сын Мирона Иванова Гуляева, умер02.09.1879 ст.ст. =14.09 н.ст., погребён04.09, возраст3 недели. Совпадает с рождением12.08.1879."
     }
   ]
 }
