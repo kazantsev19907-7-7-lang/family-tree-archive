@@ -25684,7 +25684,8 @@
         "v215-khlyzov-maria-birth1883",
         "v215-khlyzov-adrian-birth1887",
         "v215-khlyzov-nataliya-birth1902",
-        "v215-khlyzov-couple-1899"
+        "v215-khlyzov-couple-1899",
+        "v306-khlyzov-afanasiy-1904-petition-index"
       ],
       "researchGroup": "historical_Куда",
       "birth": "ок. 1854",
@@ -39356,7 +39357,10 @@
         "v189-nikonov-both-witness1912",
         "v189-nikonova-olga1888",
         "v221-nikonov-dionis-witness1906",
-        "v295-nikonov-mikhail-birth1897"
+        "v295-nikonov-mikhail-birth1897",
+        "v306-nikonov-dmitriy-birth1895",
+        "v306-nikonov-dmitriy-birth1895-copy",
+        "v306-nikonov-manzura-family-register-catalog"
       ],
       "facts": [
         {
@@ -39411,7 +39415,9 @@
         "manzura-nikonov-marriage-1894-411",
         "manzura-titova-candidate-1876-266",
         "v181-khogot-nikonov-nikolay-birth1904",
-        "v295-nikonov-mikhail-birth1897"
+        "v295-nikonov-mikhail-birth1897",
+        "v306-nikonov-dmitriy-birth1895",
+        "v306-nikonov-dmitriy-birth1895-copy"
       ]
     },
     {
@@ -39477,17 +39483,19 @@
     {
       "id": "nikonov-litvinovsky-dmitry-1894",
       "name": "Дмитрий Дионисович Никонов",
-      "birth": "ок. 1894",
-      "dateNote": "Старый стиль.",
+      "birth": "07.11.1895",
       "role": "Участник архивной семьи",
       "status": "documented",
       "branch": "unknown",
       "researchGroup": "historical_litvinovsky_nikonov_denis_archive",
-      "bio": "Отрок, сын Диониса Ивановича. Умер от дифтерита в 14 лет, похоронен 09.12.1908. Мать в записи не названа.",
+      "bio": "Родился26.10.1895 ст.ст., родители Дионисий Иванович и Наталия Максимовна, деревня Литвиновая. Умер07.12.1908 ст.ст. =20.12 н.ст., погребён09.12 ст.ст., возраст14 в записи приблизителен. Одноимённый восприемник Дмитрий Денисов Никонов в Хоготовской записи1908, возможное совпадение.",
       "evidence": [
-        "khogot-nikonov-1908-25"
+        "khogot-nikonov-1908-25",
+        "v306-nikonov-dmitriy-sponsor1908-candidate",
+        "v306-nikonov-dmitriy-birth1895",
+        "v306-nikonov-dmitriy-birth1895-copy"
       ],
-      "death": "07.12.1908"
+      "death": "20.12.1908"
     },
     {
       "id": "nikonov-litvinovsky-mikhail-1915",
@@ -55311,9 +55319,10 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_karluk_belyaeva_ekaterina1914",
-      "bio": "Вдова, умерла в 80 лет 24.03.1914 ст.ст., Карлук. Семейные связи не установлены.",
+      "bio": "Вдова, умерла в 80 лет 24.03.1914 ст.ст., Карлук. Семейные связи не установлены. Одноимённая Екатерина22 в браке1856 — сильный по возрасту кандидат, не доказано.",
       "evidence": [
-        "v268-belyaeva-ekaterina-stepanova-death1914"
+        "v268-belyaeva-ekaterina-stepanova-death1914",
+        "v306-belyaev-ekaterina-marriage1856"
       ],
       "death": "06.04.1914"
     },
@@ -57018,9 +57027,10 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_karluk_belyaev_georgiy_gavrilov1916",
-      "bio": "Умер внезапно в возрасте60 лет 11.12.1916 ст.ст., Карлук. Родство с известными Беляевыми не установлено.",
+      "bio": "Умер внезапно в возрасте60 лет 11.12.1916 ст.ст., Карлук. Родство с известными Беляевыми не установлено. Одноимённый Георгий родился21.03.1857, возраст согласуется с указанными60 в1916; возможное совпадение, не доказано.",
       "evidence": [
-        "v272-belyaev-georgiy-gavrilov-death1916"
+        "v272-belyaev-georgiy-gavrilov-death1916",
+        "v306-belyaev-georgiy-birth1857"
       ],
       "death": "24.12.1916"
     },
@@ -68505,6 +68515,222 @@
         "v305-dyadkin-varvara-birth1888"
       ],
       "birth": "17.12.1888"
+    },
+    {
+      "id": "v306-belyaev-gavriil-nikiforovich1855",
+      "name": "Гавриил Никифорович Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_belyaev_gavriil_akilina1855",
+      "bio": "Карлук, супруг Акилины Николаевны по акту смерти1855. Второй брак17.02.1856 ст.ст., невеста вдова Екатерина Степанова22. Одноимённый поручитель Гавриил в браке Лаврентия1849, родство не доказано.",
+      "evidence": [
+        "v306-belyaeva-akilina-death1855",
+        "v306-belyaev-ekaterina-marriage1856",
+        "v306-belyaev-georgiy-birth1857",
+        "v306-belyaev-vasiliy-birth1853",
+        "v306-belyaev-lavrentiy-matrena-marriage1849"
+      ]
+    },
+    {
+      "id": "v306-belyaeva-akilina-nikolaevna1855",
+      "name": "Акилина Николаевна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_belyaev_gavriil_akilina1855",
+      "bio": "Жена Гавриила Никифорова, умерла04.11.1855 ст.ст. в 23 года, девичья фамилия неизвестна.",
+      "evidence": [
+        "v306-belyaeva-akilina-death1855",
+        "v306-belyaev-vasiliy-birth1853"
+      ],
+      "death": "16.11.1855"
+    },
+    {
+      "id": "v306-kopylov-iliya-makarievich1909",
+      "name": "Илия Макариевич Копылов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylov_iliya_evdokia1909",
+      "bio": "20 лет, первый брак1909, Копыловское, отец Прокопия1917.",
+      "evidence": [
+        "v306-kopylov-iliya-evdokia-marriage1909",
+        "v306-kopylov-prokopiy-birth1917",
+        "v306-kopylov-alexander-birth1910",
+        "v306-kopylov-evdokia-birth1911"
+      ]
+    },
+    {
+      "id": "v306-kopylova-evdokia-innokentievna1909",
+      "name": "Евдокия Иннокентьевна Копылова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylov_iliya_evdokia1909",
+      "bio": "24, первый брак1909, мать Прокопия1917.",
+      "evidence": [
+        "v306-kopylov-iliya-evdokia-marriage1909",
+        "v306-kopylov-prokopiy-birth1917",
+        "v306-kopylov-alexander-birth1910",
+        "v306-kopylov-evdokia-birth1911"
+      ]
+    },
+    {
+      "id": "v306-kopylov-prokopiy-iliich1917",
+      "name": "Прокопий Ильич Копылов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylov_iliya_evdokia1909",
+      "bio": "Родился06.07.1917 ст.ст., сын Илии и Евдокии.",
+      "evidence": [
+        "v306-kopylov-prokopiy-birth1917"
+      ],
+      "birth": "19.07.1917"
+    },
+    {
+      "id": "v306-belyaeva-ekaterina-stepanovna1856",
+      "name": "Екатерина Степановна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_belyaev_gavriil_akilina1855",
+      "bio": "22, вдова Петра Попова, второй брак1856 с Гавриилом Беляевым. Девичья фамилия неизвестна. Возможное совпадение с Екатериной Стефановной, умершей1914, но тождество не доказано.",
+      "evidence": [
+        "v306-belyaev-ekaterina-marriage1856",
+        "v306-belyaev-georgiy-birth1857"
+      ]
+    },
+    {
+      "id": "v306-popov-petr-of-ust-kuda1856",
+      "name": "Пётр Попов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_belyaev_gavriil_akilina1855",
+      "bio": "Крестьянин Усть-Куды, первый супруг Екатерины, умер до17.02.1856.",
+      "evidence": [
+        "v306-belyaev-ekaterina-marriage1856"
+      ]
+    },
+    {
+      "id": "v306-kopylov-alexander-iliin1910",
+      "name": "Александр Ильич Копылов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylov_iliya_evdokia1909",
+      "bio": "Родился(лась) 21.02.1910 ст.ст., ребёнок Илии и Евдокии. Приписка умер19.05.1910 ст.ст. №20.",
+      "evidence": [
+        "v306-kopylov-alexander-birth1910"
+      ],
+      "birth": "06.03.1910",
+      "death": "01.06.1910"
+    },
+    {
+      "id": "v306-kopylov-evdokia-iliin1911",
+      "name": "Евдокия Ильинична Копылова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylov_iliya_evdokia1909",
+      "bio": "Родился(лась) 15.02.1911 ст.ст., ребёнок Илии и Евдокии. ",
+      "evidence": [
+        "v306-kopylov-evdokia-birth1911"
+      ],
+      "birth": "28.02.1911"
+    },
+    {
+      "id": "v306-belyaev-georgiy-gavrilovich1857",
+      "name": "Георгий Гавриилович Беляев",
+      "birth": "02.04.1857",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_belyaev_gavriil_akilina1855",
+      "bio": "Родился21.03.1857 ст.ст., сын Гавриила и Екатерины.",
+      "evidence": [
+        "v306-belyaev-georgiy-birth1857"
+      ]
+    },
+    {
+      "id": "v306-belyaev-vasiliy-gavrilovich1853",
+      "name": "Василий Гавриилович Беляев",
+      "birth": "13.04.1853",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_belyaev_gavriil_akilina1855",
+      "bio": "Родился01.04.1853 ст.ст., сын Гавриила и Акилины.",
+      "evidence": [
+        "v306-belyaev-vasiliy-birth1853"
+      ]
+    },
+    {
+      "id": "v306-parfenova-ustiniya-afanasievna1922",
+      "name": "Устиния Афанасьевна Парфёнова",
+      "birth": "ок. 1848",
+      "death": "27.11.1922",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_parfenova_ustiniya1922",
+      "bio": "Умерла27.11.1922 в Куде, возраст74, замужняя, занималась домашним хозяйством. Зарегистрировано30.11, заявил сын Василий. Другой человек, не Иустиния Афанасьева Хлызова, супруга Егора Ивановича.",
+      "evidence": [
+        "kuda-parfenova-ustinya-namesake-death-1922"
+      ]
+    },
+    {
+      "id": "v306-parfenov-vasiliy-son1922",
+      "name": "Василий Парфёнов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_parfenova_ustiniya1922",
+      "bio": "Сын Устинии Афанасьевны, заявивший о её смерти1922, Куда. Отчество и дата рождения не указаны, не отождествлён с другими Василиями.",
+      "evidence": [
+        "kuda-parfenova-ustinya-namesake-death-1922"
+      ]
+    },
+    {
+      "id": "v306-belyaev-lavrentiy-nikiforovich1849",
+      "name": "Лаврентий Никифорович Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_belyaev_lavrentiy1849",
+      "bio": "18 лет, жених1849, супруг Матроны. Поручители Трофим и Гавриил Беляевы, степень родства не указана.",
+      "evidence": [
+        "v306-belyaev-lavrentiy-matrena-marriage1849"
+      ]
+    },
+    {
+      "id": "v306-belyaeva-matrona-ignatievna-bushueva1849",
+      "name": "Матрона Игнатьевна Беляева (Бушуева)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_belyaev_lavrentiy1849",
+      "bio": "23 года, невеста1849, супруга Лаврентия.",
+      "evidence": [
+        "v306-belyaev-lavrentiy-matrena-marriage1849"
+      ]
     }
   ],
   "relationships": [
@@ -87890,7 +88116,9 @@
       "origin": "archive_record",
       "visualDash": false,
       "evidence": [
-        "khogot-nikonov-1908-25"
+        "khogot-nikonov-1908-25",
+        "v306-nikonov-dmitriy-birth1895",
+        "v306-nikonov-dmitriy-birth1895-copy"
       ]
     },
     {
@@ -111046,6 +111274,228 @@
       ],
       "label": "По первичной метрической записи.",
       "visualDash": false
+    },
+    {
+      "from": "v306-belyaev-gavriil-nikiforovich1855",
+      "to": "v306-belyaeva-akilina-nikolaevna1855",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v306-belyaeva-akilina-death1855"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v306-kopylov-iliya-makarievich1909",
+      "to": "v306-kopylova-evdokia-innokentievna1909",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v306-kopylov-iliya-evdokia-marriage1909"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v306-kopylov-iliya-makarievich1909",
+      "to": "v306-kopylov-prokopiy-iliich1917",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v306-kopylov-prokopiy-birth1917"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v306-kopylova-evdokia-innokentievna1909",
+      "to": "v306-kopylov-prokopiy-iliich1917",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v306-kopylov-prokopiy-birth1917"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v306-belyaev-gavriil-nikiforovich1855",
+      "to": "v306-belyaeva-ekaterina-stepanovna1856",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v306-belyaev-ekaterina-marriage1856"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v306-popov-petr-of-ust-kuda1856",
+      "to": "v306-belyaeva-ekaterina-stepanovna1856",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v306-belyaev-ekaterina-marriage1856"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v306-kopylov-iliya-makarievich1909",
+      "to": "v306-kopylov-alexander-iliin1910",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v306-kopylov-alexander-birth1910"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v306-kopylova-evdokia-innokentievna1909",
+      "to": "v306-kopylov-alexander-iliin1910",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v306-kopylov-alexander-birth1910"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v306-kopylov-iliya-makarievich1909",
+      "to": "v306-kopylov-evdokia-iliin1911",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v306-kopylov-evdokia-birth1911"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v306-kopylova-evdokia-innokentievna1909",
+      "to": "v306-kopylov-evdokia-iliin1911",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v306-kopylov-evdokia-birth1911"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "nikonova-litvinovsky-natalia-maksimovna",
+      "to": "nikonov-litvinovsky-dmitry-1894",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v306-nikonov-dmitriy-birth1895",
+        "v306-nikonov-dmitriy-birth1895-copy"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v306-belyaev-gavriil-nikiforovich1855",
+      "to": "v306-belyaev-georgiy-gavrilovich1857",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v306-belyaev-georgiy-birth1857"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v306-belyaeva-ekaterina-stepanovna1856",
+      "to": "v306-belyaev-georgiy-gavrilovich1857",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v306-belyaev-georgiy-birth1857"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v306-belyaev-gavriil-nikiforovich1855",
+      "to": "v306-belyaev-vasiliy-gavrilovich1853",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v306-belyaev-vasiliy-birth1853"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v306-belyaeva-akilina-nikolaevna1855",
+      "to": "v306-belyaev-vasiliy-gavrilovich1853",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v306-belyaev-vasiliy-birth1853"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v306-parfenova-ustiniya-afanasievna1922",
+      "to": "v306-parfenov-vasiliy-son1922",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "kuda-parfenova-ustinya-namesake-death-1922"
+      ],
+      "label": "По первичной гражданской записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v306-belyaev-lavrentiy-nikiforovich1849",
+      "to": "v306-belyaeva-matrona-ignatievna-bushueva1849",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v306-belyaev-lavrentiy-matrena-marriage1849"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -127265,6 +127715,104 @@
       "title": "ГАСО Р184/1/7 л.11–12 — список прихожан Старой Андреевки,09.04.1922",
       "url": "https://sar-archive.ru/doc/2025/s-uk.pdf#page=120",
       "note": "Официальный путеводитель: список прихожан Покровской церкви Старой Андреевки от09.04.1922, ГАСО Р184/1/7 л.11–12. Оцифрованная опись https://sar-archive.ru/gaso_dijit/rubr_32/R-184.1.pdf#page=4 точно указывает дело7, 25.03–07.07.1922, 21 лист. Изображения самих листов и имена не доступны; только архивный маршрут, не доказательство родства или рождения."
+    },
+    {
+      "id": "v306-belyaeva-akilina-death1855",
+      "kind": "archive",
+      "title": "ГАИО 50/3/764 ск.85 №78 — смерть Акилины Беляевой",
+      "url": "https://ya.ru/archive/catalog/52f51fb8-1789-4303-be6f-6f84cc2d3592/85",
+      "note": "04.11.1855 ст.ст. =16.11 н.ст., погребена07.11, 23 года, жена Гавриила Никифорова Беляева Акилина Николаева, Карлук. Девичья фамилия не названа, не объединять с Екатериной Стефановой."
+    },
+    {
+      "id": "v306-kopylov-iliya-evdokia-marriage1909",
+      "kind": "archive",
+      "title": "ГАИО 50/9/778А ск.63 №6 — брак Илии и Евдокии Копыловых",
+      "url": "https://ya.ru/archive/catalog/4b458300-fa9f-413f-b6dd-45684bccba4f/63",
+      "note": "11.01.1909 ст.ст. =24.01 н.ст., Копыловское, Илия Макариев Копылов20 и Евдокия Иннокентиева Копылова24, оба первый брак. Не доказано родство с основной ветвью."
+    },
+    {
+      "id": "v306-kopylov-prokopiy-birth1917",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1766 ск.28 №36 — рождение Прокопия Копылова",
+      "url": "https://ya.ru/archive/catalog/f89d9873-0581-4e69-a277-50dabc63dbe0/28",
+      "note": "06.07.1917 ст.ст. =19.07 н.ст., крещён08.07; родители Илия Макариев Копылов и Евдокия Иннокентиева. Год1917, не1918."
+    },
+    {
+      "id": "v306-nikonov-dmitriy-sponsor1908-candidate",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1146 ск.9 — Дмитрий Денисов Никонов восприемник1908",
+      "url": "https://ya.ru/archive/catalog/f8844f97-0abe-4587-9c71-1813ec0e7d48/9",
+      "note": "Хоготовская церковь1908, у Матфея Алексеевича Першина восприемник «Крестьянинъ Манзурской волости и села Дмитрій Денисовъ Никоновъ». Возможный Дмитрий Дионисович, умерший в14 лет в1908, но возраст и тождество не устанавливаются этим актом."
+    },
+    {
+      "id": "v306-belyaev-ekaterina-marriage1856",
+      "kind": "archive",
+      "title": "ГАИО 50/3/768 ск.759 №23 — второй брак Гавриила Беляева",
+      "url": "https://ya.ru/archive/catalog/370a9fe5-d040-4a01-9e91-2fb8b593df6b/759",
+      "note": "17.02.1856 ст.ст. =29.02 н.ст., Гавриил Никифоров Беляев29 и Екатерина Степанова (Стефанова)22, вдова умершего крестьянина Усть-Куды Петра Попова, оба вторым браком. Не присваивается тождество с Екатериной из акта смерти1914 без подтверждения."
+    },
+    {
+      "id": "v306-kopylov-alexander-birth1910",
+      "kind": "archive",
+      "title": "ГАИО 50/9/778А ск.123 №14 — рождение Александр",
+      "url": "https://ya.ru/archive/catalog/4b458300-fa9f-413f-b6dd-45684bccba4f/123",
+      "note": "21.02.1910 ст.ст. =06.03.1910 н.ст., крещён(а)23.02. Родители Илия Макариев Копылов и Евдокия Иннокентиева. Приписка умер19.05.1910 ст.ст. №20."
+    },
+    {
+      "id": "v306-kopylov-evdokia-birth1911",
+      "kind": "archive",
+      "title": "ГАИО 50/9/787 ск.140 №5 — рождение Евдокия",
+      "url": "https://ya.ru/archive/catalog/f8760531-2a32-4aee-8783-bdec7e09e059/140",
+      "note": "15.02.1911 ст.ст. =28.02.1911 н.ст., крещён(а)17.02. Родители Илия Макариев Копылов и Евдокия Иннокентиева. "
+    },
+    {
+      "id": "v306-nikonov-dmitriy-birth1895",
+      "kind": "archive",
+      "title": "ГАИО 50/9/239 ск.71 №74 — рождение Дмитрия Никонова",
+      "url": "https://ya.ru/archive/catalog/2a48c684-2d58-4219-8228-f6062763309a/71",
+      "note": "26.10.1895 ст.ст. =07.11 н.ст., крещён27.10. Родители Дионисий Иванов Никонов и Наталия Максимовна, деревня Литвиновая. Восприемники Капитон Лаврентиев Глызин и Акилина Михаилова Зуева."
+    },
+    {
+      "id": "v306-nikonov-dmitriy-birth1895-copy",
+      "kind": "archive",
+      "title": "ГАИО 50/9/724 ск.36 №74 — второй экземпляр рождения Дмитрия",
+      "url": "https://ya.ru/archive/catalog/8dbb4861-6540-440d-a44d-807e4c55c85e/36",
+      "note": "Тот же акт рождения26.10.1895, не отдельное событие."
+    },
+    {
+      "id": "v306-nikonov-manzura-family-register-catalog",
+      "kind": "research",
+      "title": "ГАИО 145/3/167 · посемейный список Манзурской волости",
+      "url": "https://www.pribaikal.ru/fileadmin/Documents/Units/Rodoslovie/k-istokam-rodstva-1.pdf#page=4",
+      "note": "Архивный маршрут подтвержден цитатой л87об–88 в опубликованном тексте. Сам посемейный список не прочитан; родство или состав семьи Никоновых не установлены."
+    },
+    {
+      "id": "v306-khlyzov-afanasiy-1904-petition-index",
+      "kind": "research",
+      "title": "ГАИО 217/1/56 · прошение Афанасия Семёновича Хлызова,21.11.1904–09.01.1905",
+      "url": "https://xn--80afqy.xn--p1ai/resources/funds/%D0%A4.%20217/%D1%84%D0%BE%D0%BD%D0%B4%20217%20%D0%BE%D0%BF%D0%B8%D1%81%D1%8C%201.pdf",
+      "note": "Опись фонда217 называет крестьянина Кудинского Афанасия Семёновича Хлызова и просьбу восстановить право пользования телятником. Акт не прочитан, исход неизвестен. Возможное совпадение с двором2451903, не доказанное тождество."
+    },
+    {
+      "id": "v306-belyaev-georgiy-birth1857",
+      "kind": "archive",
+      "title": "ГАИО 50/3/790 ск.12 №21 — рождение Георгий",
+      "url": "https://ya.ru/archive/catalog/32a0caee-dc38-4608-a10e-a27c5965d28f/12",
+      "note": "21.03.1857 ст.ст. =02.04.1857 н.ст., крещён24.03. Родители Гавриил Никифоров Беляев и Екатерина Степанова, Карлук. Возможное совпадение с Георгием Гаврииловичем, умершим1916 в60 лет, не доказано."
+    },
+    {
+      "id": "v306-belyaev-vasiliy-birth1853",
+      "kind": "archive",
+      "title": "ГАИО 50/3/735 ск.508 №24 — рождение Василий",
+      "url": "https://ya.ru/archive/catalog/72e600c9-bc0b-48dd-a52d-84cd98f74465/508",
+      "note": "01.04.1853 ст.ст. =13.04.1853 н.ст., крещён03.04. Родители Гавриил Никифоров Беляев и Акилина Николаева, Карлук."
+    },
+    {
+      "id": "v306-belyaev-lavrentiy-matrena-marriage1849",
+      "kind": "archive",
+      "title": "ГАИО 50/3/682 ск.76 №6 — брак Лаврентия Беляева",
+      "url": "https://ya.ru/archive/catalog/cf2bccdb-5091-44a8-a9f1-fe3b315738a6/76",
+      "note": "1849, Лаврентий Никифоров Беляев18 и Матрона Игнатьева Бушуева23. Поручители Трофим и Гавриил Беляевы; точный день требует сверки, родство поручителей не доказано."
     }
   ]
 }
