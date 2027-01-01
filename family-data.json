@@ -50231,9 +50231,20 @@
       "bio": "33 года по опубликованной расшифровке ревизии Манзурской слободы 1762–1764. Женат на Устинье Сергеевой. Пять детей названы его детьми; мать этих детей прямо не указана. Оригинал пока не проверен.",
       "evidence": [
         "v255-manzurka-zuev-revision1762-transcript",
-        "v255-rgada-350-2-1-1059-index"
+        "v255-rgada-350-2-1-1059-index",
+        "v256-zueva-anna-vasilievna-birth1773"
       ],
-      "birth": "ок. 1729–1731"
+      "birth": "ок. 1729–1731",
+      "facts": [
+        {
+          "label": "Кандидат в метрической записи 1773",
+          "value": "В Манзурке 1773 у Василия Зуева родилась Анна; восприемница — девица Ульяния, дочь Ивана Зуева. Имена и возраст согласуются с ревизией 1762, но тождество конкретных людей и родство Василия с Иваном не установлены.",
+          "evidence": [
+            "v256-zueva-anna-vasilievna-birth1773",
+            "v255-manzurka-zuev-revision1762-transcript"
+          ]
+        }
+      ]
     },
     {
       "id": "v255-zueva-ustinia-sergeevna-cherkashenina1762",
@@ -50289,9 +50300,20 @@
       "bio": "Ребёнок Ивана Дмитриевича Зуева, 9 лет по опубликованной расшифровке ревизии Манзурской слободы 1762–1764. Мать прямо не указана. Оригинал не проверен.",
       "evidence": [
         "v255-manzurka-zuev-revision1762-transcript",
-        "v255-rgada-350-2-1-1059-index"
+        "v255-rgada-350-2-1-1059-index",
+        "v256-zueva-anna-vasilievna-birth1773"
       ],
-      "birth": "ок. 1753–1755"
+      "birth": "ок. 1753–1755",
+      "facts": [
+        {
+          "label": "Кандидат в метрической записи 1773",
+          "value": "В Манзурке 1773 у Василия Зуева родилась Анна; восприемница — девица Ульяния, дочь Ивана Зуева. Имена и возраст согласуются с ревизией 1762, но тождество конкретных людей и родство Василия с Иваном не установлены.",
+          "evidence": [
+            "v256-zueva-anna-vasilievna-birth1773",
+            "v255-manzurka-zuev-revision1762-transcript"
+          ]
+        }
+      ]
     },
     {
       "id": "v255-zuev-ivan-dmitrievich-grigoriy1762",
@@ -50317,9 +50339,20 @@
       "bio": "Ребёнок Ивана Дмитриевича Зуева, 5 лет по опубликованной расшифровке ревизии Манзурской слободы 1762–1764. Мать прямо не указана. Оригинал не проверен.",
       "evidence": [
         "v255-manzurka-zuev-revision1762-transcript",
-        "v255-rgada-350-2-1-1059-index"
+        "v255-rgada-350-2-1-1059-index",
+        "v256-zueva-anna-vasilievna-birth1773"
       ],
-      "birth": "ок. 1757–1759"
+      "birth": "ок. 1757–1759",
+      "facts": [
+        {
+          "label": "Кандидат в метрической записи 1773",
+          "value": "В Манзурке 1773 у Василия Зуева родилась Анна; восприемница — девица Ульяния, дочь Ивана Зуева. Имена и возраст согласуются с ревизией 1762, но тождество конкретных людей и родство Василия с Иваном не установлены.",
+          "evidence": [
+            "v256-zueva-anna-vasilievna-birth1773",
+            "v255-manzurka-zuev-revision1762-transcript"
+          ]
+        }
+      ]
     },
     {
       "id": "v255-zuev-ivan-dmitrievich-darya1762",
@@ -50378,6 +50411,394 @@
       ],
       "aliases": [
         "Васька Баянов"
+      ]
+    },
+    {
+      "id": "v256-zuev-vasiliy-father-anna1773",
+      "name": "Василий Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_vasiliy_anna1773",
+      "bio": "Отец Анны по метрической записи 1773, Манзурка. Отчество не указано. Возможное совпадение с Василием, сыном Ивана из ревизии 1762, но не установлено.",
+      "evidence": [
+        "v256-zueva-anna-vasilievna-birth1773"
+      ]
+    },
+    {
+      "id": "v256-zueva-anna-vasilievna1773",
+      "name": "Анна Васильевна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_vasiliy_anna1773",
+      "bio": "Дочь Василия Зуева, родилась 9 декабря 1773 ст. ст. Восприемники Захар Зуев и Ульяния, дочь Ивана Зуева; родство с ними не установлено.",
+      "evidence": [
+        "v256-zueva-anna-vasilievna-birth1773"
+      ],
+      "birth": "20.12.1773",
+      "dateNote": "Рождение 09.12.1773 ст. ст. = 20.12 н. ст."
+    },
+    {
+      "id": "v256-zuev-ivan-father-ulyaniya1773",
+      "name": "Иван Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_ivan_ulyaniya1773",
+      "bio": "Крестьянин, отец Ульянии по записи о крещении Анны 1773. Отчество не указано; возможное совпадение с Иваном Дмитриевичем из ревизии 1762 не установлено.",
+      "evidence": [
+        "v256-zueva-anna-vasilievna-birth1773"
+      ]
+    },
+    {
+      "id": "v256-zueva-ulyaniya-ivanovna1773",
+      "name": "Ульяния Ивановна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_ivan_ulyaniya1773",
+      "bio": "Девица, дочь крестьянина Ивана Зуева, восприемница Анны Васильевой в 1773. Вероятно, Ульяна, дочь Ивана Дмитриева из ревизии 1762; тождество не установлено.",
+      "evidence": [
+        "v256-zueva-anna-vasilievna-birth1773"
+      ]
+    },
+    {
+      "id": "v256-zuev-matfey-ivanovich-father-sergey1832",
+      "name": "Матфей Иванович Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_matfey_ivanov_sergey1832",
+      "bio": "Назван отцом Сергея Матфеева Зуева и восприемником его дочери Агапии в метрике 1832. Возможное совпадение с Матфеем, умершим в 1842 в возрасте 74 лет; точная дата смерти не установлена для этой карточки.",
+      "evidence": [
+        "v256-zueva-agapiya-sergeevna-birth1832",
+        "v256-zuev-matfey-ivanov-death1842-candidate",
+        "v256-zuev-matfey-ivanov-death1842-copy"
+      ]
+    },
+    {
+      "id": "v256-zuev-sergey-matfeevich1832",
+      "name": "Сергей Матфеевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_matfey_ivanov_sergey1832",
+      "bio": "Сын Матфея Ивановича Зуева; отец Агапии по метрической записи 1832. Супруга — Агапия Семеновна.",
+      "evidence": [
+        "v256-zueva-agapiya-sergeevna-birth1832"
+      ]
+    },
+    {
+      "id": "v256-zueva-agapiya-semenovna1832",
+      "name": "Агапия Семёновна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_matfey_ivanov_sergey1832",
+      "bio": "Мать Агапии по оригинальной записи 1832, супруга Сергея Матфеевича. Девичья фамилия неизвестна.",
+      "evidence": [
+        "v256-zueva-agapiya-sergeevna-birth1832"
+      ]
+    },
+    {
+      "id": "v256-zueva-agapiya-sergeevna1832",
+      "name": "Агапия Сергеевна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_matfey_ivanov_sergey1832",
+      "bio": "Дочь Сергея Матфеевича и Агапии Семёновны; крёстным назван дед по отцу Матфей Иванович.",
+      "evidence": [
+        "v256-zueva-agapiya-sergeevna-birth1832"
+      ],
+      "birth": "17.02.1832",
+      "dateNote": "Рождение 05.02.1832 ст. ст. = 17.02 н. ст.; крещение 07.02 ст. ст. = 19.02 н. ст."
+    },
+    {
+      "id": "v256-kozongov-alexey-danilovich1762",
+      "name": "Алексей Данилович Козонков",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexey_danilov_revision1762",
+      "bio": "39 лет в опубликованной расшифровке ревизии 1762, Хомутово. Супруга Лукерья Иванова; перечислены шесть детей. Возможно, десятский 1763, но тождество не установлено. Имя дочери Аксиньи и сведения о браке расходятся с встречной записью из Куды.",
+      "evidence": [
+        "v256-khomutovo-kozongov-alexey-danilov-revision1762",
+        "v256-khomutovo-officers-1763-transcript"
+      ]
+    },
+    {
+      "id": "v256-kozongova-lukerya-ivanovna-usova1762",
+      "name": "Лукерья Ивановна Козонкова (Усова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexey_danilov_revision1762",
+      "bio": "40 лет в расшифровке л.192, дочь Ивана Усова из Талкинской деревни, жена Алексея. Материнство перечисленных детей прямо не указано.",
+      "evidence": [
+        "v256-khomutovo-kozongov-alexey-danilov-revision1762"
+      ]
+    },
+    {
+      "id": "v256-usov-ivan-father-lukerya1762",
+      "name": "Иван Усов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexey_danilov_revision1762",
+      "bio": "Житель Талкинской деревни, отец Лукерьи Ивановой по расшифровке ревизии.",
+      "evidence": [
+        "v256-khomutovo-kozongov-alexey-danilov-revision1762"
+      ]
+    },
+    {
+      "id": "v256-kozongov-alexey-danilovich-ivan1762",
+      "name": "Иван Алексеевич Козонков",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexey_danilov_revision1762",
+      "bio": "Ребёнок Алексея Данилова Козонкова, 17 лет по расшифровке 1762. Мать прямо не указана. ",
+      "evidence": [
+        "v256-khomutovo-kozongov-alexey-danilov-revision1762"
+      ]
+    },
+    {
+      "id": "v256-kozongov-alexey-danilovich-taras1762",
+      "name": "Тарас Алексеевич Козонков",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexey_danilov_revision1762",
+      "bio": "Ребёнок Алексея Данилова Козонкова, 13 лет по расшифровке 1762. Мать прямо не указана. ",
+      "evidence": [
+        "v256-khomutovo-kozongov-alexey-danilov-revision1762"
+      ]
+    },
+    {
+      "id": "v256-kozongov-alexey-danilovich-ulyan1762",
+      "name": "Ульян Алексеевич Козонков",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexey_danilov_revision1762",
+      "bio": "Ребёнок Алексея Данилова Козонкова, 10 лет по расшифровке 1762. Мать прямо не указана. Возможно, тот же Ульян, умерший в 1832, но возраст расходится; тождество не доказано.",
+      "evidence": [
+        "v256-khomutovo-kozongov-alexey-danilov-revision1762",
+        "koz-ulyan-1762-transcript"
+      ]
+    },
+    {
+      "id": "v256-kozongov-alexey-danilovich-aksinya1762",
+      "name": "Аксинья Алексеевна Парфёнова (Козонкова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexey_danilov_revision1762",
+      "bio": "Ребёнок Алексея Данилова Козонкова, 20 лет по расшифровке 1762. Мать прямо не указана. По л.192 вышла замуж за Алексея Парфенова из Куды. В л.137 супругой Алексея названа Афимья Алексеева 22 лет; тождество не установлено.",
+      "evidence": [
+        "v256-khomutovo-kozongov-alexey-danilov-revision1762"
+      ]
+    },
+    {
+      "id": "v256-kozongov-alexey-danilovich-elena1762",
+      "name": "Елена Алексеевна Козонкова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexey_danilov_revision1762",
+      "bio": "Ребёнок Алексея Данилова Козонкова, 16 лет по расшифровке 1762. Мать прямо не указана. ",
+      "evidence": [
+        "v256-khomutovo-kozongov-alexey-danilov-revision1762"
+      ]
+    },
+    {
+      "id": "v256-kozongov-alexey-danilovich-matrona1762",
+      "name": "Матрона Алексеевна Козонкова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexey_danilov_revision1762",
+      "bio": "Ребёнок Алексея Данилова Козонкова, 4 лет по расшифровке 1762. Мать прямо не указана. ",
+      "evidence": [
+        "v256-khomutovo-kozongov-alexey-danilov-revision1762"
+      ]
+    },
+    {
+      "id": "v256-parfenov-alexey-husband-aksinya1762",
+      "name": "Алексей Парфёнов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexey_danilov_revision1762",
+      "bio": "Житель Куды, назван мужем Аксиньи Алексеевой Козонковой в л.192. Возможно совпадение с Алексеем Петровичем из л.137, но имя и возраст супруги там иные; карточки раздельны.",
+      "evidence": [
+        "v256-khomutovo-kozongov-alexey-danilov-revision1762",
+        "v256-kuda-parfenov-petr-family-revision1762"
+      ]
+    },
+    {
+      "id": "v256-parfenov-petr-deceased1762",
+      "name": "Пётр Парфёнов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfenov_petr_kuda_revision1762",
+      "bio": "Назван умершим, отец Алексея, Петра и Ивана по л.137 расшифровки ревизии 1762. Год смерти и отчество не указаны.",
+      "evidence": [
+        "v256-kuda-parfenov-petr-family-revision1762"
+      ]
+    },
+    {
+      "id": "v256-parfenov-alexey-petrovich1762",
+      "name": "Алексей Петрович Парфёнов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfenov_petr_kuda_revision1762",
+      "bio": "20 лет по л.137, сын Петра, жена Афимья Алексеева, сын Киприян. Встречная запись л.192 называет женой Алексея Аксинью; совпадение вероятно, имя и возраст конфликтуют.",
+      "evidence": [
+        "v256-kuda-parfenov-petr-family-revision1762",
+        "v256-khomutovo-kozongov-alexey-danilov-revision1762"
+      ]
+    },
+    {
+      "id": "v256-parfenov-petr-petrovich1762",
+      "name": "Пётр Петрович Парфёнов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfenov_petr_kuda_revision1762",
+      "bio": "20 лет, сын умершего Петра по л.137. Брат Алексея и Ивана.",
+      "evidence": [
+        "v256-kuda-parfenov-petr-family-revision1762"
+      ]
+    },
+    {
+      "id": "v256-parfenov-ivan-petrovich1762",
+      "name": "Иван Петрович Парфёнов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfenov_petr_kuda_revision1762",
+      "bio": "16 лет, сын умершего Петра по л.137.",
+      "evidence": [
+        "v256-kuda-parfenov-petr-family-revision1762"
+      ]
+    },
+    {
+      "id": "v256-parfenova-afimya-alekseevna-kozongova1762",
+      "name": "Афимья Алексеевна Парфёнова (Козонкова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfenov_petr_kuda_revision1762",
+      "bio": "22 года, жена Алексея Петрова Парфёнова, дочь Алексея Козонкова, крестьянина Хомутово. В л.192 Аксинья20 названа женой Алексея Парфенова; тождество не установлено. Материнство Киприяна прямо не указано.",
+      "evidence": [
+        "v256-kuda-parfenov-petr-family-revision1762",
+        "v256-khomutovo-kozongov-alexey-danilov-revision1762"
+      ]
+    },
+    {
+      "id": "v256-kozongov-alexey-father-afimya1762",
+      "name": "Алексей Козонков",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfenov_petr_kuda_revision1762",
+      "bio": "Крестьянин Хомутово, отец Афимьи из л.137. Возможное совпадение с Алексеем Даниловичем из л.192, но имя и возраст дочери расходятся; отдельная запись.",
+      "evidence": [
+        "v256-kuda-parfenov-petr-family-revision1762",
+        "v256-khomutovo-kozongov-alexey-danilov-revision1762"
+      ]
+    },
+    {
+      "id": "v256-parfenov-kipriyan-alekseevich1762",
+      "name": "Киприян Алексеевич Парфёнов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_parfenov_petr_kuda_revision1762",
+      "bio": "Сын Алексея, один месяц по расшифровке 1762, Куда. Мать прямо не названа.",
+      "evidence": [
+        "v256-kuda-parfenov-petr-family-revision1762"
+      ]
+    },
+    {
+      "id": "v256-kozongov-fedor-petrovich1762",
+      "name": "Фёдор Петрович Козонков",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_stepan_latysheva1762",
+      "bio": "В расшифровке записан 64 года, умер 1749. Сын Степан. Возраст в записи умершего не преобразуется в точную дату рождения. В более ранней расшифровке 1748 фигурирует одноимённая семья.",
+      "evidence": [
+        "v256-khomutovo-kozongov-stepan-latysheva-revision1762",
+        "v256-khomutovo-kozongov-brothers-revision1748"
+      ],
+      "death": "1749"
+    },
+    {
+      "id": "v256-kozongov-stepan-fedorovich1762",
+      "name": "Степан Фёдорович Козонков",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_stepan_latysheva1762",
+      "bio": "Сын Фёдора, записан 23 года, умер 1761. Жена Анна Ульянова, дочь Ульяна Латышева. В более ранней расшифровке 1748 Степан записан рекрутом 1747. Далее перечисленные дети в л.192 неоднозначны по родителю.",
+      "evidence": [
+        "v256-khomutovo-kozongov-stepan-latysheva-revision1762",
+        "v256-khomutovo-kozongov-brothers-revision1748",
+        "v256-khomutovo-latyshevy-anna-revision1762"
+      ],
+      "death": "1761"
+    },
+    {
+      "id": "v256-kozongova-anna-ulyanovna-latysheva1762",
+      "name": "Анна Ульяновна Козонкова (Латышева)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_stepan_latysheva1762",
+      "bio": "Жена Степана Фёдорова Козонкова; дочь Ульяна Латышева из Хомутово. В л.192 40 лет, в встречной записи л.169 30 лет. Оба возраста сохранены без выбора точной даты рождения.",
+      "evidence": [
+        "v256-khomutovo-kozongov-stepan-latysheva-revision1762",
+        "v256-khomutovo-latyshevy-anna-revision1762"
+      ]
+    },
+    {
+      "id": "v256-latyshev-ulyan-father-anna1762",
+      "name": "Ульян Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_stepan_latysheva1762",
+      "bio": "Отец Анны Ульяновой в опубликованной расшифровке ревизии. Одноимённый десятский Хомутовской трети назван в 1763; тождество не доказано.",
+      "evidence": [
+        "v256-khomutovo-kozongov-stepan-latysheva-revision1762",
+        "v256-khomutovo-officers-1763-transcript"
       ]
     }
   ],
@@ -78388,6 +78809,321 @@
       ],
       "label": "Родство прямо названо в оригинале",
       "visualDash": false
+    },
+    {
+      "from": "v256-zuev-vasiliy-father-anna1773",
+      "to": "v256-zueva-anna-vasilievna1773",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v256-zueva-anna-vasilievna-birth1773"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v256-zuev-ivan-father-ulyaniya1773",
+      "to": "v256-zueva-ulyaniya-ivanovna1773",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v256-zueva-anna-vasilievna-birth1773"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v256-zuev-matfey-ivanovich-father-sergey1832",
+      "to": "v256-zuev-sergey-matfeevich1832",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v256-zueva-agapiya-sergeevna-birth1832"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v256-zuev-sergey-matfeevich1832",
+      "to": "v256-zueva-agapiya-sergeevna1832",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v256-zueva-agapiya-sergeevna-birth1832"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v256-zueva-agapiya-semenovna1832",
+      "to": "v256-zueva-agapiya-sergeevna1832",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v256-zueva-agapiya-sergeevna-birth1832"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v256-zuev-sergey-matfeevich1832",
+      "to": "v256-zueva-agapiya-semenovna1832",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v256-zueva-agapiya-sergeevna-birth1832"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v256-kozongov-alexey-danilovich1762",
+      "to": "v256-kozongova-lukerya-ivanovna-usova1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v256-khomutovo-kozongov-alexey-danilov-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v256-usov-ivan-father-lukerya1762",
+      "to": "v256-kozongova-lukerya-ivanovna-usova1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v256-khomutovo-kozongov-alexey-danilov-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v256-kozongov-alexey-danilovich1762",
+      "to": "v256-kozongov-alexey-danilovich-ivan1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v256-khomutovo-kozongov-alexey-danilov-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v256-kozongov-alexey-danilovich1762",
+      "to": "v256-kozongov-alexey-danilovich-taras1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v256-khomutovo-kozongov-alexey-danilov-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v256-kozongov-alexey-danilovich1762",
+      "to": "v256-kozongov-alexey-danilovich-ulyan1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v256-khomutovo-kozongov-alexey-danilov-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v256-kozongov-alexey-danilovich1762",
+      "to": "v256-kozongov-alexey-danilovich-aksinya1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v256-khomutovo-kozongov-alexey-danilov-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v256-kozongov-alexey-danilovich1762",
+      "to": "v256-kozongov-alexey-danilovich-elena1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v256-khomutovo-kozongov-alexey-danilov-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v256-kozongov-alexey-danilovich1762",
+      "to": "v256-kozongov-alexey-danilovich-matrona1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v256-khomutovo-kozongov-alexey-danilov-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v256-parfenov-alexey-husband-aksinya1762",
+      "to": "v256-kozongov-alexey-danilovich-aksinya1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v256-khomutovo-kozongov-alexey-danilov-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v256-parfenov-petr-deceased1762",
+      "to": "v256-parfenov-alexey-petrovich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v256-kuda-parfenov-petr-family-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v256-parfenov-petr-deceased1762",
+      "to": "v256-parfenov-petr-petrovich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v256-kuda-parfenov-petr-family-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v256-parfenov-petr-deceased1762",
+      "to": "v256-parfenov-ivan-petrovich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v256-kuda-parfenov-petr-family-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v256-parfenov-alexey-petrovich1762",
+      "to": "v256-parfenova-afimya-alekseevna-kozongova1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v256-kuda-parfenov-petr-family-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v256-kozongov-alexey-father-afimya1762",
+      "to": "v256-parfenova-afimya-alekseevna-kozongova1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v256-kuda-parfenov-petr-family-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v256-parfenov-alexey-petrovich1762",
+      "to": "v256-parfenov-kipriyan-alekseevich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v256-kuda-parfenov-petr-family-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v256-kozongov-fedor-petrovich1762",
+      "to": "v256-kozongov-stepan-fedorovich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v256-khomutovo-kozongov-stepan-latysheva-revision1762",
+        "v256-khomutovo-kozongov-brothers-revision1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v256-kozongov-stepan-fedorovich1762",
+      "to": "v256-kozongova-anna-ulyanovna-latysheva1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v256-khomutovo-kozongov-stepan-latysheva-revision1762",
+        "v256-khomutovo-latyshevy-anna-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v256-latyshev-ulyan-father-anna1762",
+      "to": "v256-kozongova-anna-ulyanovna-latysheva1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v256-khomutovo-kozongov-stepan-latysheva-revision1762",
+        "v256-khomutovo-latyshevy-anna-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -91247,6 +91983,76 @@
       "title": "Материалы для истории города Иркутска XVII и XVIII столетий (1883), с.3 (PDF 9) — Василий Баянов, 1684",
       "url": "https://www.coloniam.ru/library/ist/irkutsk/irkutsk_materialy_dlya_istorii_goroda_xvii_i_xviii_stoletiy.pdf#page=9",
       "note": "Печатное историческое издание архивных материалов: в Кудинской слободе указан целовальник Васька Баянов, у которого было 720 пудов с полупудом ржи в составе хлебных запасов. Это историческое упоминание 1684, не доказательство родства с поздними Баяновыми."
+    },
+    {
+      "id": "v256-zueva-anna-vasilievna-birth1773",
+      "kind": "archive",
+      "title": "ГАИО 50/7/14, скан 104, №39 — Анна Васильева Зуева, 1773",
+      "url": "https://ya.ru/archive/catalog/e8ee4c94-234c-473c-9f33-ee2ccae9155f/104",
+      "note": "Манзурка, 09.12.1773 ст. ст. = 20.12 н. ст. У Василия Зуева дочь Анна; восприемники Захар Зуев и девица Ульяния, дочь крестьянина Ивана Зуева. Родство Василия с Иваном не названо. Возраст и имена согласуются с ревизией 1762, но тождество не устанавливается."
+    },
+    {
+      "id": "v256-zueva-agapiya-sergeevna-birth1832",
+      "kind": "archive",
+      "title": "ГАИО 50/3/413, скан 591 — Агапия Сергеева Зуева, 1832",
+      "url": "https://ya.ru/archive/catalog/024535f1-33eb-4ffe-9614-523b91c7d795/591",
+      "note": "05.02.1832 ст. ст. = 17.02 н. ст., крещение 07.02 ст. ст. Родители Сергей Матфеев Зуев и Агапия Семенова. Восприемником буквально назван отец Сергея Матфей Иванов Зуев; восприемница Евдокия Федорова, дочь Федора Спиридонова Полоскова. Год по ск589, месяц по ск590."
+    },
+    {
+      "id": "v256-zuev-matfey-ivanov-death1842-candidate",
+      "kind": "archive",
+      "title": "ГАИО 50/3/608, скан 516 — смерть Матфея Иванова Зуева, 1842 (кандидат)",
+      "url": "https://ya.ru/archive/catalog/fd7d1ec9-ab62-4422-bbd8-21bfa55f5db0/516",
+      "note": "Полосковская деревня, 02.06.1842 ст. ст. = 14.06 н. ст., погребение 05.06 ст. ст.; умер Матфей Иванов Зуев, 74 года (около 1768). Совпадают полное имя и регион с Матфеем, отцом Сергея из записи 1832, но тождество не установлено."
+    },
+    {
+      "id": "v256-zuev-matfey-ivanov-death1842-copy",
+      "kind": "archive",
+      "title": "ГАИО 50/9/3, скан 101 — копия записи смерти Матфея Иванова Зуева, 1842",
+      "url": "https://ya.ru/archive/catalog/814fdab6-3ca0-4264-81d4-d2451d122053/101",
+      "note": "Дублирующий экземпляр записи смерти 02.06.1842 ст. ст.; подтверждает смерть лица с указанным именем, возраст и место. Не доказывает тождество с Матфеем 1832."
+    },
+    {
+      "id": "v256-khomutovo-kozongov-alexey-danilov-revision1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.192 — семья Алексея Данилова Козонькова (расшифровка 1762)",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Хомутово. Алексей Данилов 39, жена Лукерья Иванова 40, дочь Ивана Усова из Талкинской деревни. Сыновья Иван17, Тарас13, Ульян10; дочери Аксинья20 (вышла за Алексея Парфенова в Куду), Елена16, Матрона4. Материнство Лукерьи прямо не указано. Брат Алексея назван Осипом Денисовым, отчества различаются; отдельная связь с другими Денисовыми пока не добавлена. Оригинальный скан не проверен."
+    },
+    {
+      "id": "v256-kuda-parfenov-petr-family-revision1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.137 — семья умершего Петра Парфенова (расшифровка 1762)",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Куда: умершего Петра Парфенова сыновья Алексей20, Пётр20, Иван16. У Алексея жена Афимья Алексеева22, дочь Алексея Козонкова из Хомутово, сын Киприян 1 месяц. Супруга названа иначе, чем дочь Алексея в л.192 (Аксинья20), тождество не устанавливается. Оригинал не проверен."
+    },
+    {
+      "id": "v256-khomutovo-kozongov-stepan-latysheva-revision1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.192 — Степан Фёдоров Козоньков и Анна Ульянова (расшифровка 1762)",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Фёдор Петров Козоньков, записан 64 года, умер 1749; сын Степан, записан 23 года, умер 1761. У Степана жена Анна Ульянова40, дочь Ульяна Латышева из Хомутово. Далее в тексте перечисляются дети Иван15, Илья10, Дмитрий7, Иван20, Марья20, Маланья30, но неясна привязка всех к конкретному родителю; в структуру не перенесены. Оригинал не проверен."
+    },
+    {
+      "id": "v256-khomutovo-officers-1763-transcript",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.299 — десятские Хомутовской трети 30.11.1763 (расшифровка)",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "В документе от 30 ноября 1763 названы десятские Хомутовской трети Ульян Латышев и Алексей Козонков. Совпадающие имена и география, точное тождество с лицами л.192 не доказано. Оригинал не проверен."
+    },
+    {
+      "id": "v256-khomutovo-kozongov-brothers-revision1748",
+      "kind": "research",
+      "title": "РГАДА 350/2/1056, л.207об. — Козонковы (расшифровка 1748)",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1748-д-1056",
+      "note": "Перепись называет братьями Дениса Петрова, Федора Петрова, Никифора Петрова и Александра Петрова Козонковых; у Федора сын Степан, записан рекрутом 1747. Согласуется с группой Федора и Степана в л.192 1762. Дополнительные связи и тождества будут проверяться отдельно; оригинал не проверен."
+    },
+    {
+      "id": "v256-khomutovo-latyshevy-anna-revision1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.169 — Анна Ульянова Латышева (расшифровка 1762)",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Встречная запись называет Анну (30 лет), выданную за Степана Козонкова. В л.192 у Степана жена Анна Ульянова 40 лет, дочь Ульяна Латышева. Возраст разнится; прямой брак назван, расхождение сохраняется. Оригинал не проверен."
     }
   ]
 }
