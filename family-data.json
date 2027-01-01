@@ -30848,7 +30848,8 @@
       "evidence": [
         "gano-talmenka-marriages1923-act96",
         "udarcev-akunb-book-memory-v5-655-735",
-        "udartsev-1917-dranishnikovo-grigory-original"
+        "udartsev-1917-dranishnikovo-grigory-original",
+        "v273-udartsev-petr-grigoryevich-obd"
       ],
       "facts": [
         {
@@ -30856,6 +30857,13 @@
           "value": "25.05.1923 · ГАНО Р2189/1/651, акт №96, кадры 190–191.",
           "evidence": [
             "gano-talmenka-marriages1923-act96"
+          ]
+        },
+        {
+          "label": "Вероятное совпадение в военном донесении",
+          "value": "Пётр Григорьевич Ударцев1905 из Ново-Троицка, жена Ударцева М.П. Совпадают с брачным документом1923. Инициалы не раскрыты, тождество высоковероятное, не абсолютное.",
+          "evidence": [
+            "v273-udartsev-petr-grigoryevich-obd"
           ]
         }
       ]
@@ -30872,7 +30880,8 @@
       "researchGroup": "historical_dranishnikovo_1923_candidates",
       "bio": "20 лет, первый брак с Петром Григорьевичем Ударцевым 25.05.1923. Чтение девичьей фамилии вероятное. Родство с семьёй Кирилла не установлено.",
       "evidence": [
-        "gano-talmenka-marriages1923-act96"
+        "gano-talmenka-marriages1923-act96",
+        "v273-udartsev-petr-grigoryevich-obd"
       ],
       "facts": [
         {
@@ -30880,6 +30889,13 @@
           "value": "25.05.1923 · ГАНО Р2189/1/651, акт №96, кадры 190–191.",
           "evidence": [
             "gano-talmenka-marriages1923-act96"
+          ]
+        },
+        {
+          "label": "Вероятное совпадение в военном донесении",
+          "value": "Пётр Григорьевич Ударцев1905 из Ново-Троицка, жена Ударцева М.П. Совпадают с брачным документом1923. Инициалы не раскрыты, тождество высоковероятное, не абсолютное.",
+          "evidence": [
+            "v273-udartsev-petr-grigoryevich-obd"
           ]
         }
       ]
@@ -45244,7 +45260,8 @@
       "evidence": [
         "gulyaev-vasily-solomonida-marriage1872-candidate",
         "v167-manzura-ioann-1874-birth-copy1",
-        "v167-manzura-ioann-1874-birth-copy2"
+        "v167-manzura-ioann-1874-birth-copy2",
+        "v273-gulyaev-miron-rykova-marriage1864"
       ],
       "researchGroup": "historical_Манзурка_Гуляевы_Василий_1872",
       "birth": "ок. 1853",
@@ -45255,6 +45272,14 @@
           "evidence": [
             "v167-manzura-ioann-1874-birth-copy1",
             "v167-manzura-ioann-1874-birth-copy2"
+          ]
+        },
+        {
+          "label": "Поручитель Мирон Гуляев",
+          "value": "В браке1872 поручитель Мирон Иванов Гуляев, возможно тёзка жениха1864 и отец Иннокентия1866. Родство с Василием и тождество поручителя не доказаны.",
+          "evidence": [
+            "gulyaev-vasily-solomonida-marriage1872-candidate",
+            "v273-gulyaev-miron-rykova-marriage1864"
           ]
         }
       ]
@@ -56115,10 +56140,13 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_gulyaev_chernakova1885",
-      "bio": "18 лет при венчании 07.01.1885 ст.ст., первый брак.",
+      "bio": "Родился20.11.1866 ст.ст., крещён22.11; родители Мирон Иванов и Елена Афанасьева. 18 лет при первом браке 07.01.1885 ст.ст., совпадает возраст, имя, место.",
       "evidence": [
-        "v271-gulyaev-chernakova-marriage1885"
-      ]
+        "v271-gulyaev-chernakova-marriage1885",
+        "v273-gulyaev-miron-rykova-marriage1864",
+        "v273-gulyaev-innokenty-birth1866"
+      ],
+      "birth": "02.12.1866"
     },
     {
       "id": "v271-gulyaeva-fekla-savvinichna-chernakova1885",
@@ -56788,6 +56816,250 @@
       ],
       "birth": "1913",
       "death": "28.06.1943"
+    },
+    {
+      "id": "v273-gulyaev-miron-ivanovich1864",
+      "name": "Мирон Иванович Гуляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_gulyaev_chernakova1885",
+      "bio": "20 лет на браке 21.02.1864 ст.ст., отец Иннокентия1866. Не Мирон1843, умерший1846.",
+      "evidence": [
+        "v273-gulyaev-miron-rykova-marriage1864",
+        "v273-gulyaev-innokenty-birth1866",
+        "gulyaev-vasily-solomonida-marriage1872-candidate"
+      ],
+      "facts": [
+        {
+          "label": "Возможное свидетельство1872",
+          "value": "Мирон Иванов Гуляев поручитель на браке Василия Гуляева1872. Совпадает имя и место; родство и тождество ещё не установлены.",
+          "evidence": [
+            "gulyaev-vasily-solomonida-marriage1872-candidate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v273-gulyaeva-elena-afanasievna-rykova1864",
+      "name": "Елена Афанасьевна Гуляева (Рыкова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_gulyaev_chernakova1885",
+      "bio": "20 лет на браке 21.02.1864 ст.ст., мать Иннокентия1866.",
+      "evidence": [
+        "v273-gulyaev-miron-rykova-marriage1864",
+        "v273-gulyaev-innokenty-birth1866"
+      ]
+    },
+    {
+      "id": "v273-gulyaeva-feodora-innokentievna1900",
+      "name": "Феодора Иннокентьевна Гуляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_gulyaev_chernakova1885",
+      "bio": "Родилась13.11.1900 ст.ст., крещена15.11. Дочь Иннокентия и Феклы, родительская пара совпадает с браком1885.",
+      "evidence": [
+        "v273-gulyaeva-feodora-birth1900",
+        "v271-gulyaev-chernakova-marriage1885"
+      ],
+      "birth": "26.11.1900"
+    },
+    {
+      "id": "v273-belyaev-alexander-child1918",
+      "name": "Александр Васильевич Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_twins1919",
+      "bio": "Карлук, родился14.03.1918, крещён18.03; Василий Георгиев Беляев и жена Варвара Стефанова. Восприемники Василий Алексеев Беляев, девица Иулиана Михаилова Борисова. Стиль календаря не установлен.",
+      "evidence": [
+        "v273-belyaev-alexander-birth1918"
+      ],
+      "birth": "14.03.1918",
+      "dateNote": "Дата как в источнике; календарный стиль не установлен."
+    },
+    {
+      "id": "v273-belyaev-nadezhda-innokenty-child1918",
+      "name": "Надежда Иннокентиевна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_maria1913",
+      "bio": "Карлук, родилась04.09.1918, крещена09.09; Иннокентий Георгиев Беляев и Екатерина Феодорова. Восприемники Матвей Тимофеев Дядкин и Екатерина Иннокентиева Дубова. Свидетельство31.05.1968; стиль календаря не установлен.",
+      "evidence": [
+        "v273-belyaev-nadezhda-innokenty-birth1918"
+      ],
+      "birth": "04.09.1918",
+      "dateNote": "Дата как в источнике; календарный стиль не установлен."
+    },
+    {
+      "id": "v273-aleksey-latyshev-father1918",
+      "name": "Александр Иоакимович Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_latysh_alexander_ioakim1918",
+      "bio": "Отец по метрическому акту1918.",
+      "evidence": [
+        "v273-aleksey-latyshev-birth1918"
+      ]
+    },
+    {
+      "id": "v273-aleksey-latyshev-mother1918",
+      "name": "Иустиния Фоминична Латышева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_latysh_alexander_ioakim1918",
+      "bio": "Законная жена, мать ребёнка. Девичья фамилия неизвестна.",
+      "evidence": [
+        "v273-aleksey-latyshev-birth1918"
+      ]
+    },
+    {
+      "id": "v273-aleksey-latyshev-child1918",
+      "name": "Алексей Александрович Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_latysh_alexander_ioakim1918",
+      "bio": "Хомутово, родился15.03.1918, крещён18.03; Александр Иоакимов Латышев+Иустиния Фомина. Восприемники Василий Семёнов Яковлев и Елена Гаврилова Казыкина. Стиль календаря не установлен.",
+      "evidence": [
+        "v273-aleksey-latyshev-birth1918"
+      ],
+      "birth": "15.03.1918",
+      "dateNote": "Дата как в источнике; календарный стиль не установлен."
+    },
+    {
+      "id": "v273-nadezhda-gavriil-father1918",
+      "name": "Гавриил Георгиевич Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_gavriil1918",
+      "bio": "Отец по метрическому акту1918.",
+      "evidence": [
+        "v273-nadezhda-gavriil-birth1918"
+      ]
+    },
+    {
+      "id": "v273-nadezhda-gavriil-mother1918",
+      "name": "Агриппина Тимофеевна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_gavriil1918",
+      "bio": "Законная жена, мать ребёнка. Девичья фамилия неизвестна.",
+      "evidence": [
+        "v273-nadezhda-gavriil-birth1918"
+      ]
+    },
+    {
+      "id": "v273-nadezhda-gavriil-child1918",
+      "name": "Надежда Гавриловна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_gavriil1918",
+      "bio": "Карлук, родилась16.09.1918, крещена23.09; Гавриил Георгиев Беляев+Агриппина Тимофеева. Восприемники Иннокентий Иннокентиев Латышев (Хомутово), Ольга Стефанова Бахматова (Карлук). Стиль календаря не установлен.",
+      "evidence": [
+        "v273-nadezhda-gavriil-birth1918"
+      ],
+      "birth": "16.09.1918",
+      "dateNote": "Дата как в источнике; календарный стиль не установлен."
+    },
+    {
+      "id": "v273-latyshev-gavriil-andreevich-ww1",
+      "name": "Гавриил Андреевич Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_gavriil_family_ww1",
+      "bio": "Крестьянин Хомутово, ратник ополчения действующей армии. Мать Параскева и братья Алексей, Иван прямо названы в книге памяти.",
+      "evidence": [
+        "v273-latyshev-gavriil-andreevich-ww1"
+      ]
+    },
+    {
+      "id": "v273-latysheva-paraskeva-konstantinovna-ww1",
+      "name": "Параскева Константиновна Латышева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_gavriil_family_ww1",
+      "bio": "Мать Гавриила Андреевича по официальному справочнику; материнство братьев отдельно не утверждается.",
+      "evidence": [
+        "v273-latyshev-gavriil-andreevich-ww1"
+      ]
+    },
+    {
+      "id": "v273-latyshev-alexey-brother-ww1",
+      "name": "Алексей Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_gavriil_family_ww1",
+      "bio": "Брат Гавриила Андреевича прямо назван. Отчество в этой записи отсутствует.",
+      "evidence": [
+        "v273-latyshev-gavriil-andreevich-ww1"
+      ]
+    },
+    {
+      "id": "v273-latyshev-ivan-brother-ww1",
+      "name": "Иван Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_gavriil_family_ww1",
+      "bio": "Брат Гавриила Андреевича, 40 лет. Отчество в записи не указано.",
+      "evidence": [
+        "v273-latyshev-gavriil-andreevich-ww1"
+      ]
+    },
+    {
+      "id": "v273-latyshev-alexey-andreevich-ww1",
+      "name": "Алексей Андреевич Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_alexey_andreevich_ww1",
+      "bio": "Рядовой, Хомутово, болен в московской Солдатенской больнице. Кандидат на брата Гавриила; тождество не устанавливается без дополнительного акта.",
+      "evidence": [
+        "v273-latyshev-alexey-andreevich-ww1",
+        "v273-latyshev-gavriil-andreevich-ww1"
+      ]
+    },
+    {
+      "id": "v273-latyshev-ivan-prokofievich-ww1",
+      "name": "Иван Прокофьевич Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_latysh_ivan_prokofievich_ww1",
+      "bio": "Стрелок, Хомутово, Георгиевская медаль 4 степени. Не отождествлён с Иваном, братом Гавриила.",
+      "evidence": [
+        "v273-latyshev-ivan-prokofievich-ww1"
+      ]
     }
   ],
   "relationships": [
@@ -89660,6 +89932,240 @@
       ],
       "label": "По первичной метрической записи.",
       "visualDash": false
+    },
+    {
+      "from": "v273-gulyaev-miron-ivanovich1864",
+      "to": "v273-gulyaeva-elena-afanasievna-rykova1864",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v273-gulyaev-miron-rykova-marriage1864"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v273-gulyaev-miron-ivanovich1864",
+      "to": "v271-gulyaev-innokenty-mironovich1885",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v273-gulyaev-innokenty-birth1866"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v273-gulyaeva-elena-afanasievna-rykova1864",
+      "to": "v271-gulyaev-innokenty-mironovich1885",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v273-gulyaev-innokenty-birth1866"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v271-gulyaev-innokenty-mironovich1885",
+      "to": "v273-gulyaeva-feodora-innokentievna1900",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v273-gulyaeva-feodora-birth1900"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v271-gulyaeva-fekla-savvinichna-chernakova1885",
+      "to": "v273-gulyaeva-feodora-innokentievna1900",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v273-gulyaeva-feodora-birth1900"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v270-belyaev-vasiliy-georgievich1919",
+      "to": "v273-belyaev-alexander-child1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v273-belyaev-alexander-birth1918"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v270-belyaeva-varvara-stefanovna1919",
+      "to": "v273-belyaev-alexander-child1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v273-belyaev-alexander-birth1918"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v266-belyaev-maria-father1913",
+      "to": "v273-belyaev-nadezhda-innokenty-child1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v273-belyaev-nadezhda-innokenty-birth1918"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v266-belyaev-maria-mother1913",
+      "to": "v273-belyaev-nadezhda-innokenty-child1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v273-belyaev-nadezhda-innokenty-birth1918"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v273-aleksey-latyshev-father1918",
+      "to": "v273-aleksey-latyshev-mother1918",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v273-aleksey-latyshev-birth1918"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v273-aleksey-latyshev-father1918",
+      "to": "v273-aleksey-latyshev-child1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v273-aleksey-latyshev-birth1918"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v273-aleksey-latyshev-mother1918",
+      "to": "v273-aleksey-latyshev-child1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v273-aleksey-latyshev-birth1918"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v273-nadezhda-gavriil-father1918",
+      "to": "v273-nadezhda-gavriil-mother1918",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v273-nadezhda-gavriil-birth1918"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v273-nadezhda-gavriil-father1918",
+      "to": "v273-nadezhda-gavriil-child1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v273-nadezhda-gavriil-birth1918"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v273-nadezhda-gavriil-mother1918",
+      "to": "v273-nadezhda-gavriil-child1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v273-nadezhda-gavriil-birth1918"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v273-latysheva-paraskeva-konstantinovna-ww1",
+      "to": "v273-latyshev-gavriil-andreevich-ww1",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v273-latyshev-gavriil-andreevich-ww1"
+      ],
+      "label": "По официальной книге памяти; первичный архивный документ не открыт.",
+      "visualDash": false
+    },
+    {
+      "from": "v273-latyshev-gavriil-andreevich-ww1",
+      "to": "v273-latyshev-alexey-brother-ww1",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v273-latyshev-gavriil-andreevich-ww1"
+      ],
+      "label": "По официальной книге памяти; первичный архивный документ не открыт.",
+      "visualDash": false
+    },
+    {
+      "from": "v273-latyshev-gavriil-andreevich-ww1",
+      "to": "v273-latyshev-ivan-brother-ww1",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v273-latyshev-gavriil-andreevich-ww1"
+      ],
+      "label": "По официальной книге памяти; первичный архивный документ не открыт.",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -95119,7 +95625,7 @@
       "id": "gulyaev-vasily-solomonida-marriage1872-candidate",
       "kind": "archive",
       "title": "ГАИО 50/9/485 ск168 №39 · брак Василия Гуляева и Соломониды Андреевой",
-      "note": "10.11.1872 ст.ст. Василий Иванов Гуляев,19, сын вдовы Веры Ивановой Гуляевой, и Соломонида Иванова Андреева,20, Аргунская. В 1874 у Василия и Соломонии сын Иоанн; возможно та же Соломонида позднее супруга Тимофея, но второй брак и тождество не установлены. Жених обозначен внебрачным сыном вдовы Веры Ивановой. Поручители жениха — Мирон Иванов Гуляев и Прокопий Васильев Домодедов; невесты — Елеазар Мокеев Андреев и Потап Артемьев Чернаков. Мирон — возможный родственник Василия, степень родства и тождество с семейным Тимофеем не доказаны. Повторная визуальная сверка: жених19 прямо Василий, не Тимофей; жених и невеста первым браком. Сын Иоанн1874 подтверждён двумя экземплярами, имя отца Василий; не основание для объединения с Тимофеем. Младенец Василий1851 из другой записи умер4 мес., исключён как жених. Брак/смерть 1874–1876 не найдены.",
+      "note": "10.11.1872 ст.ст. Василий Иванов Гуляев,19, сын вдовы Веры Ивановой Гуляевой, и Соломонида Иванова Андреева,20, Аргунская. В 1874 у Василия и Соломонии сын Иоанн; возможно та же Соломонида позднее супруга Тимофея, но второй брак и тождество не установлены. Жених обозначен внебрачным сыном вдовы Веры Ивановой. Поручители жениха — Мирон Иванов Гуляев и Прокопий Васильев Домодедов; невесты — Елеазар Мокеев Андреев и Потап Артемьев Чернаков. Мирон — возможный родственник Василия, степень родства и тождество с семейным Тимофеем не доказаны. Повторная визуальная сверка: жених19 прямо Василий, не Тимофей; жених и невеста первым браком. Сын Иоанн1874 подтверждён двумя экземплярами, имя отца Василий; не основание для объединения с Тимофеем. Младенец Василий1851 из другой записи умер4 мес., исключён как жених. Брак/смерть 1874–1876 не найдены. Поручители Мирон Иванов Гуляев и Прокопий Васильев Домодедов; родство Мирона с Василием не установлено.",
       "url": "https://ya.ru/archive/catalog/3f94ed4c-db3a-4a15-85a6-1d4a0affe0c1/168"
     },
     {
@@ -103401,6 +103907,83 @@
       "title": "ЦАМО 58/18001/239, строка4 — Григорий Венедиктович Ударцев",
       "url": "https://obd-memorial.ru/html/info.htm?id=2132835",
       "note": "1913 г.р.; умер28.06.1943 во Владимире, болезнь. Семейная графа «УДАРЦЕВА Любовь Филиппов. /мать/». Топонимы читаются с искажениями; возможна связь с Дранишниково, точное место не установлено. Оригинал JPG https://obd-memorial.ru/html/images3?id=2132723&id1=f93cf420ba609a8a0755f999b550ccc0&path=VS/001/058-0018001-0239/00000255.jpg. Не тот Григорий Андреевич."
+    },
+    {
+      "id": "v273-gulyaev-miron-rykova-marriage1864",
+      "kind": "archive",
+      "title": "ГАИО 50/3/874, ск.221, №27 — брак Мирона Гуляева",
+      "url": "https://ya.ru/archive/catalog/fbe0fc2f-546c-4b52-8a91-57ed551a99e7/221",
+      "note": "Манзурка, 21.02.1864 ст.ст. =04.03 н.ст. Мирон Иванов Гуляев20 и Елена Афанасьева Рыкова20, оба первым браком. Не Мирон1843, умерший1846."
+    },
+    {
+      "id": "v273-gulyaev-innokenty-birth1866",
+      "kind": "archive",
+      "title": "ГАИО 50/9/19, ск.67, муж.№139 — рождение Иннокентия Гуляева",
+      "url": "https://ya.ru/archive/catalog/9d85a259-2924-4a76-99e3-bcfccb8a119d/67",
+      "note": "Манзурка, 20.11.1866 ст.ст. =02.12 н.ст., крещён22.11. Родители Мирон Иванов Гуляев и Елена Афанасьева. Возраст 18 на браке1885 согласуется."
+    },
+    {
+      "id": "v273-gulyaeva-feodora-birth1900",
+      "kind": "archive",
+      "title": "ГАИО 50/9/731, ск.143, жен.№79 — рождение Феодоры Гуляевой",
+      "url": "https://ya.ru/archive/catalog/0f143b29-cc19-42e7-ae56-b7325f6e6808/143",
+      "note": "13.11.1900 ст.ст. =26.11 н.ст., крещена15.11. Родители Иннокентий Миронов Гуляев и Фекла. Матрона Иннокентиева — восприемница, возможная сестра, не установлено."
+    },
+    {
+      "id": "v273-udartsev-petr-grigoryevich-obd",
+      "kind": "archive",
+      "title": "ЦАМО 58/977520/175, строка65 — Пётр Григорьевич Ударцев",
+      "url": "https://obd-memorial.ru/html/info.htm?id=64870715",
+      "note": "1905 г.р., Ново-Троицк, в семейной графе жена Ударцева М.П. Вероятно, Пётр Григорьевич, вступивший в брак с Марией Петровной Загородцевой 25.05.1923: совпадают имя, возраст, инициалы жены и место. Оригинальный JPG https://obd-memorial.ru/html/images3?id=64870647&id1=94334ec4a96306fe2b15cf13be435bb3&path=Z/006/058-0977520-0175/00000258.jpg."
+    },
+    {
+      "id": "v273-belyaev-alexander-birth1918",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1857, ск.52 — муж.№37, Александр",
+      "url": "https://ya.ru/archive/catalog/b6a4050e-dd16-4075-9ebf-8019ebf3dd17/52",
+      "note": "Карлук, родился14.03.1918, крещён18.03; Василий Георгиев Беляев и жена Варвара Стефанова. Восприемники Василий Алексеев Беляев, девица Иулиана Михаилова Борисова. Стиль календаря не установлен."
+    },
+    {
+      "id": "v273-belyaev-nadezhda-innokenty-birth1918",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1857, ск.74 — жен.№55, Надежда",
+      "url": "https://ya.ru/archive/catalog/b6a4050e-dd16-4075-9ebf-8019ebf3dd17/74",
+      "note": "Карлук, родилась04.09.1918, крещена09.09; Иннокентий Георгиев Беляев и Екатерина Феодорова. Восприемники Матвей Тимофеев Дядкин и Екатерина Иннокентиева Дубова. Свидетельство31.05.1968; стиль календаря не установлен."
+    },
+    {
+      "id": "v273-aleksey-latyshev-birth1918",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1857, ск.52 — муж.№35, Алексей",
+      "url": "https://ya.ru/archive/catalog/b6a4050e-dd16-4075-9ebf-8019ebf3dd17/52",
+      "note": "Хомутово, родился15.03.1918, крещён18.03; Александр Иоакимов Латышев+Иустиния Фомина. Восприемники Василий Семёнов Яковлев и Елена Гаврилова Казыкина. Стиль календаря не установлен."
+    },
+    {
+      "id": "v273-nadezhda-gavriil-birth1918",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1857, ск.77 — жен.№64, Надежда",
+      "url": "https://ya.ru/archive/catalog/b6a4050e-dd16-4075-9ebf-8019ebf3dd17/77",
+      "note": "Карлук, родилась16.09.1918, крещена23.09; Гавриил Георгиев Беляев+Агриппина Тимофеева. Восприемники Иннокентий Иннокентиев Латышев (Хомутово), Ольга Стефанова Бахматова (Карлук). Стиль календаря не установлен."
+    },
+    {
+      "id": "v273-latyshev-gavriil-andreevich-ww1",
+      "kind": "research",
+      "title": "ГАИО Книга памяти Первой мировой, часть2 Л-1.pdf, PDF с.3 №15",
+      "url": "https://disk.yandex.ru/d/3Tfu2skY7UAzQA",
+      "note": "Официальная книга памяти (не оригинал). Гавриил Андреевич Латышев, крестьянин дер. Хомутово Хомутовской волости Иркутского уезда, ратник ополчения действующей армии. Мать Параскева Константиновна, брат Алексей, брат Иван40 лет. ГАИО120/1/32 л.2."
+    },
+    {
+      "id": "v273-latyshev-alexey-andreevich-ww1",
+      "kind": "research",
+      "title": "ГАИО Книга памяти Первой мировой, часть1 Л.pdf, PDF с.2 №21",
+      "url": "https://disk.yandex.ru/d/3Tfu2skY7UAzQA",
+      "note": "Алексей Андреевич Латышев, дер. Хомутово, рядовой, болен в московской Солдатенской больнице. ГАИО25/28/314 карт.1381 л.128. Сильное совпадение с братом Гавриила по имени, месту и отчеству, но не прямое доказательство."
+    },
+    {
+      "id": "v273-latyshev-ivan-prokofievich-ww1",
+      "kind": "research",
+      "title": "ГАИО Книга памяти Первой мировой, часть1 Л.pdf, PDF с.4 №36",
+      "url": "https://disk.yandex.ru/d/3Tfu2skY7UAzQA",
+      "note": "Иван Прокофьевич Латышев, с. Хомутово, стрелок 9 роты 3 батальона 12 Финляндского стрелкового полка, Георгиевская медаль 4 степени №561526. ГАИО25/30/113 (оц631) л.172об. Отчество не Андреевич, не брат Гавриила."
     }
   ]
 }
