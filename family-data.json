@@ -53143,6 +53143,273 @@
         "v263-belyaeva-antonina-birth1912",
         "v262-belyaev-maria-birth1911"
       ]
+    },
+    {
+      "id": "v264-bayanov-semen-savelievich1748",
+      "name": "Семён Савельевич Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_bayanov_kuda_semen1748",
+      "bio": "24 года по ревизии 1748, Куда. Отдельное хозяйство; родство со Степаном не установлено.",
+      "evidence": [
+        "v264-bayanov-stepan-revision1748"
+      ]
+    },
+    {
+      "id": "v264-bayanov-stepan-vasilievich1748",
+      "name": "Степан Васильевич Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_bayanov_kuda_stepan_revisions",
+      "bio": "67 лет в 1748, в 1762 указан умершим в возрасте64, возраст расходится. Сыновья Аврам, Михаил, Евдоким, Иван записаны прямо. Не отождествлён с Василием 1684 или другими Баяновыми.",
+      "evidence": [
+        "v264-bayanov-stepan-revision1748",
+        "v264-bayanov-stepan-revision1762"
+      ]
+    },
+    {
+      "id": "v264-bayanov-avram-stepanovich1748",
+      "name": "Аврам Степанович Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_bayanov_kuda_stepan_revisions",
+      "bio": "31 лет в ревизии 1748, сын Степана.",
+      "evidence": [
+        "v264-bayanov-stepan-revision1748",
+        "v264-bayanov-stepan-revision1762"
+      ]
+    },
+    {
+      "id": "v264-bayanov-mikhail-stepanovich1748",
+      "name": "Михаил Степанович Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_bayanov_kuda_stepan_revisions",
+      "bio": "23 лет в ревизии 1748, сын Степана. 38 лет в ревизии 1762.",
+      "evidence": [
+        "v264-bayanov-stepan-revision1748",
+        "v264-bayanov-stepan-revision1762"
+      ]
+    },
+    {
+      "id": "v264-bayanov-evdokim-stepanovich1748",
+      "name": "Евдоким Степанович Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_bayanov_kuda_stepan_revisions",
+      "bio": "23 лет в ревизии 1748, сын Степана.",
+      "evidence": [
+        "v264-bayanov-stepan-revision1748",
+        "v264-bayanov-stepan-revision1762"
+      ]
+    },
+    {
+      "id": "v264-bayanov-ivan-stepanovich1748",
+      "name": "Иван Степанович Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_bayanov_kuda_stepan_revisions",
+      "bio": "10 лет в ревизии 1748, сын Степана.",
+      "evidence": [
+        "v264-bayanov-stepan-revision1748",
+        "v264-bayanov-stepan-revision1762"
+      ]
+    },
+    {
+      "id": "v264-bayanov-andrey-avramovich1748",
+      "name": "Андрей Аврамович Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_bayanov_kuda_stepan_revisions",
+      "bio": "13 лет по ревизии 1748, сын Аврама; мать не названа.",
+      "evidence": [
+        "v264-bayanov-stepan-revision1748"
+      ]
+    },
+    {
+      "id": "v264-bayanov-averyan-avramovich1748",
+      "name": "Аверьян Аврамович Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_bayanov_kuda_stepan_revisions",
+      "bio": "12 лет по ревизии 1748, сын Аврама; мать не названа.",
+      "evidence": [
+        "v264-bayanov-stepan-revision1748"
+      ]
+    },
+    {
+      "id": "v264-bayanov-prokopy-avramovich1748",
+      "name": "Прокопий Аврамович Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_bayanov_kuda_stepan_revisions",
+      "bio": "4 лет по ревизии 1748, сын Аврама; мать не названа.",
+      "evidence": [
+        "v264-bayanov-stepan-revision1748"
+      ]
+    },
+    {
+      "id": "v264-bayanov-maxim-mikhailovich1748",
+      "name": "Максим Михайлович Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_bayanov_kuda_stepan_revisions",
+      "bio": "6 лет при ревизии 1748; в 1762 указан умершим в1748, возраст прежней ревизии.",
+      "evidence": [
+        "v264-bayanov-stepan-revision1748",
+        "v264-bayanov-stepan-revision1762"
+      ],
+      "death": "1748"
+    },
+    {
+      "id": "v264-bayanov-pelageya-efimovna-chernyaeva1762",
+      "name": "Пелагея Ефимовна Баянова (Черняева)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_bayanov_kuda_stepan_revisions",
+      "bio": "24 года в ревизии 1762, жена Михаила, дочь Ефима Черняева из Урика. Материнство детей прямо не указано.",
+      "evidence": [
+        "v264-bayanov-stepan-revision1762"
+      ]
+    },
+    {
+      "id": "v264-bayanov-efim-chernyaev-father-pelageya1762",
+      "name": "Ефим Черняев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_bayanov_kuda_stepan_revisions",
+      "bio": "Отец Пелагеи, из Урика.",
+      "evidence": [
+        "v264-bayanov-stepan-revision1762"
+      ]
+    },
+    {
+      "id": "v264-bayanov-mikhail-mikhailov1762",
+      "name": "Михаил Михайлович Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_bayanov_kuda_stepan_revisions",
+      "bio": "12 лет по ревизии 1762, сын Михаила; мать прямо не указана.",
+      "evidence": [
+        "v264-bayanov-stepan-revision1762"
+      ]
+    },
+    {
+      "id": "v264-bayanov-petr-first-mikhailov1762",
+      "name": "Пётр Михайлович Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_bayanov_kuda_stepan_revisions",
+      "bio": "10 лет по ревизии 1762, сын Михаила; мать прямо не указана.",
+      "evidence": [
+        "v264-bayanov-stepan-revision1762"
+      ]
+    },
+    {
+      "id": "v264-bayanov-petr-second-mikhailov1762",
+      "name": "Пётр Михайлович Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_bayanov_kuda_stepan_revisions",
+      "bio": "3 лет по ревизии 1762, сын Михаила; мать прямо не указана.",
+      "evidence": [
+        "v264-bayanov-stepan-revision1762"
+      ]
+    },
+    {
+      "id": "v264-bayanov-tatyana-mikhailov1762",
+      "name": "Татьяна Михайловна Баянова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_bayanov_kuda_stepan_revisions",
+      "bio": "2 лет по ревизии 1762, дочь Михаила; мать прямо не указана.",
+      "evidence": [
+        "v264-bayanov-stepan-revision1762"
+      ]
+    },
+    {
+      "id": "v264-bayanov-kseniya-mikhailov1762",
+      "name": "Ксения Михайловна Баянова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_bayanov_kuda_stepan_revisions",
+      "bio": "1 лет по ревизии 1762, дочь Михаила; мать прямо не указана.",
+      "evidence": [
+        "v264-bayanov-stepan-revision1762"
+      ]
+    },
+    {
+      "id": "v264-bayanov-login-evdokimovich1748",
+      "name": "Логин Евдокимович Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_bayanov_kuda_stepan_revisions",
+      "bio": "2 года по ревизии 1748, сын Евдокима; мать не названа.",
+      "evidence": [
+        "v264-bayanov-stepan-revision1748"
+      ]
+    },
+    {
+      "id": "v264-bayanov-osip-evdokimovich1748",
+      "name": "Осип Евдокимович Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_bayanov_kuda_stepan_revisions",
+      "bio": "2 года по ревизии 1748, сын Евдокима; мать не названа.",
+      "evidence": [
+        "v264-bayanov-stepan-revision1748"
+      ]
+    },
+    {
+      "id": "v264-bayanov-vasiliy-evdokimovich1748",
+      "name": "Василий Евдокимович Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_bayanov_kuda_stepan_revisions",
+      "bio": "5 недель по ревизии 1748, сын Евдокима; мать не названа.",
+      "evidence": [
+        "v264-bayanov-stepan-revision1748"
+      ]
     }
   ],
   "relationships": [
@@ -83170,6 +83437,245 @@
       ],
       "label": "По первичной метрической записи; совпадение обоих родителей в двух актах.",
       "visualDash": false
+    },
+    {
+      "from": "v264-bayanov-stepan-vasilievich1748",
+      "to": "v264-bayanov-avram-stepanovich1748",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v264-bayanov-stepan-revision1748",
+        "v264-bayanov-stepan-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v264-bayanov-stepan-vasilievich1748",
+      "to": "v264-bayanov-mikhail-stepanovich1748",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v264-bayanov-stepan-revision1748",
+        "v264-bayanov-stepan-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v264-bayanov-stepan-vasilievich1748",
+      "to": "v264-bayanov-evdokim-stepanovich1748",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v264-bayanov-stepan-revision1748",
+        "v264-bayanov-stepan-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v264-bayanov-stepan-vasilievich1748",
+      "to": "v264-bayanov-ivan-stepanovich1748",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v264-bayanov-stepan-revision1748",
+        "v264-bayanov-stepan-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v264-bayanov-avram-stepanovich1748",
+      "to": "v264-bayanov-andrey-avramovich1748",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v264-bayanov-stepan-revision1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v264-bayanov-avram-stepanovich1748",
+      "to": "v264-bayanov-averyan-avramovich1748",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v264-bayanov-stepan-revision1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v264-bayanov-avram-stepanovich1748",
+      "to": "v264-bayanov-prokopy-avramovich1748",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v264-bayanov-stepan-revision1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v264-bayanov-mikhail-stepanovich1748",
+      "to": "v264-bayanov-maxim-mikhailovich1748",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v264-bayanov-stepan-revision1748",
+        "v264-bayanov-stepan-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v264-bayanov-mikhail-stepanovich1748",
+      "to": "v264-bayanov-pelageya-efimovna-chernyaeva1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v264-bayanov-stepan-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v264-bayanov-efim-chernyaev-father-pelageya1762",
+      "to": "v264-bayanov-pelageya-efimovna-chernyaeva1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v264-bayanov-stepan-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v264-bayanov-mikhail-stepanovich1748",
+      "to": "v264-bayanov-mikhail-mikhailov1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v264-bayanov-stepan-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v264-bayanov-mikhail-stepanovich1748",
+      "to": "v264-bayanov-petr-first-mikhailov1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v264-bayanov-stepan-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v264-bayanov-mikhail-stepanovich1748",
+      "to": "v264-bayanov-petr-second-mikhailov1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v264-bayanov-stepan-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v264-bayanov-mikhail-stepanovich1748",
+      "to": "v264-bayanov-tatyana-mikhailov1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v264-bayanov-stepan-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v264-bayanov-mikhail-stepanovich1748",
+      "to": "v264-bayanov-kseniya-mikhailov1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v264-bayanov-stepan-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v264-bayanov-evdokim-stepanovich1748",
+      "to": "v264-bayanov-login-evdokimovich1748",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v264-bayanov-stepan-revision1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v264-bayanov-evdokim-stepanovich1748",
+      "to": "v264-bayanov-osip-evdokimovich1748",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v264-bayanov-stepan-revision1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v264-bayanov-evdokim-stepanovich1748",
+      "to": "v264-bayanov-vasiliy-evdokimovich1748",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v264-bayanov-stepan-revision1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -96435,6 +96941,20 @@
       "title": "ГАИО 50/9/1892, ск.190, №105 — рождение Антонины Беляевой",
       "url": "https://ya.ru/archive/catalog/60df5ae1-e35f-46e4-9636-17350d960f12/190",
       "note": "Карлук. 12.11.1912 ст.ст. =25.11 н.ст., крещ.18.11=01.12. Димитрий Георгиев Беляев, законная жена Феодосия Георгиева, оба православные. Восприемники Павел Петров Борисов и Александра Гавриилова Федорова. Совпадает родительская пара с записью Марии 1911 (Егоров/Георгиев — варианты одного имени)."
+    },
+    {
+      "id": "v264-bayanov-stepan-revision1748",
+      "kind": "research",
+      "title": "РГАДА 350/2/1056, л.191об. — Баяновы Куды, ревизия 1748",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1748-д-1056",
+      "note": "Степан Васильев Баянов67, сыновья Аврам31, Михаил23, Евдоким23, Иван10. У Аврама сыновья Андрей13, Аверьян12, Прокопий4. У Михаила сын Максим6. У Евдокима сыновья Логин2, Осип2, Василий5 недель. Отдельно Семён Савельев Баянов24. Опубликованная расшифровка; оригинал не проверен."
+    },
+    {
+      "id": "v264-bayanov-stepan-revision1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.146–148 — Баяновы Куды, ревизия 1762",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Состав семьи согласуется с предыдущей ревизией. Степан указан умершим в возрасте64 (в 1748 указан67, противоречие). Михаил38, жена Пелагея Ефимова24, дочь Ефима Черняева из Урика; сыновья Михаил12, Пётр10, Пётр3, дочери Татьяна2, Ксения1; Максим6 (старый возраст) умер1748. Опубликованная расшифровка; оригинал не проверен."
     }
   ]
 }
