@@ -22749,10 +22749,20 @@
       "birth": "ок. 1880",
       "bio": "Сын Георгия и Параскевы, 23 года.",
       "evidence": [
-        "karluk-geo-household818-1903"
+        "karluk-geo-household818-1903",
+        "v266-belyaev-maria-birth1913"
       ],
       "archiveCandidateGroup": "karluk_belyaev",
-      "displayAsMainFamily": true
+      "displayAsMainFamily": true,
+      "facts": [
+        {
+          "label": "Возможное совпадение в 1913",
+          "value": "В Карлуке отец Марии Иннокентий Георгиев Беляев; имя и место совпадают, но супругу из записи 1903 не установили. Карточки отдельно.",
+          "evidence": [
+            "v266-belyaev-maria-birth1913"
+          ]
+        }
+      ]
     },
     {
       "id": "karluk-geo-ioann",
@@ -53631,9 +53641,21 @@
       "researchGroup": "historical_karluk_belyaev_nikolay1912",
       "bio": "01.12.1912 ст.ст. =14.12 н.ст., крещ.06.12=19.12. Иван Георгиев Беляев и жена Екатерина Иванова. Восприемники Михаил Георгиев Беляев, девица Иулиания Георгиева Беляева; возможное совпадение с двором818 1903, не прямое родство.",
       "evidence": [
-        "v265-belyaev-nikolay-birth1912"
+        "v265-belyaev-nikolay-birth1912",
+        "v266-belyaev-nikolay-death1913"
       ],
-      "birth": "14.12.1912"
+      "birth": "14.12.1912",
+      "death": "26.04.1913",
+      "facts": [
+        {
+          "label": "Смерть в младенчестве",
+          "value": "13.04.1913 ст.ст. =26.04 н.ст., погребён 17.04. Сын Ивана Георгиева из Карлука, 4 месяца; имя/отец/место и возраст сходятся с актом 1912.",
+          "evidence": [
+            "v266-belyaev-nikolay-death1913",
+            "v265-belyaev-nikolay-birth1912"
+          ]
+        }
+      ]
     },
     {
       "id": "v265-belyaev-anisia-father1912",
@@ -53781,6 +53803,86 @@
         "v265-zueva-sinklitikiya-birth1799"
       ],
       "birth": "17.11.1799"
+    },
+    {
+      "id": "v266-belyaev-maria-father1913",
+      "name": "Иннокентий Георгиевич Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_maria1913",
+      "bio": "Отец ребёнка в метрическом акте 1913. Тождество с другими одноимёнными лицами не установлено.",
+      "evidence": [
+        "v266-belyaev-maria-birth1913"
+      ]
+    },
+    {
+      "id": "v266-belyaev-maria-mother1913",
+      "name": "Екатерина Фёдоровна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_maria1913",
+      "bio": "Законная жена, мать ребёнка по акту 1913. Девичья фамилия неизвестна.",
+      "evidence": [
+        "v266-belyaev-maria-birth1913"
+      ]
+    },
+    {
+      "id": "v266-belyaev-maria-child1913",
+      "name": "Мария Иннокентиевна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_maria1913",
+      "bio": "18.07.1913 ст.ст. =31.07 н.ст., крещ.21.07=03.08. Иннокентий Георгиев Беляев и жена Екатерина Федорова, Карлук. Восприемники Григорий Васильев Беляев, Параскева Георгиева Беляева.",
+      "evidence": [
+        "v266-belyaev-maria-birth1913"
+      ],
+      "birth": "31.07.1913"
+    },
+    {
+      "id": "v266-belyaev-vasiliy-father1913",
+      "name": "Пётр Иванович Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_vasiliy1913",
+      "bio": "Отец ребёнка в метрическом акте 1913. Тождество с другими одноимёнными лицами не установлено.",
+      "evidence": [
+        "v266-belyaev-vasiliy-birth1913"
+      ]
+    },
+    {
+      "id": "v266-belyaev-vasiliy-mother1913",
+      "name": "Анна Димитриевна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_vasiliy1913",
+      "bio": "Законная жена, мать ребёнка по акту 1913. Девичья фамилия неизвестна.",
+      "evidence": [
+        "v266-belyaev-vasiliy-birth1913"
+      ]
+    },
+    {
+      "id": "v266-belyaev-vasiliy-child1913",
+      "name": "Василий Петрович Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_vasiliy1913",
+      "bio": "28.02.1913 ст.ст. =13.03 н.ст., крещ.02.03=15.03. Пётр Иванов Беляев и жена Анна Димитриева, Карлук. Восприемники Василий Андреев Дерявин, Мария Петрова Дерявина.",
+      "evidence": [
+        "v266-belyaev-vasiliy-birth1913"
+      ],
+      "birth": "13.03.1913"
     }
   ],
   "relationships": [
@@ -84282,6 +84384,84 @@
       ],
       "label": "По первичной метрической записи.",
       "visualDash": false
+    },
+    {
+      "from": "v266-belyaev-maria-father1913",
+      "to": "v266-belyaev-maria-mother1913",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v266-belyaev-maria-birth1913"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v266-belyaev-maria-father1913",
+      "to": "v266-belyaev-maria-child1913",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v266-belyaev-maria-birth1913"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v266-belyaev-maria-mother1913",
+      "to": "v266-belyaev-maria-child1913",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v266-belyaev-maria-birth1913"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v266-belyaev-vasiliy-father1913",
+      "to": "v266-belyaev-vasiliy-mother1913",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v266-belyaev-vasiliy-birth1913"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v266-belyaev-vasiliy-father1913",
+      "to": "v266-belyaev-vasiliy-child1913",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v266-belyaev-vasiliy-birth1913"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v266-belyaev-vasiliy-mother1913",
+      "to": "v266-belyaev-vasiliy-child1913",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v266-belyaev-vasiliy-birth1913"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -97638,6 +97818,27 @@
       "title": "ГАИО 50/6/8, ск.255 — второй экземпляр рождения Флора Свиньина",
       "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/255",
       "note": "12 августа 1802 ст.ст., последовательность дней 2/6/12 под шапкой августа. Совпадают отец Мирон Свиньин и восприемники Аникита Глинкин, Хаврония жена Степана Высотина. Уточняет ошибочное предварительное чтение июля."
+    },
+    {
+      "id": "v266-belyaev-nikolay-death1913",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1907, ск.362, №30 — смерть Николая Беляева",
+      "url": "https://ya.ru/archive/catalog/454a46a6-b6fa-4b64-b1c2-17b3c9b96ae1/362",
+      "note": "Карлук, умер 13.04.1913 ст.ст. =26.04, погребён 17.04=30.04; сын Ивана Георгиева Беляева, 4 месяца, «от родимца». Совпадает с рождением 01.12.1912 ст.ст. (возраст 4 месяца12 дней)."
+    },
+    {
+      "id": "v266-belyaev-maria-birth1913",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1907, ск.274 — №65, Мария",
+      "url": "https://ya.ru/archive/catalog/454a46a6-b6fa-4b64-b1c2-17b3c9b96ae1/274",
+      "note": "18.07.1913 ст.ст. =31.07 н.ст., крещ.21.07=03.08. Иннокентий Георгиев Беляев и жена Екатерина Федорова, Карлук. Восприемники Григорий Васильев Беляев, Параскева Георгиева Беляева."
+    },
+    {
+      "id": "v266-belyaev-vasiliy-birth1913",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1907, ск.43 — №21, Василий",
+      "url": "https://ya.ru/archive/catalog/454a46a6-b6fa-4b64-b1c2-17b3c9b96ae1/43",
+      "note": "28.02.1913 ст.ст. =13.03 н.ст., крещ.02.03=15.03. Пётр Иванов Беляев и жена Анна Димитриева, Карлук. Восприемники Василий Андреев Дерявин, Мария Петрова Дерявина."
     }
   ]
 }
