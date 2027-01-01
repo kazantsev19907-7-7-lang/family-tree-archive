@@ -53034,7 +53034,8 @@
       "bio": "Отец Прасковьи по метрике Хомутово 1821. Родство с другими Баяновыми не установлено.",
       "evidence": [
         "v263-bayanova-praskovya-birth1821",
-        "v265-bayanov-afanasiy-tuturina-marriage1820"
+        "v265-bayanov-afanasiy-tuturina-marriage1820",
+        "v267-bayanov-trofim-maria-marriage1791"
       ],
       "facts": [
         {
@@ -53042,6 +53043,13 @@
           "value": "18.01.1820 ст.ст. =30.01 н.ст.; совпадают полное имя и Хомутово. Жена Матрона, дочь умершего Алексея Васильева Тутурина. Материнство Прасковьи 1821 не утверждается.",
           "evidence": [
             "v265-bayanov-afanasiy-tuturina-marriage1820"
+          ]
+        },
+        {
+          "label": "Возможный отец Трофим",
+          "value": "В Куде в 1791 женился Трофим Михайлов Баянов; совместим по поколению с отчеством Афанасия, но отцовство не доказано.",
+          "evidence": [
+            "v267-bayanov-trofim-maria-marriage1791"
           ]
         }
       ]
@@ -53883,6 +53891,631 @@
         "v266-belyaev-vasiliy-birth1913"
       ],
       "birth": "13.03.1913"
+    },
+    {
+      "id": "v267-zuev-ilya-prokopievich1748",
+      "name": "Илья Прокопьевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "70 лет в ревизии1748 и 88 лет в1762. Отдельное хозяйство Бирюльской слободы; не объединено с четырьмя братьями Прокопьевыми.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1748",
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-vasiliy-ilyich1748",
+      "name": "Василий Ильич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "40 лет по ревизии1748, 58 лет в1762. Сын Ильи.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1748",
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-dorofey-ilyich1748",
+      "name": "Дорофей Ильич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "30 лет по ревизии1748, 48 лет в1762. Сын Ильи.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1748",
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-paraskeva-ilyinichna1762",
+      "name": "Параскева Ильинична Кармаданова (Зуева)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "49 лет по ревизии1762, вдова посадского Герасима Кармаданова Илгинского острога, дочь Ильи.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-gerasim-karmadanov1762",
+      "name": "Герасим Кармаданов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "Посадский Илгинского острога, умер к ревизии1762, супруга Параскева Ильинична.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-evdokia-nikitichna-serebryanikova1762",
+      "name": "Евдокия Никитична Зуева (Серебряникова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "Жена Василия, 53 года л.817об, 50 л.823; дочь Никиты Серебряникова. Встречная запись с тем же отцом, супругом и волостью, возраст расходится.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762",
+        "v267-serebryanikov-evdokia-cross1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-nikita-serebryanikov1762",
+      "name": "Никита Серебряников",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "Отец Евдокии по двум описаниям, отчество не установлено.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762",
+        "v267-serebryanikov-evdokia-cross1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-petr-nikitich-serebryanikov1762",
+      "name": "Пётр Никитич Серебряников",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "47 лет по ревизии1762, брат Евдокии; отец Никита указан в отчестве.",
+      "evidence": [
+        "v267-serebryanikov-evdokia-cross1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-vasiliy-vasilievich1762",
+      "name": "Василий Васильевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "28 лет в ревизии1762. 10 лет в ревизии1748. Сын Василия. Мать прямо не указана.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1748",
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-filat-vasilievich1762",
+      "name": "Филат Васильевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "22 лет в ревизии1762. 4 лет в ревизии1748. Сын Василия. Мать прямо не указана.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1748",
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-dmitriy-first-vasilievich1762",
+      "name": "Дмитрий Васильевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "19 лет в ревизии1762. 1 лет в ревизии1748. Сын Василия. Мать прямо не указана.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1748",
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-dmitriy-second-vasilievich1762",
+      "name": "Дмитрий Васильевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "13 лет в ревизии1762. Сын Василия. Мать прямо не указана.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-evdokia-vasilievna1762",
+      "name": "Евдокия Васильевна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "25 лет в ревизии1762. Дочь Василия. Мать прямо не указана.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-maremiana-vasilievna1762",
+      "name": "Маремьяна Васильевна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "22 лет в ревизии1762. Дочь Василия. Мать прямо не указана.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-pilageya-vasilievna1762",
+      "name": "Пилагея Васильевна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "9 лет в ревизии1762. Дочь Василия. Мать прямо не указана.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-marya-ivanovna-yalzhskikh1762",
+      "name": "Марья Ивановна Зуева (Ялжских)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "25 лет, жена Василия Васильева, дочь Ивана Ялжских Ангинского монастырского села.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-ivan-yalzhskikh1762",
+      "name": "Иван Ялжских",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "Отец Марьи Ивановой из Ангинского монастырского села.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-evdokia-antonovna-sedykh1762",
+      "name": "Евдокия Антоновна Зуева (Седых)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "23 года, жена Филата, дочь Антона Яковлева Седых из Манзурки.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-anton-yakovlevich-sedykh1762",
+      "name": "Антон Яковлевич Седых",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "Отец Евдокии Антоновой из Манзурки.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-larion-shemetov1762",
+      "name": "Ларион Шеметов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "Верхоленский разночинец, муж Евдокии Васильевой Зуевой.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-natalya-potapovna-novopashennaya1762",
+      "name": "Наталья Потаповна Зуева (Новопашенная)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "47 лет, жена Дорофея, дочь Потапа Новопашенного Илгинского острога.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-potap-novopashennyi1762",
+      "name": "Потап Новопашенный",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "Отец Натальи из Илгинского острога.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-matfei-dorofeevich1762",
+      "name": "Матвей Дорофеевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "28 лет в ревизии1762. 10 лет в ревизии1748. Сын Дорофея. Мать прямо не указана.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1748",
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-tikhon-dorofeevich1762",
+      "name": "Тихон Дорофеевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "24 лет в ревизии1762. 6 лет в ревизии1748. Сын Дорофея. Мать прямо не указана.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1748",
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-naum-dorofeevich1762",
+      "name": "Наум Дорофеевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "21 лет в ревизии1762. 3 лет в ревизии1748. Сын Дорофея. Мать прямо не указана.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1748",
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-luka-dorofeevich1762",
+      "name": "Лука Дорофеевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "20 лет в ревизии1762. 2 лет в ревизии1748. Сын Дорофея. Мать прямо не указана.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1748",
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-mavra-dorofeevna1762",
+      "name": "Мавра Дорофеевна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "25 лет в ревизии1762. Дочь Дорофея. Мать прямо не указана.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-efimiya-dorofeevna1762",
+      "name": "Ефимия Дорофеевна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "15 лет в ревизии1762. Дочь Дорофея. Мать прямо не указана.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-lukerya-dorofeevna1762",
+      "name": "Лукерия Дорофеевна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "13 лет в ревизии1762. Дочь Дорофея. Мать прямо не указана.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-elisaveta-dorofeevna1762",
+      "name": "Елисавета Дорофеевна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "9 лет в ревизии1762. Дочь Дорофея. Мать прямо не указана.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-evdokia-ivanovna-chuvasheva1762",
+      "name": "Евдокия Ивановна Зуева (Чювашева)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "27 лет л.817об, 30 лет л.786. Жена Матвея, дочь Ивана Андреева Чювашева Бирюльской слободы. Возраст расходится, совпадает встречное описание.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762",
+        "v267-chuvashev-evdokia-cross1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-ivan-andreevich-chuvashev1762",
+      "name": "Иван Андреевич Чювашев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "65 лет по прежней ревизии, умер1755. Отец Евдокии.",
+      "evidence": [
+        "v267-chuvashev-evdokia-cross1762"
+      ],
+      "death": "1755"
+    },
+    {
+      "id": "v267-zuev-nikolay-matfeevich1762",
+      "name": "Николай Матвеевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "9 лет в ревизии1762. Сын Матвея; мать прямо не указана.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-matfei-matfeevich1762",
+      "name": "Матвей Матвеевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "7 лет в ревизии1762. Сын Матвея; мать прямо не указана.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-paraskeva-matfeevna1762",
+      "name": "Параскева Матвеевна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "3 года в ревизии1762. Дочь Матвея; мать прямо не указана.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-fevroniya-matfeevna1762",
+      "name": "Феврония Матвеевна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "3 недели в ревизии1762. Дочь Матвея; мать прямо не указана.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-vassa-yakovlevna-bysharina1762",
+      "name": "Васса Яковлевна Зуева (Бышарина)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "20 лет, жена Тихона, дочь Якова Бышарина из Ангинского.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-yakov-bysharin1762",
+      "name": "Яков Бышарин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "Отец Вассы из Ангинского.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-maxim-tikhonovich1762",
+      "name": "Максим Тихонович Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "2 года в ревизии1762. Сын Тихона; мать прямо не указана.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-marya-tikhonovna1762",
+      "name": "Марья Тихоновна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "1 год в ревизии1762. Дочь Тихона; мать прямо не указана.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-zuev-efim-kuznecov1762",
+      "name": "Ефим Кузнецов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_ilya_prokopiev_biryulka_revisions",
+      "bio": "Из Ангинского, муж Мавры Дорофеевой Зуевой.",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ]
+    },
+    {
+      "id": "v267-latyshev-dimitriy-glikeriya-marriage1820-groom",
+      "name": "Димитрий Михайлович Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_latysh_dmitriy_mikhailov1820",
+      "bio": "Хомутовский крестьянин, первый брак 10.01.1820 ст.ст.",
+      "evidence": [
+        "v267-latyshev-dimitriy-glikeriya-marriage1820"
+      ]
+    },
+    {
+      "id": "v267-latyshev-dimitriy-glikeriya-marriage1820-bride",
+      "name": "Гликерия Семёновна Латышева (Муравьёва)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_latysh_dmitriy_mikhailov1820",
+      "bio": "Дочь Семёна Муравьёва, первая жена Димитрия.",
+      "evidence": [
+        "v267-latyshev-dimitriy-glikeriya-marriage1820"
+      ]
+    },
+    {
+      "id": "v267-latyshev-dimitriy-glikeriya-marriage1820-father",
+      "name": "Семён Муравьёв",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_latysh_dmitriy_mikhailov1820",
+      "bio": "Крестьянин Оёка, отец невесты.",
+      "evidence": [
+        "v267-latyshev-dimitriy-glikeriya-marriage1820"
+      ]
+    },
+    {
+      "id": "v267-bayanov-trofim-maria-marriage1791-groom",
+      "name": "Трофим Михайлович Баянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bayanov_trofim1791",
+      "bio": "Крестьянин, первый брак 07.02.1791 ст.ст. Возможный отец Афанасия Трофимова из акта1820, но родство не доказано.",
+      "evidence": [
+        "v267-bayanov-trofim-maria-marriage1791"
+      ]
+    },
+    {
+      "id": "v267-bayanov-trofim-maria-marriage1791-bride",
+      "name": "Мария Осиповна Баянова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bayanov_trofim1791",
+      "bio": "Девица, дочь умершего Осипа, вышла замуж за Трофима. Девичья фамилия читается предварительно.",
+      "evidence": [
+        "v267-bayanov-trofim-maria-marriage1791"
+      ]
+    },
+    {
+      "id": "v267-bayanov-trofim-maria-marriage1791-father",
+      "name": "Осип (фамилия предположительно Витезев)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bayanov_trofim1791",
+      "bio": "Куятская слобода, отец невесты Марии, умер к 07.02.1791; фамилия читается предположительно Витезев.",
+      "evidence": [
+        "v267-bayanov-trofim-maria-marriage1791"
+      ]
     }
   ],
   "relationships": [
@@ -84462,6 +85095,591 @@
       ],
       "label": "По первичной метрической записи.",
       "visualDash": false
+    },
+    {
+      "from": "v267-zuev-ilya-prokopievich1748",
+      "to": "v267-zuev-vasiliy-ilyich1748",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1748",
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-ilya-prokopievich1748",
+      "to": "v267-zuev-dorofey-ilyich1748",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1748",
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-ilya-prokopievich1748",
+      "to": "v267-zuev-paraskeva-ilyinichna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-gerasim-karmadanov1762",
+      "to": "v267-zuev-paraskeva-ilyinichna1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-vasiliy-ilyich1748",
+      "to": "v267-zuev-evdokia-nikitichna-serebryanikova1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762",
+        "v267-serebryanikov-evdokia-cross1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-nikita-serebryanikov1762",
+      "to": "v267-zuev-evdokia-nikitichna-serebryanikova1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762",
+        "v267-serebryanikov-evdokia-cross1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-petr-nikitich-serebryanikov1762",
+      "to": "v267-zuev-evdokia-nikitichna-serebryanikova1762",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-serebryanikov-evdokia-cross1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-vasiliy-ilyich1748",
+      "to": "v267-zuev-vasiliy-vasilievich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1748",
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-vasiliy-ilyich1748",
+      "to": "v267-zuev-filat-vasilievich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1748",
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-vasiliy-ilyich1748",
+      "to": "v267-zuev-dmitriy-first-vasilievich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1748",
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-vasiliy-ilyich1748",
+      "to": "v267-zuev-dmitriy-second-vasilievich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-vasiliy-ilyich1748",
+      "to": "v267-zuev-evdokia-vasilievna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-vasiliy-ilyich1748",
+      "to": "v267-zuev-maremiana-vasilievna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-vasiliy-ilyich1748",
+      "to": "v267-zuev-pilageya-vasilievna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-vasiliy-vasilievich1762",
+      "to": "v267-zuev-marya-ivanovna-yalzhskikh1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-ivan-yalzhskikh1762",
+      "to": "v267-zuev-marya-ivanovna-yalzhskikh1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-filat-vasilievich1762",
+      "to": "v267-zuev-evdokia-antonovna-sedykh1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-anton-yakovlevich-sedykh1762",
+      "to": "v267-zuev-evdokia-antonovna-sedykh1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-larion-shemetov1762",
+      "to": "v267-zuev-evdokia-vasilievna1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-dorofey-ilyich1748",
+      "to": "v267-zuev-natalya-potapovna-novopashennaya1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-potap-novopashennyi1762",
+      "to": "v267-zuev-natalya-potapovna-novopashennaya1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-dorofey-ilyich1748",
+      "to": "v267-zuev-matfei-dorofeevich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1748",
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-dorofey-ilyich1748",
+      "to": "v267-zuev-tikhon-dorofeevich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1748",
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-dorofey-ilyich1748",
+      "to": "v267-zuev-naum-dorofeevich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1748",
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-dorofey-ilyich1748",
+      "to": "v267-zuev-luka-dorofeevich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1748",
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-dorofey-ilyich1748",
+      "to": "v267-zuev-mavra-dorofeevna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-dorofey-ilyich1748",
+      "to": "v267-zuev-efimiya-dorofeevna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-dorofey-ilyich1748",
+      "to": "v267-zuev-lukerya-dorofeevna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-dorofey-ilyich1748",
+      "to": "v267-zuev-elisaveta-dorofeevna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-matfei-dorofeevich1762",
+      "to": "v267-zuev-evdokia-ivanovna-chuvasheva1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762",
+        "v267-chuvashev-evdokia-cross1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-ivan-andreevich-chuvashev1762",
+      "to": "v267-zuev-evdokia-ivanovna-chuvasheva1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762",
+        "v267-chuvashev-evdokia-cross1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-matfei-dorofeevich1762",
+      "to": "v267-zuev-nikolay-matfeevich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-matfei-dorofeevich1762",
+      "to": "v267-zuev-matfei-matfeevich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-matfei-dorofeevich1762",
+      "to": "v267-zuev-paraskeva-matfeevna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-matfei-dorofeevich1762",
+      "to": "v267-zuev-fevroniya-matfeevna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-tikhon-dorofeevich1762",
+      "to": "v267-zuev-vassa-yakovlevna-bysharina1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-yakov-bysharin1762",
+      "to": "v267-zuev-vassa-yakovlevna-bysharina1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-tikhon-dorofeevich1762",
+      "to": "v267-zuev-maxim-tikhonovich1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-tikhon-dorofeevich1762",
+      "to": "v267-zuev-marya-tikhonovna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-zuev-efim-kuznecov1762",
+      "to": "v267-zuev-mavra-dorofeevna1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v267-zuev-ilya-prokopiev-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v267-latyshev-dimitriy-glikeriya-marriage1820-groom",
+      "to": "v267-latyshev-dimitriy-glikeriya-marriage1820-bride",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v267-latyshev-dimitriy-glikeriya-marriage1820"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v267-latyshev-dimitriy-glikeriya-marriage1820-father",
+      "to": "v267-latyshev-dimitriy-glikeriya-marriage1820-bride",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v267-latyshev-dimitriy-glikeriya-marriage1820"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v267-bayanov-trofim-maria-marriage1791-groom",
+      "to": "v267-bayanov-trofim-maria-marriage1791-bride",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v267-bayanov-trofim-maria-marriage1791"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v267-bayanov-trofim-maria-marriage1791-father",
+      "to": "v267-bayanov-trofim-maria-marriage1791-bride",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v267-bayanov-trofim-maria-marriage1791"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -97839,6 +99057,48 @@
       "title": "ГАИО 50/9/1907, ск.43 — №21, Василий",
       "url": "https://ya.ru/archive/catalog/454a46a6-b6fa-4b64-b1c2-17b3c9b96ae1/43",
       "note": "28.02.1913 ст.ст. =13.03 н.ст., крещ.02.03=15.03. Пётр Иванов Беляев и жена Анна Димитриева, Карлук. Восприемники Василий Андреев Дерявин, Мария Петрова Дерявина."
+    },
+    {
+      "id": "v267-zuev-ilya-prokopiev-revision1748",
+      "kind": "research",
+      "title": "РГАДА 350/2/1056, л.339 — Илья Зуев, ревизия 1748",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1748-д-1056",
+      "note": "Бирюльская слобода. Илья70, сыновья Василий40, Дорофей30. У Василия Василий10, Филат4, Дмитрий1. У Дорофея Матфей10, Тихон6, Наум3, Лука2. Отдельная роспись, не соединять автоматически с четырьмя братьями Прокопьевыми из л.339об. Опубликованная расшифровка; оригинал не проверен."
+    },
+    {
+      "id": "v267-zuev-ilya-prokopiev-revision1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.817об. — Илья Прокопьев Зуев и семья, ревизия 1762",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Илья88, сыновья Василий58, Дорофей48. У Василия жена Евдокия Никитина53, дочь Никиты Серебряникова; сыновья Василий28, Филат22, Дмитрий19 и Дмитрий13, дочери Евдокия25 (за Ларионом Шеметовым), Маремьяна22, Пилагея9. У Василия Васильева жена Марья Иванова25, дочь Ивана Ялжских. У Филата жена Евдокия Антонова23, дочь Антона Яковлева Седых. У Дорофея жена Наталья Потапова47, дочь Потапа Новопашенного; сыновья Матвей28, Тихон24, Наум21, Лука20; дочери Мавра25 (за Ефимом Кузнецовым), Ефимия15, Лукерия13, Елисавета9. У Матвея жена Евдокия Иванова27, дочь Ивана Чювашева, дети Николай9, Матвей7, Параскева3, Феврония3 недели. У Тихона жена Васса Яковлева20, дочь Якова Бышарина; дети Максим2, Марья1. У Ильи дочь вдова Параскева49, супруга покойного Герасима Кармаданова. Материнство детей прямо не указано. Опубликованная расшифровка; оригинал не проверен."
+    },
+    {
+      "id": "v267-serebryanikov-evdokia-cross1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.823 — встречная роспись Серебряниковых",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Пётр Никитин Серебряников47; сестра Евдокия50 выдана за Василия Зуева Бирюльской. Совпадает с Евдокией Никитиной53 л.817об. Возраст 50/53 расходится. Отец Никита прямо указан; отчество отца не устанавливается. Опубликованная расшифровка; оригинал не проверен."
+    },
+    {
+      "id": "v267-chuvashev-evdokia-cross1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.786 — встречная роспись Чювашевых",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Иван Андреев Чювашев65 по старой ревизии, умер1755. Дочь Евдокия30, выдана за крестьянина Матвея Зуева Бирюльской, совпадает с Евдокией Ивановой27 л.817об. Возраст 27/30 расходится. Опубликованная расшифровка; оригинал не проверен."
+    },
+    {
+      "id": "v267-latyshev-dimitriy-glikeriya-marriage1820",
+      "kind": "archive",
+      "title": "ГАИО 50/3/362, ск.200, №1 — брак Дмитрия Латышева",
+      "url": "https://ya.ru/archive/catalog/3957c570-9d07-4a12-91ad-1a5019403142/200",
+      "note": "Куда, 10.01.1820 ст.ст. =22.01 н.ст. Хомутовский крестьянин Димитрий Михайлов Латышев и девица Гликерия, дочь Семёна Муравьёва из Оёка. Оба первый брак."
+    },
+    {
+      "id": "v267-bayanov-trofim-maria-marriage1791",
+      "kind": "archive",
+      "title": "ГАИО 50/7/35, ск.170, №15 — брак Трофима Баянова",
+      "url": "https://ya.ru/archive/catalog/df30dc26-7277-4162-9057-9243dfe0f0c9/170",
+      "note": "Куда, 07.02.1791 ст.ст. =18.02 н.ст. Трофим Михайлов Баянов первым браком с девицей Марией, дочерью умершего Осипа из Куятской слободы. Чтение фамилии отца «Витезев» предварительное."
     }
   ]
 }
