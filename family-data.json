@@ -50854,10 +50854,20 @@
       "bio": "Сын Ульяна Свиньина, восприемник — его брат Мирон. Мать неизвестна.",
       "evidence": [
         "v257-svinin-vasiliy-ulyanovich-birth1793",
-        "v257-svinin-vasiliy-ulyanovich-birth1793-copy"
+        "v257-svinin-vasiliy-ulyanovich-birth1793-copy",
+        "v259-svinin-vasiliy-death1797-candidate"
       ],
       "birth": "03.04.1793",
-      "dateNote": "Рождение 23.03.1793 ст. ст. = 03.04 н. ст."
+      "dateNote": "Рождение 23.03.1793 ст. ст. = 03.04 н. ст.",
+      "facts": [
+        {
+          "label": "Кандидат даты смерти 1797",
+          "value": "В 1797 умер Василий, сын Ульяна Свиньина, возраст 5 лет; ребёнку по метрике 1793 было бы около 3 лет 10 месяцев. Совпадают имена, возраст расходится; тождество не доказано.",
+          "evidence": [
+            "v259-svinin-vasiliy-death1797-candidate"
+          ]
+        }
+      ]
     },
     {
       "id": "v257-svinin-miron-ulyanovich1793",
@@ -51538,6 +51548,284 @@
       "evidence": [
         "v258-samodurov-denis-matrona-revision1762"
       ]
+    },
+    {
+      "id": "v259-svinin-ulyan-father-praskovia1805",
+      "name": "Ульян Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_praskovia_kornilov1805",
+      "bio": "Отец невесты Прасковьи по брачной записи 1805. Тождество с Ульянами из других документов не установлено.",
+      "evidence": [
+        "v259-kornilov-svinina-praskovia-marriage1805"
+      ]
+    },
+    {
+      "id": "v259-kornilova-praskovia-ulyanovna-svinina1805",
+      "name": "Прасковья Ульяновна Корнилова (Свиньина)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_praskovia_kornilov1805",
+      "bio": "Дочь Ульяна Свиньина, венчалась с Киприаном Корниловым первым браком 21.01.1805 ст. ст. (02.02 н. ст.).",
+      "evidence": [
+        "v259-kornilov-svinina-praskovia-marriage1805"
+      ]
+    },
+    {
+      "id": "v259-kornilov-kiprian1805",
+      "name": "Киприан Корнилов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_praskovia_kornilov1805",
+      "bio": "Муж Прасковьи Ульяновой Свиньиной, брак 21.01.1805 ст. ст. (02.02 н. ст.). Отчество не установлено; не отождествлён с Киприаном Никитичем, указанным в других материалах.",
+      "evidence": [
+        "v259-kornilov-svinina-praskovia-marriage1805"
+      ]
+    },
+    {
+      "id": "v259-svinin-ulyan-father-ekaterina1800",
+      "name": "Ульян Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_ekaterina_cherkashenin1800",
+      "bio": "Отец невесты Екатерины по брачной записи 1800. Тождество с Ульянами из других документов не установлено.",
+      "evidence": [
+        "v259-cherkashenin-svinina-ekaterina-marriage1800"
+      ]
+    },
+    {
+      "id": "v259-cherkashenina-ekaterina-ulyanovna-svinina1800",
+      "name": "Екатерина Ульяновна Черкашенина (Свиньина)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_ekaterina_cherkashenin1800",
+      "bio": "Дочь Ульяна Свиньина, венчалась с крестьянином Петром Черкашениным 29.01.1800 ст. ст. (10.02 н. ст.). Первый брак.",
+      "evidence": [
+        "v259-cherkashenin-svinina-ekaterina-marriage1800"
+      ]
+    },
+    {
+      "id": "v259-cherkashenin-petr1800",
+      "name": "Пётр Черкашенин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_ekaterina_cherkashenin1800",
+      "bio": "Крестьянин, муж Екатерины Ульяновой Свиньиной, брак 29.01.1800 ст. ст. (10.02 н. ст.). Отчество и другие родственники не установлены.",
+      "evidence": [
+        "v259-cherkashenin-svinina-ekaterina-marriage1800"
+      ]
+    },
+    {
+      "id": "v259-latyshev-fedor-1740",
+      "name": "Фёдор Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_latyshev_fedor1740",
+      "bio": "Пашенный крестьянин, получил 45 копеек за перевозку между Кудинской и Оёцкой слободами 6 марта 1740 года. Упомянут в документе экспедиции Штеллера, опубликованном в 1998 году. Родственники и отчество не указаны.",
+      "evidence": [
+        "v259-latyshev-fedor-payment1740"
+      ]
+    },
+    {
+      "id": "v259-latyshev-vasiliy-builder1815",
+      "name": "Василий Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_latyshev_vasiliy_builder1815",
+      "bio": "Крестьянин, строитель Свято-Троицкой церкви в Кудинской слободе, назван в указе от 7 апреля 1815. Источник — электронная публикация исторической печатной летописи. Родство и отчество не установлены.",
+      "evidence": [
+        "v259-kuda-church-latyshev-builder1815"
+      ]
+    },
+    {
+      "id": "v259-parfenov-ivan-churchwarden1869",
+      "name": "Иван Парфёнов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_parfenov_ivan_churchwarden1869",
+      "bio": "Церковный староста Кудинской церкви, в 1869 приобрёл для церкви образ Илии за 646 рублей 52 копейки. Источник — опубликованная историческая летопись; отчество и родство с основным деревом не установлены.",
+      "evidence": [
+        "v259-kuda-church-parfenov-warden1869"
+      ]
+    },
+    {
+      "id": "v259-parfenova-tatyana-ivanovna-benefactress1892",
+      "name": "Татьяна Ивановна Парфёнова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_parfenova_tatyana_benefactress1892",
+      "bio": "Названа среди благотворителей Кудинской Свято-Троицкой церкви в исторической летописи, опубликованной 1892. Дата жизни, семейные связи и тождество с другими Татьянами Ивановнами не установлены.",
+      "evidence": [
+        "v259-kuda-church-parfenov-warden1869"
+      ]
+    },
+    {
+      "id": "v259-svinin-ulyan-husband-evdokia",
+      "name": "Ульян Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_ulyan_evdokia_sponsor",
+      "bio": "Крестьянин, муж Евдокии по метрической записи 24 марта, год по соседнему контексту предположительно 1798. Не отождествлён с Ульянами других актов.",
+      "evidence": [
+        "v259-svinina-evdokia-wife-ulyan-sponsor"
+      ]
+    },
+    {
+      "id": "v259-svinina-evdokia-wife-ulyan",
+      "name": "Евдокия Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_ulyan_evdokia_sponsor",
+      "bio": "Восприемница Дарии Синковой, прямо названа женой крестьянина Ульяна Свиньина. Отчество неизвестно. Материнство детей Ульяна в других документах не установлено.",
+      "evidence": [
+        "v259-svinina-evdokia-wife-ulyan-sponsor"
+      ]
+    },
+    {
+      "id": "v259-kozongova-varvara-fedorovna-l194",
+      "name": "Варвара Фёдоровна Парфентьева (Козонкова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_kozongova_varvara_parfentyev_l194",
+      "bio": "40 лет, сестра Леонтия Фёдорова Козонкова по расшифровке л.194, выдана за Карпа Парфентьева в Куду. Родственная связь с существующей карточкой Леонтия пока не утверждается без оригинала; возможное совпадение с Варварой50 другого листа.",
+      "evidence": [
+        "v259-kozongova-varvara-khomutovo-revision1762",
+        "v259-parfentyev-karp-osipov-family1762"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "v259-parfentyev-karp-husband-varvara-l194",
+      "name": "Карп Парфентьев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_kozongova_varvara_parfentyev_l194",
+      "bio": "Житель Куды, назван мужем Варвары, сестры Леонтия Козонкова, в л.194. Возможно, Карп Осипович из л.129об, но возраст жены в двух записях различается.",
+      "evidence": [
+        "v259-kozongova-varvara-khomutovo-revision1762",
+        "v259-parfentyev-karp-osipov-family1762"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "v259-parfentyev-karp-osipovich-l129",
+      "name": "Карп Осипович Парфентьев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_parfentyev_karp_osipov_l129",
+      "bio": "53 года по расшифровке л.129об ревизии Кудинской слободы; жена Варвара Фёдорова, трое сыновей. Возможно, Карп из л.194, но возраст супруги разнится.",
+      "evidence": [
+        "v259-parfentyev-karp-osipov-family1762",
+        "v259-kozongova-varvara-khomutovo-revision1762"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "v259-parfentyeva-varvara-fedorovna-kozongova-l129",
+      "name": "Варвара Фёдоровна Парфентьева (Козонкова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_parfentyev_karp_osipov_l129",
+      "bio": "50 лет по л.129об, жена Карпа, дочь Фёдора Козонкова из Хомутово. В л.194 Варвара-сестра Леонтия записана 40 лет, тождество не устанавливается. Мать детей Карпа прямо не названа.",
+      "evidence": [
+        "v259-parfentyev-karp-osipov-family1762",
+        "v259-kozongova-varvara-khomutovo-revision1762"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "v259-kozongov-fedor-father-varvara-l129",
+      "name": "Фёдор Козонков",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_parfentyev_karp_osipov_l129",
+      "bio": "Крестьянин Хомутово, отец Варвары Фёдоровой по расшифровке л.129об. Тождество с другими Фёдорами Козонковыми не установлено.",
+      "evidence": [
+        "v259-parfentyev-karp-osipov-family1762"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "v259-parfentyev-karp-petr1762",
+      "name": "Пётр Карпович Парфентьев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_parfentyev_karp_osipov_l129",
+      "bio": "Сын Карпа Осипова Парфентьева, 20 лет по расшифровке л.129об. Мать не указана.",
+      "evidence": [
+        "v259-parfentyev-karp-osipov-family1762"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "v259-parfentyev-karp-grigoriy1762",
+      "name": "Григорий Карпович Парфентьев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_parfentyev_karp_osipov_l129",
+      "bio": "Сын Карпа Осипова Парфентьева, 17 лет по расшифровке л.129об. Мать не указана.",
+      "evidence": [
+        "v259-parfentyev-karp-osipov-family1762"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "v259-parfentyev-karp-luka1762",
+      "name": "Лука Карпович Парфентьев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_parfentyev_karp_osipov_l129",
+      "bio": "Сын Карпа Осипова Парфентьева, 13 лет по расшифровке л.129об. Мать не указана.",
+      "evidence": [
+        "v259-parfentyev-karp-osipov-family1762"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "v259-parfentyeva-marya-fedorovna-mokeeva1762",
+      "name": "Марья Фёдоровна Парфентьева (Мокеева)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_parfentyev_karp_osipov_l129",
+      "bio": "21 год по расшифровке л.129об, жена Петра Карпова Парфентьева, дочь семенящика Фёдора Мокеева из Соли Камской.",
+      "evidence": [
+        "v259-parfentyev-karp-osipov-family1762"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "v259-mokeev-fedor-father-marya1762",
+      "name": "Фёдор Мокеев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_parfentyev_karp_osipov_l129",
+      "bio": "Отец Марьи Фёдоровой по расшифровке л.129об, семенящик из Соли Камской.",
+      "evidence": [
+        "v259-parfentyev-karp-osipov-family1762"
+      ],
+      "confidence": "medium"
     }
   ],
   "relationships": [
@@ -80472,6 +80760,175 @@
       ],
       "label": "По опубликованной расшифровке; оригинал не проверен",
       "visualDash": false
+    },
+    {
+      "from": "v259-svinin-ulyan-father-praskovia1805",
+      "to": "v259-kornilova-praskovia-ulyanovna-svinina1805",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v259-kornilov-svinina-praskovia-marriage1805"
+      ],
+      "label": "По оригиналу брачной записи",
+      "visualDash": false
+    },
+    {
+      "from": "v259-kornilov-kiprian1805",
+      "to": "v259-kornilova-praskovia-ulyanovna-svinina1805",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v259-kornilov-svinina-praskovia-marriage1805"
+      ],
+      "label": "По оригиналу брачной записи",
+      "visualDash": false
+    },
+    {
+      "from": "v259-svinin-ulyan-father-ekaterina1800",
+      "to": "v259-cherkashenina-ekaterina-ulyanovna-svinina1800",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v259-cherkashenin-svinina-ekaterina-marriage1800"
+      ],
+      "label": "По оригиналу брачной записи",
+      "visualDash": false
+    },
+    {
+      "from": "v259-cherkashenin-petr1800",
+      "to": "v259-cherkashenina-ekaterina-ulyanovna-svinina1800",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v259-cherkashenin-svinina-ekaterina-marriage1800"
+      ],
+      "label": "По оригиналу брачной записи",
+      "visualDash": false
+    },
+    {
+      "from": "v259-svinin-ulyan-husband-evdokia",
+      "to": "v259-svinina-evdokia-wife-ulyan",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v259-svinina-evdokia-wife-ulyan-sponsor"
+      ],
+      "label": "Супружество прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v259-parfentyev-karp-husband-varvara-l194",
+      "to": "v259-kozongova-varvara-fedorovna-l194",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v259-kozongova-varvara-khomutovo-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v259-parfentyev-karp-osipovich-l129",
+      "to": "v259-parfentyeva-varvara-fedorovna-kozongova-l129",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v259-parfentyev-karp-osipov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v259-kozongov-fedor-father-varvara-l129",
+      "to": "v259-parfentyeva-varvara-fedorovna-kozongova-l129",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v259-parfentyev-karp-osipov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v259-parfentyev-karp-osipovich-l129",
+      "to": "v259-parfentyev-karp-petr1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v259-parfentyev-karp-osipov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v259-parfentyev-karp-osipovich-l129",
+      "to": "v259-parfentyev-karp-grigoriy1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v259-parfentyev-karp-osipov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v259-parfentyev-karp-osipovich-l129",
+      "to": "v259-parfentyev-karp-luka1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v259-parfentyev-karp-osipov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v259-parfentyev-karp-petr1762",
+      "to": "v259-parfentyeva-marya-fedorovna-mokeeva1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v259-parfentyev-karp-osipov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v259-mokeev-fedor-father-marya1762",
+      "to": "v259-parfentyeva-marya-fedorovna-mokeeva1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v259-parfentyev-karp-osipov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -93499,6 +93956,69 @@
       "title": "ГАИО 50/3/342, скан 556 — смерть Ульяна Свиньина, 1818 (кандидат)",
       "url": "https://ya.ru/archive/catalog/6d73bacf-6302-452f-9505-0889bbe4bfb2/556",
       "note": "06.05.1818 ст. ст. = 18.05 н. ст. умер Ульян Свиньин, 67 лет. Возраст согласуется с Ульяном, отцом детей в 1787 и 1793, но тождество не установлено. Точная дата смерти существующим карточкам не присвоена."
+    },
+    {
+      "id": "v259-svinin-vasiliy-death1797-candidate",
+      "kind": "archive",
+      "title": "ГАИО 50/3/222, скан 82, №4 — смерть Василия Ульянова Свиньина, 1797 (кандидат)",
+      "url": "https://ya.ru/archive/catalog/398056c0-6db4-4579-9147-2929448c4fd3/82",
+      "note": "27.01.1797 ст. ст. = 07.02 н. ст. умер Василий, сын Ульяна Свиньина, 5 лет. Имя и отец совпадают с рождением 1793, но фактический возраст ребёнка был бы около 3 лет 10 месяцев. Тождество не устанавливается, точная дата смерти к карточке рождения не присваивается."
+    },
+    {
+      "id": "v259-kornilov-svinina-praskovia-marriage1805",
+      "kind": "archive",
+      "title": "ГАИО 50/3/250, скан 474, №5 — брак Киприана Корнилова и Прасковьи Ульяновой Свиньиной, 1805",
+      "url": "https://ya.ru/archive/catalog/67c7f355-d79f-4de1-a9bb-4a1042ce039f/474",
+      "note": "21.01.1805 ст. ст. = 02.02 н. ст. Киприан Корнилов первым браком с Прасковьей, дочерью Ульяна Свиньина. Отчества жениха не установлено. Ульян и Киприан не отождествлены с одноимёнными лицами в иных актах."
+    },
+    {
+      "id": "v259-cherkashenin-svinina-ekaterina-marriage1800",
+      "kind": "archive",
+      "title": "ГАИО 50/3/226, скан 189 — брак Петра Черкашенина и Екатерины Ульяновой Свиньиной, 1800",
+      "url": "https://ya.ru/archive/catalog/9384175c-77be-494b-a3e1-2b83ee956ae5/189",
+      "note": "29.01.1800 ст. ст. = 10.02 н. ст. Крестьянин Петр Черкашенин первым браком с Екатериной, дочерью Ульяна Свиньина. Отчество жениха не установлено; тождество отца невесты с Ульянами 1787/1793 не доказано."
+    },
+    {
+      "id": "v259-latyshev-fedor-payment1740",
+      "kind": "book",
+      "title": "Г. В. Штеллер. Письма и документы (1998), документ 97, с.248; ААН ф.3 оп.1 д.800 л.307об.",
+      "url": "https://djvu.online/file/xdyXFIPijHH8v",
+      "note": "Публикация архивного дорожного документа: 6 марта 1740 пахотному крестьянину Фёдору Латышеву выданы 45 копеек поверстных денег за путь между Кудой и Оёком; по его просьбе расписался Григорий Попов. Отчество и родственники не указаны."
+    },
+    {
+      "id": "v259-kuda-church-latyshev-builder1815",
+      "kind": "article",
+      "title": "Летопись Кудинской Свято-Троицкой церкви, часть 1 — указ №328 от 07.04.1815",
+      "url": "https://xn--b1accdr0ajar.xn--p1ai/articles/1301-letopis-kudinskoi-svjato-troickoi-cerkvi-irkutskogo-okruga-chast-1.html",
+      "note": "Электронная транскрипция исторической летописи печатного издания 1891–1892: в указе от 07.04.1815 назван строитель церкви крестьянин Василий Латышев. Отчество не указано. Оригинальный скан указа не проверен."
+    },
+    {
+      "id": "v259-kuda-church-parfenov-warden1869",
+      "kind": "article",
+      "title": "Летопись Кудинской Свято-Троицкой церкви, часть 3 — церковные благотворители, ИЕВ №3, 18.01.1892",
+      "url": "https://xn--b1accdr0ajar.xn--p1ai/articles/1303-letopis-kudinskoi-svjato-troickoi-cerkvi-irkutskogo-okruga-chast-3.html",
+      "note": "Электронная транскрипция печатной летописи: церковный староста Иван Парфёнов приобрёл в 1869 образ Илии за 646 рублей 52 копейки; отдельно среди благотворителей названа Татьяна Ивановна Парфёнова. Родство и даты жизни этих людей не указаны."
+    },
+    {
+      "id": "v259-svinina-evdokia-wife-ulyan-sponsor",
+      "kind": "archive",
+      "title": "ГАИО 50/6/8, скан 187 — Евдокия, жена Ульяна Свиньина",
+      "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/187",
+      "note": "24 марта, год не установлен (соседний контекст предполагает 1798). В записи рождения Дарии Титовой Синковой восприемницей прямо названа жена крестьянина Ульяна Свиньина Евдокия. Тождество с супругой любого Ульяна из других актов и материнство детей не устанавливаются."
+    },
+    {
+      "id": "v259-kozongova-varvara-khomutovo-revision1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.194 — Варвара, сестра Леонтия Козонкова (расшифровка 1762)",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Хомутово. У Леонтия Фёдорова Козонкова сестра Варвара40, выдана за Кудинского Карпа Парфентьева. В л.129об жена Карпа названа Варварой Федоровой50, дочерью Фёдора Козонкова из Хомутово. Пара имён и место согласуются, возраст отличается на десять лет; карточки раздельны до проверки оригинала."
+    },
+    {
+      "id": "v259-parfentyev-karp-osipov-family1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.129об. — семья Карпа Осипова Парфентьева (расшифровка 1762)",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Карп Осипов53, жена Варвара Федорова50, дочь Фёдора Козонкова из Хомутово; сыновья Пётр20, Григорий17, Лука13. У Петра жена Марья Фёдорова21 из Соли Камской, дочь семенящика Фёдора Мокеева. Встречная запись л.194 называет Варвару40, сестру Леонтия; тождество пары вероятно, но возраст расходится. Мать детей прямо не указана. Оригинал не проверен."
     }
   ]
 }
