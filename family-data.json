@@ -48442,10 +48442,22 @@
         "v244-matrona-daria-birth",
         "v244-matrona-pelagia-birth",
         "v244-matrona-natalia-birth",
-        "v244-matrona-nikolay-birth"
+        "v244-matrona-nikolay-birth",
+        "v248-sedykh-matrona-sponsor1885",
+        "v248-sedykh-matrona-sponsor1891"
       ],
       "aliases": [
         "Матрёна Дмитриевна Копылова"
+      ],
+      "facts": [
+        {
+          "label": "Возможная девичья фамилия — Седых (не подтверждена)",
+          "value": "В 1885 и 1891 в метрических оригиналах встречалась незамужняя Матрона Дмитриева Седых из деревни Литвиновой. Согласуются имя, отчество, время и география, однако прямого брачного акта с Яковом Артемьевичем Копыловым нет, тождество не установлено.",
+          "evidence": [
+            "v248-sedykh-matrona-sponsor1885",
+            "v248-sedykh-matrona-sponsor1891"
+          ]
+        }
       ]
     },
     {
@@ -48648,21 +48660,38 @@
       "branch": "unknown",
       "status": "documented",
       "researchGroup": "historical_zuev_manzura_maximov_1838",
-      "bio": "Отец Пелагеи, прямо назван в метрическом акте 1838 года. Манзурская слобода.",
+      "bio": "Отец Пелагеи, прямо назван в метрическом акте 1838 года. Манзурская слобода. Первый брак с Марией Фёдоровной Огневой в 1826, второй брак с Ксенией Тихоновной Татариновой в 1851 (в брачной записи возраст жениха 48 лет). Дочь Елена от второго брака родилась в 1863. Точная дата смерти не установлена.",
       "evidence": [
-        "v247-zuev-pelageya-birth1838-act58"
+        "v247-zuev-pelageya-birth1838-act58",
+        "v248-zuev-maximov-ogneva-marriage1826",
+        "v248-zuev-maximov-tatarinova-marriage1851",
+        "v248-zueva-elena-birth1863"
+      ],
+      "facts": [
+        {
+          "label": "Первый и второй брак",
+          "value": "12.02.1826 ст. ст. с Марией Фёдоровной Огневой; 28.10.1851 ст. ст. с Ксенией Тихоновной Татариновой. Во втором брачном акте Якову 48 лет.",
+          "evidence": [
+            "v248-zuev-maximov-ogneva-marriage1826",
+            "v248-zuev-maximov-tatarinova-marriage1851"
+          ]
+        }
       ]
     },
     {
       "id": "v247-zuev-manzura-maximov-mother",
-      "name": "Мария Фёдоровна Зуева",
+      "name": "Мария Фёдоровна Зуева (Огнева)",
       "role": "Участник архивной семьи",
       "branch": "unknown",
       "status": "documented",
       "researchGroup": "historical_zuev_manzura_maximov_1838",
-      "bio": "Законная жена Якова, мать Пелагеи по акту 1838 года. Девичья фамилия неизвестна. Манзурская слобода.",
+      "bio": "Законная жена Якова, мать Пелагеи по акту 1838 года. Манзурская слобода. Первый брак с Яковом Максимовичем 12.02.1826 ст. ст.; дочь крестьянина Феодора Огнева. Девичья фамилия установлена по брачному оригиналу.",
       "evidence": [
-        "v247-zuev-pelageya-birth1838-act58"
+        "v247-zuev-pelageya-birth1838-act58",
+        "v248-zuev-maximov-ogneva-marriage1826"
+      ],
+      "aliases": [
+        "Мария Фёдоровна Огнева"
       ]
     },
     {
@@ -48674,10 +48703,20 @@
       "researchGroup": "historical_zuev_manzura_maximov_1838",
       "bio": "Дочь Якова и его законной жены по оригиналу 1838 года. Манзурская слобода. Одноимённая девочка другой семьи записана рядом; не объединять.",
       "evidence": [
-        "v247-zuev-pelageya-birth1838-act58"
+        "v247-zuev-pelageya-birth1838-act58",
+        "v248-zueva-anisia-birth1852-1853"
       ],
       "birth": "13.10.1838",
-      "dateNote": "Рождение 01.10.1838 ст. ст. = 13.10.1838 н. ст.; крещение 02.10.1838 ст. ст."
+      "dateNote": "Рождение 01.10.1838 ст. ст. = 13.10.1838 н. ст.; крещение 02.10.1838 ст. ст.",
+      "facts": [
+        {
+          "label": "Вероятная восприемница в 1853",
+          "value": "В записи крещения Анисии 1853 года названа девица Пелагия, дочь крестьянина Якова Зуева, без отчества отца. Вероятно Пелагия, рождённая в Манзурке 1838, но тождество с ней и с невестой 1858 года не доказано.",
+          "evidence": [
+            "v248-zueva-anisia-birth1852-1853"
+          ]
+        }
+      ]
     },
     {
       "id": "v247-zuev-poloskovo-matfeev-father",
@@ -48686,21 +48725,36 @@
       "branch": "unknown",
       "status": "documented",
       "researchGroup": "historical_zuev_poloskovo_matfeev_1838",
-      "bio": "Отец Пелагеи, прямо назван в метрическом акте 1838 года. Полосковская деревня.",
+      "bio": "Отец Пелагеи, прямо назван в метрическом акте 1838 года. Полосковская деревня. Второй брак с Ириной Мироновной Свиньиной 14.01.1829 ст. ст. (26.01 н. ст.). Первый брак в 1826 с одноимённым женихом пока только кандидат.",
       "evidence": [
-        "v247-zuev-pelageya-birth1838-act59"
+        "v247-zuev-pelageya-birth1838-act59",
+        "v248-zuev-matfeev-svinina-marriage1829",
+        "v248-zuev-matfeev-kopylova-marriage1826-candidate"
+      ],
+      "facts": [
+        {
+          "label": "Кандидат первого брака",
+          "value": "Венчание 14.02.1826 ст. ст.: одноимённый Яков Матфеев Зуев первым браком с Марией Семеновой Копыловой, дочерью умершего Семена. Место не указано; отождествление с Полосковским Яковом не доказано.",
+          "evidence": [
+            "v248-zuev-matfeev-kopylova-marriage1826-candidate"
+          ]
+        }
       ]
     },
     {
       "id": "v247-zuev-poloskovo-matfeev-mother",
-      "name": "Ирина Мироновна Зуева",
+      "name": "Ирина Мироновна Зуева (Свиньина)",
       "role": "Участник архивной семьи",
       "branch": "unknown",
       "status": "documented",
       "researchGroup": "historical_zuev_poloskovo_matfeev_1838",
-      "bio": "Законная жена Якова, мать Пелагеи по акту 1838 года. Девичья фамилия неизвестна. Полосковская деревня.",
+      "bio": "Законная жена Якова, мать Пелагеи по акту 1838 года. Полосковская деревня. Девичья фамилия Свиньина по акту брака 1829 года, отец Мирон Свиньин. Первый её брак.",
       "evidence": [
-        "v247-zuev-pelageya-birth1838-act59"
+        "v247-zuev-pelageya-birth1838-act59",
+        "v248-zuev-matfeev-svinina-marriage1829"
+      ],
+      "aliases": [
+        "Ирина Мироновна Свиньина"
       ]
     },
     {
@@ -48716,6 +48770,97 @@
       ],
       "birth": "14.10.1838",
       "dateNote": "Рождение 02.10.1838 ст. ст. = 14.10.1838 н. ст.; крещение 04.10.1838 ст. ст."
+    },
+    {
+      "id": "v248-ogne-fedor-manzura",
+      "name": "Феодор Огнев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_manzura_maximov_1838",
+      "bio": "Крестьянин, отец Марии Фёдоровны Огневой по её брачной записи 1826 года. Имя и родство прямо названы.",
+      "evidence": [
+        "v248-zuev-maximov-ogneva-marriage1826"
+      ]
+    },
+    {
+      "id": "v248-zueva-ksenia-tikhonovna-tatarinova",
+      "name": "Ксения Тихоновна Зуева (Татаринова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_manzura_maximov_1838",
+      "bio": "Дочь Тихона Татаринова; в браке с Яковом Максимовичем Зуевым с 28.10.1851 ст. ст., 23 года на момент брака, первый её брак. Мать Елены 1863.",
+      "evidence": [
+        "v248-zuev-maximov-tatarinova-marriage1851",
+        "v248-zueva-elena-birth1863"
+      ]
+    },
+    {
+      "id": "v248-tatarinov-tikhon-manzura",
+      "name": "Тихон Татаринов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_manzura_maximov_1838",
+      "bio": "Отец Ксении Тихоновны Татариновой по брачной записи 1851.",
+      "evidence": [
+        "v248-zuev-maximov-tatarinova-marriage1851"
+      ]
+    },
+    {
+      "id": "v248-zueva-elena-yakovlevna-1863",
+      "name": "Елена Яковлевна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_manzura_maximov_1838",
+      "bio": "Дочь Якова Максимовича Зуева и его второй жены Ксении Тихоновны по оригинальной метрической записи 1863.",
+      "evidence": [
+        "v248-zueva-elena-birth1863"
+      ],
+      "birth": "12.07.1863",
+      "dateNote": "Рождение 30.06.1863 ст. ст. = 12.07.1863 н. ст.; крещение 07.07 ст. ст."
+    },
+    {
+      "id": "v248-zueva-anisia-yakovlevna-1852",
+      "name": "Анисия Яковлевна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_manzura_maximov_1838",
+      "bio": "Дочь Якова Максимовича Зуева и Ксении Тихоновны. Манзурка, метрическая запись №1 1853 года.",
+      "evidence": [
+        "v248-zueva-anisia-birth1852-1853"
+      ],
+      "birth": "12.01.1853",
+      "dateNote": "Рождение 31.12.1852 ст. ст. = 12.01.1853 н. ст.; крещение 01.01.1853 ст. ст. = 13.01 н. ст."
+    },
+    {
+      "id": "v248-zuev-prokopiy-yakovlevich-1854",
+      "name": "Прокопий Яковлевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_manzura_maximov_1838",
+      "bio": "Сын Якова Максимовича Зуева и Ксении Тихоновны. Манзурка, метрическая запись №16 1854 года.",
+      "evidence": [
+        "v248-zuev-prokopiy-birth1854"
+      ],
+      "birth": "08.03.1854",
+      "dateNote": "Рождение 24.02.1854 ст. ст. = 08.03.1854 н. ст.; крещение 26.02 ст. ст."
+    },
+    {
+      "id": "v248-svinin-miron-father",
+      "name": "Мирон Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_poloskovo_matfeev_1838",
+      "bio": "Крестьянин, отец Ирины Мироновны Свиньиной по её брачной записи 1829 года.",
+      "evidence": [
+        "v248-zuev-matfeev-svinina-marriage1829"
+      ]
     }
   ],
   "relationships": [
@@ -75581,9 +75726,10 @@
       "confidence": "high",
       "origin": "historical_study",
       "evidence": [
-        "v247-zuev-pelageya-birth1838-act58"
+        "v247-zuev-pelageya-birth1838-act58",
+        "v248-zuev-maximov-ogneva-marriage1826"
       ],
-      "label": "По оригиналу метрической записи 1838 года",
+      "label": "Первый брак 12.02.1826 ст. ст. (24.02 н. ст.) по оригиналу; супруги также названы в записи дочери 1838.",
       "visualDash": false
     },
     {
@@ -75648,9 +75794,10 @@
       "confidence": "high",
       "origin": "historical_study",
       "evidence": [
-        "v247-zuev-pelageya-birth1838-act59"
+        "v247-zuev-pelageya-birth1838-act59",
+        "v248-zuev-matfeev-svinina-marriage1829"
       ],
-      "label": "По оригиналу метрической записи 1838 года",
+      "label": "Второй брак Якова 14.01.1829 ст. ст. (26.01 н. ст.), супруги также названы в рождении дочери 1838.",
       "visualDash": false
     },
     {
@@ -75677,6 +75824,137 @@
         "v247-zuev-pelageya-birth1838-act59"
       ],
       "label": "По оригиналу метрической записи 1838 года",
+      "visualDash": false
+    },
+    {
+      "from": "v248-ogne-fedor-manzura",
+      "to": "v247-zuev-manzura-maximov-mother",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v248-zuev-maximov-ogneva-marriage1826"
+      ],
+      "label": "Отец невесты прямо указан в акте 1826",
+      "visualDash": false
+    },
+    {
+      "from": "v247-zuev-manzura-maximov-father",
+      "to": "v248-zueva-ksenia-tikhonovna-tatarinova",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v248-zuev-maximov-tatarinova-marriage1851",
+        "v248-zueva-elena-birth1863"
+      ],
+      "label": "Второй брак Якова, 28.10.1851 ст. ст.",
+      "visualDash": false
+    },
+    {
+      "from": "v248-tatarinov-tikhon-manzura",
+      "to": "v248-zueva-ksenia-tikhonovna-tatarinova",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v248-zuev-maximov-tatarinova-marriage1851"
+      ],
+      "label": "Отец невесты прямо указан в акте 1851",
+      "visualDash": false
+    },
+    {
+      "from": "v247-zuev-manzura-maximov-father",
+      "to": "v248-zueva-elena-yakovlevna-1863",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v248-zueva-elena-birth1863"
+      ],
+      "label": "По метрической записи рождения 1863",
+      "visualDash": false
+    },
+    {
+      "from": "v248-zueva-ksenia-tikhonovna-tatarinova",
+      "to": "v248-zueva-elena-yakovlevna-1863",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v248-zueva-elena-birth1863"
+      ],
+      "label": "По метрической записи рождения 1863",
+      "visualDash": false
+    },
+    {
+      "from": "v247-zuev-manzura-maximov-father",
+      "to": "v248-zueva-anisia-yakovlevna-1852",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v248-zueva-anisia-birth1852-1853"
+      ],
+      "label": "По оригиналу метрической записи №1 1853 года",
+      "visualDash": false
+    },
+    {
+      "from": "v248-zueva-ksenia-tikhonovna-tatarinova",
+      "to": "v248-zueva-anisia-yakovlevna-1852",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v248-zueva-anisia-birth1852-1853"
+      ],
+      "label": "По оригиналу метрической записи №1 1853 года",
+      "visualDash": false
+    },
+    {
+      "from": "v247-zuev-manzura-maximov-father",
+      "to": "v248-zuev-prokopiy-yakovlevich-1854",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v248-zuev-prokopiy-birth1854"
+      ],
+      "label": "По оригиналу метрической записи №16 1854 года",
+      "visualDash": false
+    },
+    {
+      "from": "v248-zueva-ksenia-tikhonovna-tatarinova",
+      "to": "v248-zuev-prokopiy-yakovlevich-1854",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v248-zuev-prokopiy-birth1854"
+      ],
+      "label": "По оригиналу метрической записи №16 1854 года",
+      "visualDash": false
+    },
+    {
+      "from": "v248-svinin-miron-father",
+      "to": "v247-zuev-poloskovo-matfeev-mother",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v248-zuev-matfeev-svinina-marriage1829"
+      ],
+      "label": "Отец невесты прямо назван в акте 1829",
       "visualDash": false
     }
   ],
@@ -88096,6 +88374,69 @@
       "title": "ГАИО 50/3/521, скан 421, женская запись №59 — Пелагея Яковлева Зуева, 1838",
       "url": "https://ya.ru/archive/catalog/88464464-cb3c-435e-9bb0-840935f8f57e/421",
       "note": "Полосковская деревня. Рождение 02.10.1838 ст. ст. = 14.10 н. ст., крещение 04.10 ст. ст. Родители Яков Матфеев Зуев и законная жена Ирина Миронова. Не тождественна Пелагее №58."
+    },
+    {
+      "id": "v248-zuev-maximov-ogneva-marriage1826",
+      "kind": "archive",
+      "title": "ГАИО 50/3/379, скан 170, №16 — первый брак Якова Максимова Зуева и Марии Федоровой, 1826",
+      "url": "https://ya.ru/archive/catalog/ea40570d-210f-455b-b645-5d3e0292decb/170",
+      "note": "Манзурка, 12.02.1826 ст. ст. = 24.02 н. ст. Яков Максимов Зуев женился первым браком на девице Марии Федоровой, дочери крестьянина Феодора Огнева. Совпадает с родителями Пелагеи №58 1838 по именам и месту."
+    },
+    {
+      "id": "v248-zuev-maximov-tatarinova-marriage1851",
+      "kind": "archive",
+      "title": "ГАИО 50/3/704, скан 220, №34 — второй брак Якова Максимова Зуева, 1851",
+      "url": "https://ya.ru/archive/catalog/78afb606-b6d4-410e-9e95-2759eedb1eda/220",
+      "note": "Манзурка, 28.10.1851 ст. ст. = 09.11 н. ст. Жених Яков Максимов Зуев 48 лет, второй брак; невеста Ксения Тихонова Татаринова 23 года, дочь Тихона Татаринова, первый брак."
+    },
+    {
+      "id": "v248-zueva-elena-birth1863",
+      "kind": "archive",
+      "title": "ГАИО 50/3/863, скан 337, №77 — Елена Яковлева Зуева, 1863",
+      "url": "https://ya.ru/archive/catalog/65aad435-fbad-48a7-bd8d-00abbf116e08/337",
+      "note": "Манзурка, дочь Якова Максимова Зуева и Ксении Тихоновой, родилась 30.06.1863 ст. ст. = 12.07 н. ст., крещена 07.07 ст. ст."
+    },
+    {
+      "id": "v248-sedykh-matrona-sponsor1885",
+      "kind": "archive",
+      "title": "ГАИО 50/9/489, скан 192 — Матрона Дмитриева Седых, восприемница, 1885",
+      "url": "https://ya.ru/archive/catalog/cd76d866-bc17-4506-b7cc-aeae52fa8db1/192",
+      "note": "В мае 1885 в качестве крестной матери записана девица Матрона Дмитриева Седых, д. Литвинова. Совпадающее имя и отчество с супругой Копылова к 1899, но тождество не установлено."
+    },
+    {
+      "id": "v248-sedykh-matrona-sponsor1891",
+      "kind": "archive",
+      "title": "ГАИО 50/9/720, скан 92 — Матрона Дмитриева Седых, восприемница, 1891",
+      "url": "https://ya.ru/archive/catalog/86db8edd-71b1-481f-8209-e162815a83ab/92",
+      "note": "26.01.1891 ст. ст. восприемница — девица Матрона Дмитриева Седых из д. Литвиновой. География и время подходящие, однако прямой брак с Копыловым не найден. Не устанавливает девичью фамилию Матроны Копыловой."
+    },
+    {
+      "id": "v248-zueva-anisia-birth1852-1853",
+      "kind": "archive",
+      "title": "ГАИО 50/3/734, скан 170, женская №1 — Анисия Яковлева Зуева, 1852–1853",
+      "url": "https://ya.ru/archive/catalog/ce9dd583-d540-408c-8998-0ee5135d771d/170",
+      "note": "Манзурка, родители Яков Максимов Зуев и Ксения Тихонова. Родилась 31.12.1852 ст. ст. = 12.01.1853 н. ст., крещена 01.01.1853 ст. ст. (13.01 н. ст.). Восприемники Александр Андрианов Домодедов и девица Пелагия, дочь крестьянина Якова Зуева. Вероятно, Пелагия №58 1838, но отчество отца в обозначении восприемницы отсутствует."
+    },
+    {
+      "id": "v248-zuev-prokopiy-birth1854",
+      "kind": "archive",
+      "title": "ГАИО 50/3/743, скан 148, мужская №16 — Прокопий Яковлев Зуев, 1854",
+      "url": "https://ya.ru/archive/catalog/0d936eb5-a257-401c-9fd8-a9e18312bd54/148",
+      "note": "Манзурка, родители Яков Максимов Зуев и Ксения Тихонова. Родился 24.02.1854 ст. ст. = 08.03.1854 н. ст., крещён 26.02 ст. ст."
+    },
+    {
+      "id": "v248-zuev-matfeev-svinina-marriage1829",
+      "kind": "archive",
+      "title": "ГАИО 50/3/397, скан 192, №5 — второй брак Якова Матфеева Зуева и Ирины Мироновой, 1829",
+      "url": "https://ya.ru/archive/catalog/66fdc743-76cd-4f6b-a4ff-1c68ae75f650/192",
+      "note": "Манзурка, 14.01.1829 ст. ст. = 26.01 н. ст. Яков Матфеев Зуев вторым браком с девицей Ириной, дочерью крестьянина Мирона Свиньина. Имена обоих супругов соответствуют родителям Пелагеи №59 1838, тогда записанных в Полосковской деревне."
+    },
+    {
+      "id": "v248-zuev-matfeev-kopylova-marriage1826-candidate",
+      "kind": "archive",
+      "title": "ГАИО 50/3/379, скан 170, №21 — возможный первый брак Якова Матфеева Зуева, 1826",
+      "url": "https://ya.ru/archive/catalog/ea40570d-210f-455b-b645-5d3e0292decb/170",
+      "note": "14.02.1826 ст. ст. = 26.02 н. ст. Яков Матфеев Зуев первым браком с Марией Семеновой, дочерью умершего Семена Копылова. Населенный пункт внутри прихода не указан. Вероятно, первый брак Якова из акта 1829, но тождество не установлено; действительные связи с Полосковской семьёй пока не добавлены."
     }
   ]
 }
