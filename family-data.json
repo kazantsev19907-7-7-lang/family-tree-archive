@@ -50831,7 +50831,17 @@
       "bio": "Отец Василия и Мирона, прямо назван в двух экземплярах записи 1793. Возможное совпадение с Ульяном 1787 и сыном Макара в ревизии 1762 не установлено.",
       "evidence": [
         "v257-svinin-vasiliy-ulyanovich-birth1793",
-        "v257-svinin-vasiliy-ulyanovich-birth1793-copy"
+        "v257-svinin-vasiliy-ulyanovich-birth1793-copy",
+        "v258-svinin-ulyan-death1818-candidate"
+      ],
+      "facts": [
+        {
+          "label": "Кандидат даты смерти",
+          "value": "В 1818 умер Ульян Свиньин 67 лет. Возраст и имя совместимы с семейными метриками 1787/1793, но тождество не доказано. Дата смерти этой карточке не присвоена.",
+          "evidence": [
+            "v258-svinin-ulyan-death1818-candidate"
+          ]
+        }
       ]
     },
     {
@@ -50871,7 +50881,17 @@
       "researchGroup": "historical_svinin_ulyan_twins1787",
       "bio": "Отец близнецов Матроны и Дмитрия по оригиналу 1787. Не отождествлён с Ульяном из записи 1793 или ревизии 1762.",
       "evidence": [
-        "v257-svinin-ulyan-twins-birth1787"
+        "v257-svinin-ulyan-twins-birth1787",
+        "v258-svinin-ulyan-death1818-candidate"
+      ],
+      "facts": [
+        {
+          "label": "Кандидат даты смерти",
+          "value": "В 1818 умер Ульян Свиньин 67 лет. Возраст и имя совместимы с семейными метриками 1787/1793, но тождество не доказано. Дата смерти этой карточке не присвоена.",
+          "evidence": [
+            "v258-svinin-ulyan-death1818-candidate"
+          ]
+        }
       ]
     },
     {
@@ -51167,6 +51187,356 @@
       "bio": "Ребёнок Петра Иванова Меринова по л.198об, 16 лет, незамужняя. Мать прямо не указана.",
       "evidence": [
         "v257-merinov-petr-ivanov-family1762"
+      ]
+    },
+    {
+      "id": "v258-zuev-prokopiy-deceased1748",
+      "name": "Прокопий Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "В списке умерших Бирюльской слободы 1748. Возможный отец четырёх братьев Прокопьевичей; прямое родительское указание отсутствует, поэтому отдельная карточка без отцовской связи.",
+      "evidence": [
+        "v258-zuev-prokopiy-deceased-register1748",
+        "v258-zuev-four-patronymics-revision1762"
+      ]
+    },
+    {
+      "id": "v258-zuev-ammos-prokopyevich",
+      "name": "Аммос Прокопьевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "60 лет в 1748, 78 в 1762. В расшифровке 1748 прямо названы его братья Дмитрий, Степан и Михаил. Отец в документе не указан, отчество Прокопьев.",
+      "evidence": [
+        "v258-zuev-four-brothers-revision1748",
+        "v258-zuev-four-patronymics-revision1762"
+      ]
+    },
+    {
+      "id": "v258-zuev-dmitriy-prokopyevich",
+      "name": "Дмитрий Прокопьевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "54 года в 1748, 72 в 1762. Бирюльская слобода, жена Улита Иванова, перечислены сыновья Иван, второй Иван и Иуда и дочери Матрона, Евфимия, Акилина. Возрастные значения буквальные.",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762",
+        "v258-zuev-four-brothers-revision1748",
+        "v258-zuev-four-patronymics-revision1762"
+      ]
+    },
+    {
+      "id": "v258-zuev-stepan-prokopyevich",
+      "name": "Степан Прокопьевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "49 лет в 1748, 61 в 1762. Брат Аммоса, Дмитрия и Михаила по расшифровке 1748.",
+      "evidence": [
+        "v258-zuev-four-brothers-revision1748",
+        "v258-zuev-four-patronymics-revision1762"
+      ]
+    },
+    {
+      "id": "v258-zuev-mikhail-prokopyevich",
+      "name": "Михаил Прокопьевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "В ревизии 1748 записан 44 года; в 1762 указан умершим в 1752, возраст приведён как 44. Брат Аммоса, Дмитрия и Степана.",
+      "evidence": [
+        "v258-zuev-four-brothers-revision1748",
+        "v258-zuev-four-patronymics-revision1762"
+      ],
+      "death": "1752"
+    },
+    {
+      "id": "v258-zueva-ulita-ivanovna-tatarinova",
+      "name": "Улита Ивановна Зуева (Татаринова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "60 лет по л.820об 1762, жена Дмитрия, дочь Ивана Татаринова Манзурской слободы. Материнство конкретных детей не установлено.",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ]
+    },
+    {
+      "id": "v258-tatarinov-ivan-father-ulita",
+      "name": "Иван Татаринов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "Крестьянин Манзурской слободы, отец Улиты по расшифровке л.820об.",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ]
+    },
+    {
+      "id": "v258-zuev-dmitriy-ivan-elder",
+      "name": "Иван Дмитриевич Зуев (старший)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "Сын Дмитрия Прокопьева Зуева. 19 лет 1748, 37 в 1762; супруг Марьи Фоминой.",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762",
+        "v258-zuev-four-brothers-revision1748"
+      ]
+    },
+    {
+      "id": "v258-zuev-dmitriy-ivan-younger",
+      "name": "Иван Дмитриевич Зуев (младший)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "Сын Дмитрия Прокопьева Зуева. 16 лет в 1748. В 1762 записано прежнее значение 16 с прямым указанием проживания в Манзурской слободе и записи там. Возраст и ссылка согласуются с отдельной карточкой Ивана Дмитриева 33 лет Манзурки 1762, тождество не устанавливается без оригиналов.",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762",
+        "v258-zuev-four-brothers-revision1748"
+      ]
+    },
+    {
+      "id": "v258-zuev-dmitriy-iuda",
+      "name": "Иуда Дмитриевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "Сын Дмитрия Прокопьева Зуева. 10 лет 1748, 28 лет 1762; супруг Ульяны Сидоровой.",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762",
+        "v258-zuev-four-brothers-revision1748"
+      ]
+    },
+    {
+      "id": "v258-zueva-marya-fominichna-shaidurova",
+      "name": "Марья Фоминична Зуева (Шайдурова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "35 лет, жена старшего Ивана Дмитриева Зуева, дочь Фомы Шайдурова из Ангинского монастырского села. Материнство его детей прямо не указано.",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ]
+    },
+    {
+      "id": "v258-shaidurov-foma-father-marya",
+      "name": "Фома Шайдуров",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "Крестьянин Ангинского монастырского села, отец Марьи по расшифровке л.820об.",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ]
+    },
+    {
+      "id": "v258-zuev-ivan-elder-petr",
+      "name": "Пётр Иванович Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "Ребёнок старшего Ивана Дмитриева по л.820об, 14 лет. Мать прямо не указана.",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ]
+    },
+    {
+      "id": "v258-zuev-ivan-elder-zakhar",
+      "name": "Захар Иванович Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "Ребёнок старшего Ивана Дмитриева по л.820об, 6 лет. Мать прямо не указана.",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ]
+    },
+    {
+      "id": "v258-zuev-ivan-elder-lukerya",
+      "name": "Лукерья Ивановна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "Ребёнок старшего Ивана Дмитриева по л.820об, 7 лет. Мать прямо не указана.",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ]
+    },
+    {
+      "id": "v258-zuev-ivan-elder-ksenia",
+      "name": "Ксения Ивановна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "Ребёнок старшего Ивана Дмитриева по л.820об, 6 месяцев. Мать прямо не указана.",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ]
+    },
+    {
+      "id": "v258-zueva-ulyana-sidorovna-skornyakova",
+      "name": "Ульяна Сидоровна Зуева (Скорнякова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "26 лет, жена Иуды Дмитриева, дочь Сидора Скорнякова из Бирюльской слободы. Материнство Елены прямо не указано.",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ]
+    },
+    {
+      "id": "v258-skornyakov-sidor-father-ulyana",
+      "name": "Сидор Скорняков",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "Крестьянин Бирюльской слободы, отец Ульяны по л.820об.",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ]
+    },
+    {
+      "id": "v258-zueva-elena-iudovna",
+      "name": "Елена Иудовна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "Дочь Иуды Дмитриева, один месяц по расшифровке. Мать прямо не указана.",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ]
+    },
+    {
+      "id": "v258-zueva-dmitriy-matrona",
+      "name": "Матрона Дмитриевна Самодурова (Зуева)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "Дочь Дмитрия Прокопьева Зуева. 40 лет по л.820об, 37 по л.760об. Выдана за Дениса Самодурова из Манзурской слободы.",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762",
+        "v258-samodurov-denis-matrona-revision1762"
+      ]
+    },
+    {
+      "id": "v258-zueva-dmitriy-eufimiya",
+      "name": "Евфимия Дмитриевна Липатникова (Зуева)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "Дочь Дмитрия Прокопьева Зуева. 30 лет, выдана за Иркутского цехового Андрея Липатникова.",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ]
+    },
+    {
+      "id": "v258-zueva-dmitriy-akilina",
+      "name": "Акилина Дмитриевна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "Дочь Дмитрия Прокопьева Зуева. 20 лет, девица.",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ]
+    },
+    {
+      "id": "v258-samodurov-denis-sofronovich",
+      "name": "Денис Софронович Самодуров",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "29 лет по л.760об. Супруг Матроны, дочери Дмитрия Зуева, в Манзурской слободе. Сыновья Трофим и Лупп. Встречная запись л.820об подтверждает брак.",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762",
+        "v258-samodurov-denis-matrona-revision1762"
+      ]
+    },
+    {
+      "id": "v258-lipatnikov-andrey",
+      "name": "Андрей Липатников",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "Иркутский цеховой, муж Евфимии Дмитриевны Зуевой по л.820об.",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ]
+    },
+    {
+      "id": "v258-samodurov-denis-trofim",
+      "name": "Трофим Денисович Самодуров",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "Сын Дениса Софронова по л.760об, 6 лет. Мать прямо не указана.",
+      "evidence": [
+        "v258-samodurov-denis-matrona-revision1762"
+      ]
+    },
+    {
+      "id": "v258-samodurov-denis-lupp",
+      "name": "Лупп Денисович Самодуров",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_zuev_birulskaya_prokopyev_brothers_revisions",
+      "bio": "Сын Дениса Софронова по л.760об, 1 год. Мать прямо не указана.",
+      "evidence": [
+        "v258-samodurov-denis-matrona-revision1762"
       ]
     }
   ],
@@ -79782,6 +80152,326 @@
       ],
       "label": "По опубликованной расшифровке; оригинал не проверен",
       "visualDash": false
+    },
+    {
+      "from": "v258-zuev-ammos-prokopyevich",
+      "to": "v258-zuev-dmitriy-prokopyevich",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v258-zuev-four-brothers-revision1748",
+        "v258-zuev-four-patronymics-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v258-zuev-ammos-prokopyevich",
+      "to": "v258-zuev-stepan-prokopyevich",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v258-zuev-four-brothers-revision1748",
+        "v258-zuev-four-patronymics-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v258-zuev-ammos-prokopyevich",
+      "to": "v258-zuev-mikhail-prokopyevich",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v258-zuev-four-brothers-revision1748",
+        "v258-zuev-four-patronymics-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v258-zuev-dmitriy-prokopyevich",
+      "to": "v258-zueva-ulita-ivanovna-tatarinova",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v258-tatarinov-ivan-father-ulita",
+      "to": "v258-zueva-ulita-ivanovna-tatarinova",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v258-zuev-dmitriy-prokopyevich",
+      "to": "v258-zuev-dmitriy-ivan-elder",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762",
+        "v258-zuev-four-brothers-revision1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v258-zuev-dmitriy-prokopyevich",
+      "to": "v258-zuev-dmitriy-ivan-younger",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762",
+        "v258-zuev-four-brothers-revision1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v258-zuev-dmitriy-prokopyevich",
+      "to": "v258-zuev-dmitriy-iuda",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762",
+        "v258-zuev-four-brothers-revision1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v258-zuev-dmitriy-ivan-elder",
+      "to": "v258-zueva-marya-fominichna-shaidurova",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v258-shaidurov-foma-father-marya",
+      "to": "v258-zueva-marya-fominichna-shaidurova",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v258-zuev-dmitriy-ivan-elder",
+      "to": "v258-zuev-ivan-elder-petr",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v258-zuev-dmitriy-ivan-elder",
+      "to": "v258-zuev-ivan-elder-zakhar",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v258-zuev-dmitriy-ivan-elder",
+      "to": "v258-zuev-ivan-elder-lukerya",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v258-zuev-dmitriy-ivan-elder",
+      "to": "v258-zuev-ivan-elder-ksenia",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v258-zuev-dmitriy-iuda",
+      "to": "v258-zueva-ulyana-sidorovna-skornyakova",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v258-skornyakov-sidor-father-ulyana",
+      "to": "v258-zueva-ulyana-sidorovna-skornyakova",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v258-zuev-dmitriy-iuda",
+      "to": "v258-zueva-elena-iudovna",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v258-zuev-dmitriy-prokopyevich",
+      "to": "v258-zueva-dmitriy-matrona",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762",
+        "v258-samodurov-denis-matrona-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v258-zuev-dmitriy-prokopyevich",
+      "to": "v258-zueva-dmitriy-eufimiya",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v258-zuev-dmitriy-prokopyevich",
+      "to": "v258-zueva-dmitriy-akilina",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v258-samodurov-denis-sofronovich",
+      "to": "v258-zueva-dmitriy-matrona",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762",
+        "v258-samodurov-denis-matrona-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v258-lipatnikov-andrey",
+      "to": "v258-zueva-dmitriy-eufimiya",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v258-zuev-dmitriy-full-household1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v258-samodurov-denis-sofronovich",
+      "to": "v258-samodurov-denis-trofim",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v258-samodurov-denis-matrona-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v258-samodurov-denis-sofronovich",
+      "to": "v258-samodurov-denis-lupp",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v258-samodurov-denis-matrona-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -92767,6 +93457,48 @@
       "title": "РГАДА 350/2/1059, л.198об. — семья Петра Иванова Меринова (расшифровка 1762)",
       "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
       "note": "Хомутово. Петр Иванов Меринов51, жена Парасковья Никитина52, дочь Никиты Кривошеина. Дети Петра: Иван27, Мокей24, Яков7 (отдан в рекруты1758), Настасья30 (вышла за Василия Козонкова в Хомутово), Фёкла17, Варвара16. Л.193 называет супругу Василия дочерью Петра Меринова в том же селении, возраст33; взаимное соответствие подтверждает один брак, возраст расходится. Мать детей прямо не указана. Оригинал не проверен."
+    },
+    {
+      "id": "v258-zuev-dmitriy-full-household1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.820об. — полный двор Дмитрия Прокопьева Зуева (расшифровка 1762)",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Бирюльская слобода. Дмитрий72, жена Улита Иванова60 (дочь Ивана Татаринова), сыновья Иван37, Иван же16 (перешёл в Манзурскую слободу), Июда28. У старшего Ивана жена Марья Фомина35 (дочь Фомы Шайдурова), дети Петр14, Захар6, Лукерья7, Ксения6 месяцев. У Июды жена Ульяна Сидорова26 (дочь Сидора Скорнякова), дочь Елена1 месяц. Дочери Дмитрия Матрона40 (за Денисом Самодуровым), Евфимия30 (за Андреем Липатниковым), Акилина20. Не утверждать материнство детей без прямого указания. Оригинал не проверен."
+    },
+    {
+      "id": "v258-zuev-four-brothers-revision1748",
+      "kind": "research",
+      "title": "РГАДА 350/2/1056, л.339об. — четыре брата Зуевы (расшифровка 1748)",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1748-д-1056",
+      "note": "Бирюльская слобода. Аммос Зуев60, братья Дмитрий54, Степан49, Михаил44; у Дмитрия сыновья Иван19, Иван16, Иуда10. В 1762 все четверо названы с отчеством Прокопьевы. Возраст между ревизиями расходится, сохранить буквальные значения. Оригинал не проверен."
+    },
+    {
+      "id": "v258-zuev-prokopiy-deceased-register1748",
+      "kind": "research",
+      "title": "РГАДА 350/2/1057, л.86, №3227 — Прокопей Зуев в списке умерших (расшифровка 1748)",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1748-д-1057",
+      "note": "В списке умерших Бирюльской слободы Прокопей Зуев. Возможно отец четырёх братьев Прокопьевичей; прямого указания на родство нет. Оригинал не проверен."
+    },
+    {
+      "id": "v258-samodurov-denis-matrona-revision1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.760об. — Денис Софронов Самодуров и Матрона Дмитреева (расшифровка 1762)",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Манзурка, Денис Софронов29, жена Матрона Дмитреева37, дочь Дмитрия Зуева из Бирюльской слободы. У Дениса сыновья Трофим6 и Лупп1. В л.820об Матрона40, вышла за Дениса Самодурова в Манзурку; обе записи согласуются по браку, возраст различен. Материнство детей прямо не указано. Оригинал не проверен."
+    },
+    {
+      "id": "v258-zuev-four-patronymics-revision1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.818об., 820об., 821 и 821об. — четыре Прокопьевых Зуева (расшифровка 1762)",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Аммос Прокопьев78, Дмитрий Прокопьев72, Степан Прокопьев61, Михаил Прокопьев44 (умер в 1752). Это соответствует названным братьям в ревизии 1748; возрастные значения различаются. Отец с этим именем в списке умерших является кандидатом, прямой родительской записи нет."
+    },
+    {
+      "id": "v258-svinin-ulyan-death1818-candidate",
+      "kind": "archive",
+      "title": "ГАИО 50/3/342, скан 556 — смерть Ульяна Свиньина, 1818 (кандидат)",
+      "url": "https://ya.ru/archive/catalog/6d73bacf-6302-452f-9505-0889bbe4bfb2/556",
+      "note": "06.05.1818 ст. ст. = 18.05 н. ст. умер Ульян Свиньин, 67 лет. Возраст согласуется с Ульяном, отцом детей в 1787 и 1793, но тождество не установлено. Точная дата смерти существующим карточкам не присвоена."
     }
   ]
 }
