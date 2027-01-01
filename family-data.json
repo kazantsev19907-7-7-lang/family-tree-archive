@@ -28920,7 +28920,9 @@
         "v218-zuev-vasiliy-birth1884",
         "v219-zuev-ilya-death1875",
         "v219-zuev-ioann-death1877",
-        "v219-zuev-ilya-death1883"
+        "v219-zuev-ilya-death1883",
+        "v261-zueva-fevroniya-birth1868",
+        "v261-zueva-anna-birth1870"
       ],
       "facts": [
         {
@@ -28983,6 +28985,20 @@
             "v219-zuev-ilya-death1883",
             "v218-zuev-ilya-birth1883"
           ]
+        },
+        {
+          "label": "Рождение дочери Феврония",
+          "value": "Родилась 22.06.1868 ст.ст., крещена 24.06 ст.ст. Манзурка; дочь Василия Кирилова и Матроны Яковлевой.",
+          "evidence": [
+            "v261-zueva-fevroniya-birth1868"
+          ]
+        },
+        {
+          "label": "Рождение дочери Анна",
+          "value": "Родилась 29.08.1870 ст.ст., крещена 30.08 ст.ст. Манзурка; дочь Василия Кирилова и Матроны Яковлевой.",
+          "evidence": [
+            "v261-zueva-anna-birth1870"
+          ]
         }
       ]
     },
@@ -29012,7 +29028,9 @@
         "v218-zuev-vasiliy-birth1884",
         "v219-zuev-ilya-death1875",
         "v219-zuev-ioann-death1877",
-        "v219-zuev-ilya-death1883"
+        "v219-zuev-ilya-death1883",
+        "v261-zueva-fevroniya-birth1868",
+        "v261-zueva-anna-birth1870"
       ],
       "facts": [
         {
@@ -29067,6 +29085,20 @@
             "v219-zuev-ioann-death1877",
             "v219-zuev-ilya-death1883",
             "v218-zuev-ilya-birth1883"
+          ]
+        },
+        {
+          "label": "Рождение дочери Феврония",
+          "value": "Родилась 22.06.1868 ст.ст., крещена 24.06 ст.ст. Манзурка; дочь Василия Кирилова и Матроны Яковлевой.",
+          "evidence": [
+            "v261-zueva-fevroniya-birth1868"
+          ]
+        },
+        {
+          "label": "Рождение дочери Анна",
+          "value": "Родилась 29.08.1870 ст.ст., крещена 30.08 ст.ст. Манзурка; дочь Василия Кирилова и Матроны Яковлевой.",
+          "evidence": [
+            "v261-zueva-anna-birth1870"
           ]
         }
       ]
@@ -52179,6 +52211,134 @@
       "bio": "Дочь Алексея Макарова, один год по расшифровке 1762. Мать прямо не указана.",
       "evidence": [
         "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v261-svinin-miron-ulyanovich-father-feodosia1837",
+      "name": "Мирон Ульянович Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_svinin_miron_feodosia1837",
+      "bio": "Отец Феодосии в документе 1837; вероятно тот же Мирон из записи рождения 1815. Другие одноимённые лица сохраняются отдельно.",
+      "evidence": [
+        "v261-svinina-feodosia-marriage1837",
+        "v261-svinina-feodosia-birth1815"
+      ]
+    },
+    {
+      "id": "v261-svinina-feodosia-mironovna1815",
+      "name": "Феодосия Мироновна Суханова (Свиньина)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_svinin_miron_feodosia1837",
+      "bio": "Дочь Мирона, невеста 1837; запись рождения 1815 хорошо согласуется по имени, отцу, возрасту и приходу.",
+      "evidence": [
+        "v261-svinina-feodosia-marriage1837",
+        "v261-svinina-feodosia-birth1815"
+      ],
+      "birth": "04.06.1815",
+      "dateNote": "Рождение 23.05.1815 ст.ст.; сопоставлено с браком 18.01.1837 ст.ст."
+    },
+    {
+      "id": "v261-sukhanov-ivan-grigorievich1837",
+      "name": "Иван Григорьевич Суханов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_svinin_miron_feodosia1837",
+      "bio": "Первым браком женился на Феодосии Мироновой Свиньиной 18.01.1837 ст.ст.",
+      "evidence": [
+        "v261-svinina-feodosia-marriage1837"
+      ]
+    },
+    {
+      "id": "v261-latyshev-dimitriy-romanovich1911",
+      "name": "Димитрий Романович Латышев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_latysh_dmitriy_romanov1911",
+      "bio": "Отец Параскевы, Хомутово.",
+      "evidence": [
+        "v261-latysheva-paraskeva-birth1911"
+      ]
+    },
+    {
+      "id": "v261-latysheva-paraskeva-simeonovna1911",
+      "name": "Параскева Симеоновна Латышева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_latysh_dmitriy_romanov1911",
+      "bio": "Законная жена Димитрия Романова, мать Параскевы. Девичья фамилия неизвестна.",
+      "evidence": [
+        "v261-latysheva-paraskeva-birth1911"
+      ]
+    },
+    {
+      "id": "v261-latysheva-paraskeva-dimitrievna1911",
+      "name": "Параскева Димитриевна Латышева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_latysh_dmitriy_romanov1911",
+      "bio": "Родилась 08.10.1911 ст.ст., крещена16.10. Хомутово.",
+      "evidence": [
+        "v261-latysheva-paraskeva-birth1911"
+      ],
+      "birth": "21.10.1911"
+    },
+    {
+      "id": "v261-kravcev-afanasiy-rodionovich1917",
+      "name": "Афанасий Родионович Кравцев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kravcev_lushnikovo1917",
+      "bio": "Учтён в переписи 1917; поселился в Лушниково в 1905. Семейные связи не установлены.",
+      "evidence": [
+        "v261-kravcev-afanasiy-rodionovich1917"
+      ]
+    },
+    {
+      "id": "v261-zueva-fevroniya-vasilievna1868",
+      "name": "Феврония Васильевна Зуева",
+      "branch": "maternal",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Сестра Александра Васильевича Зуева",
+      "birth": "04.07.1868",
+      "bio": "Родилась 22.06.1868 ст.ст., крещена 24.06 ст.ст. Манзурка; дочь Василия Кирилова и Матроны Яковлевой.",
+      "evidence": [
+        "v261-zueva-fevroniya-birth1868",
+        "zuev-vasily-kiriakov-marriage-1867",
+        "v219-zuev-ilya-death1875",
+        "v219-zuev-ioann-death1877"
+      ]
+    },
+    {
+      "id": "v261-zueva-anna-vasilievna1870",
+      "name": "Анна Васильевна Зуева",
+      "branch": "maternal",
+      "status": "documented",
+      "confidence": "high",
+      "role": "Сестра Александра Васильевича Зуева",
+      "birth": "10.09.1870",
+      "bio": "Родилась 29.08.1870 ст.ст., крещена 30.08 ст.ст. Манзурка; дочь Василия Кирилова и Матроны Яковлевой.",
+      "evidence": [
+        "v261-zueva-anna-birth1870",
+        "zuev-vasily-kiriakov-marriage-1867",
+        "v219-zuev-ilya-death1875",
+        "v219-zuev-ioann-death1877"
       ]
     }
   ],
@@ -81534,6 +81694,124 @@
       ],
       "label": "По опубликованной расшифровке; оригинал не проверен",
       "visualDash": false
+    },
+    {
+      "from": "v261-svinin-miron-ulyanovich-father-feodosia1837",
+      "to": "v261-svinina-feodosia-mironovna1815",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v261-svinina-feodosia-marriage1837",
+        "v261-svinina-feodosia-birth1815"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v261-sukhanov-ivan-grigorievich1837",
+      "to": "v261-svinina-feodosia-mironovna1815",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v261-svinina-feodosia-marriage1837"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v261-latyshev-dimitriy-romanovich1911",
+      "to": "v261-latysheva-paraskeva-dimitrievna1911",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v261-latysheva-paraskeva-birth1911"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v261-latysheva-paraskeva-simeonovna1911",
+      "to": "v261-latysheva-paraskeva-dimitrievna1911",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v261-latysheva-paraskeva-birth1911"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v261-latyshev-dimitriy-romanovich1911",
+      "to": "v261-latysheva-paraskeva-simeonovna1911",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v261-latysheva-paraskeva-birth1911"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "zuev-vasily-kiriakovich-1845",
+      "to": "v261-zueva-fevroniya-vasilievna1868",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v261-zueva-fevroniya-birth1868"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "zueva-matrona-yakovlevna-kornilova-1847",
+      "to": "v261-zueva-fevroniya-vasilievna1868",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v261-zueva-fevroniya-birth1868"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "zuev-vasily-kiriakovich-1845",
+      "to": "v261-zueva-anna-vasilievna1870",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v261-zueva-anna-birth1870"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "zueva-matrona-yakovlevna-kornilova-1847",
+      "to": "v261-zueva-anna-vasilievna1870",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v261-zueva-anna-birth1870"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -94666,6 +94944,48 @@
       "title": "РГАДА 350/2/1059, л.760 — Устинья Гурьева Свиньина (расшифровка 1762)",
       "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
       "note": "Жена Егора Васильева Таборова, Устинья Гурьева60, взята в той же слободе от бывшего крестьянина Гурея Свиньина. Это отдельное прямое указание на отца Устиньи; тождество с Гуром из списка умерших 1748 и с отцом братьев не доказано."
+    },
+    {
+      "id": "v261-svinina-feodosia-marriage1837",
+      "kind": "archive",
+      "title": "ГАИО 50/3/513, ск.426–427, №3 — брак Феодосии Мироновой",
+      "url": "https://ya.ru/archive/catalog/f9c1a68c-4720-40b7-a856-0cc24b86346c/426",
+      "note": "18.01.1837 ст.ст. =30.01 н.ст.; Иван Григорьев Суханов, первым браком, и девица Феодосия, дочь Мирона Ульянова Свиньина. Продолжение ск.427."
+    },
+    {
+      "id": "v261-svinina-feodosia-birth1815",
+      "kind": "archive",
+      "title": "ГАИО 50/3/320, ск.133, жен.№44 — рождение Феодосии",
+      "url": "https://ya.ru/archive/catalog/ae6d6c69-e1eb-440b-af11-2d27425b7670/133",
+      "note": "23.05.1815 ст.ст. =04.06 н.ст., крещ.24.05. Отец Мирон Свиньин, восприемники Зиновей Свиньин и Анна, дочь Ильи Насонова. Возраст и приход согласуются с невестой 1837; другие одноимённые лица не объединены."
+    },
+    {
+      "id": "v261-latysheva-paraskeva-birth1911",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1906, ск.263, №129 — рождение Параскевы Латышевой",
+      "url": "https://ya.ru/archive/catalog/bcbab804-e9a1-48bb-98d0-6ebc96985790/263",
+      "note": "Хомутово. 08.10.1911 ст.ст. =21.10, крещ.16.10 ст.ст. Родители Димитрий Романов Латышев и законная жена Параскева Симеонова. Восприемники Кирилл Романов Латышев и Елена Иннокентиева Латышева; родство не установлено."
+    },
+    {
+      "id": "v261-kravcev-afanasiy-rodionovich1917",
+      "kind": "research",
+      "title": "ГААК, перепись 1917 — Афанасий Родионович Кравцев",
+      "url": "https://altarchives.ru/census1917/679051335",
+      "note": "Официальная индексная карточка: Лушниково, Боровлянская волость, поселился 1905. Возраст и домочадцы не указаны; возможное родство с Михаилом Родионовичем не установлено."
+    },
+    {
+      "id": "v261-zueva-fevroniya-birth1868",
+      "kind": "archive",
+      "title": "ГАИО 50/9/484, ск.17 — рождение Феврония Зуевой",
+      "url": "https://ya.ru/archive/catalog/400a6054-f1db-497e-a5c8-10354ae88de0/17",
+      "note": "Манзурка. Рождение 22.06.1868 ст.ст. =04.07.1868 н.ст., крещена 24.06 ст.ст. Василий Кирилов Зуев и законная жена Матрона Яковлева. Вариант отчества подтверждается парными метрическими актами других детей."
+    },
+    {
+      "id": "v261-zueva-anna-birth1870",
+      "kind": "archive",
+      "title": "ГАИО 50/9/484, ск.208 — рождение Анна Зуевой",
+      "url": "https://ya.ru/archive/catalog/400a6054-f1db-497e-a5c8-10354ae88de0/208",
+      "note": "Манзурка. Рождение 29.08.1870 ст.ст. =10.09.1870 н.ст., крещена 30.08 ст.ст. Василий Кирилов Зуев и законная жена Матрона Яковлева. Вариант отчества подтверждается парными метрическими актами других детей."
     }
   ]
 }
