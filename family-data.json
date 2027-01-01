@@ -41751,7 +41751,8 @@
       "evidence": [
         "karluk-belyaev-adrian-konstantin-birth-1919",
         "karluk-belyaev-adrian-petr-birth-1920",
-        "v274-belyaev-petr-adrianovich-civil-birth1920"
+        "v274-belyaev-petr-adrianovich-civil-birth1920",
+        "v275-belyaev-dmitriy-andreevich-birth1922"
       ],
       "facts": [
         {
@@ -41760,6 +41761,14 @@
           "evidence": [
             "v274-belyaev-petr-adrianovich-civil-birth1920",
             "karluk-belyaev-adrian-petr-birth-1920"
+          ]
+        },
+        {
+          "label": "Возможная семья третьего ребёнка в1922",
+          "value": "В Карлуке третий ребёнок Дмитрий родился у Андрея Петрова и Александры Степановой27/25. В1920 второй ребёнок Пётр, родители Андриан26 и Александра24. Совпадают место, мать, отчество отца и порядок детей, но имя Андрей/Андриан и возраста расходятся. Карточки отдельные.",
+          "evidence": [
+            "v275-belyaev-dmitriy-andreevich-birth1922",
+            "v274-belyaev-petr-adrianovich-civil-birth1920"
           ]
         }
       ]
@@ -41777,7 +41786,8 @@
       "evidence": [
         "karluk-belyaev-adrian-konstantin-birth-1919",
         "karluk-belyaev-adrian-petr-birth-1920",
-        "v274-belyaev-petr-adrianovich-civil-birth1920"
+        "v274-belyaev-petr-adrianovich-civil-birth1920",
+        "v275-belyaev-dmitriy-andreevich-birth1922"
       ],
       "facts": [
         {
@@ -41786,6 +41796,14 @@
           "evidence": [
             "v274-belyaev-petr-adrianovich-civil-birth1920",
             "karluk-belyaev-adrian-petr-birth-1920"
+          ]
+        },
+        {
+          "label": "Возможная семья третьего ребёнка в1922",
+          "value": "В Карлуке третий ребёнок Дмитрий родился у Андрея Петрова и Александры Степановой27/25. В1920 второй ребёнок Пётр, родители Андриан26 и Александра24. Совпадают место, мать, отчество отца и порядок детей, но имя Андрей/Андриан и возраста расходятся. Карточки отдельные.",
+          "evidence": [
+            "v275-belyaev-dmitriy-andreevich-birth1922",
+            "v274-belyaev-petr-adrianovich-civil-birth1920"
           ]
         }
       ]
@@ -52866,7 +52884,29 @@
       "researchGroup": "historical_karluk_belyaev_konstantin1911",
       "bio": "Отец ребёнка в метрической записи 1911, Карлук.",
       "evidence": [
-        "v262-belyaev-konstantin-birth1911"
+        "v262-belyaev-konstantin-birth1911",
+        "v275-belyaeva-valentina-birth1922",
+        "v275-belyaeva-valentina-birth1922-second-copy",
+        "v275-belyaev-innokenty-death1922",
+        "v275-belyaev-innokenty-death1922-second-copy"
+      ],
+      "facts": [
+        {
+          "label": "Восьмой ребёнок, 1922",
+          "value": "Валентина родилась23.02.1922, обоим родителям38 лет. Она восьмой ребёнок; пока установлены четыре поимённо.",
+          "evidence": [
+            "v275-belyaeva-valentina-birth1922",
+            "v275-belyaeva-valentina-birth1922-second-copy"
+          ]
+        },
+        {
+          "label": "Брат Иннокентий",
+          "value": "В акте смерти1922 заявитель прямо назван братом Афанасием Васильевым из Карлука. Полное имя и место совпадают; другого кандидата не найдено. Родители не указаны.",
+          "evidence": [
+            "v275-belyaev-innokenty-death1922",
+            "v275-belyaev-innokenty-death1922-second-copy"
+          ]
+        }
       ]
     },
     {
@@ -52879,7 +52919,19 @@
       "researchGroup": "historical_karluk_belyaev_konstantin1911",
       "bio": "Законная жена, мать ребёнка в метрической записи 1911. Девичья фамилия неизвестна.",
       "evidence": [
-        "v262-belyaev-konstantin-birth1911"
+        "v262-belyaev-konstantin-birth1911",
+        "v275-belyaeva-valentina-birth1922",
+        "v275-belyaeva-valentina-birth1922-second-copy"
+      ],
+      "facts": [
+        {
+          "label": "Восьмой ребёнок, 1922",
+          "value": "Валентина родилась23.02.1922, обоим родителям38 лет. Она восьмой ребёнок; пока установлены четыре поимённо.",
+          "evidence": [
+            "v275-belyaeva-valentina-birth1922",
+            "v275-belyaeva-valentina-birth1922-second-copy"
+          ]
+        }
       ]
     },
     {
@@ -57330,6 +57382,133 @@
       "bio": "Законная жена Николая Георгиева, мать Василия по рождению1920. Вероятно, тот же ребёнок, умерший1921; мать в акте смерти не указана. Девичья фамилия неизвестна.",
       "evidence": [
         "v274-belyaev-vasiliy-birth1920"
+      ]
+    },
+    {
+      "id": "v275-litvinov-andr-afanasievich1893",
+      "name": "Андр. Афанасьевич Литвинов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_litvinov_andr_afanasievich1942",
+      "bio": "1893 г.р., Лушниково, колхозник; мобилизован18.11.1942. Имя в документе сокращено. Родство с известными Литвиновыми не установлено.",
+      "evidence": [
+        "v275-litvinov-andr-afanasievich-obd1942"
+      ],
+      "birth": "1893"
+    },
+    {
+      "id": "v275-litvinov-vasiliy-vasilievich1927",
+      "name": "Василий Васильевич Литвинов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_litvinov_vasiliy_vasilievich1945",
+      "bio": "1927 г.р., Лушниково, шофёр, образование7 классов; военная запись 11.09.1945. Названа бабушка Литвинова без имени. Родство с другими Литвиновыми не установлено.",
+      "evidence": [
+        "v275-litvinov-vasiliy-vasilievich-obd1945"
+      ],
+      "birth": "1927"
+    },
+    {
+      "id": "v275-belyaev-andrey-petrovich1922",
+      "name": "Андрей Петрович Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_andrey1922",
+      "bio": "27 лет в гражданском акте рождения Дмитрия1922, хлебопашец. Возможное совпадение с Андрианом Петровичем, но буквальное имя другое.",
+      "evidence": [
+        "v275-belyaev-dmitriy-andreevich-birth1922"
+      ]
+    },
+    {
+      "id": "v275-belyaeva-alexandra-stepanovna1922",
+      "name": "Александра Степановна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_andrey1922",
+      "bio": "25 лет, мать третьего ребёнка Дмитрия по акте1922. Тождество с супругой Андриана из актов1919/1920 не доказано.",
+      "evidence": [
+        "v275-belyaev-dmitriy-andreevich-birth1922"
+      ]
+    },
+    {
+      "id": "v275-belyaev-dmitriy-andreevich1922",
+      "name": "Дмитрий Андреевич Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_andrey1922",
+      "bio": "Родился09.11.1922, записан11.11, Карлук, третий ребёнок Андрея Петрова и Александры Степановой.",
+      "evidence": [
+        "v275-belyaev-dmitriy-andreevich-birth1922"
+      ],
+      "birth": "09.11.1922"
+    },
+    {
+      "id": "v275-belyaeva-valentina-afanasievna1922",
+      "name": "Валентина Афанасьевна Беляева",
+      "birth": "23.02.1922",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_konstantin1911",
+      "bio": "Родилась23.02.1922, зарегистрирована09.03, Карлук, восьмой ребёнок Афанасия Васильевича и Анны Гавриловны; обоим38 лет. Известны ещё Константин1911, Аркадий1914, Иоанн1919.",
+      "evidence": [
+        "v275-belyaeva-valentina-birth1922",
+        "v275-belyaeva-valentina-birth1922-second-copy"
+      ]
+    },
+    {
+      "id": "v275-kopylova-dariya-kirillovna1918",
+      "name": "Дария Кирилловна Копылова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylova_dariya_1918",
+      "bio": "Девица, мать Василия, Манзурская волость/село, акт Хоготовской церкви1918.",
+      "evidence": [
+        "v275-kopylova-dariya-vasiliy-birth1918"
+      ]
+    },
+    {
+      "id": "v275-kopylov-vasiliy-petrov1918",
+      "name": "Василий Петров (запись 1918)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylova_dariya_1918",
+      "bio": "Родился17.12.1918, крещён27.12, стиль даты неизвестен. Мать Дария Кириллова Копылова, отец не назван; «Петров» буквально в записи, не доказанное отцовство.",
+      "evidence": [
+        "v275-kopylova-dariya-vasiliy-birth1918"
+      ],
+      "birth": "17.12.1918",
+      "dateNote": "Дата как в источнике; календарный стиль не установлен."
+    },
+    {
+      "id": "v275-belyaev-innokenty-vasilievich1922",
+      "name": "Иннокентий Васильевич Беляев",
+      "birth": "22.11.1902",
+      "death": "27.05.1922",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_konstantin1911",
+      "bio": "Карлук. Родился22.11.1902, умер27.05.1922, холостой. Брат Афанасий Васильев заявитель по двум копиям акта; тождество с отцом восьмерых детей очень вероятно по полному имени и месту, отдельного конкурента не найдено. Родители не указаны.",
+      "evidence": [
+        "v275-belyaev-innokenty-death1922",
+        "v275-belyaev-innokenty-death1922-second-copy"
       ]
     }
   ],
@@ -90555,6 +90734,87 @@
       ],
       "label": "По первичной метрической записи.",
       "visualDash": false
+    },
+    {
+      "from": "v275-belyaev-andrey-petrovich1922",
+      "to": "v275-belyaev-dmitriy-andreevich1922",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v275-belyaev-dmitriy-andreevich-birth1922"
+      ],
+      "label": "По первичной записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v275-belyaeva-alexandra-stepanovna1922",
+      "to": "v275-belyaev-dmitriy-andreevich1922",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v275-belyaev-dmitriy-andreevich-birth1922"
+      ],
+      "label": "По первичной записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v262-belyaev-konstantin-father1911",
+      "to": "v275-belyaeva-valentina-afanasievna1922",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v275-belyaeva-valentina-birth1922",
+        "v275-belyaeva-valentina-birth1922-second-copy"
+      ],
+      "label": "По двум первичным экземплярам гражданской записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v262-belyaev-konstantin-mother1911",
+      "to": "v275-belyaeva-valentina-afanasievna1922",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v275-belyaeva-valentina-birth1922",
+        "v275-belyaeva-valentina-birth1922-second-copy"
+      ],
+      "label": "По двум первичным экземплярам гражданской записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v275-kopylova-dariya-kirillovna1918",
+      "to": "v275-kopylov-vasiliy-petrov1918",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v275-kopylova-dariya-vasiliy-birth1918"
+      ],
+      "label": "По первичной метрической записи; отец не назван.",
+      "visualDash": false
+    },
+    {
+      "from": "v262-belyaev-konstantin-father1911",
+      "to": "v275-belyaev-innokenty-vasilievich1922",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "archive",
+      "evidence": [
+        "v275-belyaev-innokenty-death1922",
+        "v275-belyaev-innokenty-death1922-second-copy"
+      ],
+      "label": "Братство прямо в акте; Афанасий из Карлука идентифицирован по совпадению имени и места.",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -104450,6 +104710,62 @@
       "title": "ГАИО 50/9/1806, ск.361, акт32 — гражданская запись рождения Петра Беляева",
       "url": "https://ya.ru/archive/catalog/44a46f36-3a41-4496-b30a-89a2b0c784b2/361",
       "note": "8 июля1920, 6 утра, Карлук. Отец Андриан Петрович Беляев, земледелец26 лет, мать Александра Степанова24; второй ребёнок. Свидетельство выдано9.02.1932 (не смерть). Церковная запись 24.06.1920, если старый стиль, 07.07; расхождение на день, стиль не установлен."
+    },
+    {
+      "id": "v275-litvinov-andr-afanasievich-obd1942",
+      "kind": "archive",
+      "title": "ЦАМО Барнаульский ВПП/110090/16, список №723, строка5 — Андр. Афанасьевич Литвинов",
+      "url": "https://obd-memorial.ru/html/info.htm?id=84505713",
+      "note": "1893 г.р., колхозник, мобилизован Тальменским РВК18.11.1942, семейный адрес с. Лушниково Тальменского р-на. Буквально сокращение имени «Андр.»; не смешивать с Андреем Филипповичем1893."
+    },
+    {
+      "id": "v275-litvinov-vasiliy-vasilievich-obd1945",
+      "kind": "archive",
+      "title": "ЦАМО Барнаульский ВПП, список 11.09.1945 №4 — Василий Васильевич Литвинов",
+      "url": "https://obd-memorial.ru/html/info.htm?id=84717332",
+      "note": "1927 г.р., Лушниково, шофёр, 7 классов, ВЛКСМ. В семейной графе бабушка Литвинова, имя отсутствует. Не добавлять именованную бабушку."
+    },
+    {
+      "id": "v275-belyaev-dmitriy-andreevich-birth1922",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1829, ск.219 — гражданская запись рождения Дмитрия Беляева",
+      "url": "https://ya.ru/archive/catalog/e489aefb-cc0b-4bf5-8e6c-22fdb4c8f0b4/219",
+      "note": "Карлук, родился09.11.1922, записан11.11. Отец буквально Андрей Петров Беляев, мать Александра Степанова Беляева, хлебопашцы, 27/25 лет, третий ребёнок. Вероятное совпадение с Андрианом Петровым и Александрой Степановой (1920 второй ребёнок Пётр, 26/24); имя отца расходится."
+    },
+    {
+      "id": "v275-belyaeva-valentina-birth1922",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1829, ск.55, акт85 — рождение Валентины Беляевой",
+      "url": "https://ya.ru/archive/catalog/e489aefb-cc0b-4bf5-8e6c-22fdb4c8f0b4/55",
+      "note": "Карлук, родилась23.02.1922, рег09.03.1922; отец Афанасий Васильевич Беляев, земледелец, мать Анна Гавриловна, домашнее хозяйство; обоим38 лет, восьмой ребёнок."
+    },
+    {
+      "id": "v275-belyaeva-valentina-birth1922-second-copy",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1829, ск.98, акт85 — второй экземпляр рождения Валентины",
+      "url": "https://ya.ru/archive/catalog/e489aefb-cc0b-4bf5-8e6c-22fdb4c8f0b4/98",
+      "note": "Тот же акт, имена родителей, возраст и восьмой ребёнок подтверждены; свидетельство выдано10.07.1938, не дата смерти."
+    },
+    {
+      "id": "v275-kopylova-dariya-vasiliy-birth1918",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1308, ск.13, №23 — рождение Василия у Дарии Копыловой",
+      "url": "https://ya.ru/archive/catalog/78fe9ffe-c730-4f2f-853c-65870434b778/13",
+      "note": "Хоготовская метрическая книга, 17.12.1918 рождение, 27.12 крещение, календарный стиль не установлен. Василий Петров (буквальное имя), мать девица Дария Кириллова Копылова, Манзурская волость/село. Отец не назван. Восприемники Пётр Давидов Алексеевский (Косостепская волость) и Мария Кондратьева Копылова."
+    },
+    {
+      "id": "v275-belyaev-innokenty-death1922",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1829, ск.154, акт72 — смерть Иннокентия Беляева",
+      "url": "https://ya.ru/archive/catalog/e489aefb-cc0b-4bf5-8e6c-22fdb4c8f0b4/154",
+      "note": "Карлук, родился22.11.1902, умер27.05.1922, рег27.05, холостой. Заявитель буквально «Бр. Беляев Афанасий Васильев, жит. в д. Карлук». Родители не названы. Причина смерти требует сверки."
+    },
+    {
+      "id": "v275-belyaev-innokenty-death1922-second-copy",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1829, ск.268, акт72 — второй экземпляр смерти Иннокентия",
+      "url": "https://ya.ru/archive/catalog/e489aefb-cc0b-4bf5-8e6c-22fdb4c8f0b4/268",
+      "note": "Тот же акт; имя, даты, брат Афанасий Васильев из Карлука подтверждены."
     }
   ]
 }
