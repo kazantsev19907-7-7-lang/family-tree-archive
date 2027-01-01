@@ -49622,10 +49622,35 @@
       "bio": "Крестьянин, вступил первым браком 03.07.1838 ст. ст. (15.07 н. ст.) с Минодорой Васильевной Скорняковой в Манзурском приходе. Не отождествлён с одноимённым сыном Мирона 1817 или отцом Гликерии 1828.",
       "evidence": [
         "v252-svinin-skornyakova-marriage1838",
-        "v252-svinina-maria-zinovievna-birth1846"
+        "v252-svinina-maria-zinovievna-birth1846",
+        "v253-svinin-iulian-birth1848",
+        "v253-svinin-ivan-birth1850",
+        "v253-svinin-pavel-birth1853",
+        "v253-svinina-minodora-widow1869",
+        "v252-svinin-zinoviy-mironov-death1861-candidate",
+        "v253-svinin-platon-zueva-fekla-marriage1847"
       ],
       "aliases": [
         "Зиновий Миронович Свиньин"
+      ],
+      "facts": [
+        {
+          "label": "Вероятная смерть в 1861",
+          "value": "Зиновий Миронов Свиньин из деревни Зуевой умер 17.08.1861 ст. ст., 61 год. В 1869 в той же деревне названа вдова Минодора Васильева Свиньина. Это сильно поддерживает совпадение, но точная дата смерти карточке не присвоена.",
+          "evidence": [
+            "v253-svinina-minodora-widow1869",
+            "v252-svinin-zinoviy-mironov-death1861-candidate"
+          ]
+        },
+        {
+          "label": "Кандидат в отцы Платона",
+          "value": "В 1847 Платон Зиновьев Свиньин, 23 года, назван сыном Зиновия Свиньина Полосковской деревни. Имена и место совпадают; в 1846 Платон восприемник Марии с неоднозначным зачёркнутым обозначением родства, в 1853 восприемник Павла. Возможное отцовство Зиновия Мироновича, но тождество не доказано. Мать Платона не установлена.",
+          "evidence": [
+            "v253-svinin-platon-zueva-fekla-marriage1847",
+            "v252-svinina-maria-zinovievna-birth1846",
+            "v253-svinin-pavel-birth1853"
+          ]
+        }
       ]
     },
     {
@@ -49638,7 +49663,21 @@
       "bio": "Дочь крестьянина Качугского прихода Василия Васильевича Скорнякова, вышла замуж за Зеновия Мироновича Свиньина 03.07.1838 ст. ст. (15.07 н. ст.).",
       "evidence": [
         "v252-svinin-skornyakova-marriage1838",
-        "v252-svinina-maria-zinovievna-birth1846"
+        "v252-svinina-maria-zinovievna-birth1846",
+        "v253-svinin-iulian-birth1848",
+        "v253-svinin-ivan-birth1850",
+        "v253-svinin-pavel-birth1853",
+        "v253-svinina-minodora-widow1869"
+      ],
+      "facts": [
+        {
+          "label": "Вероятное позднее упоминание вдовой",
+          "value": "В 1869 в записи крещения названа вдова Минодора Васильева Свиньина из деревни Зуевой. Имя и отчество совпадают; тождество с супругой Зиновия Мироновича 1838 весьма вероятно, но не установлено без прямой связующей записи.",
+          "evidence": [
+            "v253-svinina-minodora-widow1869",
+            "v252-svinin-zinoviy-mironov-death1861-candidate"
+          ]
+        }
       ]
     },
     {
@@ -49743,6 +49782,265 @@
       ],
       "birth": "31.07.1846",
       "dateNote": "Рождение 19.07.1846 ст. ст. = 31.07 н. ст.; крещение 20.07 ст. ст."
+    },
+    {
+      "id": "v253-svinin-iulian-zinovievich1848",
+      "name": "Иулиан Зиновьевич Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_zinoviy_skornyakova1838",
+      "bio": "Сын Зиновия Мироновича Свиньина и Минодоры Васильевны по оригинальной метрической записи, Полосковская деревня.",
+      "evidence": [
+        "v253-svinin-iulian-birth1848"
+      ],
+      "birth": "30.06.1848",
+      "dateNote": "Рождение 18.06.1848 ст. ст. = 30.06.1848 н. ст.",
+      "aliases": [
+        "Юлиан Зиновьевич Свиньин"
+      ]
+    },
+    {
+      "id": "v253-svinin-ivan-zinovievich1850",
+      "name": "Иван Зиновьевич Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_zinoviy_skornyakova1838",
+      "bio": "Сын Зиновия Мироновича Свиньина и Минодоры Васильевны по оригинальной метрической записи, Полосковская деревня.",
+      "evidence": [
+        "v253-svinin-ivan-birth1850"
+      ],
+      "birth": "18.03.1850",
+      "dateNote": "Рождение 06.03.1850 ст. ст. = 18.03.1850 н. ст."
+    },
+    {
+      "id": "v253-svinin-pavel-zinovievich1853",
+      "name": "Павел Зиновьевич Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_zinoviy_skornyakova1838",
+      "bio": "Сын Зиновия Мироновича Свиньина и Минодоры Васильевны по оригинальной метрической записи, Полосковская деревня.",
+      "evidence": [
+        "v253-svinin-pavel-birth1853"
+      ],
+      "birth": "08.07.1853",
+      "dateNote": "Рождение 26.06.1853 ст. ст. = 08.07.1853 н. ст."
+    },
+    {
+      "id": "v253-butarev-vladimir-semenovich1919",
+      "name": "Владимир Семёнович Бутарев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_butarev_buranovo_wwii",
+      "bio": "1919 года рождения, Бураново Черепановского района. Военный документ индексирован как пропавший без вести в сентябре 1942. Мать Аксения Ивановна; точная дата смерти не установлена. Родство с основным деревом не доказано.",
+      "evidence": [
+        "v253-butarev-vladimir-obd",
+        "v253-butarevy-buranovo-chronicle"
+      ],
+      "birth": "1919"
+    },
+    {
+      "id": "v253-butarev-ivan-semenovich1922",
+      "name": "Иван Семёнович Бутарев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_butarev_buranovo_wwii",
+      "bio": "1922 года рождения, Бураново. Военный документ называет мать Аксинию Ивановну. Индекс выбытия апрель 1942, рукописная дата неоднозначна; точная дата смерти не установлена. Родство с основным деревом не доказано.",
+      "evidence": [
+        "v253-butarev-ivan-obd",
+        "v253-butarevy-buranovo-chronicle"
+      ],
+      "birth": "1922"
+    },
+    {
+      "id": "v253-butareva-aksiniya-ivanovna",
+      "name": "Аксиния Ивановна Бутарева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_butarev_buranovo_wwii",
+      "bio": "Мать Владимира и Ивана по двум военным оригиналам, совпадают имя, отчество и география, местная история подтверждает двух сыновей Ивана и Владимира. Девичья фамилия неизвестна.",
+      "evidence": [
+        "v253-butarev-vladimir-obd",
+        "v253-butarev-ivan-obd",
+        "v253-butarevy-buranovo-chronicle"
+      ],
+      "aliases": [
+        "Аксения Ивановна Бутарева",
+        "Аксинья Ивановна Бутарева"
+      ]
+    },
+    {
+      "id": "v253-kopylov-stepan-antonovich",
+      "name": "Степан Антонович Копылов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_kopylovy_bayanday_meteostation1936",
+      "bio": "По летописи Баяндаевского района с 1936 года работал на метеостанции вместе с супругой Валентиной Ивановной. Родственные связи с другими Копыловыми не установлены.",
+      "evidence": [
+        "v253-kopylovy-weather-station1936"
+      ]
+    },
+    {
+      "id": "v253-kopylova-valentina-ivanovna",
+      "name": "Валентина Ивановна Копылова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_kopylovy_bayanday_meteostation1936",
+      "bio": "По летописи Баяндаевского района с 1936 года работала на метеостанции вместе с супругом Степаном Антоновичем. Девичья фамилия и даты неизвестны.",
+      "evidence": [
+        "v253-kopylovy-weather-station1936"
+      ]
+    },
+    {
+      "id": "v253-kopylov-fedor-antonovich1895",
+      "name": "Фёдор Антонович Копылов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_kopylov_fedor_antonovich_khogot1895",
+      "bio": "1895 года рождения, уроженец улуса Хогот, жил там же, работал в колхозе «Большевик». Родство со Степаном Антоновичем и другими Копыловыми не установлено.",
+      "evidence": [
+        "v253-kopylov-fedor-elpamayat1895",
+        "v253-kopylov-fedor-book1895"
+      ],
+      "birth": "1895"
+    },
+    {
+      "id": "v253-zuev-matfey-father-kirill1804",
+      "name": "Матфей Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_matfey_kirill1804",
+      "bio": "Крестьянин, отец Кирилла в записи 1804 года, Манзурка. Тождество с другими Матфеями Зуевыми пока не установлено.",
+      "evidence": [
+        "v253-zuev-kirill-birth1804"
+      ]
+    },
+    {
+      "id": "v253-zuev-kirill-matfeevich1804",
+      "name": "Кирилл Матфеевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_matfey_kirill1804",
+      "bio": "Сын Матфея Зуева по оригиналу 1804, Манзурка. Число 15, месяц рождения не установлен.",
+      "evidence": [
+        "v253-zuev-kirill-birth1804"
+      ],
+      "birth": "1804",
+      "dateNote": "1804, число 15, месяц не установлен."
+    },
+    {
+      "id": "v253-svinin-zinoviy-father-platon1847",
+      "name": "Зиновий Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_platon_zueva_fekla1847",
+      "bio": "Отец жениха Платона по брачной записи 1847, Полосковская деревня. Отчество не установлено. Совпадает имя и место с Зиновием из брака 1838; тождество не доказано.",
+      "evidence": [
+        "v253-svinin-platon-zueva-fekla-marriage1847"
+      ]
+    },
+    {
+      "id": "v253-svinin-platon-zinovievich1847",
+      "name": "Платон Зиновьевич Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_platon_zueva_fekla1847",
+      "bio": "Сын Зиновия Свиньина, женился в 1847 на Фёкле Филатовой Зуевой, 23 года, первый брак. Мать не указана.",
+      "evidence": [
+        "v253-svinin-platon-zueva-fekla-marriage1847"
+      ],
+      "birth": "ок. 1824"
+    },
+    {
+      "id": "v253-zuev-filat-father-fekla1847",
+      "name": "Филат Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_platon_zueva_fekla1847",
+      "bio": "Отец невесты Фёклы по брачной записи 1847, Большеголовская. Отчество не указано.",
+      "evidence": [
+        "v253-svinin-platon-zueva-fekla-marriage1847"
+      ]
+    },
+    {
+      "id": "v253-svinina-fekla-filatovna-zueva1847",
+      "name": "Фёкла Филатовна Свиньина (Зуева)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_platon_zueva_fekla1847",
+      "bio": "Дочь Филата Зуева, невеста Платона Зиновьевича Свиньина по акту 1847, 21 год, первый брак.",
+      "evidence": [
+        "v253-svinin-platon-zueva-fekla-marriage1847"
+      ],
+      "birth": "ок. 1826"
+    },
+    {
+      "id": "v253-zuev-matfey-father-pavel1807",
+      "name": "Матфей Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_matfey_pavel1807",
+      "bio": "Крестьянин, отец Павла и Елены по метрической записи 1807 года. Не отождествлён с одноимёнными Матфеями других документов.",
+      "evidence": [
+        "v253-zuev-pavel-birth1807"
+      ]
+    },
+    {
+      "id": "v253-zuev-pavel-matfeevich1807",
+      "name": "Павел Матфеевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_matfey_pavel1807",
+      "bio": "Сын Матфея Зуева. Родился и был крещён 30.06.1807 ст. ст. Восприемница — сестра Елена. Мать не указана.",
+      "evidence": [
+        "v253-zuev-pavel-birth1807"
+      ],
+      "birth": "12.07.1807",
+      "dateNote": "Рождение и крещение 30.06.1807 ст. ст. = 12.07 н. ст."
+    },
+    {
+      "id": "v253-zueva-elena-matfeevna1807",
+      "name": "Елена Матфеевна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_matfey_pavel1807",
+      "bio": "Дочь Матфея Зуева, восприемница брата Павла по записи 1807. Точная дата рождения неизвестна.",
+      "evidence": [
+        "v253-zuev-pavel-birth1807"
+      ]
+    },
+    {
+      "id": "v253-svinina-feodosia-platonovna1849",
+      "name": "Феодосия Платоновна Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_platon_zueva_fekla1847",
+      "bio": "Дочь Платона Зиновьевича и Фёклы Филатовны. Родилась в мае 1849, точный день не установлен, крещена 29.05 ст. ст. Умерла в возрасте трёх недель 16.06.1849 ст. ст. в Полосковской деревне.",
+      "evidence": [
+        "v253-svinina-feodosia-birth1849",
+        "v253-svinina-feodosia-death1849"
+      ],
+      "birth": "1849",
+      "death": "28.06.1849",
+      "dateNote": "Рождение — май 1849, день не установлен. Смерть 16.06.1849 ст. ст. = 28.06 н. ст."
     }
   ],
   "relationships": [
@@ -77267,6 +77565,230 @@
       ],
       "label": "Родство прямо названо в оригинале",
       "visualDash": false
+    },
+    {
+      "from": "v252-svinin-zenoviy-mironovich-1838",
+      "to": "v253-svinin-iulian-zinovievich1848",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v253-svinin-iulian-birth1848"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v252-svinina-minodora-vasilievna-skornyakova1838",
+      "to": "v253-svinin-iulian-zinovievich1848",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v253-svinin-iulian-birth1848"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v252-svinin-zenoviy-mironovich-1838",
+      "to": "v253-svinin-ivan-zinovievich1850",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v253-svinin-ivan-birth1850"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v252-svinina-minodora-vasilievna-skornyakova1838",
+      "to": "v253-svinin-ivan-zinovievich1850",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v253-svinin-ivan-birth1850"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v252-svinin-zenoviy-mironovich-1838",
+      "to": "v253-svinin-pavel-zinovievich1853",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v253-svinin-pavel-birth1853"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v252-svinina-minodora-vasilievna-skornyakova1838",
+      "to": "v253-svinin-pavel-zinovievich1853",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v253-svinin-pavel-birth1853"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v253-butareva-aksiniya-ivanovna",
+      "to": "v253-butarev-vladimir-semenovich1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v253-butarev-vladimir-obd",
+        "v253-butarevy-buranovo-chronicle"
+      ],
+      "label": "Мать названа в военном документе",
+      "visualDash": false
+    },
+    {
+      "from": "v253-butareva-aksiniya-ivanovna",
+      "to": "v253-butarev-ivan-semenovich1922",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v253-butarev-ivan-obd",
+        "v253-butarevy-buranovo-chronicle"
+      ],
+      "label": "Мать названа в военном документе",
+      "visualDash": false
+    },
+    {
+      "from": "v253-kopylov-stepan-antonovich",
+      "to": "v253-kopylova-valentina-ivanovna",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v253-kopylovy-weather-station1936"
+      ],
+      "label": "Супруги прямо названы в местной исторической летописи",
+      "visualDash": false
+    },
+    {
+      "from": "v253-zuev-matfey-father-kirill1804",
+      "to": "v253-zuev-kirill-matfeevich1804",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v253-zuev-kirill-birth1804"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v253-svinin-zinoviy-father-platon1847",
+      "to": "v253-svinin-platon-zinovievich1847",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v253-svinin-platon-zueva-fekla-marriage1847"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v253-zuev-filat-father-fekla1847",
+      "to": "v253-svinina-fekla-filatovna-zueva1847",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v253-svinin-platon-zueva-fekla-marriage1847"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v253-svinin-platon-zinovievich1847",
+      "to": "v253-svinina-fekla-filatovna-zueva1847",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v253-svinin-platon-zueva-fekla-marriage1847"
+      ],
+      "label": "По оригиналу брачной записи 1847",
+      "visualDash": false
+    },
+    {
+      "from": "v253-zuev-matfey-father-pavel1807",
+      "to": "v253-zuev-pavel-matfeevich1807",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v253-zuev-pavel-birth1807"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v253-zuev-matfey-father-pavel1807",
+      "to": "v253-zueva-elena-matfeevna1807",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v253-zuev-pavel-birth1807"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v253-svinin-platon-zinovievich1847",
+      "to": "v253-svinina-feodosia-platonovna1849",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v253-svinina-feodosia-birth1849",
+        "v253-svinina-feodosia-death1849"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v253-svinina-fekla-filatovna-zueva1847",
+      "to": "v253-svinina-feodosia-platonovna1849",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v253-svinina-feodosia-birth1849"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -89930,6 +90452,111 @@
       "title": "ГАИО 50/3/658, скан 513, №57 — Мария Зиновьева Свиньина, 1846",
       "url": "https://ya.ru/archive/catalog/54e7aea3-c923-4c3b-a546-167fc3cfab74/513",
       "note": "Полосковская деревня, 19.07.1846 ст. ст. = 31.07 н. ст.; крещение 20.07 ст. ст. Родители Зиновий Миронов Свиньин и законная жена Минодора Васильева. Совпадает точная пара из брака 1838. Восприемник Платон Зиновьев Свиньин; формулировка родства неоднозначна из-за зачёркнутого слова, поэтому родство и мать Платона не установлены."
+    },
+    {
+      "id": "v253-svinin-iulian-birth1848",
+      "kind": "archive",
+      "title": "ГАИО 50/3/674, скан 98, №51 — Иулиан Зиновьев Свиньин, 1848",
+      "url": "https://ya.ru/archive/catalog/5c465d5a-883d-4021-b483-5cabdd0190b8/98",
+      "note": "Полосковская деревня, 18.06.1848 ст. ст. = 30.06 н. ст.; крещение 20.06 ст. ст. Родители Зиновий Миронов Свиньин и законная жена Минодора Васильева."
+    },
+    {
+      "id": "v253-svinin-ivan-birth1850",
+      "kind": "archive",
+      "title": "ГАИО 50/3/691, скан 32, №25 — Иван Зиновьев Свиньин, 1850",
+      "url": "https://ya.ru/archive/catalog/9b6a09df-8fb3-4d4a-a22e-9cc0ba0c5590/32",
+      "note": "Полосковская деревня, 06.03.1850 ст. ст. = 18.03 н. ст.; крещение 07.03 ст. ст. Родители Зиновий Миронов Свиньин и законная жена Минодора Васильева."
+    },
+    {
+      "id": "v253-svinin-pavel-birth1853",
+      "kind": "archive",
+      "title": "ГАИО 50/3/734, скан 183, №46 — Павел Зиновьев Свиньин, 1853",
+      "url": "https://ya.ru/archive/catalog/ce9dd583-d540-408c-8998-0ee5135d771d/183",
+      "note": "Полосковская деревня, 26.06.1853 ст. ст. = 08.07 н. ст.; крещение 28.06 ст. ст. Родители Зиновий Миронов Свиньин и законная жена Минодора Васильева. Восприемники Платон Свиньин и Настасья Яковлева Зуева. Родство Платона с конкретной матерью не доказано."
+    },
+    {
+      "id": "v253-svinina-minodora-widow1869",
+      "kind": "archive",
+      "title": "ГАИО 50/9/484, скан 114 — вдова Минодора Васильева Свиньина, восприемница, 1869",
+      "url": "https://ya.ru/archive/catalog/400a6054-f1db-497e-a5c8-10354ae88de0/114",
+      "note": "08.08.1869 ст. ст. рождение, 10.08 ст. ст. крещение. Восприемница названа крестьянской вдовой Минодорой Васильевой Свиньиной деревни Зуевой. Совпадает редкое имя и отчество с супругой Зиновия Миронова 1838; место то же, что в записи его возможной смерти 1861. Тождество не устанавливает другие родственные связи."
+    },
+    {
+      "id": "v253-butarev-vladimir-obd",
+      "kind": "archive",
+      "title": "ЦАМО 58/977520/235, строка 163, лист 00000349 — Владимир Семёнович Бутарев",
+      "url": "https://obd-memorial.ru/html/info.htm?id=66309669",
+      "note": "1919, Бураново, Черепановский район. В ОБД индексирован как пропавший без вести в сентябре 1942. В оригинале мать Бутарева Аксения Ивановна; точная дата смерти неизвестна."
+    },
+    {
+      "id": "v253-butarev-ivan-obd",
+      "kind": "archive",
+      "title": "ЦАМО 58/977520/495, строка 12, лист 00000386 — Иван Семёнович Бутарев",
+      "url": "https://obd-memorial.ru/html/info.htm?id=63969476",
+      "note": "1922, Бураново. Мать Бутарева Аксиния Ивановна. Индекс ОБД: выбытие в апреле 1942; рукописный штамп может указывать IV-43, дата последнего письма читается неокончательно. Дата смерти не установлена."
+    },
+    {
+      "id": "v253-butarevy-buranovo-chronicle",
+      "kind": "article",
+      "title": "Краеведческий путеводитель по селу Бураново — братья Бутаревы",
+      "url": "https://multiurok.ru/files/putevoditel-po-selu-buranovo-v-dobryi-put.html",
+      "note": "Местная историческая публикация называет Ивана и Владимира Бутаревых среди двух сыновей одной семьи. Совпадает с матерью и местом в военных учётных оригиналах."
+    },
+    {
+      "id": "v253-kopylovy-weather-station1936",
+      "kind": "article",
+      "title": "Электронная память Баяндаевского района, летопись 2012 — супруги Копыловы на метеостанции",
+      "url": "https://elpamayat.ru/летопись-баяндаевского-района/",
+      "note": "В записи о 100-летии метеостанции указано, что с 1936 на ней работали супруги Степан Антонович и Валентина Ивановна Копыловы. Станция расположена примерно в 8 км от Баяндая. Родство с Валентином Копыловым не установлено."
+    },
+    {
+      "id": "v253-kopylov-fedor-elpamayat1895",
+      "kind": "book",
+      "title": "Электронная память Баяндаевского района — историческая запись о Фёдоре Антоновиче Копылове",
+      "url": "https://elpamayat.ru/жертвы-политических-репрессий/",
+      "note": "1895 года рождения, Хогот, проживал по месту рождения, работал в колхозе «Большевик». Сведения о родителях и связи с другими Копыловыми отсутствуют."
+    },
+    {
+      "id": "v253-kopylov-fedor-book1895",
+      "kind": "book",
+      "title": "Книга памяти Иркутской области, том 4 — историческая запись о Фёдоре Антоновиче Копылове",
+      "url": "https://bessmertnybarak.com/books/person/1889952/",
+      "note": "Публикация той же книжной записи: 1895, Хогот, колхозник. Не независимый источник родства."
+    },
+    {
+      "id": "v253-zuev-kirill-birth1804",
+      "kind": "archive",
+      "title": "ГАИО 50/6/8, скан 268 — Кирилл Матфеев Зуев, 1804",
+      "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/268",
+      "note": "Манзурка, 1804, число 15, месяц не установлен. У крестьянина Матфея Зуева родился сын Кирило. Других родственников в эту запись не добавлять; тождество с другими Матфеями не установлено."
+    },
+    {
+      "id": "v253-svinin-platon-zueva-fekla-marriage1847",
+      "kind": "archive",
+      "title": "ГАИО 50/3/659, скан 228, №13 — брак Платона Зиновьева Свиньина и Фёклы Филатовой Зуевой, 1847",
+      "url": "https://ya.ru/archive/catalog/c3caa4c7-6690-4eb2-a0eb-d11a86ec7cfb/228",
+      "note": "1847, число 17 (месяц уточняется). Жених Платон Зиновьев Свиньин, 23 года, сын Зиновия Свиньина, Полосковская деревня; невеста Фёкла Филатова Зуева, 21 год, дочь Филата Зуева, Большеголовская, оба первым браком. Поручители Яков Матфеев Зуев, Тимофей Сергеев Зуев, Василий Свиньин. Имя отца совпадает с записью 1838, но мать Платона не указана и тождество отца не установлено."
+    },
+    {
+      "id": "v253-zuev-pavel-birth1807",
+      "kind": "archive",
+      "title": "ГАИО 50/3/253, скан 611 — Павел Матфеев Зуев, 1807",
+      "url": "https://ya.ru/archive/catalog/bc85785e-1fa6-4eec-baad-898e616ba9ff/611",
+      "note": "30.06.1807 ст. ст. = 12.07 н. ст., рождение и крещение в один день. Крестьянин Матфей Зуев — отец Павла, восприемница прямо названа дочерью того же Матфея Еленой. Мать не указана; тождество с другими Матфеями не установлено."
+    },
+    {
+      "id": "v253-svinina-feodosia-birth1849",
+      "kind": "archive",
+      "title": "ГАИО 50/3/680, скан 471, женская №49 — Феодосия Платонова Свиньина, 1849",
+      "url": "https://ya.ru/archive/catalog/79cb7152-ca32-488a-a865-d3300fbd9722/471",
+      "note": "Полосковская деревня, май 1849 (день рождения прочитан предположительно 28.05 ст. ст.), крещение 29.05 ст. ст. Родители Платон Зиновьев Свиньин и законная жена Фёкла Филатова. Точный день рождения не утверждается."
+    },
+    {
+      "id": "v253-svinina-feodosia-death1849",
+      "kind": "archive",
+      "title": "ГАИО 50/3/680, скан 517 — смерть Феодосии Платоновой Свиньиной, 1849",
+      "url": "https://ya.ru/archive/catalog/79cb7152-ca32-488a-a865-d3300fbd9722/517",
+      "note": "16.06.1849 ст. ст. = 28.06 н. ст., умерла Феодосия, дочь Платона Зиновьева Полосковской деревни, в возрасте 3 недель. Отец, имя и возраст совпадают с рождением в мае."
     }
   ]
 }
