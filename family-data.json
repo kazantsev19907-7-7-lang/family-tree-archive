@@ -50832,7 +50832,8 @@
       "evidence": [
         "v257-svinin-vasiliy-ulyanovich-birth1793",
         "v257-svinin-vasiliy-ulyanovich-birth1793-copy",
-        "v258-svinin-ulyan-death1818-candidate"
+        "v258-svinin-ulyan-death1818-candidate",
+        "v260-svinin-kondraty-makar-pavel-revision1762"
       ],
       "facts": [
         {
@@ -50840,6 +50841,13 @@
           "value": "В 1818 умер Ульян Свиньин 67 лет. Возраст и имя совместимы с семейными метриками 1787/1793, но тождество не доказано. Дата смерти этой карточке не присвоена.",
           "evidence": [
             "v258-svinin-ulyan-death1818-candidate"
+          ]
+        },
+        {
+          "label": "Кандидат в ревизии 1762",
+          "value": "В Манзурской слободе среди детей Макара Свиньина указан Ульян 13 лет, его отец Макар назван братом Кондратия Гурьева и Павла. Возрасты и имена согласуются с поздними метриками, но тождество не доказано; отдельная архивная карточка.",
+          "evidence": [
+            "v260-svinin-kondraty-makar-pavel-revision1762"
           ]
         }
       ]
@@ -50892,7 +50900,8 @@
       "bio": "Отец близнецов Матроны и Дмитрия по оригиналу 1787. Не отождествлён с Ульяном из записи 1793 или ревизии 1762.",
       "evidence": [
         "v257-svinin-ulyan-twins-birth1787",
-        "v258-svinin-ulyan-death1818-candidate"
+        "v258-svinin-ulyan-death1818-candidate",
+        "v260-svinin-kondraty-makar-pavel-revision1762"
       ],
       "facts": [
         {
@@ -50900,6 +50909,13 @@
           "value": "В 1818 умер Ульян Свиньин 67 лет. Возраст и имя совместимы с семейными метриками 1787/1793, но тождество не доказано. Дата смерти этой карточке не присвоена.",
           "evidence": [
             "v258-svinin-ulyan-death1818-candidate"
+          ]
+        },
+        {
+          "label": "Кандидат в ревизии 1762",
+          "value": "В Манзурской слободе среди детей Макара Свиньина указан Ульян 13 лет, его отец Макар назван братом Кондратия Гурьева и Павла. Возрасты и имена согласуются с поздними метриками, но тождество не доказано; отдельная архивная карточка.",
+          "evidence": [
+            "v260-svinin-kondraty-makar-pavel-revision1762"
           ]
         }
       ]
@@ -51606,7 +51622,17 @@
       "researchGroup": "historical_svinin_ekaterina_cherkashenin1800",
       "bio": "Дочь Ульяна Свиньина, венчалась с крестьянином Петром Черкашениным 29.01.1800 ст. ст. (10.02 н. ст.). Первый брак.",
       "evidence": [
-        "v259-cherkashenin-svinina-ekaterina-marriage1800"
+        "v259-cherkashenin-svinina-ekaterina-marriage1800",
+        "v260-svinina-ekaterina-birth1779"
+      ],
+      "facts": [
+        {
+          "label": "Кандидат даты рождения 1779",
+          "value": "В записи 19.11.1779 родилась Екатерина, дочь Ульяна Свиньина; возраст к венчанию 1800 и полное имя согласуются. Тождество не доказано; карточки раздельны.",
+          "evidence": [
+            "v260-svinina-ekaterina-birth1779"
+          ]
+        }
       ]
     },
     {
@@ -51826,6 +51852,334 @@
         "v259-parfentyev-karp-osipov-family1762"
       ],
       "confidence": "medium"
+    },
+    {
+      "id": "v260-svinin-ulyan-father-ekaterina1779",
+      "name": "Ульян Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_ulyan_ekaterina1779",
+      "bio": "Отец Екатерины по метрике 1779, его сестра Евдокия — восприемница. Не отождествлён с Ульянами из других актов.",
+      "evidence": [
+        "v260-svinina-ekaterina-birth1779",
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "facts": [
+        {
+          "label": "Кандидат в ревизии 1762",
+          "value": "В Манзурской слободе среди детей Макара Свиньина указан Ульян 13 лет, его отец Макар назван братом Кондратия Гурьева и Павла. Возрасты и имена согласуются с поздними метриками, но тождество не доказано; отдельная архивная карточка.",
+          "evidence": [
+            "v260-svinin-kondraty-makar-pavel-revision1762"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v260-svinina-ekaterina-ulyanovna1779",
+      "name": "Екатерина Ульяновна Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_ulyan_ekaterina1779",
+      "bio": "Дочь Ульяна Свиньина, родилась 19 ноября 1779 ст. ст. Восприемница — сестра отца Евдокия. Мать не указана. Возможно, невеста 1800 по другой записи, тождество не установлено.",
+      "evidence": [
+        "v260-svinina-ekaterina-birth1779"
+      ],
+      "birth": "30.11.1779",
+      "dateNote": "Рождение 19.11.1779 ст. ст. = 30.11 н. ст."
+    },
+    {
+      "id": "v260-svinina-evdokia-sister-ulyan1779",
+      "name": "Евдокия Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_ulyan_ekaterina1779",
+      "bio": "Девица, сестра Ульяна Свиньина и восприемница его дочери Екатерины в 1779. Не отождествлять с Евдокией-женой Ульяна.",
+      "evidence": [
+        "v260-svinina-ekaterina-birth1779"
+      ]
+    },
+    {
+      "id": "v260-svinin-ulyan-father-potap1783",
+      "name": "Ульян Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_ulyan_potap1783",
+      "bio": "Отец Потапа по метрике 1783. Не отождествлён с Ульянами из других актов.",
+      "evidence": [
+        "v260-svinin-potap-birth1783",
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "facts": [
+        {
+          "label": "Кандидат в ревизии 1762",
+          "value": "В Манзурской слободе среди детей Макара Свиньина указан Ульян 13 лет, его отец Макар назван братом Кондратия Гурьева и Павла. Возрасты и имена согласуются с поздними метриками, но тождество не доказано; отдельная архивная карточка.",
+          "evidence": [
+            "v260-svinin-kondraty-makar-pavel-revision1762"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v260-svinin-potap-ulyanovich1783",
+      "name": "Потап Ульянович Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_ulyan_potap1783",
+      "bio": "Сын Ульяна Свиньина, родился 03.12.1783 ст. ст. Мать не указана.",
+      "evidence": [
+        "v260-svinin-potap-birth1783"
+      ],
+      "birth": "14.12.1783",
+      "dateNote": "Рождение 03.12.1783 ст. ст. = 14.12 н. ст."
+    },
+    {
+      "id": "v260-svinin-kondraty-gurievich-revisions",
+      "name": "Кондратий Гурьевич Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "38 лет по расшифровке 1748, умер 1762. Прямо названы братья Макар и Павел. Отчество Гурьев указано, прямое тождество отца с Гуром из списка умерших 1748 не установлено.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762",
+        "v260-svinin-three-brothers-revision1748",
+        "v260-svinin-gur-deceased1748"
+      ],
+      "death": "1762"
+    },
+    {
+      "id": "v260-svinin-makar-gurievich-revisions",
+      "name": "Макар Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "27 лет по расшифровке 1748, 40 по 1762. Брат Кондратия Гурьева и Павла, жена Ирина Григорьева, перечислены девять детей; мать детей прямо не указана. Отчество непосредственно в этой строке не названо.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762",
+        "v260-svinin-three-brothers-revision1748",
+        "v260-svinin-gur-deceased1748"
+      ]
+    },
+    {
+      "id": "v260-svinin-pavel-gurievich-revisions",
+      "name": "Павел Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "26 лет по расшифровке 1748, 44 по 1762. Брат Кондратия Гурьева и Макара. Отчество непосредственно в этой строке не названо.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762",
+        "v260-svinin-three-brothers-revision1748",
+        "v260-svinin-gur-deceased1748"
+      ]
+    },
+    {
+      "id": "v260-svinin-gur-deceased1748",
+      "name": "Гур Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "Назван в списке умерших крестьян Манзурской Большей деревни 1748. Возможный отец братьев Свиньиных, прямое указание отсутствует. Имя согласуется с отцом Устиньи Гурьевой из другой записи, но тождество не устанавливается.",
+      "evidence": [
+        "v260-svinin-gur-deceased1748",
+        "v260-svinin-gur-daughter-ustinya1762"
+      ]
+    },
+    {
+      "id": "v260-svinina-irina-grigorievna-rykova1762",
+      "name": "Ирина Григорьевна Свиньина (Рыкова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "49 лет по расшифровке 1762, жена Макара, дочь Григория Рыкова Бирюльской слободы. Материнство перечисленных детей прямо не указано.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v260-rykov-grigoriy-father-irina1762",
+      "name": "Григорий Рыков",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "Крестьянин Бирюльской слободы, отец Ирины Григорьевой по расшифровке 1762.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v260-svinin-makar-alexey1762",
+      "name": "Алексей Макарович Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "Ребёнок Макара Свиньина по опубликованной расшифровке. 8 лет в 1748, 26 в 1762; супруг Лукерьи Савиной. Мать не указана.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762",
+        "v260-svinin-three-brothers-revision1748"
+      ]
+    },
+    {
+      "id": "v260-svinin-makar-ivan1762",
+      "name": "Иван Макарович Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "Ребёнок Макара Свиньина по опубликованной расшифровке. 5 лет в 1748, в 1762 записан прежний возраст 5 и рекрут 1759. Мать не указана.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762",
+        "v260-svinin-three-brothers-revision1748"
+      ]
+    },
+    {
+      "id": "v260-svinin-makar-agey1762",
+      "name": "Агей Макарович Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "Ребёнок Макара Свиньина по опубликованной расшифровке. 15 лет в 1762. Мать не указана.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v260-svinin-makar-ulyan1762",
+      "name": "Ульян Макарович Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "Ребёнок Макара Свиньина по опубликованной расшифровке. 13 лет в 1762. Возможный отец детей в метриках 1779–1793 и умерший Ульян 1818; тождество не установлено. Мать не указана.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v260-svinin-makar-petr1762",
+      "name": "Пётр Макарович Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "Ребёнок Макара Свиньина по опубликованной расшифровке. 5 лет в 1762. Мать не указана.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v260-svinin-makar-stefanida1762",
+      "name": "Стефанида Макаровна Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "Ребёнок Макара Свиньина по опубликованной расшифровке. 18 лет в 1762. Мать не указана.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v260-svinin-makar-fevronia1762",
+      "name": "Феврония Макаровна Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "Ребёнок Макара Свиньина по опубликованной расшифровке. 9 лет в 1762; возможная восприемница в 1787, тождество не установлено. Мать не указана.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v260-svinin-makar-evdokia1762",
+      "name": "Евдокия Макаровна Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "Ребёнок Макара Свиньина по опубликованной расшифровке. 7 лет в 1762; возможная сестра Ульяна в записи 1779, тождество не установлено. Мать не указана.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v260-svinin-makar-irina1762",
+      "name": "Ирина Макаровна Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "Ребёнок Макара Свиньина по опубликованной расшифровке. 2 года в 1762. Мать не указана.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v260-svinina-lukerya-savinichna-dorozheva1762",
+      "name": "Лукерья Савинична Свиньина (Дорожева)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "28 лет, жена Алексея Макарова, дочь верхоленского посадского Савы Дорожева. Материнство Домны прямо не установлено.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v260-dorozhev-sava-father-lukerya1762",
+      "name": "Сава Дорожев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "Посадский Верхоленского острога, отец Лукерьи Савиной по расшифровке 1762.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
+    },
+    {
+      "id": "v260-svinina-domna-alekseevna1762",
+      "name": "Домна Алексеевна Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_svinin_manzura_brothers_revisions",
+      "bio": "Дочь Алексея Макарова, один год по расшифровке 1762. Мать прямо не указана.",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ]
     }
   ],
   "relationships": [
@@ -80929,6 +81283,257 @@
       ],
       "label": "По опубликованной расшифровке; оригинал не проверен",
       "visualDash": false
+    },
+    {
+      "from": "v260-svinin-ulyan-father-ekaterina1779",
+      "to": "v260-svinina-ekaterina-ulyanovna1779",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinina-ekaterina-birth1779"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-ulyan-father-ekaterina1779",
+      "to": "v260-svinina-evdokia-sister-ulyan1779",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinina-ekaterina-birth1779"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-ulyan-father-potap1783",
+      "to": "v260-svinin-potap-ulyanovich1783",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-potap-birth1783"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-kondraty-gurievich-revisions",
+      "to": "v260-svinin-makar-gurievich-revisions",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762",
+        "v260-svinin-three-brothers-revision1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-kondraty-gurievich-revisions",
+      "to": "v260-svinin-pavel-gurievich-revisions",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762",
+        "v260-svinin-three-brothers-revision1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-makar-gurievich-revisions",
+      "to": "v260-svinina-irina-grigorievna-rykova1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-rykov-grigoriy-father-irina1762",
+      "to": "v260-svinina-irina-grigorievna-rykova1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-makar-gurievich-revisions",
+      "to": "v260-svinin-makar-alexey1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762",
+        "v260-svinin-three-brothers-revision1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-makar-gurievich-revisions",
+      "to": "v260-svinin-makar-ivan1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762",
+        "v260-svinin-three-brothers-revision1748"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-makar-gurievich-revisions",
+      "to": "v260-svinin-makar-agey1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-makar-gurievich-revisions",
+      "to": "v260-svinin-makar-ulyan1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-makar-gurievich-revisions",
+      "to": "v260-svinin-makar-petr1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-makar-gurievich-revisions",
+      "to": "v260-svinin-makar-stefanida1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-makar-gurievich-revisions",
+      "to": "v260-svinin-makar-fevronia1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-makar-gurievich-revisions",
+      "to": "v260-svinin-makar-evdokia1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-makar-gurievich-revisions",
+      "to": "v260-svinin-makar-irina1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-makar-alexey1762",
+      "to": "v260-svinina-lukerya-savinichna-dorozheva1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-dorozhev-sava-father-lukerya1762",
+      "to": "v260-svinina-lukerya-savinichna-dorozheva1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v260-svinin-makar-alexey1762",
+      "to": "v260-svinina-domna-alekseevna1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v260-svinin-kondraty-makar-pavel-revision1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -94019,6 +94624,48 @@
       "title": "РГАДА 350/2/1059, л.129об. — семья Карпа Осипова Парфентьева (расшифровка 1762)",
       "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
       "note": "Карп Осипов53, жена Варвара Федорова50, дочь Фёдора Козонкова из Хомутово; сыновья Пётр20, Григорий17, Лука13. У Петра жена Марья Фёдорова21 из Соли Камской, дочь семенящика Фёдора Мокеева. Встречная запись л.194 называет Варвару40, сестру Леонтия; тождество пары вероятно, но возраст расходится. Мать детей прямо не указана. Оригинал не проверен."
+    },
+    {
+      "id": "v260-svinina-ekaterina-birth1779",
+      "kind": "archive",
+      "title": "ГАИО 50/3/13, скан 110, №55 — Екатерина Ульянова Свиньина, 1779",
+      "url": "https://ya.ru/archive/catalog/32d36ed3-abeb-471d-9d65-30888a3508b4/110",
+      "note": "19.11.1779 ст. ст. = 30.11 н. ст. Отец Ульян Свиньин; восприемница прямо названа девицей Евдокией, сестрой отца; второй восприемник Василий Першин. Мать Екатерины не указана. Возможное совпадение с невестой 1800, но тождество не установлено. Евдокия-сестра не тождественна автоматически Евдокии-жене из другой записи."
+    },
+    {
+      "id": "v260-svinin-potap-birth1783",
+      "kind": "archive",
+      "title": "ГАИО 50/3/31, скан 133, №45 — Потап Ульянов Свиньин, 1783",
+      "url": "https://ya.ru/archive/catalog/c231a39e-8b2a-4ad5-b693-df8a4ec13f10/133",
+      "note": "03.12.1783 ст. ст. = 14.12 н. ст. Потап, сын Ульяна Свиньина. Восприемник Иван Свиньин и девица Ирина, обозначенная как сестра; неясно, чей брат/сестра, поэтому связь не утверждается. Мать не указана. Не отождествлять Ульяна с другими одноимёнными без проверки."
+    },
+    {
+      "id": "v260-svinin-kondraty-makar-pavel-revision1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.752об.–753об. — братья Свиньины, семья Макара (расшифровка 1762)",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Манзурская слобода. Кондратей Гурьев Свиньин записан 38, умер 1762, его братья Макар40 и Павел44. У Макара жена Ирина Григорьева49, дочь Григория Рыкова из Бирюльской слободы; дети Алексей26, Иван5 (рекрут1759), Агей15, Ульян13, Петр5, Стефанида18, Хеврония9, Евдокия7 и Ирина2. У Алексея жена Лукерья Савина28 (дочь Савы Дорожева), дочь Домна1. Материнство детей прямо не указано. Оригинал не проверен."
+    },
+    {
+      "id": "v260-svinin-three-brothers-revision1748",
+      "kind": "research",
+      "title": "РГАДА 350/2/1056, л.322об. — три брата Свиньины (расшифровка 1748)",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1748-д-1056",
+      "note": "Верхоманзурская большая деревня. Кондратей Гурьев Свиньин38, братья Макар27, Павел26, у Кондратея сыновья Яков11, Моисей8 и Иван5, у Павла сын Илья3, у Макара сыновья Алексей8 и Иван5. Состав и роли согласуются с ревизией 1762. Буквальные возраста могут относиться к старой ревизии; точные годы рождения не выводятся."
+    },
+    {
+      "id": "v260-svinin-gur-deceased1748",
+      "kind": "research",
+      "title": "РГАДА 350/2/1057, л.82об., №3102 — Гур Свинин, список умерших (расшифровка 1748)",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1748-д-1057",
+      "note": "Гур Свинин назван среди умерших крестьян Манзурской Большей деревни. Возможный отец Кондратия, Макара и Павла; родство не указано прямо. Оригинал не проверен."
+    },
+    {
+      "id": "v260-svinin-gur-daughter-ustinya1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.760 — Устинья Гурьева Свиньина (расшифровка 1762)",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Жена Егора Васильева Таборова, Устинья Гурьева60, взята в той же слободе от бывшего крестьянина Гурея Свиньина. Это отдельное прямое указание на отца Устиньи; тождество с Гуром из списка умерших 1748 и с отцом братьев не доказано."
     }
   ]
 }
