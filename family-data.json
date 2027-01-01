@@ -6383,7 +6383,8 @@
         "v170-karluk-antonida-ivanovna-birth-1904",
         "v170-karluk-pavel-ivanovich-birth-1907",
         "karluk-natalia-godmother-1902-love",
-        "v265-belyaev-andrey-birth1912"
+        "v265-belyaev-andrey-birth1912",
+        "v270-belyaeva-tatyana-death1915"
       ],
       "facts": [
         {
@@ -6423,6 +6424,13 @@
           "value": "В акте 1912 Иван Ильин и Пелагия Иустинова; не совпадает имя известной супруги Евдокии Иустиновны. Остаются отдельные карточки.",
           "evidence": [
             "v265-belyaev-andrey-birth1912"
+          ]
+        },
+        {
+          "label": "Возможное совпадение в 1915",
+          "value": "В акте смерти указан отец Иван Ильин Беляев, Карлук, но два одноимённых отца и не указана мать. Карточка отдельная.",
+          "evidence": [
+            "v270-belyaeva-tatyana-death1915"
           ]
         }
       ],
@@ -6837,9 +6845,18 @@
       "status": "documented",
       "confidence": "high",
       "evidence": [
-        "karluk-ivan-child-ekaterina-birth"
+        "karluk-ivan-child-ekaterina-birth",
+        "v270-belyaeva-ekaterina-death1915"
       ],
-      "facts": [],
+      "facts": [
+        {
+          "label": "Возможное совпадение в 1915",
+          "value": "В акте смерти указан отец Иван Ильин Беляев, Карлук, но два одноимённых отца и не указана мать. Карточка отдельная.",
+          "evidence": [
+            "v270-belyaeva-ekaterina-death1915"
+          ]
+        }
+      ],
       "archiveCandidateGroup": "karluk_belyaev",
       "displayAsMainFamily": true
     },
@@ -22639,7 +22656,8 @@
         "karluk-ilya-belyaev-birth-1843",
         "karluk-geo-household818-1903",
         "karluk-iustina-birth-1844",
-        "karluk-afanasia-birth-1883-candidate"
+        "karluk-afanasia-birth-1883-candidate",
+        "v270-belyaev-georgiy-petrov-death1915"
       ],
       "facts": [
         {
@@ -22655,6 +22673,13 @@
           "evidence": [
             "karluk-afanasia-birth-1883-candidate",
             "karluk-geo-household818-1903"
+          ]
+        },
+        {
+          "label": "Возможная смерть в 1915",
+          "value": "Акт смерти Георгия Петровича 1915, возраст70, Карлук. Тёзка совместим по месту, но возраст отличается примерно на 4 года; дата не присваивается этой карточке.",
+          "evidence": [
+            "v270-belyaev-georgiy-petrov-death1915"
           ]
         }
       ],
@@ -28471,7 +28496,9 @@
         "v173-khogot-post-1915",
         "v173-khogot-post-1916",
         "v269-zuev-alexander-conscription-candidate",
-        "v269-zuev-alexander-vasilievich-witness1918"
+        "v269-zuev-alexander-vasilievich-witness1918",
+        "v270-korkin-svinina-marriage1918",
+        "v270-zuev-alexander-witness1918-second-copy"
       ],
       "facts": [
         {
@@ -28578,6 +28605,21 @@
           "label": "Вероятное упоминание в 1918",
           "value": "В Черемхово поручителем жениха в 1918 назван Александр Васильев Зуев из Манзурской волости. Полное имя и волость совпадают, но личность, постоянное проживание и родство с молодожёнами не установлены.",
           "evidence": [
+            "v269-zuev-alexander-vasilievich-witness1918"
+          ]
+        },
+        {
+          "label": "Возможное упоминание в январе 1918",
+          "value": "Александр Васильев Зуев из Манзурки назван поручителем невесты Татьяны Свиньиной. Имя и место совпадают; тождество не доказано.",
+          "evidence": [
+            "v270-korkin-svinina-marriage1918"
+          ]
+        },
+        {
+          "label": "Второй экземпляр упоминания августа 1918",
+          "value": "Независимый экземпляр того же брака подтверждает поручителя Александра Васильева из Манзурской волости. Не устанавливает тождество с основным историческим лицом без дополнительных данных.",
+          "evidence": [
+            "v270-zuev-alexander-witness1918-second-copy",
             "v269-zuev-alexander-vasilievich-witness1918"
           ]
         }
@@ -52582,7 +52624,8 @@
       "bio": "Отец ребёнка в метрической записи 1911, Карлук.",
       "evidence": [
         "v262-belyaev-maria-birth1911",
-        "v263-belyaeva-antonina-birth1912"
+        "v263-belyaeva-antonina-birth1912",
+        "v270-belyaeva-ulyaniya-death1914"
       ],
       "facts": [
         {
@@ -52591,6 +52634,13 @@
           "evidence": [
             "v263-belyaeva-antonina-birth1912",
             "v262-belyaev-maria-birth1911"
+          ]
+        },
+        {
+          "label": "Возможная дочь Ульяния",
+          "value": "В Карлуке в 1914 умер младенец, дочь Димитрия Георгиева. Имя и место совпадают, но мать не указана; карточки сохранены отдельно.",
+          "evidence": [
+            "v270-belyaeva-ulyaniya-death1914"
           ]
         }
       ]
@@ -53698,7 +53748,25 @@
       "researchGroup": "historical_karluk_belyaev_andrey1912",
       "bio": "Отец ребёнка в метрическом акте 1912. Тождество с другими одноимёнными лицами не установлено.",
       "evidence": [
-        "v265-belyaev-andrey-birth1912"
+        "v265-belyaev-andrey-birth1912",
+        "v270-belyaeva-tatyana-death1915",
+        "v270-belyaeva-ekaterina-death1915"
+      ],
+      "facts": [
+        {
+          "label": "Возможное совпадение в 1915",
+          "value": "В акте смерти указан отец Иван Ильин Беляев, Карлук, но два одноимённых отца и не указана мать. Карточка отдельная.",
+          "evidence": [
+            "v270-belyaeva-tatyana-death1915"
+          ]
+        },
+        {
+          "label": "Возможное совпадение в 1915",
+          "value": "В акте смерти указан отец Иван Ильин Беляев, Карлук, но два одноимённых отца и не указана мать. Карточка отдельная.",
+          "evidence": [
+            "v270-belyaeva-ekaterina-death1915"
+          ]
+        }
       ]
     },
     {
@@ -54944,7 +55012,17 @@
       "researchGroup": "historical_karluk_belyaev_bakhmatova1915",
       "bio": "20 лет, первый брак 11.05.1915 ст.ст., Карлук. Родство с двором818 не доказано.",
       "evidence": [
-        "v269-belyaev-bakhmatova-marriage1915"
+        "v269-belyaev-bakhmatova-marriage1915",
+        "v270-belyaeva-twins-birth1919"
+      ],
+      "facts": [
+        {
+          "label": "Одноимённый отец в 1919",
+          "value": "В 1919 отец двойни Василий Георгиев Беляев; жена Варвара Стефанова, не Варвара Григорьевна. Возможная другая семья; тождество не доказано.",
+          "evidence": [
+            "v270-belyaeva-twins-birth1919"
+          ]
+        }
       ]
     },
     {
@@ -55662,6 +55740,254 @@
       "evidence": [
         "v269-latyshev-leontev-brothers-revision1762"
       ]
+    },
+    {
+      "id": "v270-belyaev-vasiliy-georgievich1919",
+      "name": "Василий Георгиевич Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_twins1919",
+      "bio": "Отец двойни 1919; жена Варвара Стефанова. Тёзка жениха 1915, тождество не установлено.",
+      "evidence": [
+        "v270-belyaeva-twins-birth1919"
+      ]
+    },
+    {
+      "id": "v270-belyaeva-varvara-stefanovna1919",
+      "name": "Варвара Стефановна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_twins1919",
+      "bio": "Жена Василия, мать двойни. Вариант Степанова/Стефанова. Не Варвара Григорьевна Бахматова.",
+      "evidence": [
+        "v270-belyaeva-twins-birth1919"
+      ]
+    },
+    {
+      "id": "v270-belyaeva-matrona-vasilievna1919",
+      "name": "Матрона Васильевна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_twins1919",
+      "bio": "Родилась 03.11.1919, крещена08.11; календарный стиль не установлен. Двойня.",
+      "evidence": [
+        "v270-belyaeva-twins-birth1919"
+      ],
+      "birth": "03.11.1919",
+      "dateNote": "Дата как в источнике; календарный стиль не установлен."
+    },
+    {
+      "id": "v270-belyaeva-stefanida-vasilievna1919",
+      "name": "Стефанида Васильевна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_twins1919",
+      "bio": "Родилась 03.11.1919, крещена08.11; календарный стиль не установлен. Двойня.",
+      "evidence": [
+        "v270-belyaeva-twins-birth1919"
+      ],
+      "birth": "03.11.1919",
+      "dateNote": "Дата как в источнике; календарный стиль не установлен."
+    },
+    {
+      "id": "v270-korkin-vasiliy-simeonovich1918",
+      "name": "Василий Симеонович Коркин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_korkin_svinina1918",
+      "bio": "21 год при венчании 14.01.1918 ст.ст., временно отпущенный солдат.",
+      "evidence": [
+        "v270-korkin-svinina-marriage1918"
+      ]
+    },
+    {
+      "id": "v270-korkina-tatyana-moiseevna-svinina1918",
+      "name": "Татьяна Моисеевна Коркина (Свиньина)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_korkin_svinina1918",
+      "bio": "25 лет при венчании 14.01.1918 ст.ст.",
+      "evidence": [
+        "v270-korkin-svinina-marriage1918"
+      ]
+    },
+    {
+      "id": "v270-belyaev-tatyana-father1915",
+      "name": "Иван Ильич Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaeva_tatyana1915",
+      "bio": "Отец умершего ребёнка в акте1915. Два одноимённых Ивана, тождество не доказано.",
+      "evidence": [
+        "v270-belyaeva-tatyana-death1915"
+      ]
+    },
+    {
+      "id": "v270-belyaeva-tatyana-child1915",
+      "name": "Татьяна Ивановна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaeva_tatyana1915",
+      "bio": "Карлук, 25.01.1915 ст.ст. =07.02, погребена26.01=08.02, 2 недели, слабость. Дочь Ивана Ильина Беляева, мать не указана.",
+      "evidence": [
+        "v270-belyaeva-tatyana-death1915"
+      ],
+      "death": "07.02.1915"
+    },
+    {
+      "id": "v270-belyaev-ekaterina-father1915",
+      "name": "Иван Ильич Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaeva_ekaterina1915",
+      "bio": "Отец умершего ребёнка в акте1915. Два одноимённых Ивана, тождество не доказано.",
+      "evidence": [
+        "v270-belyaeva-ekaterina-death1915"
+      ]
+    },
+    {
+      "id": "v270-belyaeva-ekaterina-child1915",
+      "name": "Екатерина Ивановна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaeva_ekaterina1915",
+      "bio": "Карлук, 13.03.1915 ст.ст. =26.03, погребена15.03=28.03, 1 год, от слабости. Дочь Ивана Ильина Беляева, мать не указана.",
+      "evidence": [
+        "v270-belyaeva-ekaterina-death1915"
+      ],
+      "death": "26.03.1915"
+    },
+    {
+      "id": "v270-belyaev-georgiy-petrovich1915",
+      "name": "Георгий Петрович Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_georgiy1915",
+      "bio": "70 лет при смерти 13.03.1915 ст.ст., Карлук. Возможное совпадение с Георгием Петровым 1849, но возраст расходится примерно на 4 года; тождество не доказано.",
+      "evidence": [
+        "v270-belyaev-georgiy-petrov-death1915"
+      ],
+      "death": "26.03.1915"
+    },
+    {
+      "id": "v270-belyaev-ioann-afanasievich1919",
+      "name": "Иоанн Афанасьевич Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_konstantin1911",
+      "bio": "Родился 10.09.1919, крещён15.09, стиль даты не установлен. Сын Афанасия Васильева и Анны Гавриловой, совпадает с родителями Константина1911 и Аркадия1914.",
+      "evidence": [
+        "v270-belyaev-ioann-birth1919",
+        "v262-belyaev-konstantin-birth1911",
+        "v268-belyaev-arkadiy-birth1914"
+      ],
+      "birth": "10.09.1919",
+      "dateNote": "Дата как в источнике; календарный стиль не установлен."
+    },
+    {
+      "id": "v270-belyaev-grigoriy-vasilievich1919",
+      "name": "Григорий Васильевич Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_grigoriy1919",
+      "bio": "Отец Евдокии по метрике1919, Карлук.",
+      "evidence": [
+        "v270-belyaeva-evdokia-grigorievna-birth1919"
+      ]
+    },
+    {
+      "id": "v270-belyaeva-lyubov-grigorievna1919",
+      "name": "Любовь Григорьевна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_grigoriy1919",
+      "bio": "Законная жена Григория, мать Евдокии. Девичья фамилия неизвестна.",
+      "evidence": [
+        "v270-belyaeva-evdokia-grigorievna-birth1919"
+      ]
+    },
+    {
+      "id": "v270-belyaeva-evdokia-grigorievna1919",
+      "name": "Евдокия Григорьевна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_grigoriy1919",
+      "bio": "Родилась 24.02.1919, крещена03.03, стиль даты не установлен. Отдельная Евдокия, не основная карточка1933.",
+      "evidence": [
+        "v270-belyaeva-evdokia-grigorievna-birth1919"
+      ],
+      "birth": "24.02.1919",
+      "dateNote": "Дата как в источнике; календарный стиль не установлен."
+    },
+    {
+      "id": "v270-kartsev-alexey-stepanovich-ww1",
+      "name": "Алексей Степанович Карцев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kartsev_pozdnyakovo_ww1",
+      "bio": "Поздняково, Хомутовская волость. Младший фейерверкер 31-й отдельной позиционной лёгкой батареи; Георгиевский крест и медаль IV степени по официальной книге памяти. Родство с другими Карцевыми не установлено.",
+      "evidence": [
+        "v270-kartsev-alexey-stepanovich-ww1-memory"
+      ]
+    },
+    {
+      "id": "v270-belyaev-dimitriy-father-ulyaniya1914",
+      "name": "Димитрий Георгиевич Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaeva_ulyaniya1914",
+      "bio": "Отец Ульянии по записи о смерти 1914, Карлук. Возможное совпадение с супругом Феодосии Георгиевой не установлено напрямую.",
+      "evidence": [
+        "v270-belyaeva-ulyaniya-death1914"
+      ]
+    },
+    {
+      "id": "v270-belyaeva-ulyaniya-dimitrievna1914",
+      "name": "Ульяния Димитриевна Беляева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaeva_ulyaniya1914",
+      "bio": "Умерла младенцем 28.08.1914 ст.ст.; возраст повреждён, мать неизвестна. Отдельная карточка.",
+      "evidence": [
+        "v270-belyaeva-ulyaniya-death1914"
+      ],
+      "death": "10.09.1914"
     }
   ],
   "relationships": [
@@ -87709,6 +88035,188 @@
       ],
       "label": "По опубликованной расшифровке; оригинал не проверен",
       "visualDash": false
+    },
+    {
+      "from": "v270-belyaev-vasiliy-georgievich1919",
+      "to": "v270-belyaeva-varvara-stefanovna1919",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v270-belyaeva-twins-birth1919"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v270-belyaev-vasiliy-georgievich1919",
+      "to": "v270-belyaeva-matrona-vasilievna1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v270-belyaeva-twins-birth1919"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v270-belyaeva-varvara-stefanovna1919",
+      "to": "v270-belyaeva-matrona-vasilievna1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v270-belyaeva-twins-birth1919"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v270-belyaev-vasiliy-georgievich1919",
+      "to": "v270-belyaeva-stefanida-vasilievna1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v270-belyaeva-twins-birth1919"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v270-belyaeva-varvara-stefanovna1919",
+      "to": "v270-belyaeva-stefanida-vasilievna1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v270-belyaeva-twins-birth1919"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v270-korkin-vasiliy-simeonovich1918",
+      "to": "v270-korkina-tatyana-moiseevna-svinina1918",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v270-korkin-svinina-marriage1918"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v270-belyaev-tatyana-father1915",
+      "to": "v270-belyaeva-tatyana-child1915",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v270-belyaeva-tatyana-death1915"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v270-belyaev-ekaterina-father1915",
+      "to": "v270-belyaeva-ekaterina-child1915",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v270-belyaeva-ekaterina-death1915"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v262-belyaev-konstantin-father1911",
+      "to": "v270-belyaev-ioann-afanasievich1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v270-belyaev-ioann-birth1919"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v262-belyaev-konstantin-mother1911",
+      "to": "v270-belyaev-ioann-afanasievich1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v270-belyaev-ioann-birth1919"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v270-belyaev-grigoriy-vasilievich1919",
+      "to": "v270-belyaeva-lyubov-grigorievna1919",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v270-belyaeva-evdokia-grigorievna-birth1919"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v270-belyaev-grigoriy-vasilievich1919",
+      "to": "v270-belyaeva-evdokia-grigorievna1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v270-belyaeva-evdokia-grigorievna-birth1919"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v270-belyaeva-lyubov-grigorievna1919",
+      "to": "v270-belyaeva-evdokia-grigorievna1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v270-belyaeva-evdokia-grigorievna-birth1919"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v270-belyaev-dimitriy-father-ulyaniya1914",
+      "to": "v270-belyaeva-ulyaniya-dimitrievna1914",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v270-belyaeva-ulyaniya-death1914"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -101282,6 +101790,76 @@
       "title": "ГАИО 50/9/1896, ск.193, №25 — смерть Антонины Беляевой",
       "url": "https://ya.ru/archive/catalog/f054ef48-70f5-4547-aa7b-1bee339d0d30/193",
       "note": "Карлук, умерла 11.03.1915 ст.ст. =24.03 н.ст., погребена12.03=25.03, 2 года, корь, дочь Димитрия Георгиева Беляева. Совпадает с рождением 12.11.1912 ст.ст."
+    },
+    {
+      "id": "v270-belyaeva-twins-birth1919",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1862, ск.381, жен.№97,98 — двойня Беляевых",
+      "url": "https://ya.ru/archive/catalog/bb70be1e-3553-4a66-8e5f-f2c85e2c3a3f/381",
+      "note": "Уриковская церковь, Карлук, обе родились 03.11.1919, крещены08.11 (стиль даты не установлен). Отец Василий Георгиев Беляев, жена Варвара Степанова/Стефанова. Восприемники Матроны Михаил Гавриилов Беляев и жена крестьянина Евдокия Николаева Беляева; Стефаниды Николай Георгиев Беляев и девица Ксения Иванова Дядькина. Не отождествлять мать с Варварой Григорьевной Бахматовой."
+    },
+    {
+      "id": "v270-korkin-svinina-marriage1918",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1755, ск.194, №9 — брак Василия Коркина",
+      "url": "https://ya.ru/archive/catalog/9159642b-39ce-416f-b5aa-5fddfa2a8cd4/194",
+      "note": "Манзурка, 14.01.1918 ст.ст. =27.01 н.ст. Василий Симеонов Коркин21, временно отпущенный солдат, и Татьяна Моисеева Свиньина25, Полосковая (чтение места уточняется). Поручители невесты Герасим Герасимов Коркин и Александр Васильев Зуев из Манзурки."
+    },
+    {
+      "id": "v270-zuev-alexander-witness1918-second-copy",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1570, ск.531 — второй экземпляр записи поручителя Александра Зуева",
+      "url": "https://ya.ru/archive/catalog/fefb1ac3-d570-4e43-8513-9d83c25af1d9/531",
+      "note": "Подтверждает то же венчание 22.08.1918 в Черемхово и поручителя «Манзурской волости Верхоленскаго уезда гр-н Александр Василіев Зуев». Не отдельное событие."
+    },
+    {
+      "id": "v270-belyaeva-tatyana-death1915",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1896, ск.185 — №12, Татьяна",
+      "url": "https://ya.ru/archive/catalog/f054ef48-70f5-4547-aa7b-1bee339d0d30/185",
+      "note": "Карлук, 25.01.1915 ст.ст. =07.02, погребена26.01=08.02, 2 недели, слабость. Дочь Ивана Ильина Беляева, мать не указана."
+    },
+    {
+      "id": "v270-belyaeva-ekaterina-death1915",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1896, ск.194 — №27, Екатерина",
+      "url": "https://ya.ru/archive/catalog/f054ef48-70f5-4547-aa7b-1bee339d0d30/194",
+      "note": "Карлук, 13.03.1915 ст.ст. =26.03, погребена15.03=28.03, 1 год, от слабости. Дочь Ивана Ильина Беляева, мать не указана."
+    },
+    {
+      "id": "v270-belyaev-georgiy-petrov-death1915",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1896, ск.194, №26 — смерть Георгия Беляева",
+      "url": "https://ya.ru/archive/catalog/f054ef48-70f5-4547-aa7b-1bee339d0d30/194",
+      "note": "Карлук, Георгий Петров Беляев, 70 лет, умер13.03.1915 ст.ст. =26.03, погребён15.03=28.03, причина от старости. OCR20 неверен."
+    },
+    {
+      "id": "v270-belyaev-ioann-birth1919",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1862, ск.371, муж.№47 — Иоанн Беляев",
+      "url": "https://ya.ru/archive/catalog/bb70be1e-3553-4a66-8e5f-f2c85e2c3a3f/371",
+      "note": "Карлук, родился 10.09.1919, крещён15.09; стиль календаря не установлен. Афанасий Васильев и жена Анна Гаврилова; восприемники Стефан Лаврентиев Бахматов и девица Иустина Иванова Беляева. Год рукописи1919, OCR1912 ошибочен."
+    },
+    {
+      "id": "v270-belyaeva-evdokia-grigorievna-birth1919",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1862, ск.359, жен.№28 — Евдокия Беляева",
+      "url": "https://ya.ru/archive/catalog/bb70be1e-3553-4a66-8e5f-f2c85e2c3a3f/359",
+      "note": "Карлук, родилась 24.02.1919, крещена03.03; стиль календаря не установлен; родители Григорий Васильев Беляев и жена Любовь Григорьева. Восприемники Стефан Ильин Беляев и девица Наталия Григорьева Усова (Грановская). Свидетельство выдано29.09.1937; OCR1892 ошибочен."
+    },
+    {
+      "id": "v270-kartsev-alexey-stepanovich-ww1-memory",
+      "kind": "research",
+      "title": "ГАИО Книга памяти участников Первой мировой войны, часть 1 К, с.23 №237",
+      "url": "https://disk.yandex.ru/d/3Tfu2skY7UAzQA",
+      "note": "Официальный составленный справочник ГАИО, не скан первичного архивного дела. Алексей Степанович Карцев, Поздняково Хомутовской волости, младший фейерверкер 31-й отдельной позиционной лёгкой батареи, Георгиевский крест и медаль IV степени. Архивная ссылка ГАИО 25/30/114 (ОЦ632), л.144. Номер награды не установлен."
+    },
+    {
+      "id": "v270-belyaeva-ulyaniya-death1914",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1895, ск.214, №44 — смерть Ульянии Беляевой",
+      "url": "https://ya.ru/archive/catalog/4bcab268-b8c8-41f7-b2ff-262c59613497/214",
+      "note": "Карлук, умерла 28.08.1914 ст.ст. =10.09, погребена29.08=11.09. Младенец Ульяния (Иульяния), дочь крестьянина Димитрия Георгиева Беляева. Возраст повреждён/неразборчив, мать не указана."
     }
   ]
 }
