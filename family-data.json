@@ -1,7 +1,7 @@
 {
   "version": 1,
   "rootId": "kirill",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "persons": [
     {
       "id": "kristina",
@@ -48340,7 +48340,8 @@
       "bio": "Законная жена Артемия Иосифовича, мать Якова по акту 1863 года. Девичья фамилия Зуева, отец — крестьянин Манзурской слободы Яков Зуев. На момент брака 02.07.1858 ст. ст. (14.07 н. ст.) — 19 лет, рождение приблизительно 1838–1839, точная дата неизвестна.",
       "evidence": [
         "v244-kopylov-yakov1863-birth",
-        "v245-kopylov-artemiy-pelagia-marriage1858"
+        "v245-kopylov-artemiy-pelagia-marriage1858",
+        "v247-zuev-pelageya-birth1838-act58"
       ],
       "aliases": [
         "Пелагея Яковлева Зуева"
@@ -48350,6 +48351,14 @@
           "label": "Брак",
           "value": "02.07.1858 ст. ст. (14.07 н. ст.), 19 лет, девица.",
           "evidence": [
+            "v245-kopylov-artemiy-pelagia-marriage1858"
+          ]
+        },
+        {
+          "label": "Кандидат по метрике 1838",
+          "value": "Манзурская семья Якова Максимовича и Марии Фёдоровны, дочь Пелагея родилась 01.10.1838 ст. ст. Место и возраст согласуются с браком 1858, но тождество пока не доказано.",
+          "evidence": [
+            "v247-zuev-pelageya-birth1838-act58",
             "v245-kopylov-artemiy-pelagia-marriage1858"
           ]
         }
@@ -48543,7 +48552,18 @@
       "researchGroup": "historical_kopylov_yakov1863_archive",
       "bio": "Крестьянин Манзурской слободы, отец Пелагеи Яковлевой Зуевой по её брачной записи 1858 года. Отчество, даты, супруга не установлены. Не отождествлён с Яковом Гавриловичем Зуевым, родившимся в 1834 году: тот слишком молод, чтобы быть её отцом.",
       "evidence": [
-        "v245-kopylov-artemiy-pelagia-marriage1858"
+        "v245-kopylov-artemiy-pelagia-marriage1858",
+        "v247-zuev-pelageya-birth1838-act58"
+      ],
+      "facts": [
+        {
+          "label": "Кандидат по метрике 1838",
+          "value": "Манзурская семья Якова Максимовича и Марии Фёдоровны, дочь Пелагея родилась 01.10.1838 ст. ст. Место и возраст согласуются с браком 1858, но тождество пока не доказано.",
+          "evidence": [
+            "v247-zuev-pelageya-birth1838-act58",
+            "v245-kopylov-artemiy-pelagia-marriage1858"
+          ]
+        }
       ]
     },
     {
@@ -48576,6 +48596,126 @@
           ]
         }
       ]
+    },
+    {
+      "id": "v247-udartsev-nikolay-dmitrievich-1912",
+      "name": "Николай Дмитриевич Ударцев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_udartsev_zhuravlikha_mchs1912",
+      "bio": "Родился в Журавлихе (Краюшкинский, ныне Первомайский район Алтая). С 1930 работал в колхозе имени Фрунзе и лесном хозяйстве станции Озерки. Призван в 1940, участвовал в войне, тяжело ранен в августе 1941, повторно призван в 1944. С сентября 1949 работал в пожарной охране Барнаульского станкостроительного завода, позже в 3-й и 8-й пожарных частях. Пенсия с лета 1971. Отчётливый самостоятельный исторический тёзка; родство с Григорием и нашей ветвью не доказано.",
+      "evidence": [
+        "v247-mchs-memory-udartsev-nikolay1912",
+        "v247-mchs-album-udartsev-nikolay1912"
+      ],
+      "birth": "25.12.1912",
+      "portraitSrc": "docs/udartsev-nikolay-dmitrievich-1912-mchs-portrait.jpg",
+      "portraitOriginalSrc": "docs/udartsev-nikolay-dmitrievich-1912-mchs-excerpt.jpg",
+      "portraitTitle": "Николай Дмитриевич Ударцев — портрет из книги памяти МЧС",
+      "portraitCaption": "Портрет вырезан без изменения черт из подписанной страницы 56.",
+      "documents": [
+        {
+          "title": "Книга памяти МЧС, с. 56 — выделенная биография и портрет",
+          "src": "docs/udartsev-nikolay-dmitrievich-1912-mchs-excerpt.jpg",
+          "kind": "scan",
+          "sourceUrl": "https://xn--b1ae4ad.xn--p1ai/files/Книга%20Памяти_1.pdf#page=29",
+          "caption": "Фрагмент страницы 56 с индивидуальной подписью; полный оригинал доступен по ссылке."
+        }
+      ],
+      "facts": [
+        {
+          "label": "Служба в пожарной охране",
+          "value": "С сентября 1949 — пожарный команды Барнаульского станкостроительного завода; позднее служил в пожарных частях №3 и №8.",
+          "evidence": [
+            "v247-mchs-memory-udartsev-nikolay1912",
+            "v247-mchs-album-udartsev-nikolay1912"
+          ]
+        },
+        {
+          "label": "Пенсия",
+          "value": "С лета 1971; в 1975 менял пенсионное ведомство и затем вернулся к линии МВД.",
+          "evidence": [
+            "v247-mchs-album-udartsev-nikolay1912"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v247-zuev-manzura-maximov-father",
+      "name": "Яков Максимович Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_manzura_maximov_1838",
+      "bio": "Отец Пелагеи, прямо назван в метрическом акте 1838 года. Манзурская слобода.",
+      "evidence": [
+        "v247-zuev-pelageya-birth1838-act58"
+      ]
+    },
+    {
+      "id": "v247-zuev-manzura-maximov-mother",
+      "name": "Мария Фёдоровна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_manzura_maximov_1838",
+      "bio": "Законная жена Якова, мать Пелагеи по акту 1838 года. Девичья фамилия неизвестна. Манзурская слобода.",
+      "evidence": [
+        "v247-zuev-pelageya-birth1838-act58"
+      ]
+    },
+    {
+      "id": "v247-zuev-manzura-maximov-pelageya",
+      "name": "Пелагея Яковлевна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_manzura_maximov_1838",
+      "bio": "Дочь Якова и его законной жены по оригиналу 1838 года. Манзурская слобода. Одноимённая девочка другой семьи записана рядом; не объединять.",
+      "evidence": [
+        "v247-zuev-pelageya-birth1838-act58"
+      ],
+      "birth": "13.10.1838",
+      "dateNote": "Рождение 01.10.1838 ст. ст. = 13.10.1838 н. ст.; крещение 02.10.1838 ст. ст."
+    },
+    {
+      "id": "v247-zuev-poloskovo-matfeev-father",
+      "name": "Яков Матфеевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_poloskovo_matfeev_1838",
+      "bio": "Отец Пелагеи, прямо назван в метрическом акте 1838 года. Полосковская деревня.",
+      "evidence": [
+        "v247-zuev-pelageya-birth1838-act59"
+      ]
+    },
+    {
+      "id": "v247-zuev-poloskovo-matfeev-mother",
+      "name": "Ирина Мироновна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_poloskovo_matfeev_1838",
+      "bio": "Законная жена Якова, мать Пелагеи по акту 1838 года. Девичья фамилия неизвестна. Полосковская деревня.",
+      "evidence": [
+        "v247-zuev-pelageya-birth1838-act59"
+      ]
+    },
+    {
+      "id": "v247-zuev-poloskovo-matfeev-pelageya",
+      "name": "Пелагея Яковлевна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_poloskovo_matfeev_1838",
+      "bio": "Дочь Якова и его законной жены по оригиналу 1838 года. Полосковская деревня. Одноимённая девочка другой семьи записана рядом; не объединять.",
+      "evidence": [
+        "v247-zuev-pelageya-birth1838-act59"
+      ],
+      "birth": "14.10.1838",
+      "dateNote": "Рождение 02.10.1838 ст. ст. = 14.10.1838 н. ст.; крещение 04.10.1838 ст. ст."
     }
   ],
   "relationships": [
@@ -75432,6 +75572,112 @@
       ],
       "label": "Мать Агафия Спиридонова прямо названа в метрической записи 1899 года; имя отца повреждено",
       "visualDash": false
+    },
+    {
+      "from": "v247-zuev-manzura-maximov-father",
+      "to": "v247-zuev-manzura-maximov-mother",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v247-zuev-pelageya-birth1838-act58"
+      ],
+      "label": "По оригиналу метрической записи 1838 года",
+      "visualDash": false
+    },
+    {
+      "from": "v247-zuev-manzura-maximov-father",
+      "to": "v247-zuev-manzura-maximov-pelageya",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v247-zuev-pelageya-birth1838-act58"
+      ],
+      "label": "По оригиналу метрической записи 1838 года",
+      "visualDash": false
+    },
+    {
+      "from": "v247-zuev-manzura-maximov-mother",
+      "to": "v247-zuev-manzura-maximov-pelageya",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v247-zuev-pelageya-birth1838-act58"
+      ],
+      "label": "По оригиналу метрической записи 1838 года",
+      "visualDash": false
+    },
+    {
+      "from": "v247-zuev-manzura-maximov-father",
+      "to": "v245-zuev-yakov-father-pelagia1858",
+      "type": "possible_identity",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "visualDash": true,
+      "origin": "archive_candidate",
+      "evidence": [
+        "v247-zuev-pelageya-birth1838-act58",
+        "v245-kopylov-artemiy-pelagia-marriage1858"
+      ],
+      "label": "Сильный кандидат по месту Манзурская слобода, именам отца и дочери и возрасту невесты 19 лет в 1858. Тождество не доказано, карточки раздельны."
+    },
+    {
+      "from": "v247-zuev-manzura-maximov-pelageya",
+      "to": "v244-kopylova-pelagia-yakovlevna-mother1863",
+      "type": "possible_identity",
+      "status": "hypothesis",
+      "confidence": "medium",
+      "visualDash": true,
+      "origin": "archive_candidate",
+      "evidence": [
+        "v247-zuev-pelageya-birth1838-act58",
+        "v245-kopylov-artemiy-pelagia-marriage1858"
+      ],
+      "label": "Сильный кандидат по месту Манзурская слобода, именам отца и дочери и возрасту невесты 19 лет в 1858. Тождество не доказано, карточки раздельны."
+    },
+    {
+      "from": "v247-zuev-poloskovo-matfeev-father",
+      "to": "v247-zuev-poloskovo-matfeev-mother",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v247-zuev-pelageya-birth1838-act59"
+      ],
+      "label": "По оригиналу метрической записи 1838 года",
+      "visualDash": false
+    },
+    {
+      "from": "v247-zuev-poloskovo-matfeev-father",
+      "to": "v247-zuev-poloskovo-matfeev-pelageya",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v247-zuev-pelageya-birth1838-act59"
+      ],
+      "label": "По оригиналу метрической записи 1838 года",
+      "visualDash": false
+    },
+    {
+      "from": "v247-zuev-poloskovo-matfeev-mother",
+      "to": "v247-zuev-poloskovo-matfeev-pelageya",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v247-zuev-pelageya-birth1838-act59"
+      ],
+      "label": "По оригиналу метрической записи 1838 года",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -87822,6 +88068,34 @@
       "title": "ГАИО 50/9/520, скан 9, мужская запись №10 — Алексей Копылов, 1899",
       "url": "https://ya.ru/archive/catalog/616b38b1-f229-4a5a-82f8-594fd5e5af4b/9",
       "note": "Копыловское, рождение 12.02.1899 ст. ст. (24.02 н. ст.), крещение 14.02 ст. ст. Мать — законная жена Агафия Спиридонова. В имени отца повреждение: «Іа[повреждено] Артемьевъ Копыловъ»; чтение Иаков Артемьев вероятное, но не бесспорное. В 1910 при рождении Анны у Якова и Агафии восприемник Алексий Иаковлев Копылов: возможное совпадение, не прямая идентификация. Отцовство не установлено документально с достаточной уверенностью."
+    },
+    {
+      "id": "v247-mchs-memory-udartsev-nikolay1912",
+      "kind": "book",
+      "title": "ГУ МЧС Алтайского края, Книга памяти «За мир и счастье на земле», с. 56 (PDF 29)",
+      "url": "https://xn--b1ae4ad.xn--p1ai/files/Книга%20Памяти_1.pdf#page=29",
+      "note": "Личная биография с подписанным портретом Николая Дмитриевича Ударцева, 25.12.1912, Журавлиха. Подтверждает работу в колхозе и лесном хозяйстве с 1930, фронтовую службу, ранение, повторный призыв, службу в пожарной охране завода с 1949 и пенсию с 1971. Не доказывает родство с основным деревом."
+    },
+    {
+      "id": "v247-mchs-album-udartsev-nikolay1912",
+      "kind": "book",
+      "title": "«Ратная слава МЧС. Книга памяти», альбом ветеранов ВОВ, PDF 15",
+      "url": "https://xn--b1ae4ad.xn--p1ai/files/Альбом%20ветераны%20ВОВ.pdf#page=15",
+      "note": "Биография и портрет совпадают с книгой памяти МЧС. Дополнительно указана смена пенсионного ведомства в 1975 году и последующий возврат в МВД."
+    },
+    {
+      "id": "v247-zuev-pelageya-birth1838-act58",
+      "kind": "archive",
+      "title": "ГАИО 50/3/521, скан 421, женская запись №58 — Пелагея Яковлева Зуева, 1838",
+      "url": "https://ya.ru/archive/catalog/88464464-cb3c-435e-9bb0-840935f8f57e/421",
+      "note": "Манзурская слобода. Рождение 01.10.1838 ст. ст. = 13.10 н. ст., крещение 02.10 ст. ст. Родители Яков Максимов Зуев и законная жена Мария Федорова. №58 отделён от одноимённой записи №59 Полосковской деревни."
+    },
+    {
+      "id": "v247-zuev-pelageya-birth1838-act59",
+      "kind": "archive",
+      "title": "ГАИО 50/3/521, скан 421, женская запись №59 — Пелагея Яковлева Зуева, 1838",
+      "url": "https://ya.ru/archive/catalog/88464464-cb3c-435e-9bb0-840935f8f57e/421",
+      "note": "Полосковская деревня. Рождение 02.10.1838 ст. ст. = 14.10 н. ст., крещение 04.10 ст. ст. Родители Яков Матфеев Зуев и законная жена Ирина Миронова. Не тождественна Пелагее №58."
     }
   ]
 }
