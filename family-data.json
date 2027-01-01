@@ -28523,7 +28523,10 @@
         "v269-zuev-alexander-conscription-candidate",
         "v269-zuev-alexander-vasilievich-witness1918",
         "v270-korkin-svinina-marriage1918",
-        "v270-zuev-alexander-witness1918-second-copy"
+        "v270-zuev-alexander-witness1918-second-copy",
+        "v272-zuev-alexander-matrona-belousova-marriage1917",
+        "v272-zuev-alexander-junior-birth1919",
+        "v272-zuev-ioann-georgievich-birth1919"
       ],
       "facts": [
         {
@@ -28628,24 +28631,42 @@
         },
         {
           "label": "Вероятное упоминание в 1918",
-          "value": "В Черемхово поручителем жениха в 1918 назван Александр Васильев Зуев из Манзурской волости. Полное имя и волость совпадают, но личность, постоянное проживание и родство с молодожёнами не установлены.",
+          "value": "В августе1918 два экземпляра венчания в Черемхово называют поручителем Александра Васильева из Манзурской волости. В приходе документально установлены два одноимённых Александра (1888 и жених1917). Возраст поручителя не указан; тождество с основным не определено.",
           "evidence": [
-            "v269-zuev-alexander-vasilievich-witness1918"
+            "v269-zuev-alexander-vasilievich-witness1918",
+            "v272-zuev-alexander-matrona-belousova-marriage1917"
           ]
         },
         {
           "label": "Возможное упоминание в январе 1918",
-          "value": "Александр Васильев Зуев из Манзурки назван поручителем невесты Татьяны Свиньиной. Имя и место совпадают; тождество не доказано.",
+          "value": "В январе1918 поручитель на браке Коркина — Александр Васильев Зуев. В ноябре1917 Коркин был поручителем на первом браке другого Александра20 лет с Матроной Белоусовой. Взаимность делает младшего тёзку более вероятным; основному Александру запись не присваивается.",
           "evidence": [
-            "v270-korkin-svinina-marriage1918"
+            "v270-korkin-svinina-marriage1918",
+            "v272-zuev-alexander-matrona-belousova-marriage1917"
           ]
         },
         {
           "label": "Второй экземпляр упоминания августа 1918",
-          "value": "Независимый экземпляр того же брака подтверждает поручителя Александра Васильева из Манзурской волости. Не устанавливает тождество с основным историческим лицом без дополнительных данных.",
+          "value": "В августе1918 два экземпляра венчания в Черемхово называют поручителем Александра Васильева из Манзурской волости. В приходе документально установлены два одноимённых Александра (1888 и жених1917). Возраст поручителя не указан; тождество с основным не определено.",
           "evidence": [
             "v270-zuev-alexander-witness1918-second-copy",
-            "v269-zuev-alexander-vasilievich-witness1918"
+            "v269-zuev-alexander-vasilievich-witness1918",
+            "v272-zuev-alexander-matrona-belousova-marriage1917"
+          ]
+        },
+        {
+          "label": "Установлен отдельный младший тёзка",
+          "value": "Александр Васильев20 первым браком женился на Матроне Белоусовой в1917, их сын Александр1919. Это другой человек, не Александр1888, вступивший в брак1910. Свидетельства1918 и призывное дело не присваиваются автоматически.",
+          "evidence": [
+            "v272-zuev-alexander-matrona-belousova-marriage1917",
+            "v272-zuev-alexander-junior-birth1919"
+          ]
+        },
+        {
+          "label": "Неопределённый тёзка в Зуевском селении1919",
+          "value": "Восприемником Иоанна Зуева в 1919 назван Александр Василиев Зуев из того же Зуевского селения. В округе документированы несколько Александров, связь с основным не установлена.",
+          "evidence": [
+            "v272-zuev-ioann-georgievich-birth1919"
           ]
         }
       ],
@@ -54074,9 +54095,19 @@
       "researchGroup": "historical_karluk_belyaev_maria1913",
       "bio": "18.07.1913 ст.ст. =31.07 н.ст., крещ.21.07=03.08. Иннокентий Георгиев Беляев и жена Екатерина Федорова, Карлук. Восприемники Григорий Васильев Беляев, Параскева Георгиева Беляева.",
       "evidence": [
-        "v266-belyaev-maria-birth1913"
+        "v266-belyaev-maria-birth1913",
+        "v272-belyaeva-maria-death1916"
       ],
-      "birth": "31.07.1913"
+      "birth": "31.07.1913",
+      "facts": [
+        {
+          "label": "Вероятная смерть в 1916",
+          "value": "В акте смерти Мария, дочь Иннокентия Георгиева Беляева, 3 года. Возраст 2г6м от рождения1913 совместим с округлением; мать в смерти не названа, дата остаётся вероятной, а не утверждённой.",
+          "evidence": [
+            "v272-belyaeva-maria-death1916"
+          ]
+        }
+      ]
     },
     {
       "id": "v266-belyaev-vasiliy-father1913",
@@ -56515,6 +56546,248 @@
       "evidence": [
         "v269-latyshev-leontev-brothers-revision1762"
       ]
+    },
+    {
+      "id": "v272-zuev-alexander-vasilievich-groom1917",
+      "name": "Александр Васильевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_zuev_alexander_matrona1917",
+      "bio": "20 лет, первый брак 12.11.1917 ст.ст.; жена Матрона Александровна Белоусова; сын Александр1919. Отдельный человек от Александра1888, уже женатого с1910.",
+      "evidence": [
+        "v272-zuev-alexander-matrona-belousova-marriage1917",
+        "v272-zuev-alexander-junior-birth1919",
+        "v270-korkin-svinina-marriage1918",
+        "zuev-alexander-other-1897"
+      ],
+      "facts": [
+        {
+          "label": "Вероятное упоминание января 1918",
+          "value": "В январе 1918 поручителем на свадьбе Василия Коркина назван Александр Васильев Зуев. Коркин сам поручитель на его браке в ноябре 1917. Вероятно, именно этот Александр, но не абсолютно доказано.",
+          "evidence": [
+            "v272-zuev-alexander-matrona-belousova-marriage1917",
+            "v270-korkin-svinina-marriage1918"
+          ]
+        },
+        {
+          "label": "Сильный кандидат на рождение1897",
+          "value": "20.10.1897 ст.ст. родился Александр, сын Василия Яковлева и Евдокии Яковлевой, Манзурское. На браке 12.11.1917 ему 20 лет23 дня. Возраст совпадает, но родители не названы в браке; карточки отдельно.",
+          "evidence": [
+            "zuev-alexander-other-1897",
+            "v272-zuev-alexander-matrona-belousova-marriage1917"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v272-zueva-matrona-alexandrovna-belousova1917",
+      "name": "Матрона Александровна Зуева (Белоусова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_zuev_alexander_matrona1917",
+      "bio": "22 года, первый брак 12.11.1917 ст.ст., сын Александр1919.",
+      "evidence": [
+        "v272-zuev-alexander-matrona-belousova-marriage1917",
+        "v272-zuev-alexander-junior-birth1919"
+      ]
+    },
+    {
+      "id": "v272-zuev-alexander-alexandrovich1919",
+      "name": "Александр Александрович Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_zuev_alexander_matrona1917",
+      "bio": "Родился19.08.1919, крещён21.08 (стиль даты не установлен), сын Александра Васильева и Матроны Александровой.",
+      "evidence": [
+        "v272-zuev-alexander-matrona-belousova-marriage1917",
+        "v272-zuev-alexander-junior-birth1919"
+      ],
+      "birth": "19.08.1919",
+      "dateNote": "Дата как в источнике; календарный стиль не установлен."
+    },
+    {
+      "id": "v272-belyaev-georgiy-gavrilovich1916",
+      "name": "Георгий Гавриилович Беляев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_karluk_belyaev_georgiy_gavrilov1916",
+      "bio": "Умер внезапно в возрасте60 лет 11.12.1916 ст.ст., Карлук. Родство с известными Беляевыми не установлено.",
+      "evidence": [
+        "v272-belyaev-georgiy-gavrilov-death1916"
+      ],
+      "death": "24.12.1916"
+    },
+    {
+      "id": "v272-udartsev-kirill-ww2",
+      "name": "Кирилл Тимофеевич Ударцев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_udartsev_kirill_ww2",
+      "bio": "Дранишниково, 1902 г.р. В семейной графе прямо названа жена Марья Иосифовна. Индекс указывает пропал январь1942, документ сентябрь1941; точная дата не устанавливается.",
+      "evidence": [
+        "v272-udartsev-kirill-obd"
+      ],
+      "birth": "1902"
+    },
+    {
+      "id": "v272-udartseva-wife-kirill-ww2",
+      "name": "Марья Иосифовна Ударцева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_udartsev_kirill_ww2",
+      "bio": "Жена Кирилл Тимофеевич Ударцев прямо указана в историческом документе ОБД. Родство с известной семьёй не установлено.",
+      "evidence": [
+        "v272-udartsev-kirill-obd"
+      ]
+    },
+    {
+      "id": "v272-udartsev-fedosey-ww2",
+      "name": "Федосей Венедиктович Ударцев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_udartsev_fedosey_ww2",
+      "bio": "Митишево, 1905 г.р. В документе прямо названа жена Вера Николаевна. Оригинальный JPG: https://obd-memorial.ru/html/images3?id=56448122&id1=cf8379544e7a00f5f6ebc8ca78abb415&path=Z/004/058-0018003-0399/00000067.jpg. Не установлено родство с Венедиктом Петровичем 1917.",
+      "evidence": [
+        "v272-udartsev-fedosey-obd"
+      ],
+      "birth": "1905"
+    },
+    {
+      "id": "v272-udartseva-wife-fedosey-ww2",
+      "name": "Вера Николаевна Ударцева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_udartsev_fedosey_ww2",
+      "bio": "Жена Федосей Венедиктович Ударцев прямо указана в историческом документе ОБД. Родство с известной семьёй не установлено.",
+      "evidence": [
+        "v272-udartsev-fedosey-obd"
+      ]
+    },
+    {
+      "id": "v272-zuev-vasiliy-yakovlevich1897",
+      "name": "Василий Яковлевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_zuev_alexander1897_birth",
+      "bio": "Отец Александра в акте рождения1897, Манзурское.",
+      "evidence": [
+        "zuev-alexander-other-1897"
+      ]
+    },
+    {
+      "id": "v272-zueva-evdokia-yakovlevna1897",
+      "name": "Евдокия Яковлевна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_zuev_alexander1897_birth",
+      "bio": "Мать Александра по рождению1897. Девичья фамилия неизвестна.",
+      "evidence": [
+        "zuev-alexander-other-1897"
+      ]
+    },
+    {
+      "id": "v272-zuev-alexander-vasilievich-birth1897",
+      "name": "Александр Васильевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_zuev_alexander1897_birth",
+      "bio": "Родился20.10.1897 ст.ст., крещён22.10. Возраст 20 лет23 дня на браке 12.11.1917; сильный кандидат, но родители в браке не названы, отдельная карточка.",
+      "evidence": [
+        "zuev-alexander-other-1897",
+        "v272-zuev-alexander-matrona-belousova-marriage1917"
+      ],
+      "birth": "01.11.1897"
+    },
+    {
+      "id": "v272-zuev-georgiy-vasilievich1919",
+      "name": "Георгий Васильевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_zuev_georgiy_marya1919",
+      "bio": "Гражданин из крестьян Зуевского селения, отец Иоанна1919.",
+      "evidence": [
+        "v272-zuev-ioann-georgievich-birth1919"
+      ]
+    },
+    {
+      "id": "v272-zueva-mariya-kornilovna1919",
+      "name": "Мария Корниловна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_zuev_georgiy_marya1919",
+      "bio": "Законная жена Георгия, мать Иоанна; девичья фамилия неизвестна.",
+      "evidence": [
+        "v272-zuev-ioann-georgievich-birth1919"
+      ]
+    },
+    {
+      "id": "v272-zuev-ioann-georgievich1919",
+      "name": "Иоанн Георгиевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_zuev_georgiy_marya1919",
+      "bio": "Родился23.08.1919, крещён25.08, календарный стиль не установлен. Зуевское селение.",
+      "evidence": [
+        "v272-zuev-ioann-georgievich-birth1919"
+      ],
+      "birth": "23.08.1919",
+      "dateNote": "Дата как в источнике; календарный стиль не установлен."
+    },
+    {
+      "id": "v272-udartseva-lyubov-filippovna1943",
+      "name": "Любовь Филипповна Ударцева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_udartsev_grigoriy_venediktovich1943",
+      "bio": "Мать Григория Венедиктовича, прямо названа в документе 1943. Родство с известной семьёй не установлено.",
+      "evidence": [
+        "v272-udartsev-grigoriy-venediktovich-obd"
+      ]
+    },
+    {
+      "id": "v272-udartsev-grigoriy-venediktovich1943",
+      "name": "Григорий Венедиктович Ударцев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_udartsev_grigoriy_venediktovich1943",
+      "bio": "1913 г.р., умер28.06.1943 во Владимире от болезни. Топонимы в военном документе неясны, возможна связь с Дранишниково. Не смешивать с Григорием Андреевичем.",
+      "evidence": [
+        "v272-udartsev-grigoriy-venediktovich-obd"
+      ],
+      "birth": "1913",
+      "death": "28.06.1943"
     }
   ],
   "relationships": [
@@ -89242,6 +89515,151 @@
       ],
       "label": "По опубликованной расшифровке; оригинал не проверен",
       "visualDash": false
+    },
+    {
+      "from": "v272-zuev-alexander-vasilievich-groom1917",
+      "to": "v272-zueva-matrona-alexandrovna-belousova1917",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v272-zuev-alexander-matrona-belousova-marriage1917"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v272-zuev-alexander-vasilievich-groom1917",
+      "to": "v272-zuev-alexander-alexandrovich1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v272-zuev-alexander-junior-birth1919",
+        "v272-zuev-alexander-matrona-belousova-marriage1917"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v272-zueva-matrona-alexandrovna-belousova1917",
+      "to": "v272-zuev-alexander-alexandrovich1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v272-zuev-alexander-junior-birth1919",
+        "v272-zuev-alexander-matrona-belousova-marriage1917"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v272-udartsev-kirill-ww2",
+      "to": "v272-udartseva-wife-kirill-ww2",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v272-udartsev-kirill-obd"
+      ],
+      "label": "По первичному военному документу, семейная графа.",
+      "visualDash": false
+    },
+    {
+      "from": "v272-udartsev-fedosey-ww2",
+      "to": "v272-udartseva-wife-fedosey-ww2",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v272-udartsev-fedosey-obd"
+      ],
+      "label": "По первичному военному документу, семейная графа.",
+      "visualDash": false
+    },
+    {
+      "from": "v272-zuev-vasiliy-yakovlevich1897",
+      "to": "v272-zuev-alexander-vasilievich-birth1897",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "zuev-alexander-other-1897"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v272-zueva-evdokia-yakovlevna1897",
+      "to": "v272-zuev-alexander-vasilievich-birth1897",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "zuev-alexander-other-1897"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v272-zuev-georgiy-vasilievich1919",
+      "to": "v272-zueva-mariya-kornilovna1919",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v272-zuev-ioann-georgievich-birth1919"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v272-zuev-georgiy-vasilievich1919",
+      "to": "v272-zuev-ioann-georgievich1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v272-zuev-ioann-georgievich-birth1919"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v272-zueva-mariya-kornilovna1919",
+      "to": "v272-zuev-ioann-georgievich1919",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v272-zuev-ioann-georgievich-birth1919"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v272-udartseva-lyubov-filippovna1943",
+      "to": "v272-udartsev-grigoriy-venediktovich1943",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v272-udartsev-grigoriy-venediktovich-obd"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -102927,6 +103345,62 @@
       "title": "РГАДА 350/2/1059, л.172 и л.334 — Евдокия Михайлова Гилева",
       "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
       "note": "Л.172 Евдокия Михайлова32, дочь Михаила Гилева из Оёка, жена Фёдора31, сына покойного Алексея Леонтьева. Л.334 Евдокия Михайлова35 выдана за Алексея Латышева. Встречная запись содержит другое имя мужа, поэтому тождество и возраст не установлены; не объединять. Опубликованная расшифровка; оригинал не проверен."
+    },
+    {
+      "id": "v272-zuev-alexander-matrona-belousova-marriage1917",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1755, ск.190 л.187, №21 — брак Александра Зуева и Матроны Белоусовой",
+      "url": "https://ya.ru/archive/catalog/9159642b-39ce-416f-b5aa-5fddfa2a8cd4/190",
+      "note": "Манзурская Введенская, 12.11.1917 ст.ст. =25.11 н.ст. Александр Васильев Зуев20, крестьянин села Манзурского, первым браком; Матрона Александрова Белоусова22, девица, первым браком. Поручители Моисей Космин Глызин, Стефан Георгиев Зуев, Герасим Тимофеев Опека, Василий Симеонов Коркин. Не тот Александр1888, уже женатый с1910."
+    },
+    {
+      "id": "v272-zuev-alexander-junior-birth1919",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1766, ск.109 л.106, №45 — рождение Александра Зуева",
+      "url": "https://ya.ru/archive/catalog/f89d9873-0581-4e69-a277-50dabc63dbe0/109",
+      "note": "Родился19.08.1919, крещён21.08, стиль календаря не установлен. Манзурский гражданин Александр Васильев Зуев и законная жена Матрона Александрова. Совпадает с парой1917."
+    },
+    {
+      "id": "v272-belyaeva-maria-death1916",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1894, ск.277, жен.№5 — смерть Марии Беляевой",
+      "url": "https://ya.ru/archive/catalog/48824fd7-ea60-43f7-9976-bfccaa1cc14c/277",
+      "note": "Карлук, умерла12.01.1916 ст.ст. =25.01, погребена14=27.01, 3 года, горловая болезнь. Дочь Иннокентия Георгиева Беляева, мать не указана. Сильное совпадение с рождением18.07.1913 ст.ст. (2г6м), возраст округлён."
+    },
+    {
+      "id": "v272-belyaev-georgiy-gavrilov-death1916",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1894, ск.323, муж.№82 — смерть Георгия Беляева",
+      "url": "https://ya.ru/archive/catalog/48824fd7-ea60-43f7-9976-bfccaa1cc14c/323",
+      "note": "Карлук, Георгий Гавриилов Беляев, 60 лет, умер11.12.1916 ст.ст. =24.12, погребён13=26.12, внезапно. Ссылка на удостоверение Карлукского сельского общества от17.12.1916 №4."
+    },
+    {
+      "id": "v272-udartsev-kirill-obd",
+      "kind": "archive",
+      "title": "ЦАМО 58/977520/638, строка100 — Кирилл Тимофеевич Ударцев",
+      "url": "https://obd-memorial.ru/html/info.htm?id=63791321",
+      "note": "Дранишниково, 1902 г.р. В семейной графе прямо названа жена Марья Иосифовна. Индекс указывает пропал январь1942, документ сентябрь1941; точная дата не устанавливается. Оригинальный JPG: https://obd-memorial.ru/html/images3?id=63791216&id1=b02ef3201f57e0286d17619a29ad7cbc&path=Z/006/058-0977520-0638/00000258.jpg."
+    },
+    {
+      "id": "v272-udartsev-fedosey-obd",
+      "kind": "archive",
+      "title": "ЦАМО 58/18003/399, строка3, 1945 — Федосей Венедиктович Ударцев",
+      "url": "https://obd-memorial.ru/html/info.htm?id=56448242",
+      "note": "Митишево, 1905 г.р. В документе прямо названа жена Вера Николаевна. Оригинальный JPG: https://obd-memorial.ru/html/images3?id=56448122&id1=cf8379544e7a00f5f6ebc8ca78abb415&path=Z/004/058-0018003-0399/00000067.jpg. Не установлено родство с Венедиктом Петровичем 1917."
+    },
+    {
+      "id": "v272-zuev-ioann-georgievich-birth1919",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1766, ск.110 л.107, №49 — рождение Иоанна Зуева",
+      "url": "https://ya.ru/archive/catalog/f89d9873-0581-4e69-a277-50dabc63dbe0/110",
+      "note": "23.08.1919 рождение, 25.08 крещение (календарный стиль не установлен). Зуевское селение, гражданин из крестьян Георгий Василиев Зуев и законная жена Мария Корнилова; оба православные. Восприемники того же селения Александр Василиев Зуев и девица Мелания Николаева Огнёва."
+    },
+    {
+      "id": "v272-udartsev-grigoriy-venediktovich-obd",
+      "kind": "archive",
+      "title": "ЦАМО 58/18001/239, строка4 — Григорий Венедиктович Ударцев",
+      "url": "https://obd-memorial.ru/html/info.htm?id=2132835",
+      "note": "1913 г.р.; умер28.06.1943 во Владимире, болезнь. Семейная графа «УДАРЦЕВА Любовь Филиппов. /мать/». Топонимы читаются с искажениями; возможна связь с Дранишниково, точное место не установлено. Оригинал JPG https://obd-memorial.ru/html/images3?id=2132723&id1=f93cf420ba609a8a0755f999b550ccc0&path=VS/001/058-0018001-0239/00000255.jpg. Не тот Григорий Андреевич."
     }
   ]
 }
