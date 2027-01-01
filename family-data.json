@@ -50232,7 +50232,9 @@
       "evidence": [
         "v255-manzurka-zuev-revision1762-transcript",
         "v255-rgada-350-2-1-1059-index",
-        "v256-zueva-anna-vasilievna-birth1773"
+        "v256-zueva-anna-vasilievna-birth1773",
+        "v257-zuev-dmitriy-birulskaya-transcript1762",
+        "v257-zuev-dmitriy-birulskaya-transcript1748"
       ],
       "birth": "ок. 1729–1731",
       "facts": [
@@ -50242,6 +50244,14 @@
           "evidence": [
             "v256-zueva-anna-vasilievna-birth1773",
             "v255-manzurka-zuev-revision1762-transcript"
+          ]
+        },
+        {
+          "label": "Сильное сопоставление с Бирюльской слободой",
+          "value": "В л.820об 1762 перечислены два Ивана, сыновья Дмитрия Прокопьева Зуева; для младшего прямо указано проживание в Манзурской слободе и запись там. 1748 младшему Ивану 16, что согласуется с возрастом Ивана Дмитриева 33 в Манзурке 1762. Оригиналы не просмотрены, карточки и возможное родство пока не сливаются.",
+          "evidence": [
+            "v257-zuev-dmitriy-birulskaya-transcript1762",
+            "v257-zuev-dmitriy-birulskaya-transcript1748"
           ]
         }
       ]
@@ -50273,7 +50283,17 @@
       "bio": "Казак Верхоленского острога, отец Устиньи Сергеевой по опубликованной расшифровке ревизии. Самостоятельная карточка, оригинал пока не проверен.",
       "evidence": [
         "v255-manzurka-zuev-revision1762-transcript",
-        "v255-rgada-350-2-1-1059-index"
+        "v255-rgada-350-2-1-1059-index",
+        "v257-cherkashenin-sergey-gerasimov1762"
+      ],
+      "facts": [
+        {
+          "label": "Кандидат в другой записи ревизии",
+          "value": "В л.708 той же ревизии записан бывший казак Сергей Гарасимов Черкашенин 59 лет, поверстан по Верхоленску в 1726. Это сильный кандидат, но тождество с отцом Устиньи пока не установлено.",
+          "evidence": [
+            "v257-cherkashenin-sergey-gerasimov1762"
+          ]
+        }
       ]
     },
     {
@@ -50799,6 +50819,354 @@
       "evidence": [
         "v256-khomutovo-kozongov-stepan-latysheva-revision1762",
         "v256-khomutovo-officers-1763-transcript"
+      ]
+    },
+    {
+      "id": "v257-svinin-ulyan-father-miron1793",
+      "name": "Ульян Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_ulyan_1793",
+      "bio": "Отец Василия и Мирона, прямо назван в двух экземплярах записи 1793. Возможное совпадение с Ульяном 1787 и сыном Макара в ревизии 1762 не установлено.",
+      "evidence": [
+        "v257-svinin-vasiliy-ulyanovich-birth1793",
+        "v257-svinin-vasiliy-ulyanovich-birth1793-copy"
+      ]
+    },
+    {
+      "id": "v257-svinin-vasiliy-ulyanovich1793",
+      "name": "Василий Ульянович Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_ulyan_1793",
+      "bio": "Сын Ульяна Свиньина, восприемник — его брат Мирон. Мать неизвестна.",
+      "evidence": [
+        "v257-svinin-vasiliy-ulyanovich-birth1793",
+        "v257-svinin-vasiliy-ulyanovich-birth1793-copy"
+      ],
+      "birth": "03.04.1793",
+      "dateNote": "Рождение 23.03.1793 ст. ст. = 03.04 н. ст."
+    },
+    {
+      "id": "v257-svinin-miron-ulyanovich1793",
+      "name": "Мирон Ульянович Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_ulyan_1793",
+      "bio": "Сын Ульяна и восприемник брата Василия, прямо назван в записи 1793. Родство с Миронами 1797/1817 не установлено.",
+      "evidence": [
+        "v257-svinin-vasiliy-ulyanovich-birth1793",
+        "v257-svinin-vasiliy-ulyanovich-birth1793-copy"
+      ]
+    },
+    {
+      "id": "v257-svinin-ulyan-father-twins1787",
+      "name": "Ульян Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_ulyan_twins1787",
+      "bio": "Отец близнецов Матроны и Дмитрия по оригиналу 1787. Не отождествлён с Ульяном из записи 1793 или ревизии 1762.",
+      "evidence": [
+        "v257-svinin-ulyan-twins-birth1787"
+      ]
+    },
+    {
+      "id": "v257-svinina-matrona-ulyanovna1787",
+      "name": "Матрона Ульяновна Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_ulyan_twins1787",
+      "bio": "Дочь Ульяна Свиньина, близнец Дмитрия. Мать не указана.",
+      "evidence": [
+        "v257-svinin-ulyan-twins-birth1787"
+      ],
+      "birth": "01.09.1787",
+      "dateNote": "Рождение 21.08.1787 ст. ст. = 01.09 н. ст."
+    },
+    {
+      "id": "v257-svinin-dmitriy-ulyanovich1787",
+      "name": "Дмитрий Ульянович Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_ulyan_twins1787",
+      "bio": "Сын Ульяна Свиньина, близнец Матроны. Мать не указана.",
+      "evidence": [
+        "v257-svinin-ulyan-twins-birth1787"
+      ],
+      "birth": "01.09.1787",
+      "dateNote": "Рождение 21.08.1787 ст. ст. = 01.09 н. ст."
+    },
+    {
+      "id": "v257-cherkashenin-sergey-gerasimovich1762",
+      "name": "Сергей Герасимович Черкашенин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_cherkashenin_sergey_ex_cossack1762",
+      "bio": "Бывший казак, 59 лет по опубликованной расшифровке ревизии; в Верхоленске с 1726. Отпущен в пути в 1747 по состоянию здоровья. Возможное тождество с отцом Устиньи Сергеевой из другой записи, оригинал не проверен.",
+      "evidence": [
+        "v257-cherkashenin-sergey-gerasimov1762"
+      ],
+      "confidence": "medium",
+      "aliases": [
+        "Сергей Гарасимов Черкашенин"
+      ]
+    },
+    {
+      "id": "v257-kozongov-alexander-petrovich1762",
+      "name": "Александр Петрович Козонков",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexander_merinov_revision1762",
+      "bio": "Хомутово, записан 47 лет, умер в 1747; жена Афимья Федорова, перечислены пятеро сыновей. Возраст умершего по расшифровке, точная дата рождения неизвестна.",
+      "evidence": [
+        "v257-kozongov-alexander-petrov-family1762"
+      ],
+      "death": "1747"
+    },
+    {
+      "id": "v257-kozongova-afimya-fedorovna-borodina1762",
+      "name": "Афимья Фёдоровна Козонкова (Бородина)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexander_merinov_revision1762",
+      "bio": "60 лет по ревизии 1762, жена Александра, дочь казака Фёдора Бородина из Иркутска; материнство конкретных детей прямо не установлено.",
+      "evidence": [
+        "v257-kozongov-alexander-petrov-family1762"
+      ]
+    },
+    {
+      "id": "v257-borodin-fedor-father-afimya1762",
+      "name": "Фёдор Бородин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexander_merinov_revision1762",
+      "bio": "Казак из Иркутска, отец Афимьи по опубликованной расшифровке ревизии.",
+      "evidence": [
+        "v257-kozongov-alexander-petrov-family1762"
+      ]
+    },
+    {
+      "id": "v257-kozongov-alexander-ivan-deceased1762",
+      "name": "Иван Александрович Козонков (умер в 1761)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexander_merinov_revision1762",
+      "bio": "Сын Александра Петрова Козонкова по расшифровке л.193. Записан 23 года, умер в 1761.",
+      "evidence": [
+        "v257-kozongov-alexander-petrov-family1762"
+      ],
+      "death": "1761"
+    },
+    {
+      "id": "v257-kozongov-alexander-stepan1762",
+      "name": "Степан Александрович Козонков",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexander_merinov_revision1762",
+      "bio": "Сын Александра Петрова Козонкова по расшифровке л.193. Записан 16 лет, отдан в рекруты 1745.",
+      "evidence": [
+        "v257-kozongov-alexander-petrov-family1762"
+      ]
+    },
+    {
+      "id": "v257-kozongov-alexander-vasiliy-elder1762",
+      "name": "Василий Александрович Козонков (старший)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexander_merinov_revision1762",
+      "bio": "Сын Александра Петрова Козонкова по расшифровке л.193. 29 лет, старший Василий, супруг Настасьи Петровой Мериновой, две дочери. Возраст жены в двух записях 33 и 30 лет.",
+      "evidence": [
+        "v257-kozongov-alexander-petrov-family1762"
+      ]
+    },
+    {
+      "id": "v257-kozongov-alexander-ivan-living1762",
+      "name": "Иван Александрович Козонков",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexander_merinov_revision1762",
+      "bio": "Сын Александра Петрова Козонкова по расшифровке л.193. 28 лет по расшифровке, не тождествен умершему Ивану.",
+      "evidence": [
+        "v257-kozongov-alexander-petrov-family1762"
+      ]
+    },
+    {
+      "id": "v257-kozongov-alexander-vasiliy-younger1762",
+      "name": "Василий Александрович Козонков (младший)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexander_merinov_revision1762",
+      "bio": "Сын Александра Петрова Козонкова по расшифровке л.193. 18 лет, не тождествен старшему Василию29.",
+      "evidence": [
+        "v257-kozongov-alexander-petrov-family1762"
+      ]
+    },
+    {
+      "id": "v257-kozongova-nastasia-petrovna-merinova1762",
+      "name": "Настасья Петровна Козонкова (Меринова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexander_merinov_revision1762",
+      "bio": "Дочь Петра Иванова Меринова и жена Василия Александрова Козонкова по двум встречным записям. Возраст расходится: л.193 — 33 года, л.198об — 30. Материнство дочерей Василия прямо не указано.",
+      "evidence": [
+        "v257-kozongov-alexander-petrov-family1762",
+        "v257-merinov-petr-ivanov-family1762"
+      ]
+    },
+    {
+      "id": "v257-merinov-petr-ivanovich1762",
+      "name": "Пётр Иванович Меринов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexander_merinov_revision1762",
+      "bio": "51 год по расшифровке л.198об, Хомутово. Жена Парасковья Никитина, шесть детей. Его дочь Настасья вышла за Василия Козонкова, что подтверждает встречная запись л.193.",
+      "evidence": [
+        "v257-kozongov-alexander-petrov-family1762",
+        "v257-merinov-petr-ivanov-family1762"
+      ]
+    },
+    {
+      "id": "v257-merinova-paraskovia-nikitichna-krivosheina1762",
+      "name": "Парасковья Никитична Меринова (Кривошеина)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexander_merinov_revision1762",
+      "bio": "52 года, жена Петра Меринова, дочь Никиты Кривошеина из Хомутово. Материнство конкретных детей прямо не указано.",
+      "evidence": [
+        "v257-merinov-petr-ivanov-family1762"
+      ]
+    },
+    {
+      "id": "v257-krivoshein-nikita-father-paraskovia1762",
+      "name": "Никита Кривошеин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexander_merinov_revision1762",
+      "bio": "Крестьянин Хомутово, отец Парасковьи по расшифровке л.198об.",
+      "evidence": [
+        "v257-merinov-petr-ivanov-family1762"
+      ]
+    },
+    {
+      "id": "v257-kozongova-vasiliy-elder-nastasia1762",
+      "name": "Настасья Васильевна Козонкова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexander_merinov_revision1762",
+      "bio": "Дочь Василия большего Александрова Козонкова, 5 лет по л.193. Материнство прямо не указано.",
+      "evidence": [
+        "v257-kozongov-alexander-petrov-family1762"
+      ]
+    },
+    {
+      "id": "v257-kozongova-vasiliy-elder-zinovia1762",
+      "name": "Зиновья Васильевна Козонкова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexander_merinov_revision1762",
+      "bio": "Дочь Василия большего Александрова Козонкова, 4 лет по л.193. Материнство прямо не указано.",
+      "evidence": [
+        "v257-kozongov-alexander-petrov-family1762"
+      ]
+    },
+    {
+      "id": "v257-merinov-petr-ivanovich-ivan1762",
+      "name": "Иван Петрович Меринов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexander_merinov_revision1762",
+      "bio": "Ребёнок Петра Иванова Меринова по л.198об, 27 лет. Мать прямо не указана.",
+      "evidence": [
+        "v257-merinov-petr-ivanov-family1762"
+      ]
+    },
+    {
+      "id": "v257-merinov-petr-ivanovich-mokey1762",
+      "name": "Мокей Петрович Меринов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexander_merinov_revision1762",
+      "bio": "Ребёнок Петра Иванова Меринова по л.198об, 24 года. Мать прямо не указана.",
+      "evidence": [
+        "v257-merinov-petr-ivanov-family1762"
+      ]
+    },
+    {
+      "id": "v257-merinov-petr-ivanovich-yakov1762",
+      "name": "Яков Петрович Меринов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexander_merinov_revision1762",
+      "bio": "Ребёнок Петра Иванова Меринова по л.198об, 7 лет, отдан в рекруты 1758; буквальная возрастная запись, календарный смысл не установлен. Мать прямо не указана.",
+      "evidence": [
+        "v257-merinov-petr-ivanov-family1762"
+      ]
+    },
+    {
+      "id": "v257-merinov-petr-ivanovich-fekla1762",
+      "name": "Фёкла Петровна Меринова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexander_merinov_revision1762",
+      "bio": "Ребёнок Петра Иванова Меринова по л.198об, 17 лет, незамужняя. Мать прямо не указана.",
+      "evidence": [
+        "v257-merinov-petr-ivanov-family1762"
+      ]
+    },
+    {
+      "id": "v257-merinov-petr-ivanovich-varvara1762",
+      "name": "Варвара Петровна Меринова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_kozongov_alexander_merinov_revision1762",
+      "bio": "Ребёнок Петра Иванова Меринова по л.198об, 16 лет, незамужняя. Мать прямо не указана.",
+      "evidence": [
+        "v257-merinov-petr-ivanov-family1762"
       ]
     }
   ],
@@ -79124,6 +79492,296 @@
       ],
       "label": "По опубликованной расшифровке; оригинал не проверен",
       "visualDash": false
+    },
+    {
+      "from": "v257-svinin-ulyan-father-miron1793",
+      "to": "v257-svinin-vasiliy-ulyanovich1793",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v257-svinin-vasiliy-ulyanovich-birth1793",
+        "v257-svinin-vasiliy-ulyanovich-birth1793-copy"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v257-svinin-ulyan-father-miron1793",
+      "to": "v257-svinin-miron-ulyanovich1793",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v257-svinin-vasiliy-ulyanovich-birth1793",
+        "v257-svinin-vasiliy-ulyanovich-birth1793-copy"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v257-svinin-ulyan-father-twins1787",
+      "to": "v257-svinina-matrona-ulyanovna1787",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v257-svinin-ulyan-twins-birth1787"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v257-svinin-ulyan-father-twins1787",
+      "to": "v257-svinin-dmitriy-ulyanovich1787",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v257-svinin-ulyan-twins-birth1787"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v257-kozongov-alexander-petrovich1762",
+      "to": "v257-kozongova-afimya-fedorovna-borodina1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v257-kozongov-alexander-petrov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v257-borodin-fedor-father-afimya1762",
+      "to": "v257-kozongova-afimya-fedorovna-borodina1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v257-kozongov-alexander-petrov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v257-kozongov-alexander-petrovich1762",
+      "to": "v257-kozongov-alexander-ivan-deceased1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v257-kozongov-alexander-petrov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v257-kozongov-alexander-petrovich1762",
+      "to": "v257-kozongov-alexander-stepan1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v257-kozongov-alexander-petrov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v257-kozongov-alexander-petrovich1762",
+      "to": "v257-kozongov-alexander-vasiliy-elder1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v257-kozongov-alexander-petrov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v257-kozongov-alexander-petrovich1762",
+      "to": "v257-kozongov-alexander-ivan-living1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v257-kozongov-alexander-petrov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v257-kozongov-alexander-petrovich1762",
+      "to": "v257-kozongov-alexander-vasiliy-younger1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v257-kozongov-alexander-petrov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v257-kozongov-alexander-vasiliy-elder1762",
+      "to": "v257-kozongova-nastasia-petrovna-merinova1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v257-kozongov-alexander-petrov-family1762",
+        "v257-merinov-petr-ivanov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v257-merinov-petr-ivanovich1762",
+      "to": "v257-kozongova-nastasia-petrovna-merinova1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v257-kozongov-alexander-petrov-family1762",
+        "v257-merinov-petr-ivanov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v257-merinov-petr-ivanovich1762",
+      "to": "v257-merinova-paraskovia-nikitichna-krivosheina1762",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v257-merinov-petr-ivanov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v257-krivoshein-nikita-father-paraskovia1762",
+      "to": "v257-merinova-paraskovia-nikitichna-krivosheina1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v257-merinov-petr-ivanov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v257-kozongov-alexander-vasiliy-elder1762",
+      "to": "v257-kozongova-vasiliy-elder-nastasia1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v257-kozongov-alexander-petrov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v257-kozongov-alexander-vasiliy-elder1762",
+      "to": "v257-kozongova-vasiliy-elder-zinovia1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v257-kozongov-alexander-petrov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v257-merinov-petr-ivanovich1762",
+      "to": "v257-merinov-petr-ivanovich-ivan1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v257-merinov-petr-ivanov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v257-merinov-petr-ivanovich1762",
+      "to": "v257-merinov-petr-ivanovich-mokey1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v257-merinov-petr-ivanov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v257-merinov-petr-ivanovich1762",
+      "to": "v257-merinov-petr-ivanovich-yakov1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v257-merinov-petr-ivanov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v257-merinov-petr-ivanovich1762",
+      "to": "v257-merinov-petr-ivanovich-fekla1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v257-merinov-petr-ivanov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
+    },
+    {
+      "from": "v257-merinov-petr-ivanovich1762",
+      "to": "v257-merinov-petr-ivanovich-varvara1762",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "historical_study",
+      "evidence": [
+        "v257-merinov-petr-ivanov-family1762"
+      ],
+      "label": "По опубликованной расшифровке; оригинал не проверен",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -92053,6 +92711,62 @@
       "title": "РГАДА 350/2/1059, л.169 — Анна Ульянова Латышева (расшифровка 1762)",
       "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
       "note": "Встречная запись называет Анну (30 лет), выданную за Степана Козонкова. В л.192 у Степана жена Анна Ульянова 40 лет, дочь Ульяна Латышева. Возраст разнится; прямой брак назван, расхождение сохраняется. Оригинал не проверен."
+    },
+    {
+      "id": "v257-svinin-vasiliy-ulyanovich-birth1793",
+      "kind": "archive",
+      "title": "ГАИО 50/3/207, скан 4, №15 — Василий Ульянов Свиньин, 1793",
+      "url": "https://ya.ru/archive/catalog/3c78c00b-0862-4a40-966d-eed38e869c46/4",
+      "note": "Манзурка, 23.03.1793 ст. ст. = 03.04 н. ст. Ульян Свиньин — отец Василия, восприемник прямо назван сыном Ульяна Мироном. Восприемница Ирина, жена Ивана Макарова. Мать детей не указана."
+    },
+    {
+      "id": "v257-svinin-vasiliy-ulyanovich-birth1793-copy",
+      "kind": "archive",
+      "title": "ГАИО 50/6/8, скан 148 — копия рождения Василия Ульянова Свиньина, 1793",
+      "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/148",
+      "note": "Дублирующая метрическая запись сына Ульяна Василия с восприемником Мироном, сыном того же Ульяна. Год по титулу ск147, точный день подтвержден другой копией №15."
+    },
+    {
+      "id": "v257-svinin-ulyan-twins-birth1787",
+      "kind": "archive",
+      "title": "ГАИО 50/6/8, скан 118 — близнецы Матрона и Дмитрий Ульяновы Свиньины, 1787",
+      "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/118",
+      "note": "21.08.1787 ст. ст. = 01.09 н. ст. Дети Ульяна Свиньина, Матрона и Дмитрий, близнецы. Восприемники Матроны Алексей Свиньин и Феврония, дочь Макара Свиньина; у Дмитрия Михаил Свиньин и Акилина (отношение неясно). Мать не указана. Ульян отдельно от одноимённого Ульяна 1793 и ревизии."
+    },
+    {
+      "id": "v257-cherkashenin-sergey-gerasimov1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.708 — Сергей Гарасимов Черкашенин (расшифровка 1762–1764)",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Назван бывшим казаком 59 лет, поверстан по Верхоленску в 1726; в 1747 предназначен к Анадырскому острогу, освобождён в пути по болезни глаз. Возможный отец Устиньи Сергеевой, названной дочерью казака Сергея Черкашенина в л.770об. Точное тождество не установлено, оригинал не проверен."
+    },
+    {
+      "id": "v257-zuev-dmitriy-birulskaya-transcript1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.820об. — Дмитрий Прокопьев Зуев (расшифровка 1762–1764)",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Бирюльская слобода. Дмитрий Прокопьев Зуев 72, сын Иван большой 37, Иван же 16 с прямым указанием проживания в Манзурской слободе и записи там, Июда28. Запись младшего Ивана из л.339об 1748 согласуется с Иваном Дмитриевым33 из Манзурки л.770об 1762. Сильное сопоставление, но оригиналы ревизий ещё не проверены."
+    },
+    {
+      "id": "v257-zuev-dmitriy-birulskaya-transcript1748",
+      "kind": "research",
+      "title": "РГАДА 350/2/1056, л.339об. — Дмитрий Зуев, сыновья Иван, Иван и Иуда (расшифровка 1748)",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1748-д-1056",
+      "note": "Бирюльская слобода. Дмитрий Зуев 54, два Ивана 19 и16 лет и Иуда10. Сопоставление с л.820об 1762 поддерживает различие двух Иванов и переход младшего в Манзурку, оригинал не проверен."
+    },
+    {
+      "id": "v257-kozongov-alexander-petrov-family1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.193 — семья Александра Петрова Козонкова (расшифровка 1762)",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Хомутово. Александр Петров записан 47 лет, умер 1747; жена Афимья Федорова60, дочь казака Федора Бородина. Сыновья Иван23 умер1761, Степан16 отдан в рекруты1745, Василий29, Иван28, Василий18. У Василия большего жена Настасья Петрова33, дочь Петра Меринова, дочери Настасья5 и Зиновья4. Встречная запись л.198об подтверждает брак при расходящемся возрасте Настасьи30. Материнство детей прямо не указано. Оригинал не проверен."
+    },
+    {
+      "id": "v257-merinov-petr-ivanov-family1762",
+      "kind": "research",
+      "title": "РГАДА 350/2/1059, л.198об. — семья Петра Иванова Меринова (расшифровка 1762)",
+      "url": "https://sites.google.com/view/irkgen/переписи/перепись-1762-д-1059",
+      "note": "Хомутово. Петр Иванов Меринов51, жена Парасковья Никитина52, дочь Никиты Кривошеина. Дети Петра: Иван27, Мокей24, Яков7 (отдан в рекруты1758), Настасья30 (вышла за Василия Козонкова в Хомутово), Фёкла17, Варвара16. Л.193 называет супругу Василия дочерью Петра Меринова в том же селении, возраст33; взаимное соответствие подтверждает один брак, возраст расходится. Мать детей прямо не указана. Оригинал не проверен."
     }
   ]
 }
