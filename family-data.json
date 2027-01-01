@@ -48738,7 +48738,8 @@
         "v247-zuev-pelageya-birth1838-act59",
         "v248-zuev-matfeev-svinina-marriage1829",
         "v248-zuev-matfeev-kopylova-marriage1826-candidate",
-        "v249-zuev-timofey-birth1828"
+        "v249-zuev-timofey-birth1828",
+        "v252-svinin-skornyakova-marriage1838"
       ],
       "facts": [
         {
@@ -48754,6 +48755,13 @@
           "evidence": [
             "v249-zuev-timofey-birth1828"
           ]
+        },
+        {
+          "label": "Кандидат в брачной записи 1838",
+          "value": "В Манзурке 03.07.1838 ст. ст. Зеновий Миронов Свиньин вступил в первый брак; тысяцкий Яков Матфеев Зуев. Совпадают имена с семьёй Мирона 1817 и браком Ирины 1829; тождество не установлено. Указание на первый брак предостерегает от автоматического объединения с отцом Гликерии 1828.",
+          "evidence": [
+            "v252-svinin-skornyakova-marriage1838"
+          ]
         }
       ]
     },
@@ -48768,7 +48776,9 @@
       "evidence": [
         "v247-zuev-pelageya-birth1838-act59",
         "v248-zuev-matfeev-svinina-marriage1829",
-        "v250-svinin-vasiliy-birth1817"
+        "v250-svinin-vasiliy-birth1817",
+        "v252-svinina-glikeria-birth1828",
+        "v252-svinin-skornyakova-marriage1838"
       ],
       "aliases": [
         "Ирина Мироновна Свиньина"
@@ -48779,6 +48789,20 @@
           "value": "В Манзурке в 1817 у крестьянина Мирона Свиньина родился сын Василий, восприемниками названы его же сын Зиновей и дочь Ирина. Имя/отчество и место соответствуют брачной записи Ирины 1829, но тождество и родство с этой семьёй пока не установлены; отдельные архивные карточки.",
           "evidence": [
             "v250-svinin-vasiliy-birth1817"
+          ]
+        },
+        {
+          "label": "Кандидат в метрической записи 1828",
+          "value": "В Манзурке при рождении дочери Зиновия Свиньина Гликерии восприемницей названа девица Ирина, дочь крестьянина Мирона Свиньина. Совпадают имена и семейный контекст с актом 1817 и невестой 1829; тождество между конкретными лицами ещё не установлено.",
+          "evidence": [
+            "v252-svinina-glikeria-birth1828"
+          ]
+        },
+        {
+          "label": "Кандидат в брачной записи 1838",
+          "value": "В Манзурке 03.07.1838 ст. ст. Зеновий Миронов Свиньин вступил в первый брак; тысяцкий Яков Матфеев Зуев. Совпадают имена с семьёй Мирона 1817 и браком Ирины 1829; тождество не установлено. Указание на первый брак предостерегает от автоматического объединения с отцом Гликерии 1828.",
+          "evidence": [
+            "v252-svinin-skornyakova-marriage1838"
           ]
         }
       ]
@@ -49124,7 +49148,33 @@
       "researchGroup": "historical_svinin_miron_manzurka1817",
       "bio": "Сын Мирона; восприемник брата Василия по акту рождения 1817. Дата рождения неизвестна.",
       "evidence": [
-        "v250-svinin-vasiliy-birth1817"
+        "v250-svinin-vasiliy-birth1817",
+        "v252-svinina-glikeria-birth1828",
+        "v252-svinin-zinoviy-mironov-death1861-candidate",
+        "v252-svinin-skornyakova-marriage1838"
+      ],
+      "facts": [
+        {
+          "label": "Кандидат в метрической записи 1828",
+          "value": "В Манзурке при рождении дочери Зиновия Свиньина Гликерии восприемницей названа девица Ирина, дочь крестьянина Мирона Свиньина. Совпадают имена и семейный контекст с актом 1817 и невестой 1829; тождество между конкретными лицами ещё не установлено.",
+          "evidence": [
+            "v252-svinina-glikeria-birth1828"
+          ]
+        },
+        {
+          "label": "Возможная смерть в 1861",
+          "value": "17.08.1861 ст. ст. (29.08 н. ст.) умер Зиновий Миронов Свиньин 61 года из д. Зуева Манзурского прихода. Возраст и имя совместимы с записью 1817, но тождество не доказано; точная дата смерти этой карточке не присвоена.",
+          "evidence": [
+            "v252-svinin-zinoviy-mironov-death1861-candidate"
+          ]
+        },
+        {
+          "label": "Кандидат в брачной записи 1838",
+          "value": "В Манзурке 03.07.1838 ст. ст. Зеновий Миронов Свиньин вступил в первый брак; тысяцкий Яков Матфеев Зуев. Совпадают имена с семьёй Мирона 1817 и браком Ирины 1829; тождество не установлено. Указание на первый брак предостерегает от автоматического объединения с отцом Гликерии 1828.",
+          "evidence": [
+            "v252-svinin-skornyakova-marriage1838"
+          ]
+        }
       ]
     },
     {
@@ -49136,7 +49186,17 @@
       "researchGroup": "historical_svinin_miron_manzurka1817",
       "bio": "Дочь Мирона; восприемница брата Василия в акте 1817. Вероятно, невеста Якова Матфеева Зуева в 1829, но тождество не доказано. Дата рождения неизвестна.",
       "evidence": [
-        "v250-svinin-vasiliy-birth1817"
+        "v250-svinin-vasiliy-birth1817",
+        "v252-svinina-glikeria-birth1828"
+      ],
+      "facts": [
+        {
+          "label": "Кандидат в метрической записи 1828",
+          "value": "В Манзурке при рождении дочери Зиновия Свиньина Гликерии восприемницей названа девица Ирина, дочь крестьянина Мирона Свиньина. Совпадают имена и семейный контекст с актом 1817 и невестой 1829; тождество между конкретными лицами ещё не установлено.",
+          "evidence": [
+            "v252-svinina-glikeria-birth1828"
+          ]
+        }
       ]
     },
     {
@@ -49455,6 +49515,234 @@
       ],
       "birth": "1797",
       "dateNote": "Март 1797, точный день не установлен."
+    },
+    {
+      "id": "v252-svinin-zinoviy-manzurka1828",
+      "name": "Зиновий Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_zinoviy_glikeria1828",
+      "bio": "Крестьянин, отец Гликерии по метрической записи 1828 в Манзурке. Отчество не указано; возможное совпадение с Зиновием Мироновичем 1817, но не установлено.",
+      "evidence": [
+        "v252-svinina-glikeria-birth1828",
+        "v252-svinin-skornyakova-marriage1838"
+      ],
+      "facts": [
+        {
+          "label": "Кандидат в брачной записи 1838",
+          "value": "В Манзурке 03.07.1838 ст. ст. Зеновий Миронов Свиньин вступил в первый брак; тысяцкий Яков Матфеев Зуев. Совпадают имена с семьёй Мирона 1817 и браком Ирины 1829; тождество не установлено. Указание на первый брак предостерегает от автоматического объединения с отцом Гликерии 1828.",
+          "evidence": [
+            "v252-svinin-skornyakova-marriage1838"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v252-svinina-glikeria-zinovievna1828",
+      "name": "Гликерия Зиновьевна Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_zinoviy_glikeria1828",
+      "bio": "Дочь Зиновия Свиньина по акту рождения 1828, Манзурка. Восприемница Ирина Миронова Свиньина, возможная родственница, но родство не указано; мать не установлена.",
+      "evidence": [
+        "v252-svinina-glikeria-birth1828"
+      ],
+      "birth": "29.04.1828",
+      "dateNote": "Рождение 17.04.1828 ст. ст. = 29.04 н. ст.; крещение 20.04 ст. ст."
+    },
+    {
+      "id": "v252-zuev-matfey-1792",
+      "name": "Матфей Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_matfey_khioniya1792",
+      "bio": "Отец Хионии и брат Якова по метрической записи 1792 года. Не отождествлён с одноимёнными Матфеями других документов.",
+      "evidence": [
+        "v252-zueva-khioniya-birth1792",
+        "v252-zuev-andrey-birth-unknown-year"
+      ],
+      "facts": [
+        {
+          "label": "Повторная запись о родных братьях",
+          "value": "В записи рождения Андрея Яковлева Зуева (19 сентября, год не установлен) восприемником назван родной брат Якова Матфей, восприемницей его родная сестра Дария. Согласуется с записью 1792, но тождество конкретных людей ещё не установлено.",
+          "evidence": [
+            "v252-zuev-andrey-birth-unknown-year"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v252-zueva-khioniya-matfeevna1792",
+      "name": "Хиония Матфеевна Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_matfey_khioniya1792",
+      "bio": "Дочь Матфея Зуева, крёстный — его брат Яков. Мать неизвестна. Умерла в возрасте пяти недель 11.05.1792 ст. ст. (22.05 н. ст.), подтверждено отдельной записью смерти.",
+      "evidence": [
+        "v252-zueva-khioniya-birth1792",
+        "v252-zueva-khioniya-death1792"
+      ],
+      "birth": "14.04.1792",
+      "dateNote": "Рождение 03.04.1792 ст. ст. = 14.04 н. ст. Смерть 11.05.1792 ст. ст. = 22.05 н. ст.",
+      "death": "22.05.1792"
+    },
+    {
+      "id": "v252-zuev-yakov-brother-matfeya1792",
+      "name": "Яков Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_matfey_khioniya1792",
+      "bio": "Брат Матфея Зуева, восприемник Хионии в метрическом акте 1792 года. Отчество и даты не установлены.",
+      "evidence": [
+        "v252-zueva-khioniya-birth1792",
+        "v252-zuev-andrey-birth-unknown-year"
+      ],
+      "facts": [
+        {
+          "label": "Повторная запись о родных братьях",
+          "value": "В записи рождения Андрея Яковлева Зуева (19 сентября, год не установлен) восприемником назван родной брат Якова Матфей, восприемницей его родная сестра Дария. Согласуется с записью 1792, но тождество конкретных людей ещё не установлено.",
+          "evidence": [
+            "v252-zuev-andrey-birth-unknown-year"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v252-svinin-zenoviy-mironovich-1838",
+      "name": "Зеновий Миронович Свиньин",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_zinoviy_skornyakova1838",
+      "bio": "Крестьянин, вступил первым браком 03.07.1838 ст. ст. (15.07 н. ст.) с Минодорой Васильевной Скорняковой в Манзурском приходе. Не отождествлён с одноимённым сыном Мирона 1817 или отцом Гликерии 1828.",
+      "evidence": [
+        "v252-svinin-skornyakova-marriage1838",
+        "v252-svinina-maria-zinovievna-birth1846"
+      ],
+      "aliases": [
+        "Зиновий Миронович Свиньин"
+      ]
+    },
+    {
+      "id": "v252-svinina-minodora-vasilievna-skornyakova1838",
+      "name": "Минодора Васильевна Свиньина (Скорнякова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_zinoviy_skornyakova1838",
+      "bio": "Дочь крестьянина Качугского прихода Василия Васильевича Скорнякова, вышла замуж за Зеновия Мироновича Свиньина 03.07.1838 ст. ст. (15.07 н. ст.).",
+      "evidence": [
+        "v252-svinin-skornyakova-marriage1838",
+        "v252-svinina-maria-zinovievna-birth1846"
+      ]
+    },
+    {
+      "id": "v252-skornyakov-vasiliy-vasilievich1838",
+      "name": "Василий Васильевич Скорняков",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_zinoviy_skornyakova1838",
+      "bio": "Крестьянин Качугского прихода, отец невесты Минодоры по брачной записи 1838 года.",
+      "evidence": [
+        "v252-svinin-skornyakova-marriage1838"
+      ]
+    },
+    {
+      "id": "v252-udartsev-grigory-andreevich-hero1919",
+      "name": "Григорий Андреевич Ударцев",
+      "role": "Герой Советского Союза · отдельная историческая запись",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_udartsev_grigory_andreevich_hero1919",
+      "bio": "Родился в Калманке 24.04.1919. До призыва работал в Западно-Сибирском речном пароходстве, в Красной армии с 1939 года. В 1944 году удостоен звания Героя Советского Союза. После увольнения в запас в 1946 жил в Барнауле и работал контролёром на Барнаульском станкостроительном заводе. Умер 21.06.1984, похоронен в Барнауле. Родство с основным деревом не установлено.",
+      "evidence": [
+        "udartsev-grigory-andreevich-hero",
+        "udartsev-grigory-pamyat-user",
+        "udarcev-grigory-andreevich-katun-1981",
+        "v252-udartsev-grigory-bsz-2022",
+        "v252-udartsev-grigory-bsz-70years-2011"
+      ],
+      "birth": "24.04.1919",
+      "death": "21.06.1984",
+      "facts": [
+        {
+          "label": "Подтверждённое место работы",
+          "value": "Работа на Барнаульском станкостроительном заводе независимо подтверждена юбилейной публикацией 2011 года и официальным пресс-центром предприятия 2022 года.",
+          "evidence": [
+            "v252-udartsev-grigory-bsz-2022",
+            "v252-udartsev-grigory-bsz-70years-2011"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v252-zuev-yakov-father-andrey",
+      "name": "Яков Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_yakov_andrey_undated",
+      "bio": "Крестьянин, отец Андрея, родной брат Матфея и Дарии по метрической записи. Год записи не установлен, тождество с другими Яковами не доказано.",
+      "evidence": [
+        "v252-zuev-andrey-birth-unknown-year"
+      ]
+    },
+    {
+      "id": "v252-zuev-andrey-yakovlevich-unknown-year",
+      "name": "Андрей Яковлевич Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_yakov_andrey_undated",
+      "bio": "Сын Якова Зуева. Родился 19 сентября, год не установлен. Восприемники — родные брат и сестра отца, Матфей и Дария. Мать неизвестна.",
+      "evidence": [
+        "v252-zuev-andrey-birth-unknown-year"
+      ],
+      "dateNote": "19 сентября ст. ст., год не установлен."
+    },
+    {
+      "id": "v252-zuev-matfey-brother-yakov",
+      "name": "Матфей Зуев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_yakov_andrey_undated",
+      "bio": "Родной брат Якова Зуева и восприемник его сына Андрея. Не отождествлён с Матфеями других документов.",
+      "evidence": [
+        "v252-zuev-andrey-birth-unknown-year"
+      ]
+    },
+    {
+      "id": "v252-zueva-daria-sister-yakov",
+      "name": "Дария Зуева",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_zuev_yakov_andrey_undated",
+      "bio": "Родная сестра Якова Зуева, восприемница Андрея. Родители не названы.",
+      "evidence": [
+        "v252-zuev-andrey-birth-unknown-year"
+      ]
+    },
+    {
+      "id": "v252-svinina-maria-zinovievna-1846",
+      "name": "Мария Зиновьевна Свиньина",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "researchGroup": "historical_svinin_zinoviy_skornyakova1838",
+      "bio": "Дочь Зиновия Мироновича Свиньина и Минодоры Васильевны. Полосковская деревня. Метрическая запись рождения 1846 подтверждает точную пару из брака 1838.",
+      "evidence": [
+        "v252-svinina-maria-zinovievna-birth1846"
+      ],
+      "birth": "31.07.1846",
+      "dateNote": "Рождение 19.07.1846 ст. ст. = 31.07 н. ст.; крещение 20.07 ст. ст."
     }
   ],
   "relationships": [
@@ -76849,6 +77137,136 @@
       ],
       "label": "Отец прямо назван в оригинале",
       "visualDash": false
+    },
+    {
+      "from": "v252-svinin-zinoviy-manzurka1828",
+      "to": "v252-svinina-glikeria-zinovievna1828",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v252-svinina-glikeria-birth1828"
+      ],
+      "label": "Отец прямо назван в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v252-zuev-matfey-1792",
+      "to": "v252-zueva-khioniya-matfeevna1792",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v252-zueva-khioniya-birth1792"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v252-zuev-matfey-1792",
+      "to": "v252-zuev-yakov-brother-matfeya1792",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v252-zueva-khioniya-birth1792"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v252-svinin-zenoviy-mironovich-1838",
+      "to": "v252-svinina-minodora-vasilievna-skornyakova1838",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v252-svinin-skornyakova-marriage1838"
+      ],
+      "label": "По оригиналу брачной записи 1838",
+      "visualDash": false
+    },
+    {
+      "from": "v252-skornyakov-vasiliy-vasilievich1838",
+      "to": "v252-svinina-minodora-vasilievna-skornyakova1838",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v252-svinin-skornyakova-marriage1838"
+      ],
+      "label": "По оригиналу брачной записи 1838",
+      "visualDash": false
+    },
+    {
+      "from": "v252-zuev-yakov-father-andrey",
+      "to": "v252-zuev-andrey-yakovlevich-unknown-year",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v252-zuev-andrey-birth-unknown-year"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v252-zuev-yakov-father-andrey",
+      "to": "v252-zuev-matfey-brother-yakov",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v252-zuev-andrey-birth-unknown-year"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v252-zuev-yakov-father-andrey",
+      "to": "v252-zueva-daria-sister-yakov",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v252-zuev-andrey-birth-unknown-year"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v252-svinin-zenoviy-mironovich-1838",
+      "to": "v252-svinina-maria-zinovievna-1846",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v252-svinina-maria-zinovievna-birth1846"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
+    },
+    {
+      "from": "v252-svinina-minodora-vasilievna-skornyakova1838",
+      "to": "v252-svinina-maria-zinovievna-1846",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "historical_study",
+      "evidence": [
+        "v252-svinina-maria-zinovievna-birth1846"
+      ],
+      "label": "Родство прямо названо в оригинале",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -89449,6 +89867,69 @@
       "title": "ГАИО 50/3/362, скан 556 — Анна, жена Мирона Свиньина, восприемница, 1820",
       "url": "https://ya.ru/archive/catalog/3957c570-9d07-4a12-91ad-1a5019403142/556",
       "note": "Манзурская Введенская церковь, рождение 07.01.1820 ст. ст., крещение 08.01 ст. ст.; восприемница названа женой крестьянина Мирона Свиньина Анной. Год 1820 по титулу ск555. Совпадают имена супругов в записи брака 1797, но прямое подтверждение тождества и материнства по записям 1817/1829 отсутствует."
+    },
+    {
+      "id": "v252-svinina-glikeria-birth1828",
+      "kind": "archive",
+      "title": "ГАИО 50/3/390, скан 517, №53 — Гликерия Зиновьева Свиньина, 1828",
+      "url": "https://ya.ru/archive/catalog/74163930-0790-4c59-b1e4-4abe5f32f46b/517",
+      "note": "Манзурка, 17.04.1828 ст. ст. = 29.04 н. ст.; крещение 20.04 ст. ст. Отец крестьянин Зиновий Свиньин. Восприемница — девица Ирина, дочь крестьянина Мирона Свиньина. Мать Гликерии не указана. Возможное совпадение Зиновия и Ирины с детьми Мирона 1817, тождество не установлено."
+    },
+    {
+      "id": "v252-svinin-zinoviy-mironov-death1861-candidate",
+      "kind": "archive",
+      "title": "ГАИО 50/3/836, скан 71, №53 — смерть Зиновия Миронова Свиньина, 1861 (кандидат)",
+      "url": "https://ya.ru/archive/catalog/06e15411-b417-4402-a74e-9ac3dc4fec9c/71",
+      "note": "17.08.1861 ст. ст. = 29.08 н. ст.; погребение 19.08 ст. ст. умер Зиновий Миронов Свиньин, 61 год, деревня Зуева Манзурского прихода. Возраст соответствует рождению около 1800, что согласуется с восприемником 1817. Тождество с сыном Мирона 1817 не доказано."
+    },
+    {
+      "id": "v252-zueva-khioniya-birth1792",
+      "kind": "archive",
+      "title": "ГАИО 50/3/156, скан 4, женская №18 — Хиония Матфеева Зуева, 1792",
+      "url": "https://ya.ru/archive/catalog/165b6559-72ee-4cb3-82f9-c20dcac0a2df/4",
+      "note": "03.04.1792 ст. ст. = 14.04 н. ст. Хиония, дочь Матфея Зуева; восприемник прямо назван братом отца Яковом Зуевым. Мать не указана. Сложное обозначение восприемницы Матрёны не используется для установления родства. Матфея не отождествлять с другими Матфеями без прямого документа."
+    },
+    {
+      "id": "v252-zueva-khioniya-death1792",
+      "kind": "archive",
+      "title": "ГАИО 50/3/156, скан 10 — смерть Хионии Матфеевой Зуевой, 1792",
+      "url": "https://ya.ru/archive/catalog/165b6559-72ee-4cb3-82f9-c20dcac0a2df/10",
+      "note": "11.05.1792 ст. ст. = 22.05 н. ст. Запись прямо называет дочь крестьянина Матфея Зуева Хионию, 5 недель. Возраст 38 дней после рождения 03.04 ст. ст. совпадает."
+    },
+    {
+      "id": "v252-svinin-skornyakova-marriage1838",
+      "kind": "archive",
+      "title": "ГАИО 50/3/521, скан 433 — брак Зеновия Миронова Свиньина и Минодоры Васильевой Скорняковой, 1838",
+      "url": "https://ya.ru/archive/catalog/88464464-cb3c-435e-9bb0-840935f8f57e/433",
+      "note": "Манзурский приход, 03.07.1838 ст. ст. = 15.07 н. ст. Крестьянин Зеновий Миронов Свиньин, первый брак, и девица Минодора Васильева, дочь крестьянина Качугского прихода Василия Васильева Скорнякова. Тысяцкий Яков Матфеев Зуев. Первый брак не согласуется с безусловным отождествлением с отцом Гликерии 1828, отчество которого не указано."
+    },
+    {
+      "id": "v252-udartsev-grigory-bsz-2022",
+      "kind": "article",
+      "title": "Пресс-центр АО «ХК «Барнаульский станкостроительный завод», 21.09.2022",
+      "url": "https://www.bszholding.ru/press/981/",
+      "note": "Официальный материал компании подтверждает, что на предприятии работал Герой Советского Союза Григорий Ударцев. Родственники не указаны."
+    },
+    {
+      "id": "v252-udartsev-grigory-bsz-70years-2011",
+      "kind": "article",
+      "title": "«70 лет Барнаульскому станкостроительному заводу», журнал 12/2011, с. 14",
+      "url": "https://www.kalashnikov.ru/medialibrary/764/70let.pdf#page=1",
+      "note": "Юбилейная статья называет среди работников предприятия Г. А. Ударцева, удостоенного звания Героя Советского Союза. Не содержит сведений о семье."
+    },
+    {
+      "id": "v252-zuev-andrey-birth-unknown-year",
+      "kind": "archive",
+      "title": "ГАИО 50/6/8, скан 190 — Андрей Яковлев Зуев, сентябрь, год не установлен",
+      "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/190",
+      "note": "19 сентября (год не установлен). У крестьянина Якова Зуева родился сын Андрей. Восприемники: родной брат Якова Матфей Зуев и родная сестра Якова Дария. Повторная связь согласуется с записью 1792, но тождество этой группы с прежними карточками не установлено. Мать Андрея не указана."
+    },
+    {
+      "id": "v252-svinina-maria-zinovievna-birth1846",
+      "kind": "archive",
+      "title": "ГАИО 50/3/658, скан 513, №57 — Мария Зиновьева Свиньина, 1846",
+      "url": "https://ya.ru/archive/catalog/54e7aea3-c923-4c3b-a546-167fc3cfab74/513",
+      "note": "Полосковская деревня, 19.07.1846 ст. ст. = 31.07 н. ст.; крещение 20.07 ст. ст. Родители Зиновий Миронов Свиньин и законная жена Минодора Васильева. Совпадает точная пара из брака 1838. Восприемник Платон Зиновьев Свиньин; формулировка родства неоднозначна из-за зачёркнутого слова, поэтому родство и мать Платона не установлены."
     }
   ]
 }
