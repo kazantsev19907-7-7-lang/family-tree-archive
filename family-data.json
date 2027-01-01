@@ -58292,9 +58292,19 @@
       "evidence": [
         "v276-gulyaev-timofey-svinina-marriage1896",
         "v276-gulyaev-karp-birth1913",
-        "v276-gulyaev-timofey-birth1875"
+        "v276-gulyaev-timofey-birth1875",
+        "v278-gulyaev-timofey-death1916-candidate"
       ],
-      "birth": "02.03.1875"
+      "birth": "02.03.1875",
+      "facts": [
+        {
+          "label": "Возможная смерть в1916",
+          "value": "В Манзурке умер одноимённый Тимофей Миронов45 лет, 04.10.1916 ст.ст. Возраст расходится с установленным рождением1875, супруга не названа; дата смерти не присваивается.",
+          "evidence": [
+            "v278-gulyaev-timofey-death1916-candidate"
+          ]
+        }
+      ]
     },
     {
       "id": "v276-gulyaeva-olga-terentievna-svinina1896",
@@ -58495,8 +58505,267 @@
       "researchGroup": "historical_karluk_belyaev_konstantin1911",
       "bio": "Крестьянин Кудинского села, отец Анны по её первому браку1883. Родство с известными Бояновыми не установлено.",
       "evidence": [
-        "v277-belyaev-vasiliy-boyanova-marriage1883"
+        "v277-belyaev-vasiliy-boyanova-marriage1883",
+        "v278-boyanov-mikhail-birth1857"
+      ],
+      "facts": [
+        {
+          "label": "Сильное совпадение в 1857",
+          "value": "В Куде в1857 у Григория Евдокимова Боянова и Марфы Ильиной родился Михаил. Совпадает полное имя отца Анны1883, но личность и материнство Анны пока не доказаны.",
+          "evidence": [
+            "v278-boyanov-mikhail-birth1857"
+          ]
+        }
       ]
+    },
+    {
+      "id": "v278-gulyaev-agrippina-timofeevna1897",
+      "name": "Агриппина Тимофеевна Гуляева",
+      "birth": "18.06.1897",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_gulyaev_chernakova1885",
+      "bio": "Родился/родилась 06.06.1897 ст.ст., крещ. 07.06; Манзурка, дочь Тимофея Миронова и Ольги Терентьевой. ",
+      "evidence": [
+        "v278-gulyaev-agrippina-timofeev-birth1897",
+        "v278-gulyaev-agrippina-timofeev-birth1897-second-copy"
+      ]
+    },
+    {
+      "id": "v278-gulyaev-evfimiya-timofeevna1898",
+      "name": "Евфимия Тимофеевна Гуляева",
+      "birth": "25.09.1898",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_gulyaev_chernakova1885",
+      "bio": "Родился/родилась 13.09.1898 ст.ст., крещ. 15.09; Манзурка, дочь Тимофея Миронова и Ольги Терентьевой. Восприемница Мелания Миронова [Аладугина], вероятно сестра отца; тождество не устанавливается.",
+      "evidence": [
+        "v278-gulyaev-evfimiya-timofeev-birth1898"
+      ]
+    },
+    {
+      "id": "v278-gulyaev-iulitta-timofeevna1900",
+      "name": "Иулитта Тимофеевна Гуляева",
+      "birth": "12.09.1900",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_gulyaev_chernakova1885",
+      "bio": "Родился/родилась 30.08.1900 ст.ст., крещ. 01.09; Манзурка, дочь Тимофея Миронова и Ольги Терентьевой. Имя рукописи Иулитта, OCR Гулитта неверен.",
+      "evidence": [
+        "v278-gulyaev-iulitta-timofeev-birth1900"
+      ]
+    },
+    {
+      "id": "v278-gulyaev-natalia-timofeevna1901",
+      "name": "Наталия Тимофеевна Гуляева",
+      "birth": "31.08.1901",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_gulyaev_chernakova1885",
+      "bio": "Родился/родилась 18.08.1901 ст.ст., крещ. 19.08; Манзурка, дочь Тимофея Миронова и Ольги Терентьевой. ",
+      "evidence": [
+        "v278-gulyaev-natalia-timofeev-birth1901"
+      ]
+    },
+    {
+      "id": "v278-gulyaev-anna-timofeevna1903",
+      "name": "Анна Тимофеевна Гуляева",
+      "birth": "18.12.1903",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_gulyaev_chernakova1885",
+      "bio": "Родился/родилась 05.12.1903 ст.ст., крещ. 07.12; Манзурка, дочь Тимофея Миронова и Ольги Терентьевой. Восприемница Елизавета Миронова Суханова, возможное совпадение с Елизаветой1881; тождество не доказано.",
+      "evidence": [
+        "v278-gulyaev-anna-timofeev-birth1903"
+      ]
+    },
+    {
+      "id": "v278-gulyaev-mikhail-timofeevich1906",
+      "name": "Михаил Тимофеевич Гуляев",
+      "birth": "10.11.1906",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_gulyaev_chernakova1885",
+      "bio": "Родился/родилась 28.10.1906 ст.ст., крещ. 30.10; Манзурка, сын Тимофея Миронова и Ольги Терентьевой. Помета 25/XII41 без расшифрованного назначения, не трактовать как смерть.",
+      "evidence": [
+        "v278-gulyaev-mikhail-timofeev-birth1906",
+        "v278-gulyaev-mikhail-timofeev-birth1906-second-copy"
+      ]
+    },
+    {
+      "id": "v278-gulyaev-kseniya-timofeevna1908",
+      "name": "Ксения Тимофеевна Гуляева",
+      "birth": "04.02.1908",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_gulyaev_chernakova1885",
+      "bio": "Родился/родилась 22.01.1908 ст.ст., крещ. 23.01; Манзурка, дочь Тимофея Миронова и Ольги Терентьевой. ",
+      "evidence": [
+        "v278-gulyaev-kseniya-timofeev-birth1908"
+      ]
+    },
+    {
+      "id": "v278-gulyaev-prokopiy-timofeevich1910",
+      "name": "Прокопий Тимофеевич Гуляев",
+      "birth": "09.03.1910",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_gulyaev_chernakova1885",
+      "bio": "Родился/родилась 24.02.1910 ст.ст., крещ. 27.02; Манзурка, сын Тимофея Миронова и Ольги Терентьевой. ",
+      "evidence": [
+        "v278-gulyaev-prokopiy-timofeev-birth1910",
+        "v278-gulyaev-prokopiy-timofeev-birth1910-second-copy"
+      ]
+    },
+    {
+      "id": "v278-gulyaev-ioann-timofeevich1915",
+      "name": "Иоанн Тимофеевич Гуляев",
+      "birth": "28.10.1915",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_gulyaev_chernakova1885",
+      "bio": "Родился/родилась 15.10.1915 ст.ст., крещ. 18.10; Манзурка, сын Тимофея Миронова и Ольги Терентьевой. ",
+      "evidence": [
+        "v278-gulyaev-ioann-timofeev-birth1915"
+      ]
+    },
+    {
+      "id": "v278-nogotaev-oleg1917",
+      "name": "Олег Ноготаев",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_nogotaev_kopylova1917",
+      "bio": "38 лет при первом браке 16.07.1917 ст.ст., Кайзаранский улус. Отчество не указано.",
+      "evidence": [
+        "v278-nogotaev-kopylova-marriage1917"
+      ]
+    },
+    {
+      "id": "v278-nogotaeva-anna-alexeevna-kopylova1917",
+      "name": "Анна Алексеевна Ноготаева (Копылова)",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_nogotaev_kopylova1917",
+      "bio": "21 год при первом браке16.07.1917 ст.ст., Копыловское селение.",
+      "evidence": [
+        "v278-nogotaev-kopylova-marriage1917"
+      ]
+    },
+    {
+      "id": "v278-boyanov-grigoriy-evdokimovich1857",
+      "name": "Григорий Евдокимович Боянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_boyanov_grigoriy_mikhail1857",
+      "bio": "Крестьянин Куды, отец Михаила1857, возможное совпадение с отцом Анны из брака1883, тождество не устанавливается без дополнительного документа.",
+      "evidence": [
+        "v278-boyanov-mikhail-birth1857"
+      ]
+    },
+    {
+      "id": "v278-boyanova-marfa-ilinichna1857",
+      "name": "Марфа Ильинична Боянова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_boyanov_grigoriy_mikhail1857",
+      "bio": "Законная жена Григория, мать Михаила. Материнство Анны1865 не установлено.",
+      "evidence": [
+        "v278-boyanov-mikhail-birth1857"
+      ]
+    },
+    {
+      "id": "v278-boyanov-mikhail-grigorievich1857",
+      "name": "Михаил Григорьевич Боянов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_boyanov_grigoriy_mikhail1857",
+      "bio": "Родился08.11.1857 ст.ст., крещён11.11, Куда; сын Григория Евдокимова и Марфы Ильиной.",
+      "evidence": [
+        "v278-boyanov-mikhail-birth1857"
+      ],
+      "birth": "20.11.1857"
+    },
+    {
+      "id": "v278-kopylov-tatyana-father1916",
+      "name": "Алексей Остапьевич Копылов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylov_tatyana1916",
+      "bio": "Отец ребёнка по метрической записи; родство с другими Копыловыми не установлено.",
+      "evidence": [
+        "v278-kopylov-tatyana-death1916"
+      ]
+    },
+    {
+      "id": "v278-kopylov-tatyana-child1916",
+      "name": "Татьяна Алексеевна Копылова",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylov_tatyana1916",
+      "bio": "14.01.1916 ст.ст. =27.01 н.ст., погребена16.01=29.01; девица Татьяна20, дочь крестьянина Копыловского села Алексея Остапьева Копылова, от оспы. Мать не названа.",
+      "evidence": [
+        "v278-kopylov-tatyana-death1916"
+      ],
+      "death": "27.01.1916"
+    },
+    {
+      "id": "v278-kopylov-iliya-father1916",
+      "name": "Афанасий Аксенович Копылов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylov_iliya1916",
+      "bio": "Отец ребёнка по метрической записи; родство с другими Копыловыми не установлено.",
+      "evidence": [
+        "v278-kopylov-iliya-death1916"
+      ]
+    },
+    {
+      "id": "v278-kopylov-iliya-child1916",
+      "name": "Илия Афанасьевич Копылов",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kopylov_iliya1916",
+      "bio": "14.02.1916 ст.ст. =27.02 н.ст., погребён16.02=29.02, сын крестьянина Манзурской волости Копыловского участка Афанасия Аксенова Копылова. Возраст 4½ (единица неясна), мать не названа.",
+      "evidence": [
+        "v278-kopylov-iliya-death1916"
+      ],
+      "death": "27.02.1916"
     }
   ],
   "relationships": [
@@ -92607,6 +92876,324 @@
       ],
       "label": "По первичной метрической записи.",
       "visualDash": false
+    },
+    {
+      "from": "v276-gulyaev-timofey-mironovich1896",
+      "to": "v278-gulyaev-agrippina-timofeevna1897",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v278-gulyaev-agrippina-timofeev-birth1897",
+        "v278-gulyaev-agrippina-timofeev-birth1897-second-copy"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-gulyaeva-olga-terentievna-svinina1896",
+      "to": "v278-gulyaev-agrippina-timofeevna1897",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v278-gulyaev-agrippina-timofeev-birth1897",
+        "v278-gulyaev-agrippina-timofeev-birth1897-second-copy"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-gulyaev-timofey-mironovich1896",
+      "to": "v278-gulyaev-evfimiya-timofeevna1898",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v278-gulyaev-evfimiya-timofeev-birth1898"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-gulyaeva-olga-terentievna-svinina1896",
+      "to": "v278-gulyaev-evfimiya-timofeevna1898",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v278-gulyaev-evfimiya-timofeev-birth1898"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-gulyaev-timofey-mironovich1896",
+      "to": "v278-gulyaev-iulitta-timofeevna1900",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v278-gulyaev-iulitta-timofeev-birth1900"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-gulyaeva-olga-terentievna-svinina1896",
+      "to": "v278-gulyaev-iulitta-timofeevna1900",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v278-gulyaev-iulitta-timofeev-birth1900"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-gulyaev-timofey-mironovich1896",
+      "to": "v278-gulyaev-natalia-timofeevna1901",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v278-gulyaev-natalia-timofeev-birth1901"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-gulyaeva-olga-terentievna-svinina1896",
+      "to": "v278-gulyaev-natalia-timofeevna1901",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v278-gulyaev-natalia-timofeev-birth1901"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-gulyaev-timofey-mironovich1896",
+      "to": "v278-gulyaev-anna-timofeevna1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v278-gulyaev-anna-timofeev-birth1903"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-gulyaeva-olga-terentievna-svinina1896",
+      "to": "v278-gulyaev-anna-timofeevna1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v278-gulyaev-anna-timofeev-birth1903"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-gulyaev-timofey-mironovich1896",
+      "to": "v278-gulyaev-mikhail-timofeevich1906",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v278-gulyaev-mikhail-timofeev-birth1906",
+        "v278-gulyaev-mikhail-timofeev-birth1906-second-copy"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-gulyaeva-olga-terentievna-svinina1896",
+      "to": "v278-gulyaev-mikhail-timofeevich1906",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v278-gulyaev-mikhail-timofeev-birth1906",
+        "v278-gulyaev-mikhail-timofeev-birth1906-second-copy"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-gulyaev-timofey-mironovich1896",
+      "to": "v278-gulyaev-kseniya-timofeevna1908",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v278-gulyaev-kseniya-timofeev-birth1908"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-gulyaeva-olga-terentievna-svinina1896",
+      "to": "v278-gulyaev-kseniya-timofeevna1908",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v278-gulyaev-kseniya-timofeev-birth1908"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-gulyaev-timofey-mironovich1896",
+      "to": "v278-gulyaev-prokopiy-timofeevich1910",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v278-gulyaev-prokopiy-timofeev-birth1910",
+        "v278-gulyaev-prokopiy-timofeev-birth1910-second-copy"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-gulyaeva-olga-terentievna-svinina1896",
+      "to": "v278-gulyaev-prokopiy-timofeevich1910",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v278-gulyaev-prokopiy-timofeev-birth1910",
+        "v278-gulyaev-prokopiy-timofeev-birth1910-second-copy"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-gulyaev-timofey-mironovich1896",
+      "to": "v278-gulyaev-ioann-timofeevich1915",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v278-gulyaev-ioann-timofeev-birth1915"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v276-gulyaeva-olga-terentievna-svinina1896",
+      "to": "v278-gulyaev-ioann-timofeevich1915",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v278-gulyaev-ioann-timofeev-birth1915"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v278-nogotaev-oleg1917",
+      "to": "v278-nogotaeva-anna-alexeevna-kopylova1917",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v278-nogotaev-kopylova-marriage1917"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v278-boyanov-grigoriy-evdokimovich1857",
+      "to": "v278-boyanova-marfa-ilinichna1857",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v278-boyanov-mikhail-birth1857"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v278-boyanov-grigoriy-evdokimovich1857",
+      "to": "v278-boyanov-mikhail-grigorievich1857",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v278-boyanov-mikhail-birth1857"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v278-boyanova-marfa-ilinichna1857",
+      "to": "v278-boyanov-mikhail-grigorievich1857",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v278-boyanov-mikhail-birth1857"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v278-kopylov-tatyana-father1916",
+      "to": "v278-kopylov-tatyana-child1916",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v278-kopylov-tatyana-death1916"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
+    },
+    {
+      "from": "v278-kopylov-iliya-father1916",
+      "to": "v278-kopylov-iliya-child1916",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive",
+      "evidence": [
+        "v278-kopylov-iliya-death1916"
+      ],
+      "label": "По первичной метрической записи.",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -106740,6 +107327,125 @@
       "title": "ГАИО 50/9/1879, ск.514, жен.№3 — смерть Акилины Ивановой Беляевой",
       "url": "https://ya.ru/archive/catalog/8a759c07-59db-4445-9ec0-fcdf55522434/514",
       "note": "20.01.1883 ст.ст. =01.02 н.ст., погребена22.01=03.02, 25 лет. Жена карлуцкого крестьянина Василия Петрова Беляева Акилина Иванова, причина «от родов». Умерла через шесть дней после рождения Афанасия14.01."
+    },
+    {
+      "id": "v278-gulyaev-agrippina-timofeev-birth1897",
+      "kind": "archive",
+      "title": "ГАИО 50/9/519, ск.187, жен.№25 — рождение Агриппина Гуляевых",
+      "url": "https://ya.ru/archive/catalog/31869913-c0e7-41c3-b8b2-0e7408912433/187",
+      "note": "Манзурка, 06.06.1897 ст.ст. =18.06.1897 н.ст., крещ. 07.06 ст.ст. Родители Тимофей Миронов Гуляев и Ольга Терентьева. "
+    },
+    {
+      "id": "v278-gulyaev-agrippina-timofeev-birth1897-second-copy",
+      "kind": "archive",
+      "title": "ГАИО 50/9/230, ск.111 — второй экземпляр рождения Агриппина",
+      "url": "https://ya.ru/archive/catalog/7152b742-9db3-42e6-859c-05b2dc64b1c9/111",
+      "note": "Тот же акт рождения 06.06.1897 ст.ст., родители и дата подтверждены; не отдельное событие."
+    },
+    {
+      "id": "v278-gulyaev-evfimiya-timofeev-birth1898",
+      "kind": "archive",
+      "title": "ГАИО 50/9/724, ск.268, жен.№51 — рождение Евфимия Гуляевых",
+      "url": "https://ya.ru/archive/catalog/8dbb4861-6540-440d-a44d-807e4c55c85e/268",
+      "note": "Манзурка, 13.09.1898 ст.ст. =25.09.1898 н.ст., крещ. 15.09 ст.ст. Родители Тимофей Миронов Гуляев и Ольга Терентьева. Восприемница Мелания Миронова [Аладугина], вероятно сестра отца; тождество не устанавливается."
+    },
+    {
+      "id": "v278-gulyaev-iulitta-timofeev-birth1900",
+      "kind": "archive",
+      "title": "ГАИО 50/9/348, ск.145, жен.№49 — рождение Иулитта Гуляевых",
+      "url": "https://ya.ru/archive/catalog/a5536638-a71d-4ddd-bafc-0eb69937f54b/145",
+      "note": "Манзурка, 30.08.1900 ст.ст. =12.09.1900 н.ст., крещ. 01.09 ст.ст. Родители Тимофей Миронов Гуляев и Ольга Терентьева. Имя рукописи Иулитта, OCR Гулитта неверен."
+    },
+    {
+      "id": "v278-gulyaev-natalia-timofeev-birth1901",
+      "kind": "archive",
+      "title": "ГАИО 50/9/520, ск.237, жен.№53 — рождение Наталия Гуляевых",
+      "url": "https://ya.ru/archive/catalog/616b38b1-f229-4a5a-82f8-594fd5e5af4b/237",
+      "note": "Манзурка, 18.08.1901 ст.ст. =31.08.1901 н.ст., крещ. 19.08 ст.ст. Родители Тимофей Миронов Гуляев и Ольга Терентьева. "
+    },
+    {
+      "id": "v278-gulyaev-anna-timofeev-birth1903",
+      "kind": "archive",
+      "title": "ГАИО 50/9/741, ск.152, жен.№77 — рождение Анна Гуляевых",
+      "url": "https://ya.ru/archive/catalog/383ea7b0-f66e-4d10-978a-1e7babefb818/152",
+      "note": "Манзурка, 05.12.1903 ст.ст. =18.12.1903 н.ст., крещ. 07.12 ст.ст. Родители Тимофей Миронов Гуляев и Ольга Терентьева. Восприемница Елизавета Миронова Суханова, возможное совпадение с Елизаветой1881; тождество не доказано."
+    },
+    {
+      "id": "v278-gulyaev-mikhail-timofeev-birth1906",
+      "kind": "archive",
+      "title": "ГАИО 50/9/755, ск.128, муж.№57 — рождение Михаил Гуляевых",
+      "url": "https://ya.ru/archive/catalog/b65cb56c-a840-4e5e-896b-473f7a320c44/128",
+      "note": "Манзурка, 28.10.1906 ст.ст. =10.11.1906 н.ст., крещ. 30.10 ст.ст. Родители Тимофей Миронов Гуляев и Ольга Терентьева. Помета 25/XII41 без расшифрованного назначения, не трактовать как смерть."
+    },
+    {
+      "id": "v278-gulyaev-mikhail-timofeev-birth1906-second-copy",
+      "kind": "archive",
+      "title": "ГАИО 50/9/382, ск.35 — второй экземпляр рождения Михаил",
+      "url": "https://ya.ru/archive/catalog/b6bd633b-cdbd-4ca6-83ef-24cdaebd0d53/35",
+      "note": "Тот же акт рождения 28.10.1906 ст.ст., родители и дата подтверждены; не отдельное событие."
+    },
+    {
+      "id": "v278-gulyaev-kseniya-timofeev-birth1908",
+      "kind": "archive",
+      "title": "ГАИО 50/9/768, ск.5, жен.№5 — рождение Ксения Гуляевых",
+      "url": "https://ya.ru/archive/catalog/89a37758-425c-43f8-9b01-b6a3d3bf5937/5",
+      "note": "Манзурка, 22.01.1908 ст.ст. =04.02.1908 н.ст., крещ. 23.01 ст.ст. Родители Тимофей Миронов Гуляев и Ольга Терентьева. "
+    },
+    {
+      "id": "v278-gulyaev-prokopiy-timofeev-birth1910",
+      "kind": "archive",
+      "title": "ГАИО 50/9/492, ск.13, муж.№17 — рождение Прокопий Гуляевых",
+      "url": "https://ya.ru/archive/catalog/d23a804b-5ead-47b8-b987-d67eb75041b4/13",
+      "note": "Манзурка, 24.02.1910 ст.ст. =09.03.1910 н.ст., крещ. 27.02 ст.ст. Родители Тимофей Миронов Гуляев и Ольга Терентьева. "
+    },
+    {
+      "id": "v278-gulyaev-prokopiy-timofeev-birth1910-second-copy",
+      "kind": "archive",
+      "title": "ГАИО 50/9/782, ск.13 — второй экземпляр рождения Прокопий",
+      "url": "https://ya.ru/archive/catalog/b772d4e8-ed12-401d-98df-153fbabe493f/13",
+      "note": "Тот же акт рождения 24.02.1910 ст.ст., родители и дата подтверждены; не отдельное событие."
+    },
+    {
+      "id": "v278-gulyaev-ioann-timofeev-birth1915",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1754, ск.173, муж.№83 — рождение Иоанн Гуляевых",
+      "url": "https://ya.ru/archive/catalog/470bdedc-9a9b-4f16-8678-c5d57e2f8eaf/173",
+      "note": "Манзурка, 15.10.1915 ст.ст. =28.10.1915 н.ст., крещ. 18.10 ст.ст. Родители Тимофей Миронов Гуляев и Ольга Терентьева. "
+    },
+    {
+      "id": "v278-gulyaev-timofey-death1916-candidate",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1755, ск.84, муж.№46 — возможная смерть Тимофея Гуляева",
+      "url": "https://ya.ru/archive/catalog/9159642b-39ce-416f-b5aa-5fddfa2a8cd4/84",
+      "note": "Манзурка, 04.10.1916 ст.ст. =17.10 н.ст., погребён07.10, крестьянин Тимофей Миронов Гуляев45 лет, от тифа. Возраст по точному рождению1875 был бы41 год7м; жена не указана. Тождество не устанавливается."
+    },
+    {
+      "id": "v278-nogotaev-kopylova-marriage1917",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1300, ск.17, №5 — брак Олега Ноготаева и Анны Копыловой",
+      "url": "https://ya.ru/archive/catalog/5c8cc3a0-4d12-49cc-861c-b087818b4468/17",
+      "note": "16.07.1917 ст.ст. =29.07 н.ст. Олег Ноготаев38, Кайзаранский улус Хоготовской волости, отчество не указано, Анна Алексеева Копылова21 из Копыловского селения Манзурской волости; оба первый брак. Поручители Вениамин Мохов, Прокопий Марков, Андрей Михайлов Афанасьев, Адриан Михайлов Зуев. Родство не установлено."
+    },
+    {
+      "id": "v278-boyanov-mikhail-birth1857",
+      "kind": "archive",
+      "title": "ГАИО 50/3/790, ск.33, №69 — рождение Михаила Боянова",
+      "url": "https://ya.ru/archive/catalog/32a0caee-dc38-4608-a10e-a27c5965d28f/33",
+      "note": "08.11.1857 ст.ст. =20.11, крещён11.11=23.11, Куда. Родители крестьянин Григорий Евдокимов Боянов и законная жена Марфа Ильина. Восприемники Иван Ильин Благин (Поздняковское) и жена Фирса Скорнякова Марфа Ильина. Месяц подтверждён заголовком ск31."
+    },
+    {
+      "id": "v278-kopylov-tatyana-death1916",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1285, ск.26 — жен.№1, Татьяна",
+      "url": "https://ya.ru/archive/catalog/54024b15-2989-437e-8221-8625df30e7d4/26",
+      "note": "14.01.1916 ст.ст. =27.01 н.ст., погребена16.01=29.01; девица Татьяна20, дочь крестьянина Копыловского села Алексея Остапьева Копылова, от оспы. Мать не названа."
+    },
+    {
+      "id": "v278-kopylov-iliya-death1916",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1285, ск.27 — муж.№1, Илия",
+      "url": "https://ya.ru/archive/catalog/54024b15-2989-437e-8221-8625df30e7d4/27",
+      "note": "14.02.1916 ст.ст. =27.02 н.ст., погребён16.02=29.02, сын крестьянина Манзурской волости Копыловского участка Афанасия Аксенова Копылова. Возраст 4½ (единица неясна), мать не названа."
     }
   ]
 }
