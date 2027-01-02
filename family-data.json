@@ -16526,7 +16526,8 @@
       "confidence": "high",
       "evidence": [
         "dranishnikovo-original-1867-471",
-        "dranish-ivan-eremeevich-1917-index"
+        "dranish-ivan-eremeevich-1917-index",
+        "v309-udortsev-ivan-eremeevich-census1917"
       ],
       "facts": [
         {
@@ -16541,6 +16542,13 @@
           "value": "В указателе назван Иван Еремеевич Удорцев из Дранишниковой. По документу 1867 имя отца Еремей, возраст 9 лет (ожидается 59 в 1917). Возраст в указателе отсутствует, тождество не подтверждено.",
           "evidence": [
             "dranish-ivan-eremeevich-1917-index"
+          ]
+        },
+        {
+          "label": "Независимый официальный указатель 1917",
+          "value": "ГААК подтверждает Ивана Еремеевича Удорцева из Дранишниковой. Возраст в указателе не назван, тождество с ребёнком 1867 не установлено. Связь с Яковом или Андреем Еремеевичами не доказана.",
+          "evidence": [
+            "v309-udortsev-ivan-eremeevich-census1917"
           ]
         }
       ],
@@ -22212,10 +22220,28 @@
       "bio": "Дочь Степана и Агриппины, 16 лет. Документальная семья Карлука; связь с Петром из семейного дерева проверяется. В 1915 у Макария, сына Матрёны Стефановой Борисовой, восприемники Василий и Агафья Стефановы Беляевы из Карлука. Это поддерживает гипотезу тождества двух Матрён, но не доказывает родство.",
       "evidence": [
         "karluk-belyaev-household-820-1903",
-        "karluk-vlas-makariy-1915"
+        "karluk-vlas-makariy-1915",
+        "karluk-vlas-marriage-1905",
+        "karluk-vlas-maria-1906",
+        "karluk-vlas-irina-1908",
+        "karluk-vlas-zoya-1910"
       ],
       "archiveCandidateGroup": "karluk_belyaev",
-      "displayAsMainFamily": true
+      "displayAsMainFamily": true,
+      "facts": [
+        {
+          "label": "Сильная версия тождества",
+          "value": "Сильное тождество по совокупности: Карлук, 16 лет в 1903 (двор820), 19 лет в первом браке 1905, четыре совпадающих Степановы Беляевы среди восприемников детей 1906, 1910 и 1915. Прямой родительский акт отсутствует; карточки до его обнаружения отдельны.",
+          "evidence": [
+            "karluk-belyaev-household-820-1903",
+            "karluk-vlas-marriage-1905",
+            "karluk-vlas-maria-1906",
+            "karluk-vlas-irina-1908",
+            "karluk-vlas-zoya-1910",
+            "karluk-vlas-makariy-1915"
+          ]
+        }
+      ]
     },
     {
       "id": "karluk-agafiya-stepanova-d820",
@@ -22926,19 +22952,32 @@
       "role": "Карлук · двор818, 1903",
       "status": "documented",
       "birth": "ок. 1885",
-      "bio": "Сын Георгия и Параскевы, 18 лет; иной человек с отчеством Георгиевич.",
+      "bio": "Сын Георгия и Параскевы, 18 лет; иной человек с отчеством Георгиевич. Установлена по совокупности первичных записей семья: супруг Екатерины Ивановны Борисовой (брак 1912), отец Николая. Возраст, селение и повторное участие членов двора818 в браке и крещении согласуются.",
       "evidence": [
         "karluk-geo-household818-1903",
-        "v265-belyaev-nikolay-birth1912"
+        "v265-belyaev-nikolay-birth1912",
+        "v309-belyaev-ivan-georgiev-borisova-marriage1912",
+        "karluk-afanasia-dyatkin-marriage-1903",
+        "v268-belyaeva-alexandra-death1914"
       ],
       "archiveCandidateGroup": "karluk_belyaev",
       "displayAsMainFamily": true,
       "facts": [
         {
-          "label": "Кандидат в акте 1912",
-          "value": "Имена отца Ивана Георгиева и восприемников Михаила Георгиева и Иулиании Георгиевой в Карлуке согласуются с двором818 1903; прямое родство не установлено.",
+          "label": "Сопоставление трёх документов",
+          "value": "Двор818: Иван Георгиев18 в 1903. В первом браке 25.01.1912 Иван Георгиев26, Карлук, поручители Тимофей Иннокентиев Дядькин (муж документированной сестры Афанасии) и Михаил Беляев. При рождении Николая восприемники Михаил Георгиев и Иулиания Георгиева Беляевы (соответствуют брату и сестре из двора818). Имена, место, возраст и семейное окружение согласуются; личность установлена совокупностью источников.",
           "evidence": [
+            "karluk-geo-household818-1903",
+            "v309-belyaev-ivan-georgiev-borisova-marriage1912",
+            "karluk-afanasia-dyatkin-marriage-1903",
             "v265-belyaev-nikolay-birth1912"
+          ]
+        },
+        {
+          "label": "Возможное совпадение отца в 1914",
+          "value": "В записи смерти Александры указаны одноимённый отец и Карлук, но мать не указана; тождество пока не установлено.",
+          "evidence": [
+            "v268-belyaeva-alexandra-death1914"
           ]
         }
       ]
@@ -23539,7 +23578,8 @@
         "koz-fedora-1782",
         "koz-varvara-1789",
         "kozongov-grigory-birth-1800",
-        "koz-revision-1748-transcript"
+        "koz-revision-1748-transcript",
+        "v309-kozongova-nastasia-birth1780"
       ],
       "facts": [
         {
@@ -23555,6 +23595,13 @@
           "evidence": [
             "koz-revision-1748-transcript",
             "koz-revision-1762"
+          ]
+        },
+        {
+          "label": "Возможная дочь Настасия (1780)",
+          "value": "11 марта 1780 ст.ст. в Кудинском приходе записано рождение Настасии, дочери Леонтия Козонкова. Отчество отца и имя матери не названы; личность отца не подтверждена.",
+          "evidence": [
+            "v309-kozongova-nastasia-birth1780"
           ]
         }
       ],
@@ -26378,9 +26425,25 @@
         "khomutovo-latyshev-agrippina-birth-1903-other",
         "khomutovo-latyshev-house486-1903",
         "khomutovo-latyshev-house486-alexandra-birth-1901",
-        "khomutovo-latyshev-house486-anna-birth-1908"
+        "khomutovo-latyshev-house486-anna-birth-1908",
+        "v309-latysheva-anna-dushkina-birth1916",
+        "v309-latysheva-anna-dushkina-death1917"
       ],
-      "birth": "ок. 1876"
+      "birth": "ок. 1876",
+      "aliases": [
+        "Иван Александрович Душкин",
+        "Иоанн Александрович Латышев (он же Душкин)"
+      ],
+      "facts": [
+        {
+          "label": "Документальная двойная фамилия",
+          "value": "В 1916 и 1917 в двух метриках отец Анны прямо назван Иваном Александровым Латышевым (он же Душкин), жена Иустиния Матвеева. Отдельная семья двора486; не переносить фамилию на Ивана из двора497.",
+          "evidence": [
+            "v309-latysheva-anna-dushkina-birth1916",
+            "v309-latysheva-anna-dushkina-death1917"
+          ]
+        }
+      ]
     },
     {
       "id": "khomutovo-latysheva-iustina-matveevna-1903",
@@ -26395,9 +26458,21 @@
         "khomutovo-latyshev-agrippina-birth-1903-other",
         "khomutovo-latyshev-house486-1903",
         "khomutovo-latyshev-house486-alexandra-birth-1901",
-        "khomutovo-latyshev-house486-anna-birth-1908"
+        "khomutovo-latyshev-house486-anna-birth-1908",
+        "v309-latysheva-anna-dushkina-birth1916",
+        "v309-latysheva-anna-dushkina-death1917"
       ],
-      "birth": "ок. 1877"
+      "birth": "ок. 1877",
+      "facts": [
+        {
+          "label": "Подтверждена дочь Анна 1916–1917",
+          "value": "Иустиния Матвеева прямо указана в метрической записи рождения Анны 1916. Это отдельная дочь от Анны 1908; судьба старшей неизвестна.",
+          "evidence": [
+            "v309-latysheva-anna-dushkina-birth1916",
+            "v309-latysheva-anna-dushkina-death1917"
+          ]
+        }
+      ]
     },
     {
       "id": "khomutovo-latysheva-iustina-vasilievna-486",
@@ -29674,7 +29749,8 @@
         "v215-zuev-mikhail-birth1832",
         "v215-zuev-gavriil-birth1838",
         "v215-zuev-lukiya-marriage1843",
-        "v215-zuev-konstantin-death1857"
+        "v215-zuev-konstantin-death1857",
+        "zuev-vasily-kiriakov-marriage-1867"
       ],
       "birth": "ок. 1821",
       "facts": [
@@ -29730,6 +29806,18 @@
             "v215-zuev-gavriil-birth1838",
             "v215-zuev-lukiya-marriage1843",
             "v215-zuev-konstantin-death1857"
+          ]
+        },
+        {
+          "label": "Сильная версия отцовства",
+          "value": "Сильная версия отцовства Константина Софронова: на свадьбе Кирика 1842 поручители Гаврила и Илья Софроновы, повторно восприемники детей 1844 и 1855; Михаил и Гавриил Константиновы поручители на свадьбе сына Кирика Василия 1867. Прямого родительского акта Кирика нет.",
+          "evidence": [
+            "zuev-kirik-anastasiya-marriage1842",
+            "zuev-vasily-birth1844",
+            "v205-manzurka-1855-ioann",
+            "zuev-vasily-kiriakov-marriage-1867",
+            "v215-zuev-mikhail-birth1832",
+            "v215-zuev-gavriil-birth1838"
           ]
         }
       ],
@@ -30892,7 +30980,10 @@
         "kornilov-luka-death1842-candidate-date",
         "v170-kornilov-luka-1841-death-copy",
         "v171-kornilova-anisia-m1832",
-        "v171-kornilov-avtonom-b1832"
+        "v171-kornilov-avtonom-b1832",
+        "v179-kornilov-yakov1812-mother",
+        "v179-kornilov-luka-birth1793",
+        "v183-kornilova-pelageya-1828"
       ],
       "facts": [
         {
@@ -30900,6 +30991,17 @@
           "label": "Смерть",
           "evidence": [
             "kornilov-luka-death1842-candidate-date",
+            "v170-kornilov-luka-1841-death-copy"
+          ]
+        },
+        {
+          "label": "Сильное архивное сопоставление",
+          "value": "Сильная версия братства: общая мать Гаврилы и Луки прямо названа в 1812; в 1828 дочь Гаврилы Пелагея крестит сына Луки, в 1834 дочь Гаврилы Марфа — сына Луки Филиппа. Возраст Луки в смерти 1841 отличается от рождения 1793; личность ещё не доказана.",
+          "evidence": [
+            "v179-kornilov-yakov1812-mother",
+            "v179-kornilov-luka-birth1793",
+            "v183-kornilova-pelageya-1828",
+            "kornilov-filipp-birth1834",
             "v170-kornilov-luka-1841-death-copy"
           ]
         }
@@ -39293,9 +39395,23 @@
         "karluk-vlas-zoya-1910",
         "karluk-vasily-anna-1913",
         "karluk-vlas-makariy-1915",
-        "karluk-vlas-fedor-1920"
+        "karluk-vlas-fedor-1920",
+        "karluk-belyaev-household-820-1903"
       ],
-      "facts": [],
+      "facts": [
+        {
+          "label": "Сильная версия тождества",
+          "value": "Сильное тождество по совокупности: Карлук, 16 лет в 1903 (двор820), 19 лет в первом браке 1905, четыре совпадающих Степановы Беляевы среди восприемников детей 1906, 1910 и 1915. Прямой родительский акт отсутствует; карточки до его обнаружения отдельны.",
+          "evidence": [
+            "karluk-belyaev-household-820-1903",
+            "karluk-vlas-marriage-1905",
+            "karluk-vlas-maria-1906",
+            "karluk-vlas-irina-1908",
+            "karluk-vlas-zoya-1910",
+            "karluk-vlas-makariy-1915"
+          ]
+        }
+      ],
       "archiveCandidateGroup": "karluk_vlas_borisov",
       "researchGroup": "karluk_vlas_borisov"
     },
@@ -39886,12 +40002,28 @@
         "v183-kornilova-agrippina-death1817",
         "v183-kornilova-pelageya-1828",
         "v183-kornilova-elena-birth1829",
-        "v183-kornilova-elena-april-header"
+        "v183-kornilova-elena-april-header",
+        "v179-kornilov-luka-birth1793",
+        "kornilov-filipp-birth1834",
+        "v170-kornilov-luka-1841-death-copy"
       ],
       "aliases": [
         "Гаврила Корнилов",
         "Гавриил Корнилов",
         "Гаврила Никитин"
+      ],
+      "facts": [
+        {
+          "label": "Сильное архивное сопоставление",
+          "value": "Сильная версия братства: общая мать Гаврилы и Луки прямо названа в 1812; в 1828 дочь Гаврилы Пелагея крестит сына Луки, в 1834 дочь Гаврилы Марфа — сына Луки Филиппа. Возраст Луки в смерти 1841 отличается от рождения 1793; личность ещё не доказана.",
+          "evidence": [
+            "v179-kornilov-yakov1812-mother",
+            "v179-kornilov-luka-birth1793",
+            "v183-kornilova-pelageya-1828",
+            "kornilov-filipp-birth1834",
+            "v170-kornilov-luka-1841-death-copy"
+          ]
+        }
       ]
     },
     {
@@ -45648,7 +45780,11 @@
         "v215-zuev-lukiya-marriage1843",
         "v215-zuev-konstantin-death1857",
         "v215-zuev-lukiya-birth1821",
-        "v221-zuev-pavel-ksenia-marriage1850"
+        "v221-zuev-pavel-ksenia-marriage1850",
+        "zuev-kirik-anastasiya-marriage1842",
+        "zuev-vasily-birth1844",
+        "v205-manzurka-1855-ioann",
+        "zuev-vasily-kiriakov-marriage-1867"
       ],
       "researchGroup": "historical_manzura_zuev_konstantin_family",
       "death": "1857",
@@ -45659,6 +45795,18 @@
           "value": "В браке 18.01.1850 ст.ст. поручитель Константин Софронов Зуев вместе с Софроном Федоровым Зуевым, крестьяне Манзурской волости. Совпадение имени и места делает тождество возможным; акт не называет их родство и возраст.",
           "evidence": [
             "v221-zuev-pavel-ksenia-marriage1850"
+          ]
+        },
+        {
+          "label": "Сильная версия отцовства",
+          "value": "Сильная версия отцовства Константина Софронова: на свадьбе Кирика 1842 поручители Гаврила и Илья Софроновы, повторно восприемники детей 1844 и 1855; Михаил и Гавриил Константиновы поручители на свадьбе сына Кирика Василия 1867. Прямого родительского акта Кирика нет.",
+          "evidence": [
+            "zuev-kirik-anastasiya-marriage1842",
+            "zuev-vasily-birth1844",
+            "v205-manzurka-1855-ioann",
+            "zuev-vasily-kiriakov-marriage-1867",
+            "v215-zuev-mikhail-birth1832",
+            "v215-zuev-gavriil-birth1838"
           ]
         }
       ]
@@ -54323,53 +54471,34 @@
       "birth": "28.10.1912"
     },
     {
-      "id": "v265-belyaev-nikolay-father1912",
-      "name": "Иван Георгиевич Беляев",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
+      "id": "v265-belyaev-nikolay-mother1912",
+      "name": "Екатерина Ивановна Беляева (Борисова)",
+      "role": "Карлук · архивная семья",
+      "branch": "paternal",
       "status": "documented",
       "confidence": "high",
-      "researchGroup": "historical_karluk_belyaev_nikolay1912",
-      "bio": "Отец ребёнка в метрическом акте 1912. Тождество с другими одноимёнными лицами не установлено.",
+      "bio": "Екатерина Иванова Борисова, 26 лет, первым браком 25.01.1912 ст.ст. вышла за Ивана Георгиева Беляева, мать Николая по метрике 1912.",
       "evidence": [
         "v265-belyaev-nikolay-birth1912",
-        "v268-belyaeva-alexandra-death1914"
+        "v309-belyaev-ivan-georgiev-borisova-marriage1912",
+        "karluk-geo-household818-1903"
       ],
-      "facts": [
-        {
-          "label": "Возможное совпадение отца в 1914",
-          "value": "В записи смерти 1914 указан одноимённый отец, Карлук; мать не указана и тождество не установлено.",
-          "evidence": [
-            "v268-belyaeva-alexandra-death1914"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "v265-belyaev-nikolay-mother1912",
-      "name": "Екатерина Ивановна Беляева",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
-      "status": "documented",
-      "confidence": "high",
-      "researchGroup": "historical_karluk_belyaev_nikolay1912",
-      "bio": "Законная жена, мать ребёнка по записи 1912. Девичья фамилия неизвестна.",
-      "evidence": [
-        "v265-belyaev-nikolay-birth1912"
-      ]
+      "birth": "ок. 1886",
+      "archiveCandidateGroup": "karluk_belyaev"
     },
     {
       "id": "v265-belyaev-nikolay-child1912",
       "name": "Николай Иванович Беляев",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
+      "role": "Карлук · архивная семья",
+      "branch": "paternal",
       "status": "documented",
       "confidence": "high",
-      "researchGroup": "historical_karluk_belyaev_nikolay1912",
-      "bio": "01.12.1912 ст.ст. =14.12 н.ст., крещ.06.12=19.12. Иван Георгиев Беляев и жена Екатерина Иванова. Восприемники Михаил Георгиев Беляев, девица Иулиания Георгиева Беляева; возможное совпадение с двором818 1903, не прямое родство.",
+      "bio": "01.12.1912 ст.ст. =14.12 н.ст., крещ.06.12=19.12. Иван Георгиев Беляев и жена Екатерина Иванова. Восприемники Михаил Георгиев Беляев, девица Иулиания Георгиева Беляева; согласуются с составом семьи двора818 1903; независимая запись брака 1912 подтверждает идентификацию отца.",
       "evidence": [
         "v265-belyaev-nikolay-birth1912",
-        "v266-belyaev-nikolay-death1913"
+        "v266-belyaev-nikolay-death1913",
+        "v309-belyaev-ivan-georgiev-borisova-marriage1912",
+        "karluk-geo-household818-1903"
       ],
       "birth": "14.12.1912",
       "death": "26.04.1913",
@@ -54382,7 +54511,8 @@
             "v265-belyaev-nikolay-birth1912"
           ]
         }
-      ]
+      ],
+      "archiveCandidateGroup": "karluk_belyaev"
     },
     {
       "id": "v265-belyaev-anisia-father1912",
@@ -68928,6 +69058,52 @@
       "death": "21.12.1800",
       "dateNote": "29 января и 9 декабря 1800 по старому стилю.",
       "researchGroup": "historical_kozongov_1762_1800"
+    },
+    {
+      "id": "v309-khomutovo-latysheva-anna-486-1916",
+      "name": "Анна Ивановна Латышева (Душкина)",
+      "role": "Архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Хомутово, дочь Ивана Александрова Латышева (он же Душкин) и Иустинии Матвеевой, родилась 03.11.1916 ст.ст., умерла 27.02.1917 ст.ст. Отдельно от Анны 1908.",
+      "evidence": [
+        "v309-latysheva-anna-dushkina-birth1916",
+        "v309-latysheva-anna-dushkina-death1917"
+      ],
+      "birth": "16.11.1916",
+      "death": "12.03.1917",
+      "researchGroup": "historical_Хомутово"
+    },
+    {
+      "id": "v309-khomutovo-latysheva-ekaterina-nikolaevna1856",
+      "name": "Екатерина Николаевна Латышева",
+      "role": "Архивная запись",
+      "branch": "maternal",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Хомутово, рождена 20.11.1856 ст.ст., крещена 23.11, дочь Николая Павлова и законной жены Анны Александровой Латышевых. Не отождествлена с Екатериной42 из двора498 в 1903.",
+      "evidence": [
+        "latysheva-ekaterina-birth-1856"
+      ],
+      "birth": "02.12.1856",
+      "dateNote": "20 ноября ст.ст. = 2 декабря н.ст."
+    },
+    {
+      "id": "v309-udortsev-yakov-eremeevich-troitskoe1917",
+      "name": "Яков Еремеевич Удорцев",
+      "role": "Архивная запись",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Переписной указатель 1917: Троицкое, Боровлянская волость, Алтайская губерния, старожил. Возраст и родственные связи не установлены.",
+      "evidence": [
+        "v309-udortsev-yakov-eremeevich-census1917"
+      ],
+      "researchGroup": "historical_udortsev_troitskoe1917",
+      "aliases": [
+        "Яков Еремеевич Ударцев (вариант поиска)"
+      ]
     }
   ],
   "relationships": [
@@ -88166,9 +88342,9 @@
       "to": "karluk-matrona-stepanova-borisova-1886",
       "type": "possible_identity",
       "status": "hypothesis",
-      "confidence": "medium",
+      "confidence": "high",
       "visualDash": true,
-      "label": "В 1903 Матрёне 16 лет в дворе820, в 1905 невесте 19, Карлук; восприемники Пётр, Василий, Агафья и Александра Степановы Беляевы. Вероятно, но не прямое доказательство тождества.",
+      "label": "Сильное тождество по совокупности: Карлук, 16 лет в 1903 (двор820), 19 лет в первом браке 1905, четыре совпадающих Степановы Беляевы среди восприемников детей 1906, 1910 и 1915. Прямой родительский акт отсутствует; карточки до его обнаружения отдельны.",
       "evidence": [
         "karluk-belyaev-household-820-1903",
         "karluk-vlas-marriage-1905",
@@ -99277,27 +99453,33 @@
       "visualDash": false
     },
     {
-      "from": "v265-belyaev-nikolay-father1912",
+      "from": "karluk-geo-ioann",
       "to": "v265-belyaev-nikolay-mother1912",
       "type": "spouse",
       "status": "confirmed",
       "confidence": "high",
       "origin": "archive",
       "evidence": [
-        "v265-belyaev-nikolay-birth1912"
+        "v265-belyaev-nikolay-birth1912",
+        "v309-belyaev-ivan-georgiev-borisova-marriage1912",
+        "karluk-geo-household818-1903",
+        "karluk-afanasia-dyatkin-marriage-1903"
       ],
       "label": "По первичной метрической записи.",
       "visualDash": false
     },
     {
-      "from": "v265-belyaev-nikolay-father1912",
+      "from": "karluk-geo-ioann",
       "to": "v265-belyaev-nikolay-child1912",
       "type": "parent",
       "status": "confirmed",
       "confidence": "high",
       "origin": "archive",
       "evidence": [
-        "v265-belyaev-nikolay-birth1912"
+        "v265-belyaev-nikolay-birth1912",
+        "v309-belyaev-ivan-georgiev-borisova-marriage1912",
+        "karluk-geo-household818-1903",
+        "karluk-afanasia-dyatkin-marriage-1903"
       ],
       "label": "По первичной метрической записи.",
       "visualDash": false
@@ -111870,6 +112052,96 @@
       ],
       "label": "Отец в записях рождения и смерти младенца.",
       "visualDash": false
+    },
+    {
+      "from": "khomutovo-latyshev-ioann-iustina-1903",
+      "to": "v309-khomutovo-latysheva-anna-486-1916",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v309-latysheva-anna-dushkina-birth1916",
+        "v309-latysheva-anna-dushkina-death1917"
+      ],
+      "label": "Отец в метрических записях.",
+      "visualDash": false
+    },
+    {
+      "from": "khomutovo-latysheva-iustina-matveevna-1903",
+      "to": "v309-khomutovo-latysheva-anna-486-1916",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v309-latysheva-anna-dushkina-birth1916"
+      ],
+      "label": "Мать в метрической записи рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "latyshev-nikolai-pavlov-1836",
+      "to": "v309-khomutovo-latysheva-ekaterina-nikolaevna1856",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "latysheva-ekaterina-birth-1856"
+      ],
+      "label": "Родитель в метрической записи рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "latysheva-anna-alexandrovna-makarova",
+      "to": "v309-khomutovo-latysheva-ekaterina-nikolaevna1856",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "latysheva-ekaterina-birth-1856"
+      ],
+      "label": "Родитель в метрической записи рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "kornilov-luka-nikitich-argunskaya",
+      "to": "v179-kornilov-gavrila-early",
+      "type": "sibling",
+      "status": "hypothesis",
+      "confidence": "high",
+      "origin": "archive_candidate",
+      "evidence": [
+        "v179-kornilov-yakov1812-mother",
+        "v179-kornilov-luka-birth1793",
+        "v183-kornilova-pelageya-1828",
+        "kornilov-filipp-birth1834",
+        "v170-kornilov-luka-1841-death-copy"
+      ],
+      "label": "Сильная версия братства: общая мать Гаврилы и Луки прямо названа в 1812; в 1828 дочь Гаврилы Пелагея крестит сына Луки, в 1834 дочь Гаврилы Марфа — сына Луки Филиппа. Возраст Луки в смерти 1841 отличается от рождения 1793; личность ещё не доказана.",
+      "visualDash": true,
+      "displayInArchive": true
+    },
+    {
+      "from": "v215-manzura-zuev-konstantin-sofronovich",
+      "to": "zuev-kirik-konstantinovich-manzura",
+      "type": "parent",
+      "status": "hypothesis",
+      "confidence": "high",
+      "origin": "archive_candidate",
+      "evidence": [
+        "zuev-kirik-anastasiya-marriage1842",
+        "zuev-vasily-birth1844",
+        "v205-manzurka-1855-ioann",
+        "zuev-vasily-kiriakov-marriage-1867",
+        "v215-zuev-mikhail-birth1832",
+        "v215-zuev-gavriil-birth1838"
+      ],
+      "label": "Сильная версия отцовства Константина Софронова: на свадьбе Кирика 1842 поручители Гаврила и Илья Софроновы, повторно восприемники детей 1844 и 1855; Михаил и Гавриил Константиновы поручители на свадьбе сына Кирика Василия 1867. Прямого родительского акта Кирика нет.",
+      "visualDash": true,
+      "displayInArchive": true
     }
   ],
   "evidence": [
@@ -117499,7 +117771,7 @@
       "kind": "archive",
       "title": "ГАИО 50/9/3 ск87 · брак Кирика Зуева и Анастасии Ильиной, 1842",
       "url": "https://ya.ru/archive/catalog/814fdab6-3ca0-4264-81d4-d2451d122053/87",
-      "note": "12.07.1842 ст. ст. (24.07 н. ст.), брак Кирика Константинова Зуева из Манзурской слободы, 21 год, и девицы Анастасии Ильиной, 20 лет, дочери крестьянина из поселенцов Ильи Матфеева Паблуцких. Фамилия прочитана предварительно как Паблуцких; возможен вариант Павлуцких. Визуально сверено, номер строки плохо читаем."
+      "note": "12.07.1842 ст. ст. (24.07 н. ст.), брак Кирика Константинова Зуева из Манзурской слободы, 21 год, и девицы Анастасии Ильиной, 20 лет, дочери крестьянина из поселенцов Ильи Матфеева Паблуцких. Фамилия прочитана предварительно как Паблуцких; возможен вариант Павлуцких. Визуально сверено, номер строки плохо читаем. Поручители Гаврила Софронов Зуев и Илья Софронов Зуев."
     },
     {
       "id": "pavlutskikh-surname1842-variant",
@@ -125183,7 +125455,7 @@
       "kind": "archive",
       "title": "ГАИО 50/9/1892, ск.191 — №100, Николай",
       "url": "https://ya.ru/archive/catalog/60df5ae1-e35f-46e4-9636-17350d960f12/191",
-      "note": "Карлук. 01.12.1912 ст.ст. =14.12 н.ст., крещ.06.12=19.12. Иван Георгиев Беляев и жена Екатерина Иванова. Восприемники Михаил Георгиев Беляев, девица Иулиания Георгиева Беляева; возможное совпадение с двором818 1903, не прямое родство."
+      "note": "Карлук. 01.12.1912 ст.ст. =14.12 н.ст., крещ.06.12=19.12. Иван Георгиев Беляев и жена Екатерина Иванова. Восприемники Михаил Георгиев Беляев, девица Иулиания Георгиева Беляева; Имена совпадают с составом двора818 1903; новый источник брака 1912 расширяет доказательство тождества отца."
     },
     {
       "id": "v265-belyaev-anisia-birth1912",
@@ -128278,6 +128550,48 @@
       "title": "ГАИО 50/2/26, ск.65 — Михаил Леонтьев Козонков, 1782",
       "url": "https://ya.ru/archive/catalog/8aff1573-3cba-4cbd-b0f4-dbd72027a8c5/65",
       "note": "Кудинский Троицкий приход (заголовок ск.63), 1782: Михаил Леонтьев Козонков. Возможное совпадение с Михаилом, отцом младенца Григория 1800; пока не отождествлён. Не является доказательством связи с семьёй Елизаветы 1849."
+    },
+    {
+      "id": "v309-latysheva-anna-dushkina-birth1916",
+      "kind": "archive",
+      "title": "ГАИО 50/12/3 ск.143 №151 — рождение Анны Латышевой (Душкиной)",
+      "url": "https://ya.ru/archive/catalog/e2d13962-bf38-432e-b04e-9e828db6219a/143",
+      "note": "Хомутово, родилась 03.11.1916 ст.ст. (16.11 н.ст.), крещена 06.12 ст.ст. (19.12 н.ст.). Отец Иван Александров Латышев (он же Душкин), законная супруга Иустиния Матвеева. Это семья двора486, не супруг Вассы из двора497."
+    },
+    {
+      "id": "v309-latysheva-anna-dushkina-death1917",
+      "kind": "archive",
+      "title": "ГАИО 50/12/4, ск.131 №20 — смерть Анны Латышевой (Душкиной)",
+      "url": "https://ya.ru/archive/catalog/5d13493f-1d06-47ec-a6cd-a0013823101c/131",
+      "note": "Хомутово, 27.02.1917 ст.ст. (12.03 н.ст.), погребение 28.02 ст.ст. (13.03 н.ст.). Анна, 3 месяца, отец Иван Александров Латышев (он же Душкин); возраст согласуется с рождением 1916."
+    },
+    {
+      "id": "v309-udortsev-yakov-eremeevich-census1917",
+      "kind": "archive",
+      "title": "ГААК · указатель сельскохозяйственной переписи 1917 — Яков Еремеевич Удорцев",
+      "url": "https://altarchives.ru/census1917/679088235",
+      "note": "Яков Еремеевич Удорцев, Троицкое, Боровлянская волость, Алтайская губерния, старожил. Указатель, не подворный лист; возраст и родственники не указаны."
+    },
+    {
+      "id": "v309-udortsev-ivan-eremeevich-census1917",
+      "kind": "archive",
+      "title": "ГААК · указатель сельскохозяйственной переписи 1917 — Иван Еремеевич Удорцев",
+      "url": "https://altarchives.ru/census1917/678967035",
+      "note": "Иван Еремеевич Удорцев, Дранишникова, Боровлянская волость, Алтайская губерния, старожил. Указатель, возраст и родственники не указаны; возможно совпадение с Иваном, 9 лет в 1867, не доказано."
+    },
+    {
+      "id": "v309-belyaev-ivan-georgiev-borisova-marriage1912",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1893, ск.241, №20 — брак Ивана Георгиева Беляева",
+      "url": "https://ya.ru/archive/catalog/42439c87-3a12-402f-ae58-d3de5fc6c110/241",
+      "note": "Карлук, 25.01.1912 ст.ст. (07.02 н.ст.). Иван Георгиев Беляев 26 лет, Екатерина Иванова Борисова 26 лет, оба первым браком. Поручители жениха Тимофей Иннокентиев Дядькин и Михаил Беляев. Двор818 в 1903: Иван18, Михаил и Иулиания; Тимофей документирован как муж сестры Ивана Афанасии. При рождении Николая 1912 восприемники Михаил Георгиев и Иулиания Георгиева. Совокупность согласующихся независимых записей, возраста и местности обосновывает идентификацию."
+    },
+    {
+      "id": "v309-kozongova-nastasia-birth1780",
+      "kind": "archive",
+      "title": "ГАИО 50/3/14, ск.31 — рождение Настасии Козонковой",
+      "url": "https://ya.ru/archive/catalog/a967c19c-036c-4dde-a572-f7aed50379d8/31",
+      "note": "Кудинский приход, 11.03.1780 ст.ст., дочь крестьянина Леонтия Козонкова, мать не названа. Возможно тот же Леонтий, что в иных записях; отчество отца не указано, тождество не устанавливается."
     }
   ]
 }
