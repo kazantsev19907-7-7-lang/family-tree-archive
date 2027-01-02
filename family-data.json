@@ -3142,7 +3142,7 @@
       ],
       "branch": "paternal",
       "status": "hypothesis",
-      "bio": "Архивная личность из Лушниково прослежена в переписи 1897 (сын Спиридона Никитича), браке 1916 и переписи 1917 (жена Анастасия). Сильный кандидат в отцы Прокопия1918, его рождение ещё не найдено.",
+      "bio": "Архивная личность из Лушниково: сын Спиридона Никитича в 1897, первый брак 1899 с Агафией Ивановой Литвиновой, второй брак 1916 с Анастасией, перепись1917. Сильный кандидат в отцы Прокопия1918; рождения пока нет.",
       "evidence": [
         "vgd",
         "sem-spiridon",
@@ -3198,7 +3198,8 @@
         "lushnikovo-1867-akilina-verified-crop",
         "v121-litvinov-1897-288",
         "v121-litvinov-1917-364",
-        "gano-lush-nikolay-litvinov-marriage1924"
+        "gano-lush-nikolay-litvinov-marriage1924",
+        "v317-litvinov-semyon-first-marriage1899"
       ],
       "facts": [
         {
@@ -3411,6 +3412,13 @@
             "v121-litvinov-1917-364",
             "v121-litvinov-1917-362",
             "gano-lush-nikolay-litvinov-marriage1924"
+          ]
+        },
+        {
+          "label": "Первый брак найден",
+          "value": "23.05.1899 ст.ст. = 04.06.1899 н.ст., Агафия Иванова Литвинова24, жених19. Первые браки. Это историческая личность, отцовство Прокопия остаётся гипотезой.",
+          "evidence": [
+            "v317-litvinov-semyon-first-marriage1899"
           ]
         }
       ],
@@ -4727,7 +4735,8 @@
         "talmenka-1851-52-gaak",
         "lushnikovo-filip-birth-1849",
         "v121-litvinov-1897-288",
-        "v121-lushnikovo-heads1907-f29"
+        "v121-lushnikovo-heads1907-f29",
+        "v317-gaak-32-1-389-lushnikovo1850-f285"
       ],
       "facts": [
         {
@@ -4783,6 +4792,13 @@
           "evidence": [
             "v121-lushnikovo-heads1907-f29",
             "v121-litvinov-1897-288"
+          ]
+        },
+        {
+          "label": "Ревизия 1850",
+          "value": "Двор Ассона Михайлова: Никита Ассонов25, Марфа Степанова23, сын Филипп½; Спиридон родился позднее, известен из 1867. Совпадение родителей и сына подтверждает тождество исторической семьи.",
+          "evidence": [
+            "v317-gaak-32-1-389-lushnikovo1850-f285"
           ]
         }
       ],
@@ -11624,14 +11640,16 @@
     },
     {
       "id": "lush1867-158-32",
-      "name": "Иасон (Ясон) Литвинов",
+      "name": "Иасон (Ассон, Ясон) Михайлович Литвинов",
       "aliases": [
         "Иосиф Михайлов Литвинов",
         "Иасон Литвинов",
         "Ясон Литвинов",
         "Иосиф Михайлович Литвинов (прежнее чтение)",
         "Иасон Миронов Литвинов (вариант чтения отчества)",
-        "Иасон Михайлов Литвинов (вариант чтения отчества)"
+        "Иасон Михайлов Литвинов (вариант чтения отчества)",
+        "Ассон Михайлов Литвинов",
+        "Иасон (Ясон) Литвинов"
       ],
       "branch": "paternal",
       "researchGroup": "historical_lushnikovo_candidates",
@@ -11642,7 +11660,8 @@
       "evidence": [
         "lushnikovo-original-1867-158",
         "lushnikovo-original-1867-159",
-        "lushnikovo-filip-birth-1849"
+        "lushnikovo-filip-birth-1849",
+        "v317-gaak-32-1-389-lushnikovo1850-f285"
       ],
       "facts": [
         {
@@ -11675,6 +11694,13 @@
           "evidence": [
             "lushnikovo-original-1867-158",
             "lushnikovo-original-1867-159"
+          ]
+        },
+        {
+          "label": "Ревизия 1850",
+          "value": "Двор Ассона Михайлова: Никита Ассонов25, Марфа Степанова23, сын Филипп½; Спиридон родился позднее, известен из 1867. Совпадение родителей и сына подтверждает тождество исторической семьи.",
+          "evidence": [
+            "v317-gaak-32-1-389-lushnikovo1850-f285"
           ]
         }
       ],
@@ -11828,7 +11854,8 @@
       "confidence": "high",
       "evidence": [
         "lushnikovo-original-1867-158",
-        "lushnikovo-filip-birth-1849"
+        "lushnikovo-filip-birth-1849",
+        "v317-gaak-32-1-389-lushnikovo1850-f285"
       ],
       "facts": [
         {
@@ -11843,6 +11870,13 @@
           "value": "Филипп родился 7 ноября 1849 ст.ст. у Никиты Іасонова и Марфы Степановны из Лушниковой; запись независимо подтверждает отчество Никиты.",
           "evidence": [
             "lushnikovo-filip-birth-1849"
+          ]
+        },
+        {
+          "label": "Ревизия 1850",
+          "value": "Двор Ассона Михайлова: Никита Ассонов25, Марфа Степанова23, сын Филипп½; Спиридон родился позднее, известен из 1867. Совпадение родителей и сына подтверждает тождество исторической семьи.",
+          "evidence": [
+            "v317-gaak-32-1-389-lushnikovo1850-f285"
           ]
         }
       ],
@@ -11968,7 +12002,8 @@
       "confidence": "high",
       "evidence": [
         "lushnikovo-original-1867-159",
-        "lushnikovo-filip-birth-1849"
+        "lushnikovo-filip-birth-1849",
+        "v317-gaak-32-1-389-lushnikovo1850-f285"
       ],
       "facts": [
         {
@@ -11983,6 +12018,13 @@
           "value": "Филипп родился 7 ноября 1849 у Никиты Иасонова и Марфы Степановны из Лушниковой; запись подтверждает состав семьи Спиридона по росписи 1867.",
           "evidence": [
             "lushnikovo-filip-birth-1849"
+          ]
+        },
+        {
+          "label": "Ревизия 1850",
+          "value": "Двор Ассона Михайлова: Никита Ассонов25, Марфа Степанова23, сын Филипп½; Спиридон родился позднее, известен из 1867. Совпадение родителей и сына подтверждает тождество исторической семьи.",
+          "evidence": [
+            "v317-gaak-32-1-389-lushnikovo1850-f285"
           ]
         }
       ],
@@ -12028,7 +12070,8 @@
         "lushnikovo-filip-birth-1849",
         "v121-litvinov-filip-1897-289",
         "v122-litvinov-filip-1904-absent",
-        "v121-lushnikovo-heads1907-f29"
+        "v121-lushnikovo-heads1907-f29",
+        "v317-gaak-32-1-389-lushnikovo1850-f285"
       ],
       "facts": [
         {
@@ -12066,6 +12109,13 @@
           "evidence": [
             "v121-lushnikovo-heads1907-f29",
             "v121-litvinov-filip-1897-289"
+          ]
+        },
+        {
+          "label": "Ревизия 1850",
+          "value": "Двор Ассона Михайлова: Никита Ассонов25, Марфа Степанова23, сын Филипп½; Спиридон родился позднее, известен из 1867. Совпадение родителей и сына подтверждает тождество исторической семьи.",
+          "evidence": [
+            "v317-gaak-32-1-389-lushnikovo1850-f285"
           ]
         }
       ],
@@ -16060,7 +16110,8 @@
       "confidence": "high",
       "evidence": [
         "dranishnikovo-original-1867-471",
-        "dranishnikovo-emelyan-original-1860"
+        "dranishnikovo-emelyan-original-1860",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
       ],
       "facts": [
         {
@@ -16075,6 +16126,13 @@
           "value": "В записи крещения Емельяна в 1860 названа девица Анна, дочь Феофилакта Степанова Ударцова.",
           "evidence": [
             "dranishnikovo-emelyan-original-1860"
+          ]
+        },
+        {
+          "label": "Отец и братья в ревизии1850",
+          "value": "Степан Яковлев74, трое сыновей прямо перечислены; Михаил умер1848. Возраст и состав семей сопоставлены с 1867.",
+          "evidence": [
+            "v317-gaak-32-1-389-dranishnikova-revision1850"
           ]
         }
       ],
@@ -16367,7 +16425,8 @@
       "evidence": [
         "dranishnikovo-original-1867-471",
         "dranishnikovo-mikhey-1829",
-        "dranishnikovo-mikhey-recruit-1828"
+        "dranishnikovo-mikhey-recruit-1828",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
       ],
       "facts": [
         {
@@ -16389,6 +16448,13 @@
           "value": "В выписке указан Михей Степанов Ударцов из того же села. Возраст по росписи 1867 даёт около 21 года в 1828; имя, отчество и деревня совпадают. Нужен оригинал регистра.",
           "evidence": [
             "dranishnikovo-mikhey-recruit-1828"
+          ]
+        },
+        {
+          "label": "Отец и братья в ревизии1850",
+          "value": "Степан Яковлев74, трое сыновей прямо перечислены; Михаил умер1848. Возраст и состав семей сопоставлены с 1867.",
+          "evidence": [
+            "v317-gaak-32-1-389-dranishnikova-revision1850"
           ]
         }
       ],
@@ -16451,7 +16517,8 @@
       "confidence": "high",
       "evidence": [
         "dranishnikovo-original-1867-471",
-        "dranish-irina-1861"
+        "dranish-irina-1861",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
       ],
       "facts": [
         {
@@ -16466,6 +16533,13 @@
           "value": "Ирина — дочь Еремея Михеева Ударцова и Марфы, 12/24 апреля ст.ст. Отчество матери в списке 1867 отличается.",
           "evidence": [
             "dranish-irina-1861"
+          ]
+        },
+        {
+          "label": "Ревизия 1850",
+          "value": "Сын Михея Степанова, совпадающий возраст и семейная структура 1867.",
+          "evidence": [
+            "v317-gaak-32-1-389-dranishnikova-revision1850"
           ]
         }
       ],
@@ -16652,7 +16726,8 @@
       "status": "documented",
       "confidence": "high",
       "evidence": [
-        "dranishnikovo-original-1867-471"
+        "dranishnikovo-original-1867-471",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
       ],
       "facts": [
         {
@@ -16660,6 +16735,13 @@
           "value": "Двор 376, 8_0471. В оригинале: Иван. Возраст: 30.",
           "evidence": [
             "dranishnikovo-original-1867-471"
+          ]
+        },
+        {
+          "label": "Ревизия 1850",
+          "value": "Сын Михея Степанова, совпадающий возраст и семейная структура 1867.",
+          "evidence": [
+            "v317-gaak-32-1-389-dranishnikova-revision1850"
           ]
         }
       ],
@@ -16722,7 +16804,8 @@
       "confidence": "high",
       "evidence": [
         "dranishnikovo-original-1867-471",
-        "dranish-udartsev-1917-family-index"
+        "dranish-udartsev-1917-family-index",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
       ],
       "facts": [
         {
@@ -16737,6 +16820,13 @@
           "value": "Пётр Михеевич Удорцев назван в указателе переписи 1917 по Дранишниковой. Пётр24 из росписи 1867, сын Михея, в 1917 был бы около 74 лет. Возраст по анкете пока не проверен.",
           "evidence": [
             "dranish-udartsev-1917-family-index"
+          ]
+        },
+        {
+          "label": "Ревизия 1850",
+          "value": "Сын Михея Степанова, совпадающий возраст и семейная структура 1867.",
+          "evidence": [
+            "v317-gaak-32-1-389-dranishnikova-revision1850"
           ]
         }
       ],
@@ -16801,7 +16891,8 @@
       "confidence": "high",
       "evidence": [
         "dranishnikovo-original-1867-471",
-        "dranish-gavriil-marriage-1861"
+        "dranish-gavriil-marriage-1861",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
       ],
       "facts": [
         {
@@ -16817,6 +16908,13 @@
           "evidence": [
             "dranish-gavriil-marriage-1861",
             "dranishnikovo-original-1867-471"
+          ]
+        },
+        {
+          "label": "Отец Тарас Гордеев",
+          "value": "1850 сын Тараса; точное место, возраст и семейный состав при сопоставлении с 1867.",
+          "evidence": [
+            "v317-gaak-32-1-389-dranishnikova-revision1850"
           ]
         }
       ],
@@ -16881,7 +16979,8 @@
         "dranishnikovo-original-1867-471",
         "dranish-varvara-1859",
         "dranish-ananiy-evdokia-marriage-1859",
-        "dranishnikovo-original-1867-472"
+        "dranishnikovo-original-1867-472",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
       ],
       "facts": [
         {
@@ -16899,6 +16998,13 @@
             "dranish-ananiy-evdokia-marriage-1859",
             "dranishnikovo-original-1867-471",
             "dranishnikovo-original-1867-472"
+          ]
+        },
+        {
+          "label": "Отец Тарас Гордеев",
+          "value": "1850 сын Тараса; точное место, возраст и семейный состав при сопоставлении с 1867.",
+          "evidence": [
+            "v317-gaak-32-1-389-dranishnikova-revision1850"
           ]
         }
       ],
@@ -17194,7 +17300,8 @@
         "dranish-vasiliy-irina-kseniya-birth-1846",
         "udarcev-leontiy-savelyev-birth-1846-candidate",
         "udarcev-yakov-tarasov-birth-1846-candidate",
-        "gano-v144-vasiliy-tarasov-irina1857"
+        "gano-v144-vasiliy-tarasov-irina1857",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
       ],
       "facts": [
         {
@@ -17211,6 +17318,13 @@
             "dranish-varvara-1859",
             "dranishnikovo-original-1867-471",
             "dranishnikovo-original-1867-472"
+          ]
+        },
+        {
+          "label": "Ревизия 1850",
+          "value": "Совпадает семейный состав и имена в ревизии и росписи 1867; Авдотья/Евдокия сохраняется как вариант имени.",
+          "evidence": [
+            "v317-gaak-32-1-389-dranishnikova-revision1850"
           ]
         }
       ],
@@ -17271,7 +17385,8 @@
       "status": "documented",
       "confidence": "high",
       "evidence": [
-        "dranishnikovo-original-1867-472"
+        "dranishnikovo-original-1867-472",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
       ],
       "facts": [
         {
@@ -17279,6 +17394,13 @@
           "value": "Двор 377, 8_0472. В оригинале: Дмитрий. Возраст: 19.",
           "evidence": [
             "dranishnikovo-original-1867-472"
+          ]
+        },
+        {
+          "label": "Ревизия 1850",
+          "value": "Совпадает семейный состав и имена в ревизии и росписи 1867; Авдотья/Евдокия сохраняется как вариант имени.",
+          "evidence": [
+            "v317-gaak-32-1-389-dranishnikova-revision1850"
           ]
         }
       ],
@@ -17689,7 +17811,8 @@
         "dranishnikovo-original-1867-472",
         "dranish-ananiy-evdokia-marriage-1859",
         "dranish-varvara-1859",
-        "dranish-gavriil-marriage-1861"
+        "dranish-gavriil-marriage-1861",
+        "v317-gaak-144-1-40-ananiy1841"
       ],
       "facts": [
         {
@@ -17715,9 +17838,16 @@
             "dranish-gavriil-marriage-1861",
             "dranishnikovo-original-1867-472"
           ]
+        },
+        {
+          "label": "Точная метрика рождения",
+          "value": "28.09.1841 ст.ст., оба родителя названы.",
+          "evidence": [
+            "v317-gaak-144-1-40-ananiy1841"
+          ]
         }
       ],
-      "birth": "ок. 1841–1842",
+      "birth": "10.10.1841",
       "documents": [
         {
           "title": "Дранишникова 1867, дворы 378–379",
@@ -17740,7 +17870,8 @@
           "caption": "Правый лист, кадр554; поручитель Моисей Евтихеев Ударцев.",
           "kind": "scan"
         }
-      ]
+      ],
+      "dateNote": "28.09.1841 ст.ст. = 10.10.1841 н.ст.; крещение03.11.1841 ст.ст."
     },
     {
       "id": "dranish1867-472-10",
@@ -17757,7 +17888,8 @@
       "evidence": [
         "dranishnikovo-original-1867-472",
         "dranish-ananiy-evdokia-marriage-1859",
-        "dranish-varvara-1859"
+        "dranish-varvara-1859",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
       ],
       "facts": [
         {
@@ -17773,6 +17905,13 @@
           "evidence": [
             "dranish-ananiy-evdokia-marriage-1859",
             "dranishnikovo-original-1867-472"
+          ]
+        },
+        {
+          "label": "Ревизия 1850",
+          "value": "Совпадает семейный состав и имена в ревизии и росписи 1867; Авдотья/Евдокия сохраняется как вариант имени.",
+          "evidence": [
+            "v317-gaak-32-1-389-dranishnikova-revision1850"
           ]
         }
       ],
@@ -17888,7 +18027,8 @@
       "confidence": "high",
       "evidence": [
         "dranishnikovo-original-1867-472",
-        "dranishnikovo-grigory-original-1860"
+        "dranishnikovo-grigory-original-1860",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
       ],
       "facts": [
         {
@@ -17903,6 +18043,13 @@
           "value": "ГАТО 170/9/675 л.2 об.–3, муж. №6: Григорий родился 18 и крещён 23 января ст. ст., родители Феодот Харитонов и Ксения Антипова. Восприемница Анна Харитонова, жена Силы Харитонова Ударцова.",
           "evidence": [
             "dranishnikovo-grigory-original-1860"
+          ]
+        },
+        {
+          "label": "Ревизия 1850",
+          "value": "Отец Харитон Ларионов; состав братьев совпадает с 1867, возраст Харитона расходится.",
+          "evidence": [
+            "v317-gaak-32-1-389-dranishnikova-revision1850"
           ]
         }
       ],
@@ -18009,7 +18156,8 @@
         "udartsev-sergey-fedotov-1934",
         "udartsev-1897-dranishnikovo-feodot-original",
         "udartsev-1904-dranishnikovo-vasiliy-original",
-        "gano-v144-feodor-kharitonov-ivan1857"
+        "gano-v144-feodor-kharitonov-ivan1857",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
       ],
       "facts": [
         {
@@ -18069,6 +18217,13 @@
           "evidence": [
             "udartsev-1897-dranishnikovo-feodot-original",
             "udartsev-1904-dranishnikovo-vasiliy-original"
+          ]
+        },
+        {
+          "label": "Ревизия 1850",
+          "value": "Отец Харитон Ларионов; состав братьев совпадает с 1867, возраст Харитона расходится.",
+          "evidence": [
+            "v317-gaak-32-1-389-dranishnikova-revision1850"
           ]
         }
       ],
@@ -18252,7 +18407,8 @@
       "evidence": [
         "dranishnikovo-original-1867-472",
         "dranish-prokopiy-birth-1834",
-        "udartsev-1897-dranishnikovo-feodot-original"
+        "udartsev-1897-dranishnikovo-feodot-original",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
       ],
       "facts": [
         {
@@ -18274,6 +18430,13 @@
           "value": "Прокопий Харитонов 66, брат главы Феодота Харитонова, живёт в его дворе. Возраст расходится с метрикой1834 примерно на три года, родство прямо записано.",
           "evidence": [
             "udartsev-1897-dranishnikovo-feodot-original"
+          ]
+        },
+        {
+          "label": "Ревизия 1850",
+          "value": "Отец Харитон Ларионов; состав братьев совпадает с 1867, возраст Харитона расходится.",
+          "evidence": [
+            "v317-gaak-32-1-389-dranishnikova-revision1850"
           ]
         }
       ],
@@ -18691,7 +18854,8 @@
         "dranishnikovo-feodot-fedor-1830-original",
         "dranish-emelyan-1861",
         "gano-v144-fedor-tarasov-marriage1849",
-        "gano-v144-fedor-tarasov-evfimiya-birth1857"
+        "gano-v144-fedor-tarasov-evfimiya-birth1857",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
       ],
       "facts": [
         {
@@ -18713,6 +18877,13 @@
           "value": "Емельян, сын Феодора Тарасова и Параскевы Леонтьевой, родился 22 июня ст.ст.",
           "evidence": [
             "dranish-emelyan-1861"
+          ]
+        },
+        {
+          "label": "Отец Тарас Гордеев",
+          "value": "1850 сын Тараса; точное место, возраст и семейный состав при сопоставлении с 1867.",
+          "evidence": [
+            "v317-gaak-32-1-389-dranishnikova-revision1850"
           ]
         }
       ],
@@ -18763,7 +18934,8 @@
         "dranishnikovo-original-1867-472",
         "dranish-emelyan-1861",
         "gano-v144-fedor-tarasov-marriage1849",
-        "gano-v144-fedor-tarasov-evfimiya-birth1857"
+        "gano-v144-fedor-tarasov-evfimiya-birth1857",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
       ],
       "facts": [
         {
@@ -18778,6 +18950,13 @@
           "value": "Емельян, сын Феодора Тарасова и Параскевы Леонтьевой, родился 22 июня ст.ст.",
           "evidence": [
             "dranish-emelyan-1861"
+          ]
+        },
+        {
+          "label": "Ревизия 1850",
+          "value": "Совпадает семейный состав и имена в ревизии и росписи 1867; Авдотья/Евдокия сохраняется как вариант имени.",
+          "evidence": [
+            "v317-gaak-32-1-389-dranishnikova-revision1850"
           ]
         }
       ],
@@ -19403,7 +19582,8 @@
       "confidence": "high",
       "evidence": [
         "dranishnikovo-original-1867-472",
-        "v315-dranishnikova-ivan-anna1842-birth-act"
+        "v315-dranishnikova-ivan-anna1842-birth-act",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
       ],
       "facts": [
         {
@@ -19418,6 +19598,13 @@
           "value": "В 1842 в Дранишниковой мать Анны, жена Ивана Ефимиева Ударцова — Екатерина Евстафиева. Совпадение имени, отчества, селения и подходящего возраста, но тождество с вдовой 1867 не доказано; сын Афанасий не приписан Ивану.",
           "evidence": [
             "v315-dranishnikova-ivan-anna1842-birth-act"
+          ]
+        },
+        {
+          "label": "Вдова по ревизии1850",
+          "value": "Екатерина Евстафьева36, сын Осип11; в1867 та же вдова53 и сын28. Муж Иван Ефремов умер1842. Отдельная метрика Иван Ефимов + Екатерина Евстафьева предварительная, разница отчества сохраняется.",
+          "evidence": [
+            "v317-gaak-32-1-389-dranishnikova-revision1850"
           ]
         }
       ],
@@ -23729,11 +23916,13 @@
       "role": "Безбожная · двор 310 · 1867",
       "status": "documented",
       "confidence": "high",
-      "bio": "Холост, брат Дионисия. Возраст в оригинале читается как 46?; независимая выписка даёт 76, точная дата не установлена.",
+      "bio": "Лука Митрофанович Ударцов: в ревизиях 1834 и 1850 прямо указан в семье Митрофана и среди братьев Савелия; в 1867 брат Дионисия. Возрастные расхождения сохраняются, родство с Кириллом не установлено.",
       "evidence": [
         "bezbozhnoe-1867-d310",
         "bezbozhnoe-1867-forum",
-        "bezbozhnoe-udarcev-mitrofan-forum-pedigree"
+        "bezbozhnoe-udarcev-mitrofan-forum-pedigree",
+        "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
       ],
       "documents": [
         {
@@ -23752,6 +23941,14 @@
             "bezbozhnoe-udarcev-mitrofan-forum-pedigree",
             "bezbozhnoe-1867-d310"
           ]
+        },
+        {
+          "label": "Отец и братья",
+          "value": "Ревизия 1834 прямо называет сыном Митрофана Иванова; ревизия 1850 подтверждает братство. Возраст в разных источниках может расходиться.",
+          "evidence": [
+            "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+            "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+          ]
         }
       ],
       "birth": "ок. 1821 (1813?)"
@@ -23760,20 +23957,23 @@
       "id": "bez1867-dionisii",
       "name": "Дионисий Митрофанович Ударцев",
       "aliases": [
-        "Денис Митрофанович Ударцов"
+        "Денис Митрофанович Ударцов",
+        "Дионисий Митрофанович Ударцов"
       ],
       "branch": "unknown",
       "researchGroup": "historical_bezbozhnoe_candidates",
       "role": "Безбожная · двор 310 · 1867",
       "status": "documented",
       "confidence": "high",
-      "bio": "Брат Луки, 49 лет в 1867, второй брак. Отец Евдокии от первого и Михаила от второго брака.",
+      "bio": "Дионисий (Денис) Митрофанович, Безбожная. 1834 сын Митрофана Иванова, 1850 брат Савелия с женой Анастасией и дочерью Варварой; в 1867 брат Луки, второй брак. Возрастные расхождения сохранены. Семья архивная, родство с Кириллом не установлено.",
       "evidence": [
         "bezbozhnoe-1867-d310",
         "bezbozhnoe-1867-forum",
         "bezbozhnoe-udarcev-mitrofan-forum-pedigree",
         "v315-bezbozhnaya-dionisiy-varvara1841-birth-act",
-        "gano-v144-feodosiy-mitrofan-birth1849"
+        "gano-v144-feodosiy-mitrofan-birth1849",
+        "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
       ],
       "documents": [
         {
@@ -23807,6 +24007,14 @@
           "evidence": [
             "v315-bezbozhnaya-dionisiy-varvara1841-birth-act",
             "gano-v144-feodosiy-mitrofan-birth1849"
+          ]
+        },
+        {
+          "label": "Отец и братья",
+          "value": "Ревизия 1834 прямо называет сыном Митрофана Иванова; ревизия 1850 подтверждает братство. Возраст в разных источниках может расходиться.",
+          "evidence": [
+            "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+            "v317-gaak-32-1-389-bezbozhnaya-revision1850"
           ]
         }
       ]
@@ -25384,12 +25592,14 @@
       "name": "Митрофан Иванович Ударцев",
       "branch": "unknown",
       "researchGroup": "historical_bezbozhnoe_candidates",
-      "role": "Кандидат в родители братьев по росписи",
-      "status": "hypothesis",
-      "confidence": "medium",
-      "bio": "Назван(а) в опубликованной росписи родителем Луки и Дениса Митрофановичей; тождество братьев 1867 проверяется.",
+      "role": "Безбожная · отец пяти братьев",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Митрофан Иванов Ударцов назван отцом пяти сыновей в ревизии 1834, умер1832. 47 лет — возраст в прежней ревизии. Год рождения из вторичной росписи не подтверждён.",
       "evidence": [
-        "bezbozhnoe-udarcev-mitrofan-forum-pedigree"
+        "bezbozhnoe-udarcev-mitrofan-forum-pedigree",
+        "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
       ],
       "facts": [
         {
@@ -25398,21 +25608,32 @@
           "evidence": [
             "bezbozhnoe-udarcev-mitrofan-forum-pedigree"
           ]
+        },
+        {
+          "label": "Первичные ревизии",
+          "value": "1834 и 1850 исторические оригиналы, подтверждают семейную группу, не родство с Кириллом.",
+          "evidence": [
+            "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+            "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+          ]
         }
       ],
-      "birth": "1768 (по росписи)"
+      "birth": "1768 (по росписи)",
+      "death": "1832"
     },
     {
       "id": "bez-anisya-fedorovna-forum",
       "name": "Анисья Фёдоровна Ударцева",
       "branch": "unknown",
       "researchGroup": "historical_bezbozhnoe_candidates",
-      "role": "Кандидат в родители братьев по росписи",
-      "status": "hypothesis",
-      "confidence": "medium",
-      "bio": "Назван(а) в опубликованной росписи родителем Луки и Дениса Митрофановичей; тождество братьев 1867 проверяется.",
+      "role": "Безбожная · ревизии 1834/1850",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "В 1834 имя записано Аксинья; первичная ревизия 1850 прямо исправляет «не Аксинья, а Анисья Федорова», мать Савелия, возраст78.",
       "evidence": [
-        "bezbozhnoe-udarcev-mitrofan-forum-pedigree"
+        "bezbozhnoe-udarcev-mitrofan-forum-pedigree",
+        "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
       ],
       "facts": [
         {
@@ -25420,6 +25641,14 @@
           "value": "Позиции 1.1.6, 1.1.6.8, 1.1.6.9. До проверки оригинала не подтверждено.",
           "evidence": [
             "bezbozhnoe-udarcev-mitrofan-forum-pedigree"
+          ]
+        },
+        {
+          "label": "Первичные ревизии",
+          "value": "1834 и 1850 исторические оригиналы, подтверждают семейную группу, не родство с Кириллом.",
+          "evidence": [
+            "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+            "v317-gaak-32-1-389-bezbozhnaya-revision1850"
           ]
         }
       ]
@@ -33381,7 +33610,17 @@
       "researchGroup": "historical_bezbozhnoe_candidates",
       "bio": "Отец по метрическому акту 1849. Не смешивать отца с Ксенофонтом Феодоровым. Родство с семьёй Кирилла не установлено.",
       "evidence": [
-        "gano-v144-ksenofont-sav-birth1849"
+        "gano-v144-ksenofont-sav-birth1849",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "facts": [
+        {
+          "label": "Ревизия 1850",
+          "value": "Ксенофонт Савелов35½, жена Александра Матвеева30, сын Николай1; совпадает акт рождения 1849.",
+          "evidence": [
+            "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+          ]
+        }
       ]
     },
     {
@@ -33394,7 +33633,17 @@
       "researchGroup": "historical_bezbozhnoe_candidates",
       "bio": "Законная жена, мать ребенка по акту1849. Родство с семьёй Кирилла не установлено.",
       "evidence": [
-        "gano-v144-ksenofont-sav-birth1849"
+        "gano-v144-ksenofont-sav-birth1849",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "facts": [
+        {
+          "label": "Ревизия 1850",
+          "value": "Совпадение состава семьи в оригинале 1850 и ранее прочитанных метрических актах.",
+          "evidence": [
+            "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+          ]
+        }
       ]
     },
     {
@@ -33407,23 +33656,19 @@
       "researchGroup": "historical_bezbozhnoe_candidates",
       "bio": "Родительская пара прямо указана в акте1849. Родство с семьёй Кирилла не установлено.",
       "evidence": [
-        "gano-v144-ksenofont-sav-birth1849"
+        "gano-v144-ksenofont-sav-birth1849",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
       ],
       "birth": "20.05.1849",
-      "dateNote": "08/17.05.1849 ст.ст."
-    },
-    {
-      "id": "bezbozhnaya-feodosiy-mitrofan-father",
-      "name": "Дионисий Митрофанович Ударцов",
-      "role": "Безбожная · архивная запись",
-      "branch": "unknown",
-      "status": "documented",
-      "confidence": "high",
-      "researchGroup": "historical_bezbozhnaya-dionisiy-varvara1841",
-      "bio": "Крестьянин Безбожной, отец Варвары (1841) и Карпа (1849). В актах имя Дионисий/Деонисий, законная жена Анастасия Иванова. Прежнее ошибочное чтение Феодосий 1849 исправлено по оригиналу. Тождество с Дионисием из исповедной росписи 1867 вероятно, но не доказано.",
-      "evidence": [
-        "gano-v144-feodosiy-mitrofan-birth1849",
-        "v315-bezbozhnaya-dionisiy-varvara1841-birth-act"
+      "dateNote": "08/17.05.1849 ст.ст.",
+      "facts": [
+        {
+          "label": "Ревизия 1850",
+          "value": "Совпадение состава семьи в оригинале 1850 и ранее прочитанных метрических актах.",
+          "evidence": [
+            "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+          ]
+        }
       ]
     },
     {
@@ -33437,7 +33682,17 @@
       "bio": "Законная жена Дионисия Митрофановича Ударцова, мать Варвары1841 и Карпа1849; оба акта непосредственно называют родителей. Девичья фамилия неизвестна.",
       "evidence": [
         "gano-v144-feodosiy-mitrofan-birth1849",
-        "v315-bezbozhnaya-dionisiy-varvara1841-birth-act"
+        "v315-bezbozhnaya-dionisiy-varvara1841-birth-act",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "facts": [
+        {
+          "label": "Ревизия 1850",
+          "value": "Совпадение состава семьи в оригинале 1850 и ранее прочитанных метрических актах.",
+          "evidence": [
+            "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+          ]
+        }
       ]
     },
     {
@@ -33507,7 +33762,19 @@
       "researchGroup": "historical_bezbozhnoe_candidates",
       "bio": "Отец по метрическому акту 1849.  Родство с семьёй Кирилла не установлено.",
       "evidence": [
-        "gano-v144-aleksandr-kondrat-birth1849"
+        "gano-v144-aleksandr-kondrat-birth1849",
+        "v317-gaak-2-1-8277-bezbozhnaya1834-f194-f195",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "facts": [
+        {
+          "label": "Отец по ревизиям",
+          "value": "Кондрат Фёдоров, 1834 возраст39, Александр12½; 1850 отец55, сын28½, жена Марья Семёнова28. Отличать от Кондрата Герасимовича.",
+          "evidence": [
+            "v317-gaak-2-1-8277-bezbozhnaya1834-f194-f195",
+            "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+          ]
+        }
       ]
     },
     {
@@ -39331,7 +39598,8 @@
       "role": "Дочь Спиридона по переписи 1897",
       "bio": "В переписи 1897 Лушниково указана в строке 4 как дочь главы Спиридона Никитина Литвинова, 15 лет, девица. Сестра Семёна Спиридоновича по отцу. Материнство супруги Спиридона в записи не устанавливается.",
       "evidence": [
-        "v121-litvinov-1897-288"
+        "v121-litvinov-1897-288",
+        "v317-litvinova-anisya-marriage1898"
       ],
       "documents": [
         {
@@ -39340,6 +39608,15 @@
           "sourceUrl": "https://altarchives.ru/case/533925999",
           "caption": "Скан первичного листа переписи с отдельной графой родства.",
           "kind": "scan"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Брак 1898",
+          "value": "05.07.1898 ст.ст. = 17.07.1898 н.ст., Григорий Антонов Кузнецов20; Анисия16, оба впервые. Совпадает полное имя, отчество, место и возраст.",
+          "evidence": [
+            "v317-litvinova-anisya-marriage1898"
+          ]
         }
       ]
     },
@@ -43141,10 +43418,12 @@
       "confidence": "high",
       "researchGroup": "historical_kalman_1917_candidates",
       "role": "Калманское · перепись 1917",
-      "bio": "Глава хозяйства по открытому официальному индексу переписи 1917 года. Год поселения — 1877; состав семьи не прочитан. Совпадение имени и географии с отдельной поисковой версией об отце Григория Андреевича (1919) не доказывает отцовство; связи с основным древом нет.",
+      "bio": "Андрей Еремеевич Ударцев, Калманка: в акте брака1900 возраст24, жена Матрёна Еремеева, сын Михаил1900. Совпадающий хозяин в переписи1917, возраст41, жена Матрёна. Возможное родство с Григорием1919 не доказано; к основному древу не присоединён.",
       "evidence": [
         "udartsev-andrey-kalman-1917",
-        "v307-udartsev-andrey-eremeev-newspaper1896"
+        "v307-udartsev-andrey-eremeev-newspaper1896",
+        "v317-gaak-144-6-194-andrey-marriage1900",
+        "v317-gaak-144-6-194-mikhail-birth1900"
       ],
       "facts": [
         {
@@ -43152,6 +43431,14 @@
           "value": "В газетном списке по воинской повинности указан Андрей Еремеев Ударцев, Барнаульский округ. Редкое сочетание имени и отчества, совпадающий округ, но село и возраст не указаны. Тождество и родство с Григорием1919 не доказаны.",
           "evidence": [
             "v307-udartsev-andrey-eremeev-newspaper1896"
+          ]
+        },
+        {
+          "label": "Брак и сын",
+          "value": "19.01.1900 ст.ст., 24 года; 07.11.1900 ст.ст. сын Михаил от Матрёны Еремеевой. Совпадают имена супругов в 1917.",
+          "evidence": [
+            "v317-gaak-144-6-194-andrey-marriage1900",
+            "v317-gaak-144-6-194-mikhail-birth1900"
           ]
         }
       ]
@@ -69465,11 +69752,14 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_mityushova_konstantin_1821",
-      "bio": "В метрической записи 1821 года прямо назван ребёнком Евтихий Ударцов. Мать не указана. Возможное совпадение с отцом Анания Константиновича из Дранишниковой, пока без связывающего акта. Родство с семьёй Кирилла не установлено.",
+      "bio": "Константин Евтихеевич Ударцов, рождение 1821; первый брак1839 с Евдокией Герасимовой. Первичные акты 1840–1843 прямо называют их родителями Агриппины, Анания и Екатерины. Родство с Кириллом не установлено.",
       "evidence": [
         "v313-udartsov-konstantin-evtikhiy-birth1821",
         "v315-dranishnikova-mikhail-twins1842-birth-act",
-        "v316-dranishnikova-konstantin-evtikhiev-marriage1839"
+        "v316-dranishnikova-konstantin-evtikhiev-marriage1839",
+        "v317-gaak-144-1-40-agrippina1840",
+        "v317-gaak-144-1-40-ananiy1841",
+        "v317-gaak-144-1-2-ekaterina1842"
       ],
       "facts": [
         {
@@ -69484,6 +69774,15 @@
           "value": "05.07.1839 ст.ст. = 17.07.1839 н.ст.; Константин Евтихиев, 18 лет, сын Евтихия Ударцова, Дранишникова. Невеста Евдокия Герасимова, 18. Имя, отец, место и точный возраст согласуются с рождением 1821.",
           "evidence": [
             "v316-dranishnikova-konstantin-evtikhiev-marriage1839"
+          ]
+        },
+        {
+          "label": "Трое детей по метрическим актам",
+          "value": "Агриппина1840, Ананий1841, Екатерина1842; оба родителя прямо названы.",
+          "evidence": [
+            "v317-gaak-144-1-40-agrippina1840",
+            "v317-gaak-144-1-40-ananiy1841",
+            "v317-gaak-144-1-2-ekaterina1842"
           ]
         }
       ]
@@ -69789,8 +70088,19 @@
       "researchGroup": "historical_matvey-selivanovich_1917",
       "bio": "В именном указателе переписи 1917: Троицкое, Боровлянская волость, старожил. Степень родства не установлена.",
       "evidence": [
-        "v314-census1917-679087275"
-      ]
+        "v314-census1917-679087275",
+        "v317-troitskoe1917-f352-house145"
+      ],
+      "facts": [
+        {
+          "label": "Первичная перепись",
+          "value": "60 лет, хозяйство145. Отцовство Нестора не установлено.",
+          "evidence": [
+            "v317-troitskoe1917-f352-house145"
+          ]
+        }
+      ],
+      "birth": "ок. 1857"
     },
     {
       "id": "v314-udortsev-nestor-matveevich-1917",
@@ -69802,8 +70112,19 @@
       "researchGroup": "historical_nestor-matveevich_1917",
       "bio": "В именном указателе переписи 1917: Троицкое, Боровлянская волость, старожил. Степень родства не установлена.",
       "evidence": [
-        "v314-census1917-679087455"
-      ]
+        "v314-census1917-679087455",
+        "v317-troitskoe1917-f358-house168"
+      ],
+      "facts": [
+        {
+          "label": "Первичная перепись",
+          "value": "34 года, хозяйство168. Отцовство Матвея не установлено.",
+          "evidence": [
+            "v317-troitskoe1917-f358-house168"
+          ]
+        }
+      ],
+      "birth": "ок. 1883"
     },
     {
       "id": "v314-udortsev-nikolay-sidorovich-1917",
@@ -69813,10 +70134,21 @@
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_nikolay-sidorovich_1917",
-      "bio": "В именном указателе переписи 1917: Троицкое, Боровлянская волость, старожил. Степень родства не установлена.",
+      "bio": "Хозяин №32, Николай Сидорович Удорцев70, Троицкое, 1917. Оригинал подтвердил двух одноимённых хозяев; две индексные строки не распределены произвольно.",
       "evidence": [
         "v314-census1917-679088295",
-        "v314-census1917-679088355"
+        "v314-census1917-679088355",
+        "v317-troitskoe1917-f386-house32"
+      ],
+      "birth": "ок. 1847",
+      "facts": [
+        {
+          "label": "Первичный лист переписи",
+          "value": "Хозяйство32, 70 лет, отдельная семья.",
+          "evidence": [
+            "v317-troitskoe1917-f386-house32"
+          ]
+        }
       ]
     },
     {
@@ -69856,10 +70188,20 @@
       "bio": "Безбожная; ребёнок указан с обоими родителями. В записи 1842 года рождение 4 декабря 1841 и крещение 2 января 1842 ст.ст. Имя отца переносится «Діон- / сій», отчество Митрофаніевъ, законная жена Настасья Иванова. Восприемница — Митрофана Ударцова дочь девица Настасья. Совпадение отца с Дионисием Митрофановичем 1867 (49 лет, второй брак) вероятно по редкому ФИО и селению, но не доказано. Обе записи 1841 и 1849 называют одних родителей; младший брат Карп.",
       "evidence": [
         "v315-bezbozhnaya-dionisiy-varvara1841-birth-act",
-        "gano-v144-feodosiy-mitrofan-birth1849"
+        "gano-v144-feodosiy-mitrofan-birth1849",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
       ],
       "birth": "16.12.1841",
-      "dateNote": "04.12.1841 ст.ст. = 16.12.1841 н.ст.; крещение 02.01.1842 ст.ст."
+      "dateNote": "04.12.1841 ст.ст. = 16.12.1841 н.ст.; крещение 02.01.1842 ст.ст.",
+      "facts": [
+        {
+          "label": "Ревизия 1850",
+          "value": "Совпадение состава семьи в оригинале 1850 и ранее прочитанных метрических актах.",
+          "evidence": [
+            "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+          ]
+        }
+      ]
     },
     {
       "id": "v315-dranishnikova-mikhail-twins1842-father",
@@ -69872,7 +70214,8 @@
       "bio": "Дранишникова; отец прямо назван в акте. В акте отец записан Михаил Стефаниев, жена Анна Варламова; близнецы Феодор и Захарий родились и крещены 30 января 1842 ст.ст. В общей графе восприемников читаются Константин Евтихиев Ударцов, Марина дочь Прокопия Степанова Ударцова и Матрёна Михайлова жена Михея Степанова Ударцова; распределение по каждому мальчику не очевидно. Константин Евтихиев может совпадать с младенцем 1821 в Митюшевой, но прямого доказательства нет.",
       "evidence": [
         "v315-dranishnikova-mikhail-twins1842-birth-act",
-        "v316-dranishnikova-konstantin-evtikhiev-marriage1839"
+        "v316-dranishnikova-konstantin-evtikhiev-marriage1839",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
       ],
       "facts": [
         {
@@ -69880,6 +70223,13 @@
           "value": "В браке Константина Евтихиева Ударцова по невесте назван Михаил Стефанов Ударцов из Дранишниковой; полное имя и деревня совпадают с отцом близнецов 1842. Степень родства не названа, тождество вероятно.",
           "evidence": [
             "v316-dranishnikova-konstantin-evtikhiev-marriage1839"
+          ]
+        },
+        {
+          "label": "Отец и братья в ревизии1850",
+          "value": "Степан Яковлев74, трое сыновей прямо перечислены; Михаил умер1848. Возраст и состав семей сопоставлены с 1867.",
+          "evidence": [
+            "v317-gaak-32-1-389-dranishnikova-revision1850"
           ]
         }
       ]
@@ -70031,9 +70381,23 @@
       "researchGroup": "historical_mityushova_konstantin_1821",
       "bio": "Девица деревни Старокрайчиковой, 18 лет на первом браке 05.07.1839 ст.ст. с Константином Евтихиевым Ударцовым. Девичья фамилия не прочитана уверенно.",
       "evidence": [
-        "v316-dranishnikova-konstantin-evtikhiev-marriage1839"
+        "v316-dranishnikova-konstantin-evtikhiev-marriage1839",
+        "v317-gaak-144-1-40-agrippina1840",
+        "v317-gaak-144-1-40-ananiy1841",
+        "v317-gaak-144-1-2-ekaterina1842"
       ],
-      "birth": "ок. 1821"
+      "birth": "ок. 1821",
+      "facts": [
+        {
+          "label": "Трое детей по метрическим актам",
+          "value": "Агриппина1840, Ананий1841, Екатерина1842; оба родителя прямо названы.",
+          "evidence": [
+            "v317-gaak-144-1-40-agrippina1840",
+            "v317-gaak-144-1-40-ananiy1841",
+            "v317-gaak-144-1-2-ekaterina1842"
+          ]
+        }
+      ]
     },
     {
       "id": "v316-ozerki-timofey-udartsev-1862",
@@ -70063,6 +70427,333 @@
       "birth": "ок. 1821",
       "dateNote": "Возраст 41 год в феврале 1862; погребена 25.02.1862 ст.ст.",
       "death": "07.03.1862"
+    },
+    {
+      "id": "v317-litvinova-agafya-ivanovna-1899",
+      "name": "Агафия Ивановна Литвинова",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Первая жена Семёна Спиридоновича Литвинова по браку 23.05.1899 ст.ст. Материнство детей 1917 пока не установлено.",
+      "evidence": [
+        "v317-litvinov-semyon-first-marriage1899"
+      ],
+      "birth": "ок. 1875"
+    },
+    {
+      "id": "v317-kuznetsov-grigoriy-antonovich-1898",
+      "name": "Григорий Антонович Кузнецов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v317-litvinova-anisya-marriage1898"
+      ],
+      "birth": "ок. 1878"
+    },
+    {
+      "id": "v317-litvinov-mikhail-iason-father",
+      "name": "Михаил Литвинов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Имя отца Иасона/Ассона следует из буквального отчества «Михайлов» в ревизии 1850; самостоятельный акт и отчество Михаила неизвестны.",
+      "evidence": [
+        "v317-gaak-32-1-389-lushnikovo1850-f285"
+      ]
+    },
+    {
+      "id": "v317-litvinova-maria-andreevna-iason",
+      "name": "Марья Андреевна Литвинова",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v317-gaak-32-1-389-lushnikovo1850-f285"
+      ],
+      "birth": "ок. 1806"
+    },
+    {
+      "id": "v317-litvinova-nastasya-nikitina1850",
+      "name": "Настасья Никитична Литвинова",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v317-gaak-32-1-389-lushnikovo1850-f285"
+      ],
+      "birth": "ок. 1846",
+      "facts": [
+        {
+          "label": "Семья в ревизии",
+          "value": "Записана дочерью Никиты; мать отдельно не указана.",
+          "evidence": [
+            "v317-gaak-32-1-389-lushnikovo1850-f285"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v317-bez-savely-mitrofanovich",
+      "name": "Савелий Митрофанович Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "birth": "ок. 1795",
+      "facts": [
+        {
+          "label": "Отец и братья",
+          "value": "Ревизия 1834 прямо называет сыном Митрофана Иванова; ревизия 1850 подтверждает братство. Возраст в разных источниках может расходиться.",
+          "evidence": [
+            "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+            "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v317-bez-nefed-mitrofanovich",
+      "name": "Нефед Митрофанович Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "birth": "ок. 1800",
+      "facts": [
+        {
+          "label": "Отец и братья",
+          "value": "Ревизия 1834 прямо называет сыном Митрофана Иванова; ревизия 1850 подтверждает братство. Возраст в разных источниках может расходиться.",
+          "evidence": [
+            "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+            "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v317-bez-osip-mitrofanovich",
+      "name": "Осип Митрофанович Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "birth": "ок. 1803",
+      "facts": [
+        {
+          "label": "Отец и братья",
+          "value": "Ревизия 1834 прямо называет сыном Митрофана Иванова; ревизия 1850 подтверждает братство. Возраст в разных источниках может расходиться.",
+          "evidence": [
+            "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+            "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v317-bez-kondrat-fedorovich",
+      "name": "Кондрат Фёдорович Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v317-gaak-2-1-8277-bezbozhnaya1834-f194-f195",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "birth": "ок. 1795"
+    },
+    {
+      "id": "v317-bez-feodosya-alekseevna",
+      "name": "Федосья Алексеевна Ударцова",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v317-gaak-2-1-8277-bezbozhnaya1834-f194-f195",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "birth": "ок. 1800"
+    },
+    {
+      "id": "v317-bez-nastasya-aleksandrovna1850",
+      "name": "Настасья Александровна Ударцова",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "birth": "ок. 1846"
+    },
+    {
+      "id": "v317-dranish-stepan-yakovlevich1850",
+      "name": "Степан Яковлевич Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
+      ],
+      "birth": "ок. 1776"
+    },
+    {
+      "id": "v317-dranish-taras-gordeevich1850",
+      "name": "Тарас Гордеевич Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
+      ],
+      "birth": "ок. 1796"
+    },
+    {
+      "id": "v317-dranish-efrem-kasyanovich1850",
+      "name": "Ефрем Касьянович Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
+      ],
+      "birth": "ок. 1798"
+    },
+    {
+      "id": "v317-dranish-ivan-efremovich-d1842",
+      "name": "Иван Ефремович Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
+      ],
+      "death": "1842"
+    },
+    {
+      "id": "v317-dranish-agrippina-konstantinovna1840",
+      "name": "Агриппина (Аграфена) Константиновна Ударцова",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v317-gaak-144-1-40-agrippina1840"
+      ],
+      "birth": "28.06.1840"
+    },
+    {
+      "id": "v317-dranish-ekaterina-konstantinovna1842",
+      "name": "Екатерина Константиновна Ударцова",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v317-gaak-144-1-2-ekaterina1842"
+      ],
+      "birth": "26.12.1842"
+    },
+    {
+      "id": "v317-troitskoe-nikolay-sidorovich-house31",
+      "name": "Николай Сидорович Удорцев",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_nikolay-sidorovich_1917_house31",
+      "bio": "Хозяин №31, 78 лет, Троицкое, 1917; отдельный человек от главы хозяйства32, 70 лет. Индексные строки не распределены.",
+      "evidence": [
+        "v317-troitskoe1917-f388-house31",
+        "v314-census1917-679088295",
+        "v314-census1917-679088355"
+      ],
+      "birth": "ок. 1839"
+    },
+    {
+      "id": "v317-kalman-matrena-eremeevna-1900",
+      "name": "Матрёна Еремеевна Ударцева (Тоскина/Таскина)",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kalman_1917_candidates",
+      "bio": "Жена Андрея Еремеева, подтверждённая метрическим актом сына1900. Девичья фамилия в брачной записи предварительно читается Тоскина/Таскина, точное чтение ещё проверяется.",
+      "evidence": [
+        "v317-gaak-144-6-194-andrey-marriage1900",
+        "v317-gaak-144-6-194-mikhail-birth1900"
+      ],
+      "birth": "ок. 1879"
+    },
+    {
+      "id": "v317-kalman-mikhail-andreevich1900",
+      "name": "Михаил Андреевич Ударцев",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kalman_1917_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v317-gaak-144-6-194-mikhail-birth1900"
+      ],
+      "birth": "20.11.1900",
+      "dateNote": "07.11.1900 ст.ст. = 20.11.1900 н.ст.; крещение08.11.1900 ст.ст."
     }
   ],
   "relationships": [
@@ -73920,12 +74611,13 @@
       "type": "parent",
       "status": "confirmed",
       "confidence": "high",
-      "visualDash": false,
       "origin": "archive_record",
       "evidence": [
         "lushnikovo-original-1867-158",
-        "lushnikovo-filip-birth-1849"
-      ]
+        "lushnikovo-filip-birth-1849",
+        "v317-gaak-32-1-389-lushnikovo1850-f285"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
     },
     {
       "from": "lush1867-158-36",
@@ -73933,12 +74625,13 @@
       "type": "spouse",
       "status": "confirmed",
       "confidence": "high",
-      "visualDash": false,
       "origin": "archive_record",
       "evidence": [
         "lushnikovo-original-1867-158",
-        "lushnikovo-original-1867-159"
-      ]
+        "lushnikovo-original-1867-159",
+        "v317-gaak-32-1-389-lushnikovo1850-f285"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
     },
     {
       "from": "lush1867-158-32",
@@ -73996,13 +74689,14 @@
       "type": "parent",
       "status": "confirmed",
       "confidence": "high",
-      "visualDash": false,
       "origin": "archive_record",
       "evidence": [
         "lushnikovo-original-1867-159",
         "lushnikovo-original-1867-158",
-        "lushnikovo-filip-birth-1849"
-      ]
+        "lushnikovo-filip-birth-1849",
+        "v317-gaak-32-1-389-lushnikovo1850-f285"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
     },
     {
       "from": "lush1867-159-1",
@@ -74010,12 +74704,13 @@
       "type": "parent",
       "status": "confirmed",
       "confidence": "high",
-      "visualDash": false,
       "origin": "archive_record",
       "evidence": [
         "lushnikovo-original-1867-159",
-        "lushnikovo-filip-birth-1849"
-      ]
+        "lushnikovo-filip-birth-1849",
+        "v317-gaak-32-1-389-lushnikovo1850-f285"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
     },
     {
       "from": "lush1867-158-36",
@@ -75818,8 +76513,10 @@
       "confidence": "high",
       "origin": "archive_record",
       "evidence": [
-        "dranishnikovo-original-1867-471"
-      ]
+        "dranishnikovo-original-1867-471",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
     },
     {
       "from": "dranish1867-471-16",
@@ -75895,8 +76592,10 @@
       "confidence": "high",
       "origin": "archive_record",
       "evidence": [
-        "dranishnikovo-original-1867-471"
-      ]
+        "dranishnikovo-original-1867-471",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
     },
     {
       "from": "dranish1867-471-16",
@@ -75928,8 +76627,10 @@
       "confidence": "high",
       "origin": "archive_record",
       "evidence": [
-        "dranishnikovo-original-1867-471"
-      ]
+        "dranishnikovo-original-1867-471",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
     },
     {
       "from": "dranish1867-471-16",
@@ -76175,8 +76876,10 @@
       "confidence": "high",
       "origin": "archive_record",
       "evidence": [
-        "dranishnikovo-original-1867-472"
-      ]
+        "dranishnikovo-original-1867-472",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
     },
     {
       "from": "dranish1867-472-12",
@@ -76198,9 +76901,10 @@
       "origin": "archive_record",
       "evidence": [
         "dranishnikovo-original-1867-472",
-        "dranishnikovo-feodot-fedor-1830-original"
+        "dranishnikovo-feodot-fedor-1830-original",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
       ],
-      "label": "Родство подтверждено метрической книгой 1830 и росписью 1867."
+      "label": "Родственная связь прямо указана в историческом документе."
     },
     {
       "from": "dranish1867-472-14",
@@ -76223,8 +76927,10 @@
       "origin": "archive_record",
       "evidence": [
         "dranishnikovo-original-1867-472",
-        "dranish-prokopiy-birth-1834"
-      ]
+        "dranish-prokopiy-birth-1834",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
     },
     {
       "from": "dranish1867-472-14",
@@ -76374,9 +77080,10 @@
       "evidence": [
         "dranishnikovo-original-1867-472",
         "gano-v144-fedor-tarasov-marriage1849",
-        "gano-v144-fedor-tarasov-evfimiya-birth1857"
+        "gano-v144-fedor-tarasov-evfimiya-birth1857",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
       ],
-      "label": "Первый брак 23.09.1849 ст.ст.; в 1857 родители Евфимии."
+      "label": "Родственная связь прямо указана в историческом документе."
     },
     {
       "from": "dranish1867-472-22",
@@ -79547,28 +80254,30 @@
     {
       "to": "bez-anisya-fedorovna-forum",
       "type": "spouse",
-      "status": "hypothesis",
-      "confidence": "medium",
-      "visualDash": true,
-      "origin": "archive_candidate",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
       "evidence": [
-        "bezbozhnoe-udarcev-mitrofan-forum-pedigree"
+        "bezbozhnoe-udarcev-mitrofan-forum-pedigree",
+        "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
       ],
-      "label": "Супруги по вторичной росписи",
+      "label": "Родственная связь прямо указана в историческом документе.",
       "from": "bez-mitrofan-ivanovich-forum"
     },
     {
       "to": "bez1867-luka",
       "type": "parent",
-      "status": "hypothesis",
-      "confidence": "medium",
-      "visualDash": true,
-      "origin": "archive_candidate",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
       "evidence": [
         "bezbozhnoe-udarcev-mitrofan-forum-pedigree",
-        "bezbozhnoe-1867-d310"
+        "bezbozhnoe-1867-d310",
+        "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
       ],
-      "label": "Вторичная роспись; тождество братьев и родство до первичного документа не подтверждены.",
+      "label": "Родственная связь прямо указана в историческом документе.",
       "from": "bez-mitrofan-ivanovich-forum"
     },
     {
@@ -79588,15 +80297,16 @@
     {
       "to": "bez1867-dionisii",
       "type": "parent",
-      "status": "hypothesis",
-      "confidence": "medium",
-      "visualDash": true,
-      "origin": "archive_candidate",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
       "evidence": [
         "bezbozhnoe-udarcev-mitrofan-forum-pedigree",
-        "bezbozhnoe-1867-d310"
+        "bezbozhnoe-1867-d310",
+        "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
       ],
-      "label": "Вторичная роспись; тождество братьев и родство до первичного документа не подтверждены.",
+      "label": "Родственная связь прямо указана в историческом документе.",
       "from": "bez-mitrofan-ivanovich-forum"
     },
     {
@@ -84192,7 +84902,7 @@
       "label": "Мать по метрике."
     },
     {
-      "from": "bezbozhnaya-feodosiy-mitrofan-father",
+      "from": "bez1867-dionisii",
       "to": "bezbozhnaya-feodosiy-mitrofan-mother",
       "type": "spouse",
       "status": "confirmed",
@@ -84205,7 +84915,7 @@
       "label": "Законные супруги."
     },
     {
-      "from": "bezbozhnaya-feodosiy-mitrofan-father",
+      "from": "bez1867-dionisii",
       "to": "bezbozhnaya-feodosiy-mitrofan-child",
       "type": "parent",
       "status": "confirmed",
@@ -113507,7 +114217,7 @@
       "label": "Законная жена указана в двух метрических записях 1904 и 1907"
     },
     {
-      "from": "bezbozhnaya-feodosiy-mitrofan-father",
+      "from": "bez1867-dionisii",
       "to": "v315-bezbozhnaya-dionisiy-varvara1841-child",
       "type": "parent",
       "status": "confirmed",
@@ -113550,9 +114260,10 @@
       "confidence": "high",
       "origin": "archive_record",
       "evidence": [
-        "v315-dranishnikova-mikhail-twins1842-birth-act"
+        "v315-dranishnikova-mikhail-twins1842-birth-act",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
       ],
-      "label": "Отец непосредственно указан в метрическом акте"
+      "label": "Родственная связь прямо указана в историческом документе."
     },
     {
       "from": "v315-dranishnikova-mikhail-twins1842-mother",
@@ -113685,6 +114396,496 @@
         "v316-ozerki-tatyana-ivanova-death1862"
       ],
       "label": "В акте смерти Татьяна прямо названа женой Тимофея Ударцева"
+    },
+    {
+      "from": "semyon-litvinov",
+      "to": "v317-litvinova-agafya-ivanovna-1899",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-litvinov-semyon-first-marriage1899"
+      ],
+      "label": "Первый брак 1899 прямо указан."
+    },
+    {
+      "from": "v171-lush-anisya-spiridonovna-1897",
+      "to": "v317-kuznetsov-grigoriy-antonovich-1898",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-litvinova-anisya-marriage1898"
+      ],
+      "label": "Составное отождествление по имени, отчеству, деревне и возрасту."
+    },
+    {
+      "from": "v317-litvinov-mikhail-iason-father",
+      "to": "lush1867-158-32",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-32-1-389-lushnikovo1850-f285"
+      ],
+      "label": "Имя отца следует из отчества Ассона Михайлова; не самостоятельное упоминание Михаила."
+    },
+    {
+      "from": "lush1867-158-32",
+      "to": "v317-litvinova-maria-andreevna-iason",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-32-1-389-lushnikovo1850-f285"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "lush1867-158-36",
+      "to": "v317-litvinova-nastasya-nikitina1850",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-32-1-389-lushnikovo1850-f285"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "bez-mitrofan-ivanovich-forum",
+      "to": "v317-bez-savely-mitrofanovich",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "bez-mitrofan-ivanovich-forum",
+      "to": "v317-bez-nefed-mitrofanovich",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "bez-mitrofan-ivanovich-forum",
+      "to": "v317-bez-osip-mitrofanovich",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v317-bez-savely-mitrofanovich",
+      "to": "v317-bez-nefed-mitrofanovich",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "label": "В оригинале 1850 прямо названы братьями Савелия."
+    },
+    {
+      "from": "v317-bez-savely-mitrofanovich",
+      "to": "v317-bez-osip-mitrofanovich",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "label": "В оригинале 1850 прямо названы братьями Савелия."
+    },
+    {
+      "from": "v317-bez-savely-mitrofanovich",
+      "to": "bez1867-luka",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "label": "В оригинале 1850 прямо названы братьями Савелия."
+    },
+    {
+      "from": "v317-bez-savely-mitrofanovich",
+      "to": "bez1867-dionisii",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "label": "В оригинале 1850 прямо названы братьями Савелия."
+    },
+    {
+      "from": "bez-anisya-fedorovna-forum",
+      "to": "v317-bez-savely-mitrofanovich",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "label": "Мать Савелия прямо названа в исправленной записи."
+    },
+    {
+      "from": "v317-bez-savely-mitrofanovich",
+      "to": "bezbozhnaya-ksenofont-sav-father",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v317-bez-kondrat-fedorovich",
+      "to": "v317-bez-feodosya-alekseevna",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-2-1-8277-bezbozhnaya1834-f194-f195",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v317-bez-kondrat-fedorovich",
+      "to": "bezbozhnaya-aleksandr-kondrat-father",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-2-1-8277-bezbozhnaya1834-f194-f195",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "bezbozhnaya-aleksandr-kondrat-father",
+      "to": "v317-bez-nastasya-aleksandrovna1850",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "bezbozhnaya-aleksandr-kondrat-mother",
+      "to": "v317-bez-nastasya-aleksandrovna1850",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v317-dranish-stepan-yakovlevich1850",
+      "to": "dranish1867-471-7",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v317-dranish-stepan-yakovlevich1850",
+      "to": "dranish1867-471-15",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v317-dranish-stepan-yakovlevich1850",
+      "to": "v315-dranishnikova-mikhail-twins1842-father",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v315-dranishnikova-mikhail-twins1842-father",
+      "to": "dranish1867-471-10",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v315-dranishnikova-mikhail-twins1842-father",
+      "to": "dranish1867-471-14",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v317-dranish-taras-gordeevich1850",
+      "to": "dranish1867-471-25",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v317-dranish-taras-gordeevich1850",
+      "to": "dranish1867-471-27",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v317-dranish-taras-gordeevich1850",
+      "to": "dranish1867-472-22",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "dranish1867-471-27",
+      "to": "dranish1867-471-34",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v317-dranish-efrem-kasyanovich1850",
+      "to": "v317-dranish-ivan-efremovich-d1842",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v317-dranish-ivan-efremovich-d1842",
+      "to": "dranish1867-472-39",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v317-dranish-ivan-efremovich-d1842",
+      "to": "dranish1867-472-32",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "dranish1867-472-39",
+      "to": "dranish1867-472-32",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v313-udartsov-konstantin-evtikhiy-child1821",
+      "to": "v317-dranish-agrippina-konstantinovna1840",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-144-1-40-agrippina1840"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v316-dranishnikova-evdokia-gerasimova-marriage1839",
+      "to": "v317-dranish-agrippina-konstantinovna1840",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-144-1-40-agrippina1840"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v313-udartsov-konstantin-evtikhiy-child1821",
+      "to": "v317-dranish-ekaterina-konstantinovna1842",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-144-1-2-ekaterina1842"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v316-dranishnikova-evdokia-gerasimova-marriage1839",
+      "to": "v317-dranish-ekaterina-konstantinovna1842",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-144-1-2-ekaterina1842"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v313-udartsov-konstantin-evtikhiy-child1821",
+      "to": "dranish1867-472-9",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-144-1-40-ananiy1841"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v316-dranishnikova-evdokia-gerasimova-marriage1839",
+      "to": "dranish1867-472-9",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-144-1-40-ananiy1841"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v198-census1917-678529155",
+      "to": "v317-kalman-matrena-eremeevna-1900",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-144-6-194-andrey-marriage1900",
+        "v317-gaak-144-6-194-mikhail-birth1900"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v198-census1917-678529155",
+      "to": "v317-kalman-mikhail-andreevich1900",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-144-6-194-mikhail-birth1900"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v317-kalman-matrena-eremeevna-1900",
+      "to": "v317-kalman-mikhail-andreevich1900",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-144-6-194-mikhail-birth1900"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
     }
   ],
   "evidence": [
@@ -130426,6 +131627,118 @@
       "title": "FamilySearch DGS 007469990, item13, image161/443, физ. кадр641, л.164 об.–165, жен. №5 — Татьяна Иванова",
       "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89Z6-43G8?view=explore",
       "note": "Деревня Озерки (в оригинале Озерков), крестьянина Тимофея Ударцева жена Татьяна Иванова, 41 год. Умерла 23.02.1862 ст.ст. = 07.03.1862 н.ст., погребена 25.02.1862 ст.ст. = 09.03.1862 н.ст. Отчество мужа не указано. Исторический оригинал проверен, приватная копия сохранена, изображение публично не размещено. Родство с семьёй Кирилла не установлено."
+    },
+    {
+      "id": "v317-litvinov-semyon-first-marriage1899",
+      "kind": "archive",
+      "title": "ГААК 144/6/122, кадры141–142, л.140 об.–141, брак №28, 23.05.1899 ст.ст.",
+      "url": "https://altarchives.ru/case/527663599",
+      "note": "Деревня Лушникова Боровлянской волости. Симеон Спиридонов Литвинов, 19, и девица Агафия Иванова Литвинова, 24, оба первым браком. Полное имя, отчество, место и возраст согласуются с переписью 1897 (17 лет) и вторым браком 1916. Это не доказывает родительство Прокопия1918 или материнство детей 1917. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v317-litvinova-anisya-marriage1898",
+      "kind": "archive",
+      "title": "ГААК 144/6/122, кадр127 л.126, брак №61, 05.07.1898 ст.ст.",
+      "url": "https://altarchives.ru/case/527663599",
+      "note": "Лушниково: Григорий Антонов Кузнецов20 и девица Анисия Спиридонова Литвинова16, первые браки. Полное имя, место и возраст (15 в 1897) согласуются с сестрой Семёна. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v317-gaak-32-1-389-lushnikovo1850-f285",
+      "kind": "archive",
+      "title": "ГААК 32/1/389, 19.10.1850 ст.ст., Лушниково, кадр285 л.284, муж. двор6, жен.5",
+      "url": "https://altarchives.ru/case/533937379",
+      "note": "Ассон Михайлов Литвинов49, жена Марья Андреева44, сын Никита Ассонов25, жена Марфа Степанова23, дочь Настасья4, сын Филипп½. Другие сыновья Степан31, Поликарп21½, Иван14. В 1867 тот же Никита Иасонович с Марфой, Филиппом и Спиридоном; 1849 акт Филиппа называет Никиту Иасонова и Марфу Степанову. Возраст в ревизии округлён; повторены редкие имена, пара и сын. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
+      "kind": "archive",
+      "title": "ГААК 2/1/8277, 24.06.1834 ст.ст., Безбожная, кадр191, л.178, муж.19/жен.8",
+      "url": "https://altarchives.ru/case/526747779",
+      "note": "Митрофан Иванов Ударцов умер1832, 47 лет в предыдущей ревизии. Сыновья Савелий39, Нефед34, Осип31, Лука26, Денис18 лет2 мес. Жена Аксинья63 (ошибка, исправлена в 1850 на Анисью Фёдорову); дочь Наталья21. Не вычислять возраст смерти из предыдущей ревизии. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v317-gaak-32-1-389-bezbozhnaya-revision1850",
+      "kind": "archive",
+      "title": "ГААК 32/1/389, Безбожная, 06.11.1850 ст.ст., кадры206–210",
+      "url": "https://altarchives.ru/case/533937379",
+      "note": "Двор8: Савелий Митрофанов55, его братья Нефед, Осип, Лука42 и Денис34г2м; мать Савелия «не Аксинья, а Анисья Федорова». Савелий отец Ксенофонта35½; жена Ксенофонта Александра Матвеева30 и Николай1. Денис с женой Анастасией Ивановой30 и дочерью Варварой8, подтверждение актов 1841 и 1849. Двор17 Кондрат Федоров55, жена Федосья Алексеева50, сын Александр28½ с Марьей Семеновой28 и дочерью Настасьей4. Двор18 Герасим Самойлов умер1837, жена Дарья Васильева58, дети Палагея25, Наталья15, Ксенофонт27 и Афанасий18½. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v317-gaak-2-1-8277-bezbozhnaya1834-f194-f195",
+      "kind": "archive",
+      "title": "ГААК 2/1/8277, Безбожная, 1834, кадры194–195",
+      "url": "https://altarchives.ru/case/526747779",
+      "note": "Кондрат Федоров39, Федосья34, сын Александр12½. Самойло Андреев Ударцов умер1819 (57 лет прежней ревизии), сын Герасим42, жена Дарья43, дети Ксенофонт11, Афанасий2½, Палагея9. В 1850 совпадают главы, супруги и дети. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v317-gaak-32-1-389-dranishnikova-revision1850",
+      "kind": "archive",
+      "title": "ГААК 32/1/389, Дранишникова, 16.11.1850 ст.ст., кадры195–199",
+      "url": "https://altarchives.ru/case/533937379",
+      "note": "Двор3: Тарас Гордеев54, сыновья Яков33, Василий30 и Федор20; жена Василия Ирина Савельева29, дети Николай7, Дмитрий3 и Авдотья10; жена Федора Параскева Леонтьева20. Двор6: Степан Яковлев74, сыновья Феофилакт55, Михей42, Михайло (умер1848); сыновья Михея Еремей20, Иван13, Петр7; Михаил отец Карпа10, Аристарха3, Федора8. Двор8: Харитон Ларионов48, сыновья Сила24½, Михаил23½, Федот20 и Прокопий16. Двор10: Ефрем Касьянов52, сын Иван умер1842, его вдова Екатерина Евстафьева36, сын Осип11. Сопоставление с 1867 сохраняет возрастные расхождения и не доказывает связь с семьёй Кирилла. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v317-gaak-144-1-40-ananiy1841",
+      "kind": "archive",
+      "title": "ГААК 144/1/40, кадр226, муж. №174, Дранишникова",
+      "url": "https://altarchives.ru/case/527578039",
+      "note": "Ананий родился28.09.1841 ст.ст. =10.10.1841 н.ст., крещён03.11.1841 ст.ст. Родители Константин Евтихеев Ударцов и Евдокия Герасимова. Возраст9 в1850 и 1867 согласуется. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v317-gaak-144-1-2-ekaterina1842",
+      "kind": "archive",
+      "title": "ГААК 144/1/2, кадр15, жен. №21, Дранишникова",
+      "url": "https://altarchives.ru/case/527575819",
+      "note": "Екатерина родилась14.12.1842 ст.ст. =26.12.1842 н.ст., крещена03.02.1843 ст.ст. Родители Константин Евтихеев Ударцов и Евдокия Герасимова. Возраст7 в1850 согласуется. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v317-gaak-144-1-40-agrippina1840",
+      "kind": "archive",
+      "title": "ГААК 144/1/40, кадр68, жен. №128, Дранишникова",
+      "url": "https://altarchives.ru/case/527578039",
+      "note": "Агриппина родилась16.06.1840 ст.ст. =28.06.1840 н.ст., крещена24.08.1840 ст.ст. Родители Константин Евтихеев Ударцов и Евдокия Герасимова. В ревизии 1850 записана Аграфеной. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v317-troitskoe1917-f386-house32",
+      "kind": "archive",
+      "title": "ГААК 233/5/74, кадр386 л.385, Троицкое, хозяйство32",
+      "url": "https://altarchives.ru/case/533635659",
+      "note": "Николай Сидорович Удорцев70, шесть душ; жена Марфа, зять Александр20, внуки Николай2 и Егор младенец. Соседнее хозяйство31 возглавляет другой Николай Сидорович78. Соответствие двух индексных строк конкретным номерам не установлено. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v317-troitskoe1917-f388-house31",
+      "kind": "archive",
+      "title": "ГААК 233/5/74, кадр388 л.387, Троицкое, хозяйство31",
+      "url": "https://altarchives.ru/case/533635659",
+      "note": "Николай Сидорович Удорцев78, десять душ; сын Фёдор33, сноха Акулина34, внучки Катерина11 и Анна3. Не смешивать с отдельным хозяином №32, Николай70. Соответствие двух индексных строк конкретным номерам не установлено. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v317-troitskoe1917-f352-house145",
+      "kind": "archive",
+      "title": "ГААК 233/5/74, кадр352 л.351, Троицкое, хозяйство145",
+      "url": "https://altarchives.ru/case/533635659",
+      "note": "Матвей Селиванович Удорцев60, сын Андрей14, жена55, дочь11; четыре души. Родство с Нестором хозяйства168 не написано. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v317-troitskoe1917-f358-house168",
+      "kind": "archive",
+      "title": "ГААК 233/5/74, кадр358 л.357, Троицкое, хозяйство168",
+      "url": "https://altarchives.ru/case/533635659",
+      "note": "Нестор Матвеевич Удорцев34, сын8, жена Матрёна28; выдел самостоятельного хозяйства1914. Родство с Матвеем хозяйства145 не написано. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v317-gaak-144-6-194-andrey-marriage1900",
+      "kind": "archive",
+      "title": "ГААК 144/6/194, кадр117, брак №13, 19.01.1900 ст.ст.",
+      "url": "https://altarchives.ru/case/527667919",
+      "note": "Калманка: Андрей Еремеев Ударцев24, первым браком, невеста21, дочь умершего Еремея Никифорова. Последнее чтение фамилии Тоскин/Таскин вероятно, требует повторного подтверждения; не закреплять как точную. Имя Матрёна Еремеева подтверждается отдельным актом ноября 1900. Совпадает с Андреем Еремеевичем переписи 1917; связь с Григорием1919 не доказана. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v317-gaak-144-6-194-mikhail-birth1900",
+      "kind": "archive",
+      "title": "ГААК 144/6/194, кадр101 л.99, муж. №241, Калманка",
+      "url": "https://altarchives.ru/case/527667919",
+      "note": "Михаил родился07.11.1900 ст.ст. =20.11.1900 н.ст., крещён08.11.1900 ст.ст. Родители Андрей Еремеев Ударцев и законная жена Матрёна Еремеева. Это подтверждает имя и отчество невесты брака1900. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
     }
   ]
 }
