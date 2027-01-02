@@ -7010,7 +7010,8 @@
       "status": "documented",
       "confidence": "high",
       "evidence": [
-        "lushnikovo-original-1867-155"
+        "lushnikovo-original-1867-155",
+        "v319-gaak-32-1-389-lushnikovo1850-f286-house7"
       ],
       "facts": [
         {
@@ -7018,6 +7019,13 @@
           "value": "Лушникова, лист 82, 3_0155. Записано: Захарий Григорьев Литвинов; возраст 43. Возможный сын Григория Маркелова Литвинова 1828/1833 (совпадают отчество, местность, хронология), прямой связи нет.",
           "evidence": [
             "lushnikovo-original-1867-155"
+          ]
+        },
+        {
+          "label": "Ревизионная сказка 1850",
+          "value": "Отец Григорий Марков, рекрут1840, дед Марк Мартемьянов. Захар25 и жена Авдотья Иванова22, дочь Минодора1. В1867 имя жены Евдокия, подтверждено редким сочетанием семьи. Григорий Маркелов1828 — отдельная вероятностная версия.",
+          "evidence": [
+            "v319-gaak-32-1-389-lushnikovo1850-f286-house7"
           ]
         }
       ],
@@ -7272,7 +7280,8 @@
       "confidence": "high",
       "evidence": [
         "lushnikovo-original-1867-155",
-        "litvinov-gato-1820-564-gerasim-marriage"
+        "litvinov-gato-1820-564-gerasim-marriage",
+        "v319-gaak-32-1-389-lushnikovo1850-f286-house7"
       ],
       "facts": [
         {
@@ -7288,6 +7297,13 @@
           "evidence": [
             "litvinov-gato-1820-564-gerasim-marriage",
             "lushnikovo-original-1867-155"
+          ]
+        },
+        {
+          "label": "Ревизионная сказка 1850",
+          "value": "1850 Герасим Марков54, жена Анна Павлова48, сын Иван25; дед Марк Мартемьянов72; семейный состав совпадает в1867.",
+          "evidence": [
+            "v319-gaak-32-1-389-lushnikovo1850-f286-house7"
           ]
         }
       ],
@@ -8883,7 +8899,8 @@
       "status": "documented",
       "confidence": "high",
       "evidence": [
-        "lushnikovo-original-1867-156"
+        "lushnikovo-original-1867-156",
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
       ],
       "facts": [
         {
@@ -8891,6 +8908,13 @@
           "value": "Лушникова, лист 82 об., 3_0156. Записано: Филарет Иванов Литвинов; возраст 34. ",
           "evidence": [
             "lushnikovo-original-1867-156"
+          ]
+        },
+        {
+          "label": "Ревизионная сказка 1850",
+          "value": "1850 Филарет32 сын умершего1848 Ивана Михайлова; жена Матрёна Михайлова30. Имена обоих супругов совпадают, но возраст Филарета в1867 расходится на15 лет, поэтому лица пока не слиты.",
+          "evidence": [
+            "v319-gaak-32-1-389-lushnikovo1850-f285-286"
           ]
         }
       ],
@@ -8918,7 +8942,8 @@
       "status": "documented",
       "confidence": "high",
       "evidence": [
-        "lushnikovo-original-1867-156"
+        "lushnikovo-original-1867-156",
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
       ],
       "facts": [
         {
@@ -8926,6 +8951,13 @@
           "value": "Лушникова, лист 82 об., 3_0156. Записано: Матрона Михайлова; возраст 46. ",
           "evidence": [
             "lushnikovo-original-1867-156"
+          ]
+        },
+        {
+          "label": "Ревизионная сказка 1850",
+          "value": "1850 жена Филарета Матрёна Михайлова30; точное совпадение имён супругов, но возраст мужа расходится.",
+          "evidence": [
+            "v319-gaak-32-1-389-lushnikovo1850-f285-286"
           ]
         }
       ],
@@ -9949,7 +9981,7 @@
     },
     {
       "id": "lush1867-157-27",
-      "name": "Галактион Литвинов",
+      "name": "Галактион Леонтьевич Литвинов",
       "aliases": [
         "Галактион"
       ],
@@ -9960,7 +9992,8 @@
       "status": "documented",
       "confidence": "high",
       "evidence": [
-        "lushnikovo-original-1867-157"
+        "lushnikovo-original-1867-157",
+        "v319-gaak-32-1-389-lushnikovo1850-f287-288-house9"
       ],
       "facts": [
         {
@@ -9975,6 +10008,13 @@
           "value": "Мужская строка542: «Дети ея Галактіонъ»60; ниже повтор «Галактіона жена Марина Афанасьева»65. Прежнее чтение: Галактион/Севастиан(?) Литвинов.",
           "evidence": [
             "lushnikovo-original-1867-157"
+          ]
+        },
+        {
+          "label": "Ревизионная сказка 1850",
+          "value": "В первичном оригинале 1850 — Галактион Леонтьев43, сын Леонтия от первой жены, жена Марина Афанасьева45, дочери Дарья13 и Варвара12. Отличать от детей второй жены Дарьи Алексеевны.",
+          "evidence": [
+            "v319-gaak-32-1-389-lushnikovo1850-f287-288-house9"
           ]
         }
       ],
@@ -10914,7 +10954,8 @@
       "confidence": "high",
       "evidence": [
         "lushnikovo-original-1867-158",
-        "lush-tit-1929-1936-index"
+        "lush-tit-1929-1936-index",
+        "v319-gaak-32-1-389-lushnikovo1850-f287-house8"
       ],
       "facts": [
         {
@@ -10922,6 +10963,13 @@
           "value": "Лушникова, лист 83 об., 3_0158. Записано: Тит; возраст 38. Тит Аристархов Литвинов ~1829, независимо подтверждает Тита Аристарховича, восприемника 1863 (тогда опубликованный шифр неясен). Его сыновья Иван и Прокопий потенциально те же, что в официальных карточках 1917, не доказано. Никифор не равен Никанору.",
           "evidence": [
             "lushnikovo-original-1867-158"
+          ]
+        },
+        {
+          "label": "Ревизионная сказка 1850",
+          "value": "Тит23, жена Авдотья Федорова22, дочь Зиновия1 месяц. Семейный состав 1867 подтверждает личность.",
+          "evidence": [
+            "v319-gaak-32-1-389-lushnikovo1850-f287-house8"
           ]
         }
       ],
@@ -11654,14 +11702,15 @@
       "branch": "paternal",
       "researchGroup": "historical_lushnikovo_candidates",
       "role": "Лушниково, 1867 · л. 83 об.",
-      "bio": "Вдовец из Лушниковой, 67 лет в исповедной росписи 1867, около 1800 г. рождения. В строке имя читается Иасон (Ясон), что независимо подтверждается метрикой 1849: его сын Никита назван «Никита Іасоновъ Литвиновъ». Отчество старшего Литвинова не установлено: визуальные варианты Миронов и Михайлов. Прежнее чтение «Иосиф Михайлов» сохранено как история сверки, не как установленное имя. В росписи 1867 формула «дети его» прямо перечисляет Стефана, Никиту, Панкрата и Ивана. Имя покойной супруги неизвестно.",
+      "bio": "Иасон (Ассон, Ясон) Михайлов Литвинов: ревизия 1850 прямо называет его по имени и отчеству, возраст49, жена Марья Андреева44, сыновья Степан31, Никита25, Поликарп21½ и Иван14. Вдовый 67 лет в1867. Никита Иасонов подтверждён метрикой1849. Родство исторической семьи с Кириллом пока не установлено.",
       "status": "documented",
       "confidence": "high",
       "evidence": [
         "lushnikovo-original-1867-158",
         "lushnikovo-original-1867-159",
         "lushnikovo-filip-birth-1849",
-        "v317-gaak-32-1-389-lushnikovo1850-f285"
+        "v317-gaak-32-1-389-lushnikovo1850-f285",
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
       ],
       "facts": [
         {
@@ -11702,6 +11751,13 @@
           "evidence": [
             "v317-gaak-32-1-389-lushnikovo1850-f285"
           ]
+        },
+        {
+          "label": "Ревизионная сказка 1850",
+          "value": "Братья Леонтий48, Карп43, Конон42 прямо названы в кадрах285–286, общая историческая семья.",
+          "evidence": [
+            "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+          ]
         }
       ],
       "birth": "ок. 1800",
@@ -11724,21 +11780,24 @@
     },
     {
       "id": "lush1867-158-33",
-      "name": "Стефан Иосифович Литвинов",
+      "name": "Стефан Иасонович (Ясонович) Литвинов",
       "aliases": [
         "Стефан",
         "Стефан Иасонович Литвинов",
-        "Стефан Ясонович Литвинов"
+        "Стефан Ясонович Литвинов",
+        "Стефан Иосифович Литвинов",
+        "Степан Ассонов Литвинов"
       ],
       "branch": "paternal",
       "researchGroup": "historical_lushnikovo_candidates",
       "role": "Лушниково, 1867 · л. 83 об.",
-      "bio": "Житель(ница) деревни Лушникова по исповедной росписи 1867 года. Возраст на момент записи: 47. В оригинале: Стефан. Отчество и/или фамилия дополнены по явно указанной семейной связи, если опущены в записи. Отчество на карточке реконструировано по прежнему чтению имени отца «Иосиф». Новая сверка росписи 1867 и независимой метрики брата Никиты 1849 поддерживает Иасон (Ясон); возможное отчество Иасонович (Ясонович), буквальной отдельной записи о нём пока нет. Отцовство по росписи не ставится под сомнение.",
+      "bio": "Ревизия 1850 называет сына Ассона Михайлова Степан31 и его жену Дарью Иванову30, дочь Анну6; явное совпадение семьи1867, где он записан Стефаном. Отчество Иасонович подтверждено первичным источником.",
       "status": "documented",
       "confidence": "high",
       "evidence": [
         "lushnikovo-original-1867-158",
-        "lushnikovo-filip-birth-1849"
+        "lushnikovo-filip-birth-1849",
+        "v317-gaak-32-1-389-lushnikovo1850-f285"
       ],
       "facts": [
         {
@@ -11746,6 +11805,13 @@
           "value": "Лушникова, лист 83 об., 3_0158. Записано: Стефан; возраст 47. ",
           "evidence": [
             "lushnikovo-original-1867-158"
+          ]
+        },
+        {
+          "label": "Ревизионная сказка 1850",
+          "value": "Степан Ассонов31, жена Дарья Иванова30, дочь Анна6.",
+          "evidence": [
+            "v317-gaak-32-1-389-lushnikovo1850-f285"
           ]
         }
       ],
@@ -11952,21 +12018,24 @@
     },
     {
       "id": "lush1867-158-38",
-      "name": "Иван Иосифович Литвинов",
+      "name": "Иван Иасонович (Ясонович) Литвинов",
       "aliases": [
         "Иван",
         "Иван Иасонович Литвинов",
-        "Иван Ясонович Литвинов"
+        "Иван Ясонович Литвинов",
+        "Иван Иосифович Литвинов",
+        "Иван Ассонов Литвинов"
       ],
       "branch": "paternal",
       "researchGroup": "historical_lushnikovo_candidates",
       "role": "Лушниково, 1867 · л. 83 об.",
-      "bio": "Житель(ница) деревни Лушникова по исповедной росписи 1867 года. Возраст на момент записи: 31. В оригинале: Иван. Отчество и/или фамилия дополнены по явно указанной семейной связи, если опущены в записи. Отчество на карточке реконструировано по прежнему чтению имени отца «Иосиф». Новая сверка росписи 1867 и независимой метрики брата Никиты 1849 поддерживает Иасон (Ясон); возможное отчество Иасонович (Ясонович), буквальной отдельной записи о нём пока нет. Отцовство по росписи не ставится под сомнение.",
+      "bio": "В ревизии 1850 четвёртый сын Ассона Михайлова, Иван14. Возраст31 в1867 подтверждает сопоставление; отчество установлено оригиналом1850.",
       "status": "documented",
       "confidence": "high",
       "evidence": [
         "lushnikovo-original-1867-158",
-        "lushnikovo-filip-birth-1849"
+        "lushnikovo-filip-birth-1849",
+        "v317-gaak-32-1-389-lushnikovo1850-f285"
       ],
       "facts": [
         {
@@ -11974,6 +12043,13 @@
           "value": "Лушникова, лист 83 об., 3_0158. Записано: Иван; возраст 31. ",
           "evidence": [
             "lushnikovo-original-1867-158"
+          ]
+        },
+        {
+          "label": "Ревизионная сказка 1850",
+          "value": "Иван14, четвёртый сын Ассона Михайлова.",
+          "evidence": [
+            "v317-gaak-32-1-389-lushnikovo1850-f285"
           ]
         }
       ],
@@ -13969,7 +14045,8 @@
         "lush-potap-wife-fedora-1816",
         "lush-potap-witness-1811",
         "lush-potap-fedora-marriage-1800",
-        "talmenka-1808-gaak"
+        "talmenka-1808-gaak",
+        "v319-gaak-32-1-389-lushnikovo1850-f288-289-house10"
       ],
       "facts": [
         {
@@ -14000,6 +14077,13 @@
           "value": "Оцифрована точная метрическая книга Тальменской церкви 1802–1815. Доступ к оригиналу пока закрыт; книга 1808 отсутствует в локальном ZIP.",
           "evidence": [
             "talmenka-1808-gaak"
+          ]
+        },
+        {
+          "label": "Ревизионная сказка 1850",
+          "value": "1850 Меркурий Потапов42 с тремя детьми, Семён10, Митрофан7 и Тит3, совпадает семья1867.",
+          "evidence": [
+            "v319-gaak-32-1-389-lushnikovo1850-f288-289-house10"
           ]
         }
       ],
@@ -15609,7 +15693,8 @@
       "status": "documented",
       "confidence": "high",
       "evidence": [
-        "lushnikovo-original-1867-156"
+        "lushnikovo-original-1867-156",
+        "v319-gaak-32-1-389-lushnikovo1850-f291-house13"
       ],
       "facts": [
         {
@@ -15617,6 +15702,13 @@
           "value": "Мужская строка518: «Сынъ ихъ Евсигнѣй»27; женская строка562 повторяет «Евсигнея жена Анастасія Павлова»40. Отчётливая группа «гн», подтверждено двумя независимыми визуальными сверками. Прежнее ошибочное чтение Евсевий; историческая форма Евсегней возможна.",
           "evidence": [
             "lushnikovo-original-1867-156"
+          ]
+        },
+        {
+          "label": "Ревизионная сказка 1850",
+          "value": "1850 Евсигней9, сын Якова Николаева, подтверждён тем же семейным составом1867.",
+          "evidence": [
+            "v319-gaak-32-1-389-lushnikovo1850-f291-house13"
           ]
         }
       ],
@@ -43486,9 +43578,20 @@
       "confidence": "high",
       "researchGroup": "historical_kalman_1917_candidates",
       "role": "Калманское · перепись 1917",
-      "bio": "Глава хозяйства по открытому официальному индексу переписи 1917 года; в карточке указан как старожил. Имена родственников по карточке не установлены, полная анкета не прочитана. Связь с основным древом не установлена.",
+      "bio": "Фарсанофий Дмитриевич Ударцев, 47 лет, старожил Калманского, по полной анкете1917 хозяйство182, 10 душ. Имена и сокращения из оригинала приведены в источнике. Родственная связь с Андреем Еремеевичем и семьёй Кирилла не доказана.",
       "evidence": [
-        "v198-gaak-census1917-678529035"
+        "v198-gaak-census1917-678529035",
+        "v319-gaak-233-1-1081-kalman1917-house182"
+      ],
+      "birth": "ок. 1870",
+      "facts": [
+        {
+          "label": "Полная перепись 1917",
+          "value": "Хозяйство182, 10 душ, возраст47; конкретное родство с другими домами не установлено.",
+          "evidence": [
+            "v319-gaak-233-1-1081-kalman1917-house182"
+          ]
+        }
       ]
     },
     {
@@ -71392,6 +71495,382 @@
         "v318-gaak-19-1-145-zhuravlikha1845-f146"
       ],
       "birth": "ок. 1833"
+    },
+    {
+      "id": "v319-lush-leontiy-mikhailov1850",
+      "name": "Леонтий Михайлович Литвинов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+      ],
+      "birth": "ок. 1802"
+    },
+    {
+      "id": "v319-lush-karp-mikhailov1850",
+      "name": "Карп Михайлович Литвинов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+      ],
+      "birth": "ок. 1807"
+    },
+    {
+      "id": "v319-lush-konon-mikhailov1850",
+      "name": "Конон Михайлович Литвинов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+      ],
+      "birth": "ок. 1808"
+    },
+    {
+      "id": "v319-lush-vera-sidorova1850",
+      "name": "Вера Сидорова Литвинова",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+      ],
+      "birth": "ок. 1808"
+    },
+    {
+      "id": "v319-lush-mikhail-kononov1850",
+      "name": "Михаил Кононович Литвинов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+      ],
+      "birth": "ок. 1827"
+    },
+    {
+      "id": "v319-lush-osip-kononov1850",
+      "name": "Осип Кононович Литвинов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+      ],
+      "birth": "ок. 1831"
+    },
+    {
+      "id": "v319-lush-vasily-kononov1850",
+      "name": "Василий Кононович Литвинов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+      ],
+      "birth": "ок. 1836"
+    },
+    {
+      "id": "v319-lush-ilya-kononov1850",
+      "name": "Илья Кононович Литвинов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+      ],
+      "birth": "ок. 1837"
+    },
+    {
+      "id": "v319-lush-tatyana-kononov1850",
+      "name": "Татьяна Кононовна Литвинова",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+      ],
+      "birth": "ок. 1840"
+    },
+    {
+      "id": "v319-lush-ivan-mikhailov-filat1850",
+      "name": "Иван Михайлович Литвинов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+      ],
+      "death": "1848"
+    },
+    {
+      "id": "v319-lush-filaret-ivanovich1850",
+      "name": "Филарет Иванович Литвинов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+      ],
+      "birth": "ок. 1818"
+    },
+    {
+      "id": "v319-lush-mark-martemyanov1850",
+      "name": "Марк Мартемьянович Литвинов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f286-house7"
+      ],
+      "birth": "ок. 1778"
+    },
+    {
+      "id": "v319-lush-grigory-markov1850",
+      "name": "Григорий Маркович Литвинов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f286-house7"
+      ],
+      "birth": "ок. 1810"
+    },
+    {
+      "id": "v319-lush-grigory-martemyanov1850",
+      "name": "Григорий Мартемьянович Литвинов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f287-house8"
+      ],
+      "death": "1845"
+    },
+    {
+      "id": "v319-lush-leontiy-stepanov1850",
+      "name": "Леонтий Степанович Литвинов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f287-288-house9"
+      ],
+      "birth": "ок. 1786"
+    },
+    {
+      "id": "v319-lush-potap-alekseev1850",
+      "name": "Потап Алексеевич Литвинов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f288-289-house10"
+      ]
+    },
+    {
+      "id": "v319-lush-fedot-alekseev1850",
+      "name": "Федот Алексеевич Литвинов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f288-289-house10"
+      ],
+      "birth": "ок. 1795"
+    },
+    {
+      "id": "v319-lush-andrey-alekseev1850",
+      "name": "Андрей Алексеевич Литвинов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f288-289-house10"
+      ],
+      "birth": "ок. 1794"
+    },
+    {
+      "id": "v319-lush-nikolay-andreev1850",
+      "name": "Николай Андреевич Литвинов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_lushnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f291-house13"
+      ],
+      "birth": "ок. 1784"
+    },
+    {
+      "id": "v319-kalman-nikifor-ivanovich-toskin1867",
+      "name": "Никифор Иванович Тоскин",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kalman_1917_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-26-1-766-kalman1867-f111"
+      ],
+      "birth": "ок. 1826"
+    },
+    {
+      "id": "v319-kalman-efimiy-nikiforovich-toskin1867",
+      "name": "Ефимий Никифорович Тоскин",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kalman_1917_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-26-1-766-kalman1867-f111"
+      ],
+      "birth": "ок. 1849"
+    },
+    {
+      "id": "v319-kalman-tatyana-efimova-toskina1867",
+      "name": "Татьяна Ефимовна Тоскина",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kalman_1917_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-26-1-766-kalman1867-f111"
+      ],
+      "birth": "ок. 1849"
+    },
+    {
+      "id": "v319-kalman-aleksey-ivanovich-toskin1867",
+      "name": "Алексей Иванович Тоскин",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kalman_1917_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-26-1-766-kalman1867-f115"
+      ],
+      "birth": "ок. 1810"
+    },
+    {
+      "id": "v319-kalman-eremey-alekseevich-toskin1867",
+      "name": "Еремей Алексеевич Тоскин",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kalman_1917_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-26-1-766-kalman1867-f115"
+      ],
+      "birth": "ок. 1860"
+    },
+    {
+      "id": "v319-kalman-andrey-eremeev-father1905",
+      "name": "Андрей Еремеевич Ударцев",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kalman_1917_candidates",
+      "bio": "Отец Александра в акте1905, жена Татиана Ефимова. Отдельная документированная семья до проверки вероятного совпадения имени с мужем Матрёны Еремеевой.",
+      "evidence": [
+        "v319-gaak-144-6-732-kalman-alexander1905"
+      ]
+    },
+    {
+      "id": "v319-kalman-tatyana-efimova-mother1905",
+      "name": "Татьяна Ефимовна Ударцева",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kalman_1917_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-144-6-732-kalman-alexander1905"
+      ]
+    },
+    {
+      "id": "v319-kalman-alexander-andreevich1905",
+      "name": "Александр Андреевич Ударцев",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kalman_1917_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v319-gaak-144-6-732-kalman-alexander1905"
+      ],
+      "birth": "25.08.1905",
+      "dateNote": "12.08.1905 ст.ст.=25.08.1905 н.ст.; крещение15.08 ст.ст."
     }
   ],
   "relationships": [
@@ -73869,11 +74348,12 @@
       "type": "parent",
       "status": "confirmed",
       "confidence": "high",
-      "visualDash": false,
       "origin": "archive_record",
       "evidence": [
-        "lushnikovo-original-1867-155"
-      ]
+        "lushnikovo-original-1867-155",
+        "v319-gaak-32-1-389-lushnikovo1850-f286-house7"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
     },
     {
       "from": "lush1867-155-9",
@@ -74745,11 +75225,12 @@
       "type": "parent",
       "status": "confirmed",
       "confidence": "high",
-      "visualDash": false,
       "origin": "archive_record",
       "evidence": [
-        "lushnikovo-original-1867-157"
-      ]
+        "lushnikovo-original-1867-157",
+        "v319-gaak-32-1-389-lushnikovo1850-f287-288-house9"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
     },
     {
       "from": "lush1867-157-26",
@@ -74757,11 +75238,12 @@
       "type": "parent",
       "status": "confirmed",
       "confidence": "high",
-      "visualDash": false,
       "origin": "archive_record",
       "evidence": [
-        "lushnikovo-original-1867-157"
-      ]
+        "lushnikovo-original-1867-157",
+        "v319-gaak-32-1-389-lushnikovo1850-f287-288-house9"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
     },
     {
       "from": "lush1867-158-1",
@@ -74901,11 +75383,12 @@
       "type": "parent",
       "status": "confirmed",
       "confidence": "high",
-      "visualDash": false,
       "origin": "archive_record",
       "evidence": [
-        "lushnikovo-original-1867-158"
-      ]
+        "lushnikovo-original-1867-158",
+        "v319-gaak-32-1-389-lushnikovo1850-f287-house8"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
     },
     {
       "from": "lush1867-158-15",
@@ -75093,11 +75576,12 @@
       "type": "parent",
       "status": "confirmed",
       "confidence": "high",
-      "visualDash": false,
       "origin": "archive_record",
       "evidence": [
-        "lushnikovo-original-1867-158"
-      ]
+        "lushnikovo-original-1867-158",
+        "v319-gaak-32-1-389-lushnikovo1850-f287-house8"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
     },
     {
       "from": "lush1867-158-24",
@@ -76788,11 +77272,12 @@
       "type": "parent",
       "status": "confirmed",
       "confidence": "high",
-      "visualDash": false,
       "origin": "archive_record",
       "evidence": [
-        "lushnikovo-original-1867-156"
-      ]
+        "lushnikovo-original-1867-156",
+        "v319-gaak-32-1-389-lushnikovo1850-f291-house13"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
     },
     {
       "from": "lush1867-156-1",
@@ -76899,11 +77384,12 @@
       "type": "parent",
       "status": "confirmed",
       "confidence": "high",
-      "visualDash": false,
       "origin": "archive_record",
       "evidence": [
-        "lushnikovo-original-1867-156"
-      ]
+        "lushnikovo-original-1867-156",
+        "v319-gaak-32-1-389-lushnikovo1850-f291-house13"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
     },
     {
       "from": "lush1867-156-25",
@@ -116118,6 +116604,426 @@
         "v318-gaak-19-1-145-zhuravlikha1845-f146"
       ],
       "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v317-litvinov-mikhail-iason-father",
+      "to": "v319-lush-leontiy-mikhailov1850",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v317-litvinov-mikhail-iason-father",
+      "to": "v319-lush-karp-mikhailov1850",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v317-litvinov-mikhail-iason-father",
+      "to": "v319-lush-konon-mikhailov1850",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "lush1867-158-32",
+      "to": "v319-lush-leontiy-mikhailov1850",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+      ],
+      "label": "Брат Ассона прямо назван в ревизии."
+    },
+    {
+      "from": "lush1867-158-32",
+      "to": "v319-lush-karp-mikhailov1850",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+      ],
+      "label": "Брат Ассона прямо назван в ревизии."
+    },
+    {
+      "from": "lush1867-158-32",
+      "to": "v319-lush-konon-mikhailov1850",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+      ],
+      "label": "Брат Ассона прямо назван в ревизии."
+    },
+    {
+      "from": "v319-lush-konon-mikhailov1850",
+      "to": "v319-lush-vera-sidorova1850",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-lush-konon-mikhailov1850",
+      "to": "v319-lush-mikhail-kononov1850",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-lush-konon-mikhailov1850",
+      "to": "v319-lush-osip-kononov1850",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-lush-konon-mikhailov1850",
+      "to": "v319-lush-vasily-kononov1850",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-lush-konon-mikhailov1850",
+      "to": "v319-lush-ilya-kononov1850",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-lush-konon-mikhailov1850",
+      "to": "v319-lush-tatyana-kononov1850",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-lush-ivan-mikhailov-filat1850",
+      "to": "v319-lush-filaret-ivanovich1850",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f285-286"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-lush-mark-martemyanov1850",
+      "to": "lush1867-155-8",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f286-house7"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-lush-mark-martemyanov1850",
+      "to": "v319-lush-grigory-markov1850",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f286-house7"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-lush-grigory-markov1850",
+      "to": "lush1867-155-1",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f286-house7"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-lush-grigory-martemyanov1850",
+      "to": "lush1867-158-6",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f287-house8"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-lush-grigory-martemyanov1850",
+      "to": "lush1867-158-14",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f287-house8"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-lush-leontiy-stepanov1850",
+      "to": "lush1867-157-26",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f287-288-house9"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-lush-leontiy-stepanov1850",
+      "to": "lush1867-157-27",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f287-288-house9"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-lush-leontiy-stepanov1850",
+      "to": "lush1867-157-35",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f287-288-house9"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-lush-leontiy-stepanov1850",
+      "to": "lush1867-157-36",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f287-288-house9"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-lush-potap-alekseev1850",
+      "to": "v319-lush-fedot-alekseev1850",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f288-289-house10"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-lush-potap-alekseev1850",
+      "to": "v319-lush-andrey-alekseev1850",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f288-289-house10"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-lush-potap-alekseev1850",
+      "to": "lush1867-161-1",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f288-289-house10"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-lush-fedot-alekseev1850",
+      "to": "lush1867-160-10",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f288-289-house10"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-lush-fedot-alekseev1850",
+      "to": "lush1867-160-12",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f288-289-house10"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-lush-nikolay-andreev1850",
+      "to": "lush1867-156-1",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f291-house13"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-lush-nikolay-andreev1850",
+      "to": "lush1867-156-3",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-32-1-389-lushnikovo1850-f291-house13"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-kalman-nikifor-ivanovich-toskin1867",
+      "to": "v319-kalman-efimiy-nikiforovich-toskin1867",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-26-1-766-kalman1867-f111"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-kalman-efimiy-nikiforovich-toskin1867",
+      "to": "v319-kalman-tatyana-efimova-toskina1867",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-26-1-766-kalman1867-f111"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-kalman-aleksey-ivanovich-toskin1867",
+      "to": "v319-kalman-eremey-alekseevich-toskin1867",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-26-1-766-kalman1867-f115"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-kalman-andrey-eremeev-father1905",
+      "to": "v319-kalman-tatyana-efimova-mother1905",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-144-6-732-kalman-alexander1905"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-kalman-andrey-eremeev-father1905",
+      "to": "v319-kalman-alexander-andreevich1905",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-144-6-732-kalman-alexander1905"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v319-kalman-tatyana-efimova-mother1905",
+      "to": "v319-kalman-alexander-andreevich1905",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v319-gaak-144-6-732-kalman-alexander1905"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
     }
   ],
   "evidence": [
@@ -132991,7 +133897,7 @@
       "kind": "archive",
       "title": "ГААК 169/1/818, Дранишникова, 1795, кадры73–74",
       "url": "https://altarchives.ru/case/528073079",
-      "note": "Умерший Василий; сыновья Пётр60, Иван53 и Касьян53 (близнецы), Епифан. Пётр и Анна Лукьянова62, сын Данило21. Касьян, жена Марья (Семенова — чтение), сыновья Максим30, Ларион22, Яков/Илья18 (чтение спорное), Самсон16, Сергей8, Фёдор6, Ефим1. Не отождествлять Ефима с Ефремом без проверки. Не отождествлять Василия с записью 1719. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+      "note": "Умерший Василий; сыновья Пётр60, Иван53 и Касьян53 (близнецы), Епифан. Пётр и Анна Лукьянова62, сын Данило21. Касьян, жена Марья (Семенова — чтение), сыновья Максим30, Ларион22, Яков/Илья18 (чтение спорное), Самсон16, Сергей8, Фёдор6, Ефим1. Не отождествлять Ефима с Ефремом без проверки. Не отождествлять Василия с записью 1719. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён. Повторное чтение: Палагея — вдова умершего Василия, четыре сына прямо названы её пасынками, поэтому она не их биологическая мать."
     },
     {
       "id": "v318-gaak-2-1-8277-dranish1834-f180-181",
@@ -133048,6 +133954,76 @@
       "title": "ГААК 19/1/145, Журавлиха, 1845, кадр146, двор106",
       "url": "https://altarchives.ru/case/532940419",
       "note": "Данило Петров70 (59 в предыдущей ревизии), сын Григорий45 (34 в предыдущей), сыновья Григория Игнатий28, Ермолай21 (умерший), Николай17, Прокопий12. Данилы внук Захар Прокопьев24. Возрасты и имена согласуются с Дранишниковой1795 и записью1834 о переносе1820. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v319-gaak-32-1-389-lushnikovo1850-f285-286",
+      "kind": "archive",
+      "title": "ГААК 32/1/389, 19.10.1850 ст.ст., Лушникова, кадры285–286, л.284–285",
+      "url": "https://altarchives.ru/case/533937379",
+      "note": "Двор6: братья Ассона Михайлова: Леонтий48, Карп43, третий брат Конон42; Конона жена Вера Сидорова42, сыновья Михаил22½, Осип18½, Василий14, Илья13, дочь Татьяна10. Михаил женат на Ульяне Филиповой22, их дочь Марья3 месяца. Двор5 отдельно Иван Михайлов умер1848, сын Филарет32, жена Филарета Матрена Михайлова30. Родство Ивана с Ассоном не указано. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v319-gaak-32-1-389-lushnikovo1850-f286-house7",
+      "kind": "archive",
+      "title": "ГААК 32/1/389, Лушникова, кадр286, л.285, двор7",
+      "url": "https://altarchives.ru/case/533937379",
+      "note": "Марк Мартемьянов72, жена Ирина Алексеевна48; сын Герасим54, жена Анна Павлова48; сын Герасима Иван25, жена Авдотья Иванова19. Второй сын Марка Григорий24 в предыдущей ревизии, отдан в рекруты1840; его сын Захар25, жена Авдотья Иванова22, дочь Минодора1. Фамилии и семейный состав сопоставлены с1867; Авдотья/Евдокия варианты имени. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v319-gaak-32-1-389-lushnikovo1850-f287-house8",
+      "kind": "archive",
+      "title": "ГААК 32/1/389, Лушникова, кадр287, л.286, двор8",
+      "url": "https://altarchives.ru/case/533937379",
+      "note": "Григорий Мартемьянов54 в прежней ревизии, умер1845; сын Павел55 и сын Аристарх41. У Аристарха сыновья Иван25, Игнатий24, Тит23, Сергей11. Тит жена Авдотья Фёдорова22 и дочь Зиновия1 месяц. Сходство с другими Мартемьяновыми само по себе не доказывает родство. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v319-gaak-32-1-389-lushnikovo1850-f287-288-house9",
+      "kind": "archive",
+      "title": "ГААК 32/1/389, Лушникова, кадры287–288, л.286–287, двор9",
+      "url": "https://altarchives.ru/case/533937379",
+      "note": "Леонтий Степанов64, вторая жена Дарья Алексеевна60. Сын от первой жены Галактион43, жена Марина Афанасьева45, дочери Федосья16½, Дарья13, Варвара12, Анна11. Сыновья от второй жены Антип30 и Артемий20½. Указано, что Аркадий, сын Галактиона, ранее ошибочно был записан сыном Леонтия. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v319-gaak-32-1-389-lushnikovo1850-f288-289-house10",
+      "kind": "archive",
+      "title": "ГААК 32/1/389, Лушникова, кадры288–289, л.287–288, двор10",
+      "url": "https://altarchives.ru/case/533937379",
+      "note": "Потап Алексеев, сын Меркурий42, у Меркурия дети от второй жены Семён10, Митрофан7, Тит3. Братья Потапа прямо указаны Андрей Алексеев56 и Федот Алексеев55. Дети Федота Тимофей29, Михаил27, Артемий23, Иван19, Лазарь16½. Родство отдельных более поздних семей проверено по именам и возрастам; дальнейшее родство не заявляется. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v319-gaak-32-1-389-lushnikovo1850-f291-house13",
+      "kind": "archive",
+      "title": "ГААК 32/1/389, Лушникова, кадр291, л.290, двор13",
+      "url": "https://altarchives.ru/case/533937379",
+      "note": "Николай Андреев66, сын Яков40, жена Степанида Ильина41, сын Евсигней9; другой сын Николая Василий28, жена Марья Родионова27, сын Иван6. Совпадает редкое сочетание семьи в1867. Отдельная дочь Дарья3 в1850 не отождествлена с Дарьей около1856. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v319-gaak-233-1-1081-kalman1917-house182",
+      "kind": "archive",
+      "title": "ГААК 233/1/1081, Калманское, перепись1917, хозяйство182, кадры2–3, л.1–2",
+      "url": "https://altarchives.ru/case/533634819",
+      "note": "Фарсанофий Дмитриевич47, 10 душ; буквально: Пр. сын24, Иван сын16, Иван внук2; Соф. жена48, Ант. сноха24, Анна сн.14 (так в источнике, необычный возраст), Нат. дочь8, Сер. мать65, Евдок. внучка3. Отнесение снох и внуков к конкретному сыну невозможно по этому источнику. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v319-gaak-26-1-766-kalman1867-f111",
+      "kind": "archive",
+      "title": "ГААК 26/1/766, Калманское, роспись1867, кадр111 л.110, двор30",
+      "url": "https://altarchives.ru/case/557293819",
+      "note": "Никифор Иванов Тоскин41, супруга Агриппина35 (отчество спорно); старший сын Ефимий18, его жена Татьяна Ефимова18. Имена Ефимий и Еремей по сравнительному чтению на кадрах111,115 явно различны (не сливать с Еремеем Никифоровым в акте1900). Второй сын13, имя спорное. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v319-gaak-26-1-766-kalman1867-f115",
+      "kind": "archive",
+      "title": "ГААК 26/1/766, Калманское, роспись1867, кадр115",
+      "url": "https://altarchives.ru/case/557293819",
+      "note": "Алексей Иванов Тоскин57, жена Татьяна Федотова41, сыновья первого брака Ефим28 и дочь Софья14, сыновья второго брака Михаил14 и Еремей7 (другое имя и иной отец, чем Ефимий Никифоров кадр111). Не объединять с Еремеем Никифоровым1900. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v319-gaak-144-6-732-kalman-alexander1905",
+      "kind": "archive",
+      "title": "ГААК 144/6/732, Калманское, кадр38 л.36, муж. №100",
+      "url": "https://altarchives.ru/case/527700659",
+      "note": "Александр, 12.08.1905 ст.ст. родился, 15.08 крещён. Родители Андрей Еремеев Ударцев, жена Татиана Ефимова. Восприемники Иван Михайлов Таскин/Тоскин, Анастасия Еремеева Колдакова. Совпадение имени отца с актом 1900 и переписью1917 не доказывает тождество, имя жены отличается. Родство с семьёй Кирилла не доказано. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
     }
   ]
 }
