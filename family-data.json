@@ -58557,7 +58557,27 @@
       "researchGroup": "historical_latyshev_parfenova1920",
       "bio": "Кудинская книга 1920, 24.01.1920, стиль даты не установлен. Фёдор Сергеев Латышев24 из Хомутово + Александра Стефанова Парфенова18 из Куды, оба православные, жених первым браком.",
       "evidence": [
-        "v274-latyshev-parfenova-marriage1920"
+        "v274-latyshev-parfenova-marriage1920",
+        "v333-gaio-50-9-1835-afanasiy-fedorovich-latyshev1921",
+        "v333-gaio-50-9-1856-afanasiy-fedorovich-latyshev1921-duplicate",
+        "v333-gaio-50-9-1862-anastasia-fedorovna-latysheva1922"
+      ],
+      "facts": [
+        {
+          "label": "Первый ребёнок Афанасий1921",
+          "value": "30.01.1921, родители Фёдор25, Александра20; бабка Матрёна сообщила04.02.",
+          "evidence": [
+            "v333-gaio-50-9-1835-afanasiy-fedorovich-latyshev1921",
+            "v333-gaio-50-9-1856-afanasiy-fedorovich-latyshev1921-duplicate"
+          ]
+        },
+        {
+          "label": "Дочь Анастасия1922",
+          "value": "30.10.1922, регистрация06.11, родители Фёдор Сергеевич и Александра Степановна Латышевы.",
+          "evidence": [
+            "v333-gaio-50-9-1862-anastasia-fedorovna-latysheva1922"
+          ]
+        }
       ]
     },
     {
@@ -58570,7 +58590,39 @@
       "researchGroup": "historical_latyshev_parfenova1920",
       "bio": "Кудинская книга 1920, 24.01.1920, стиль даты не установлен. Фёдор Сергеев Латышев24 из Хомутово + Александра Стефанова Парфенова18 из Куды, оба православные, жених первым браком.",
       "evidence": [
-        "v274-latyshev-parfenova-marriage1920"
+        "v274-latyshev-parfenova-marriage1920",
+        "v333-gaio-50-9-1835-afanasiy-fedorovich-latyshev1921",
+        "v333-gaio-50-9-1856-afanasiy-fedorovich-latyshev1921-duplicate",
+        "v333-gaio-50-9-1862-anastasia-fedorovna-latysheva1922",
+        "v329-vdnh-latysheva-alexandra-stepanovna1955"
+      ],
+      "facts": [
+        {
+          "label": "Первый ребёнок Афанасий1921",
+          "value": "30.01.1921, родители Фёдор25, Александра20; бабка Матрёна сообщила04.02.",
+          "evidence": [
+            "v333-gaio-50-9-1835-afanasiy-fedorovich-latyshev1921",
+            "v333-gaio-50-9-1856-afanasiy-fedorovich-latyshev1921-duplicate"
+          ]
+        },
+        {
+          "label": "Дочь Анастасия1922",
+          "value": "30.10.1922, регистрация06.11, родители Фёдор Сергеевич и Александра Степановна Латышевы.",
+          "evidence": [
+            "v333-gaio-50-9-1862-anastasia-fedorovna-latysheva1922"
+          ]
+        },
+        {
+          "label": "Возможное совпадение с наградной записью1955",
+          "value": "В акте рождения дочери1922 отчество матери прямо «Степановна». Точно то же имя и Хомутово у доярки, награждённой ВДНХ в 1955. Возраст по браку1920 соответствует взрослой женщине в 1940–50-х. Возможное, но не доказанное отождествление; документ о супруге/девичьей фамилии в наградной записи отсутствует.",
+          "evidence": [
+            "v333-gaio-50-9-1862-anastasia-fedorovna-latysheva1922",
+            "v329-vdnh-latysheva-alexandra-stepanovna1955"
+          ]
+        }
+      ],
+      "aliases": [
+        "Александра Степановна Латышева"
       ]
     },
     {
@@ -72870,7 +72922,9 @@
       "bio": "Доярка колхоза «По Сталинскому пути» Хомутовского сельсовета Иркутского района, малая серебряная медаль ВДНХ 26 февраля 1955. Даты жизни и родство с нашей семьёй не установлены.",
       "evidence": [
         "v329-vdnh-latysheva-alexandra-stepanovna1955",
-        "kuda-bio-century-molchanova-2010"
+        "kuda-bio-century-molchanova-2010",
+        "v333-gaio-50-9-1862-anastasia-fedorovna-latysheva1922",
+        "v274-latyshev-parfenova-marriage1920"
       ],
       "facts": [
         {
@@ -72885,6 +72939,14 @@
           "value": "Инна Молчанова в «Биографии века», раздел «За штурвалом — девочки войны», называет Александру Степановну Латышеву среди женщин-трактористок Хомутово периода Великой Отечественной войны. Полное имя, место и время позволяют предположить, что это та же женщина, впоследствии доярка; прямого документа, доказывающего тождество, нет.",
           "evidence": [
             "kuda-bio-century-molchanova-2010"
+          ]
+        },
+        {
+          "label": "Возможное совпадение с семьёй 1920–1922",
+          "value": "Хомутово: Александра Степановна Латышева, жена Фёдора Сергеевича, мать Анастасии1922, в браке1920 девичья фамилия Парфёнова. Сходство имени, места и хронологии усиливает кандидатное отождествление; не документально доказано.",
+          "evidence": [
+            "v333-gaio-50-9-1862-anastasia-fedorovna-latysheva1922",
+            "v274-latyshev-parfenova-marriage1920"
           ]
         }
       ],
@@ -73131,7 +73193,36 @@
       "researchGroup": "historical_kuda_parfentyev_boyanova_1914",
       "bio": "Первый брак 17.01.1914 ст. ст. (30.01.1914 н. ст.), 18 лет. Куда. Жених Иннокентий Стефанов Парфентьев, не ребёнок 1920 с другим отцом; невеста Любовь Кириллова Боянова. Поручители Михаил Стефанов и Сергий Спиридонов Парфентьевы, Яков Гаврилов Волынкин и Илья Иванов Боянов. Иннокентий Стефанов Парфентьев также назван восприемником Иустины 1909 у Ильи Иванова Боянова и Анны Стефановой; социальная связь не доказывает родство. Родство с основной семьёй не установлено.",
       "evidence": [
-        "v331-gaio-50-9-1895-parfentyev-boyanova1914"
+        "v331-gaio-50-9-1895-parfentyev-boyanova1914",
+        "v333-gaio-50-9-1862-stepan-semenovich-parfentyev-death1922",
+        "v333-gaio-50-9-1896-prokopiy-innokentiev-birth1915",
+        "v333-gaio-50-9-1896-prokopiy-innokentiev-death1915",
+        "v333-gaio-50-9-1863-ivan-innokentiev-parfentyev1920"
+      ],
+      "facts": [
+        {
+          "label": "Смерть отца, 1922",
+          "value": "03.01.1922 в Куде умер Степан Семёнов Парфентьев, 78, вдовец. Заявитель «сын Инокентий Парфентьев». Сильное совпадение с взрослым Иннокентием Стефановичем из брака1914; в просмотренных данных другой взрослый одноимённый не найден.",
+          "evidence": [
+            "v333-gaio-50-9-1862-stepan-semenovich-parfentyev-death1922",
+            "v331-gaio-50-9-1895-parfentyev-boyanova1914"
+          ]
+        },
+        {
+          "label": "Сын Прокопий 1915",
+          "value": "07.07.1915 ст. ст., родители названы в метрике; умер23.07.1915 ст. ст.",
+          "evidence": [
+            "v333-gaio-50-9-1896-prokopiy-innokentiev-birth1915",
+            "v333-gaio-50-9-1896-prokopiy-innokentiev-death1915"
+          ]
+        },
+        {
+          "label": "Сын Иван, 1920",
+          "value": "09.10.1920, третий ребёнок матери, Куда; отец заявил12.10.",
+          "evidence": [
+            "v333-gaio-50-9-1863-ivan-innokentiev-parfentyev1920"
+          ]
+        }
       ]
     },
     {
@@ -73144,8 +73235,135 @@
       "researchGroup": "historical_kuda_parfentyev_boyanova_1914",
       "bio": "Первый брак 17.01.1914 ст. ст. (30.01.1914 н. ст.), 18 лет. Куда. Жених Иннокентий Стефанов Парфентьев, не ребёнок 1920 с другим отцом; невеста Любовь Кириллова Боянова. Поручители Михаил Стефанов и Сергий Спиридонов Парфентьевы, Яков Гаврилов Волынкин и Илья Иванов Боянов. Иннокентий Стефанов Парфентьев также назван восприемником Иустины 1909 у Ильи Иванова Боянова и Анны Стефановой; социальная связь не доказывает родство. Родство с основной семьёй не установлено.",
       "evidence": [
-        "v331-gaio-50-9-1895-parfentyev-boyanova1914"
+        "v331-gaio-50-9-1895-parfentyev-boyanova1914",
+        "v333-gaio-50-9-1896-prokopiy-innokentiev-birth1915",
+        "v333-gaio-50-9-1896-prokopiy-innokentiev-death1915",
+        "v333-gaio-50-9-1863-ivan-innokentiev-parfentyev1920"
+      ],
+      "facts": [
+        {
+          "label": "Сын Прокопий 1915",
+          "value": "07.07.1915 ст. ст., родители названы в метрике; умер23.07.1915 ст. ст.",
+          "evidence": [
+            "v333-gaio-50-9-1896-prokopiy-innokentiev-birth1915",
+            "v333-gaio-50-9-1896-prokopiy-innokentiev-death1915"
+          ]
+        },
+        {
+          "label": "Сын Иван, 1920",
+          "value": "09.10.1920, третий ребёнок матери, Куда; отец заявил12.10.",
+          "evidence": [
+            "v333-gaio-50-9-1863-ivan-innokentiev-parfentyev1920"
+          ]
+        }
       ]
+    },
+    {
+      "id": "v333-kuda-stepan-semenovich-parfentyev1922",
+      "name": "Степан Семёнович Парфентьев",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kuda_parfentyev_boyanova_1914",
+      "bio": "Земледелец Куды, вдовец. Умер 03.01.1922 в возрасте 78 лет; заявитель о смерти прямо назван его сыном Иннокентием. Родство с основной семьёй не установлено.",
+      "evidence": [
+        "v333-gaio-50-9-1862-stepan-semenovich-parfentyev-death1922"
+      ],
+      "birth": "ок. 1843–1844",
+      "death": "03.01.1922"
+    },
+    {
+      "id": "v333-kuda-prokopiy-innokentievich-parfentyev1915",
+      "name": "Прокопий Иннокентьевич Парфентьев",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kuda_parfentyev_boyanova_1914",
+      "bio": "Сын Иннокентия Стефановича и Любови Кирилловны, Куда. Рождение и смерть прямо документированы. Возраст 3 недели в акте смерти, по точным датам 16 дней. Родство с основной семьёй не установлено.",
+      "evidence": [
+        "v333-gaio-50-9-1896-prokopiy-innokentiev-birth1915",
+        "v333-gaio-50-9-1896-prokopiy-innokentiev-death1915"
+      ],
+      "birth": "20.07.1915",
+      "death": "05.08.1915",
+      "dateNote": "07.07–23.07.1915 ст. ст.; крещение09.07, погребение24.07 ст. ст."
+    },
+    {
+      "id": "v333-kuda-ivan-innokentievich-parfentyev1920",
+      "name": "Иван Иннокентьевич Парфентьев",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kuda_parfentyev_boyanova_1914",
+      "bio": "Сын Иннокентия и Любови Парфентьевых. Куда, третий ребёнок матери; в акте указаны возраста родителей25 и24. Родство с основной семьёй не установлено.",
+      "evidence": [
+        "v333-gaio-50-9-1863-ivan-innokentiev-parfentyev1920"
+      ],
+      "birth": "09.10.1920",
+      "dateNote": "Дата буквально указана в акте; календарный стиль не установлен."
+    },
+    {
+      "id": "v333-khomutovo-diomidey-ilich-kozonkov1902",
+      "name": "Диомид Ильич Козанков",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_khomutovo_diomidev_kozonkov",
+      "bio": "Крестьянин Хомутово, отец Иоакима по акту1902. Возможный одноимённый восприемник1901 и 1903 роспись, не установлены родственные связи с Симеоном Ильичем. Родство с основной семьёй не установлено.",
+      "evidence": [
+        "v333-gaio-50-9-1899-ioakim-diomidev-kozonkov-death1902"
+      ]
+    },
+    {
+      "id": "v333-khomutovo-ioakim-diomidevich-kozonkov1902",
+      "name": "Иоаким Диомидович Козанков",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_khomutovo_diomidev_kozonkov",
+      "bio": "Сын Диомида Ильина, Хомутово, умер09.08.1902 ст. ст., возраст около4 лет. Мать неизвестна. Родство с основной семьёй не установлено.",
+      "evidence": [
+        "v333-gaio-50-9-1899-ioakim-diomidev-kozonkov-death1902"
+      ],
+      "birth": "ок. 1898",
+      "death": "22.08.1902",
+      "dateNote": "09.08.1902 ст. ст.; погребение11.08 ст. ст."
+    },
+    {
+      "id": "v333-khomutovo-afanasiy-fedorovich-latyshev1921",
+      "name": "Афанасий Фёдорович Латышев",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_latyshev_parfenova1920",
+      "bio": "Первый ребёнок Фёдора Сергеевича и Александры Стефановны (Парфёновой). О рождении заявила бабушка Матрёна Латышева; её точная родительская линия не названа. Родство с основной семьёй не установлено.",
+      "evidence": [
+        "v333-gaio-50-9-1835-afanasiy-fedorovich-latyshev1921",
+        "v333-gaio-50-9-1856-afanasiy-fedorovich-latyshev1921-duplicate"
+      ],
+      "birth": "30.01.1921",
+      "dateNote": "Дата в гражданской записи; стиль не установлен."
+    },
+    {
+      "id": "v333-khomutovo-anastasia-fedorovna-latysheva1922",
+      "name": "Анастасия Фёдоровна Латышева",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_latyshev_parfenova1920",
+      "bio": "Дочь Фёдора Сергеевича и Александры Степановны Латышевых, Хомутово. Рождение30.10.1922, регистрация06.11. Родство с основной семьёй не установлено.",
+      "evidence": [
+        "v333-gaio-50-9-1862-anastasia-fedorovna-latysheva1922"
+      ],
+      "birth": "30.10.1922",
+      "dateNote": "Дата в гражданской записи; стиль не установлен."
     }
   ],
   "relationships": [
@@ -118801,6 +119019,129 @@
         "v331-gaio-50-9-1895-parfentyev-boyanova1914"
       ],
       "label": "Родство прямо зафиксировано в историческом документе."
+    },
+    {
+      "from": "v333-kuda-stepan-semenovich-parfentyev1922",
+      "to": "v331-parfentyev-boyanova1914-groom",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v333-gaio-50-9-1862-stepan-semenovich-parfentyev-death1922",
+        "v331-gaio-50-9-1895-parfentyev-boyanova1914"
+      ],
+      "label": "В акте смерти1922 заявитель прямо сын Инокентий; полное отчество и личность взрослого сопоставлены с браком1914 в той же Куде, конкурирующий младенец1920 не подходит."
+    },
+    {
+      "from": "v331-parfentyev-boyanova1914-groom",
+      "to": "v333-kuda-prokopiy-innokentievich-parfentyev1915",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v333-gaio-50-9-1896-prokopiy-innokentiev-birth1915"
+      ],
+      "label": "Родство прямо зафиксировано в историческом документе."
+    },
+    {
+      "from": "v331-parfentyev-boyanova1914-bride",
+      "to": "v333-kuda-prokopiy-innokentievich-parfentyev1915",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v333-gaio-50-9-1896-prokopiy-innokentiev-birth1915"
+      ],
+      "label": "Родство прямо зафиксировано в историческом документе."
+    },
+    {
+      "from": "v331-parfentyev-boyanova1914-groom",
+      "to": "v333-kuda-ivan-innokentievich-parfentyev1920",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v333-gaio-50-9-1863-ivan-innokentiev-parfentyev1920"
+      ],
+      "label": "Родство прямо зафиксировано в историческом документе."
+    },
+    {
+      "from": "v331-parfentyev-boyanova1914-bride",
+      "to": "v333-kuda-ivan-innokentievich-parfentyev1920",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v333-gaio-50-9-1863-ivan-innokentiev-parfentyev1920"
+      ],
+      "label": "Родство прямо зафиксировано в историческом документе."
+    },
+    {
+      "from": "v333-khomutovo-diomidey-ilich-kozonkov1902",
+      "to": "v333-khomutovo-ioakim-diomidevich-kozonkov1902",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v333-gaio-50-9-1899-ioakim-diomidev-kozonkov-death1902"
+      ],
+      "label": "Родство прямо зафиксировано в историческом документе."
+    },
+    {
+      "from": "v274-latyshev-parfenova-groom1920",
+      "to": "v333-khomutovo-afanasiy-fedorovich-latyshev1921",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v333-gaio-50-9-1835-afanasiy-fedorovich-latyshev1921",
+        "v333-gaio-50-9-1856-afanasiy-fedorovich-latyshev1921-duplicate"
+      ],
+      "label": "Родство прямо зафиксировано в историческом документе."
+    },
+    {
+      "from": "v274-latyshev-parfenova-groom1920",
+      "to": "v333-khomutovo-anastasia-fedorovna-latysheva1922",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v333-gaio-50-9-1862-anastasia-fedorovna-latysheva1922"
+      ],
+      "label": "Родство прямо зафиксировано в историческом документе."
+    },
+    {
+      "from": "v274-latyshev-parfenova-bride1920",
+      "to": "v333-khomutovo-afanasiy-fedorovich-latyshev1921",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v333-gaio-50-9-1835-afanasiy-fedorovich-latyshev1921",
+        "v333-gaio-50-9-1856-afanasiy-fedorovich-latyshev1921-duplicate"
+      ],
+      "label": "Родство прямо зафиксировано в историческом документе."
+    },
+    {
+      "from": "v274-latyshev-parfenova-bride1920",
+      "to": "v333-khomutovo-anastasia-fedorovna-latysheva1922",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v333-gaio-50-9-1862-anastasia-fedorovna-latysheva1922"
+      ],
+      "label": "Родство прямо зафиксировано в историческом документе."
     }
   ],
   "evidence": [
@@ -136102,6 +136443,62 @@
       "title": "Исповедная роспись 1903, Хомутово, ск63, двор427 — одноимённый Симеон Ильин, кандидат",
       "url": "https://ya.ru/archive/catalog/56e853c8-148d-4743-b8a5-2f8f44698874/63",
       "note": "В ходе повторного визуального чтения возраст Симеона Ильина определён как 31, не 24 (24 относится к Константину). Вдова Матрона Егорова62; Симеон отмечен холостым и не исповедовавшимся 4 года. Ок. 1872 г. рождения совпадает с возрастом жениха 27 в феврале1900; рядом Диомид Ильин37, ФИО которого совпадает с восприемником Татьяны1901. Отсутствие супруги и детей и отметка «хол.» противоречат фактам брака1900 и детским метрикам 1901–02, но неисполнение исповеди 4 года допускает неактуальность сведений. Это сильный кандидат, не доказанное тождество; не объединять. Подлинник визуально перечитан, локальный файл пока не подтверждён."
+    },
+    {
+      "id": "v333-gaio-50-9-1862-stepan-semenovich-parfentyev-death1922",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1862, ск496, №2 — смерть Степана Семёнова Парфентьева, Куда",
+      "url": "https://ya.ru/archive/catalog/bb70be1e-3553-4a66-8e5f-f2c85e2c3a3f/496",
+      "note": "03.01.1922, Степан Семёнов Парфентьев, земледелец, вдовец, 78 лет, с. Куда. Заявитель прямо назван «сын Инокентий Парфентьев». Сопоставление с браком Иннокентия Стефанова Парфентьева1914 и последующими актами той же местности. На данный момент нет другого взрослого Иннокентия с таким отчеством в просмотренных данных; ребёнок Иннокентий1920 не мог быть взрослым заявителем. Отцовство по 1922 записано буквально, личность взрослого сына устанавливается по совокупности документов. Не доказано, что Степан отец других женщин с данным отчеством. Подлинник визуально прочитан; локальное сохранение файла пока не подтверждено."
+    },
+    {
+      "id": "v333-gaio-50-9-1896-prokopiy-innokentiev-birth1915",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1896, ск121, муж. №75 — рождение Прокопия, Куда",
+      "url": "https://ya.ru/archive/catalog/f054ef48-70f5-4547-aa7b-1bee339d0d30/121",
+      "note": "07.07.1915 ст. ст. = 20.07 н. ст., крещён09.07 = 22.07. Родители Иннокентий Стефанов Парфентьев и Любовь Кириллова. Совпадает пара по браку1914. Подлинник визуально прочитан; локальное сохранение файла пока не подтверждено."
+    },
+    {
+      "id": "v333-gaio-50-9-1896-prokopiy-innokentiev-death1915",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1896, ск226, муж. №94 — смерть Прокопия, Куда",
+      "url": "https://ya.ru/archive/catalog/f054ef48-70f5-4547-aa7b-1bee339d0d30/226",
+      "note": "23.07.1915 ст. ст. = 05.08 н. ст., погребён24.07 = 06.08; Прокопий сын Иннокентия Стефанова Парфентьева. Возраст 3 недели по акту (16 дней между датами рождения и смерти); совпадают имя, отец, место и время. Причина смерти не приводится. Подлинник визуально прочитан; локальное сохранение файла пока не подтверждено."
+    },
+    {
+      "id": "v333-gaio-50-9-1863-ivan-innokentiev-parfentyev1920",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1863, ск91, акт100 — Иван Парфентьев, Куда1920",
+      "url": "https://ya.ru/archive/catalog/e01edad1-4f94-44cb-b8d2-110abe296ad1/91",
+      "note": "09.10.1920 Куда; земледельцы Иннокентий Парфентьев25 и Любовь Парфентьева24. Третий ребёнок матери, отец заявил12.10. Возраст и местность согласуются с браком1914. Календарный стиль записи не установлен, не реконструировать имена ненайденных детей. Подлинник визуально прочитан; локальное сохранение файла пока не подтверждено."
+    },
+    {
+      "id": "v333-gaio-50-9-1899-ioakim-diomidev-kozonkov-death1902",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1899, ск200, муж. №50 — смерть Иоакима Козанкова, Хомутово",
+      "url": "https://ya.ru/archive/catalog/93847989-dd7d-499b-b10e-94355897b448/200",
+      "note": "09.08.1902 ст. ст. = 22.08 н. ст., погребён11.08 = 24.08. Хомутово, «крестьянина Диомида Ильина Козанкова сын младенец Иоаким», около4 лет. Мать не названа. Одноимённый восприемник1901 и роспись1903 двор с Диомидом37 дают возможное тождество, без доказанного общего родителя с Симеоном. Подлинник визуально прочитан; локальное сохранение файла пока не подтверждено."
+    },
+    {
+      "id": "v333-gaio-50-9-1862-anastasia-fedorovna-latysheva1922",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1862, ск486, акт206 — Анастасия Латышева, Хомутово1922",
+      "url": "https://ya.ru/archive/catalog/bb70be1e-3553-4a66-8e5f-f2c85e2c3a3f/486",
+      "note": "30.10.1922, зарегистрирована06.11. Хомутово. Родители Фёдор Сергеевич Латышев и Александра Степановна Латышева. Совпадает пара брака1920; отчество матери прямо записано в форме Степановна. Календарный стиль не установлен. Подлинник визуально прочитан; локальное сохранение файла пока не подтверждено."
+    },
+    {
+      "id": "v333-gaio-50-9-1835-afanasiy-fedorovich-latyshev1921",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1835, ск25, акт20 — Афанасий Латышев, Хомутово1921",
+      "url": "https://ya.ru/archive/catalog/ecb66c6b-09af-4d95-96be-c1eb78aa09ff/25",
+      "note": "30.01.1921, родители Фёдор25 и Александра20, первый ребёнок. Заявитель04.02 «бабка Матрёна Латышева». Совпадает пара по браку1920; родительская линия бабки не названа, отдельной связи к супругам не добавляется. Календарный стиль не установлен. Подлинник визуально прочитан; локальное сохранение файла пока не подтверждено."
+    },
+    {
+      "id": "v333-gaio-50-9-1856-afanasiy-fedorovich-latyshev1921-duplicate",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1856, ск439 — дубликат рождения Афанасия Латышева1921",
+      "url": "https://ya.ru/archive/catalog/20e32e6f-6467-4d02-81f9-d9433b358a97/439",
+      "note": "Дублирующая архивная запись о том же Афанасии, 30.01.1921, родители Фёдор и Александра Латышевы, Хомутово. Не отдельное лицо. Подлинник визуально прочитан; локальное сохранение файла пока не подтверждено."
     }
   ]
 }
