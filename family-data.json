@@ -72298,7 +72298,10 @@
       "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
       "evidence": [
         "v324-gaio-50-7-36-manzurka-fekla1791",
-        "v323-gaio-50-7-36-manzurka-irina-marriage1791"
+        "v323-gaio-50-7-36-manzurka-irina-marriage1791",
+        "v325-gaio-50-3-31-manzurka-alexander1783",
+        "v325-gaio-50-6-8-manzurka-alexander1783-duplicate",
+        "v325-gaio-50-2-26-paraskeva-dmitrieva1782"
       ],
       "facts": [
         {
@@ -72307,6 +72310,24 @@
           "evidence": [
             "v324-gaio-50-7-36-manzurka-fekla1791",
             "v323-gaio-50-7-36-manzurka-irina-marriage1791"
+          ]
+        },
+        {
+          "label": "Повторный документ семьи1783",
+          "value": "Сын Александр в1783 и дочь Фекла в1791, то же село и имя отца, в обеих записях девица Домника; сопоставление сильное. Дмитрий, отец Ирины1791, остаётся отдельной возможной личностью до прямого подтверждения.",
+          "evidence": [
+            "v325-gaio-50-3-31-manzurka-alexander1783",
+            "v325-gaio-50-6-8-manzurka-alexander1783-duplicate",
+            "v324-gaio-50-7-36-manzurka-fekla1791"
+          ]
+        },
+        {
+          "label": "Кандидат на отдельный акт1782",
+          "value": "Параскева, дочь Дмитрия Копылова, при восприемниках Василии и Домнике — сходный семейный круг. Церковь и одноименность отца ещё требуют сверки; Параскева не добавлена в эту семью без установления места.",
+          "evidence": [
+            "v325-gaio-50-2-26-paraskeva-dmitrieva1782",
+            "v325-gaio-50-3-31-manzurka-alexander1783",
+            "v325-gaio-50-6-8-manzurka-alexander1783-duplicate"
           ]
         }
       ]
@@ -72357,7 +72378,9 @@
       "researchGroup": "historical_manzurka_kopylov_candidates",
       "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
       "evidence": [
-        "v324-gaio-50-7-36-manzurka-fekla1791"
+        "v324-gaio-50-7-36-manzurka-fekla1791",
+        "v325-gaio-50-3-31-manzurka-alexander1783",
+        "v325-gaio-50-6-8-manzurka-alexander1783-duplicate"
       ],
       "facts": [
         {
@@ -72365,6 +72388,154 @@
           "value": "«сестра ево девица Домника»; не назначено родство из-за местоимения. Второй акт ищется для точного уточнения.",
           "evidence": [
             "v324-gaio-50-7-36-manzurka-fekla1791"
+          ]
+        },
+        {
+          "label": "Уточнение родства1783",
+          "value": "В двух экземплярах записи рождения Александра Домника названа сестрой Дмитрия Копылова. Это разрешает местоимение записи1791 по совпадению семейного круга.",
+          "evidence": [
+            "v325-gaio-50-3-31-manzurka-alexander1783",
+            "v325-gaio-50-6-8-manzurka-alexander1783-duplicate",
+            "v324-gaio-50-7-36-manzurka-fekla1791"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v325-dranish-andrey-father1721",
+      "name": "Андрей Ударцов (отец Дея)",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Имя отца Андрея указано через формулу «Андреев сын» в опубликованной транскрипции1721; сам отец в дворе не назван. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v325-rgada-214-1-1626-dranishnikova-transcript1721",
+        "v325-rgada-214-1-1626-dranishnikova-compilation1721"
+      ]
+    },
+    {
+      "id": "v325-dranish-dey-andreev1721",
+      "name": "Дей Андреевич Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Деревня Дранишникова, перепись1721. Возраст 32 лет по вторичной опубликованной транскрипции. Оригинал не прочитан. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v325-rgada-214-1-1626-dranishnikova-transcript1721",
+        "v325-rgada-214-1-1626-dranishnikova-compilation1721"
+      ],
+      "birth": "ок. 1689",
+      "facts": [
+        {
+          "label": "Возраст в переписи",
+          "value": "32 лет; год рождения приблизительный по возрасту, не метрическая дата.",
+          "evidence": [
+            "v325-rgada-214-1-1626-dranishnikova-transcript1721",
+            "v325-rgada-214-1-1626-dranishnikova-compilation1721"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v325-dranish-petr-andreev1721",
+      "name": "Пётр (брат Дея Ударцова)",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Деревня Дранишникова, перепись1721. Возраст 30 лет по вторичной опубликованной транскрипции. Оригинал не прочитан. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v325-rgada-214-1-1626-dranishnikova-transcript1721",
+        "v325-rgada-214-1-1626-dranishnikova-compilation1721"
+      ],
+      "birth": "ок. 1691",
+      "facts": [
+        {
+          "label": "Возраст в переписи",
+          "value": "30 лет; год рождения приблизительный по возрасту, не метрическая дата.",
+          "evidence": [
+            "v325-rgada-214-1-1626-dranishnikova-transcript1721",
+            "v325-rgada-214-1-1626-dranishnikova-compilation1721"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v325-dranish-egor-andreev1721",
+      "name": "Егор (брат Дея Ударцова)",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Деревня Дранишникова, перепись1721. Возраст 26 лет по вторичной опубликованной транскрипции. Оригинал не прочитан. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v325-rgada-214-1-1626-dranishnikova-transcript1721",
+        "v325-rgada-214-1-1626-dranishnikova-compilation1721"
+      ],
+      "birth": "ок. 1695",
+      "facts": [
+        {
+          "label": "Возраст в переписи",
+          "value": "26 лет; год рождения приблизительный по возрасту, не метрическая дата.",
+          "evidence": [
+            "v325-rgada-214-1-1626-dranishnikova-transcript1721",
+            "v325-rgada-214-1-1626-dranishnikova-compilation1721"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v325-dranish-andrey-andreev1721",
+      "name": "Андрей (брат Дея Ударцова)",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Деревня Дранишникова, перепись1721. Возраст 10 лет по вторичной опубликованной транскрипции. Оригинал не прочитан. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v325-rgada-214-1-1626-dranishnikova-transcript1721",
+        "v325-rgada-214-1-1626-dranishnikova-compilation1721"
+      ],
+      "birth": "ок. 1711",
+      "facts": [
+        {
+          "label": "Возраст в переписи",
+          "value": "10 лет; год рождения приблизительный по возрасту, не метрическая дата.",
+          "evidence": [
+            "v325-rgada-214-1-1626-dranishnikova-transcript1721",
+            "v325-rgada-214-1-1626-dranishnikova-compilation1721"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v325-manzurka-alexander-dmitrievich1783",
+      "name": "Александр Дмитриевич Копылов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka_kopylov_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v325-gaio-50-3-31-manzurka-alexander1783",
+        "v325-gaio-50-6-8-manzurka-alexander1783-duplicate"
+      ],
+      "birth": "1783",
+      "facts": [
+        {
+          "label": "Метрический акт",
+          "value": "1783, день17, месяц не установлен. Сын Дмитрия Копылова; восприемница Домника названа сестрой Дмитрия.",
+          "evidence": [
+            "v325-gaio-50-3-31-manzurka-alexander1783",
+            "v325-gaio-50-6-8-manzurka-alexander1783-duplicate"
           ]
         }
       ]
@@ -117678,6 +117849,85 @@
         "v324-gaio-50-7-36-manzurka-fekla1791"
       ],
       "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v325-dranish-andrey-father1721",
+      "to": "v325-dranish-dey-andreev1721",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "secondary_research",
+      "evidence": [
+        "v325-rgada-214-1-1626-dranishnikova-transcript1721",
+        "v325-rgada-214-1-1626-dranishnikova-compilation1721"
+      ],
+      "label": "В опубликованной транскрипции Дей назван Андреевым сыном; оригинал не прочитан."
+    },
+    {
+      "from": "v325-dranish-dey-andreev1721",
+      "to": "v325-dranish-petr-andreev1721",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "secondary_research",
+      "evidence": [
+        "v325-rgada-214-1-1626-dranishnikova-transcript1721",
+        "v325-rgada-214-1-1626-dranishnikova-compilation1721"
+      ],
+      "label": "В опубликованной транскрипции назван родным братом Дея. Оригинал не прочитан."
+    },
+    {
+      "from": "v325-dranish-dey-andreev1721",
+      "to": "v325-dranish-egor-andreev1721",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "secondary_research",
+      "evidence": [
+        "v325-rgada-214-1-1626-dranishnikova-transcript1721",
+        "v325-rgada-214-1-1626-dranishnikova-compilation1721"
+      ],
+      "label": "В опубликованной транскрипции назван родным братом Дея. Оригинал не прочитан."
+    },
+    {
+      "from": "v325-dranish-dey-andreev1721",
+      "to": "v325-dranish-andrey-andreev1721",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "medium",
+      "origin": "secondary_research",
+      "evidence": [
+        "v325-rgada-214-1-1626-dranishnikova-transcript1721",
+        "v325-rgada-214-1-1626-dranishnikova-compilation1721"
+      ],
+      "label": "В опубликованной транскрипции назван родным братом Дея. Оригинал не прочитан."
+    },
+    {
+      "from": "v324-manzurka-dmitry-kopylov-fekla1791",
+      "to": "v325-manzurka-alexander-dmitrievich1783",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v325-gaio-50-3-31-manzurka-alexander1783",
+        "v325-gaio-50-6-8-manzurka-alexander1783-duplicate",
+        "v324-gaio-50-7-36-manzurka-fekla1791"
+      ],
+      "label": "Два метрических акта, 1783 и1791: отец Дмитрий, Манзурка, повторяется редкое имя сестры Домники. Сильное совокупное сопоставление одного отца."
+    },
+    {
+      "from": "v324-manzurka-dmitry-kopylov-fekla1791",
+      "to": "v324-manzurka-domnika-kopylova1791",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v325-gaio-50-3-31-manzurka-alexander1783",
+        "v325-gaio-50-6-8-manzurka-alexander1783-duplicate"
+      ],
+      "label": "В записи1783 девица Домника прямо названа сестрой Дмитрия Копылова."
     }
   ],
   "evidence": [
@@ -134769,6 +135019,41 @@
       "title": "ГАИО 50/7/36, скан191, жен. №32, 22.08.1791 ст.ст.",
       "url": "https://ya.ru/archive/catalog/26a50d5a-6f8a-4fc7-9164-f636a037933e/191",
       "note": "22.08.1791 ст.ст.=02.09 н.ст., Манзурская Введенская церковь (заголовок скан188), дочь Фекла у крестьянина Дмитрия Копылова. Восприемник буквально «сынъ ево Алексеи»; восприемница «сестра ево девица Домника», точная отсылка местоимения требует сверки с другими актами. Мать не указана. Одноимённый Дмитрий в браке Ирины1791 — вероятное совпадение, не доказано. Проверенный исторический оригинал; скан публично не размещён."
+    },
+    {
+      "id": "v325-rgada-214-1-1626-dranishnikova-transcript1721",
+      "kind": "research",
+      "title": "РГАДА 214/1/1626, л.377, Дранишникова1721 — опубликованная транскрипция",
+      "url": "https://forum.vgd.ru/post/602/35294/p5099018.htm",
+      "note": "Строки794–797 полного опубликованного текста. Дей Андреев сын Ударцов32, три родных брата: Пётр30, Егор26, Андрей10. В1719 отсутствовали в переписи, по их сообщению были в степи на бугровании. Оригинальный скан не просмотрен, это вторичная публикация."
+    },
+    {
+      "id": "v325-rgada-214-1-1626-dranishnikova-compilation1721",
+      "kind": "research",
+      "title": "РГАДА 214/1/1626, л.377, 1721 — вторичная семейная публикация",
+      "url": "https://forum.vgd.ru/post/2512/78166/p2932565.htm",
+      "note": "Отдельная форумная публикация линий376–381 совпадает по именам, возрастам и месту с полной транскрипцией. Другой пересказ Булыгина даёт Денис и разные листы, это не доказанное тождество. Фактический оригинал не прочитан."
+    },
+    {
+      "id": "v325-gaio-50-3-31-manzurka-alexander1783",
+      "kind": "archive",
+      "title": "ГАИО 50/3/31, скан132, муж. №44, 1783",
+      "url": "https://ya.ru/archive/catalog/c231a39e-8b2a-4ad5-b693-df8a4ec13f10/132",
+      "note": "Манзурка, сын Александр крестьянина Дмитрия Копылова, день17, месяц пока не подтверждён. Восприемники верхоленский купец Василий Копылов и девица Домника — сестра Дмитрия Копылова. Второй годовой экземпляр ГАИО50/6/8 ск84 подтверждает имя отца и восприемников. Проверенный исторический оригинал; скан публично не размещён."
+    },
+    {
+      "id": "v325-gaio-50-6-8-manzurka-alexander1783-duplicate",
+      "kind": "archive",
+      "title": "ГАИО 50/6/8, скан84 — второй экземпляр акта Александра",
+      "url": "https://ya.ru/archive/catalog/d6a1e010-0128-4fb5-99cb-d1d96b75d628/84",
+      "note": "У крестьянина Дмитрия Копылова родился сын Александр; восприемники купец Василий Копылов и девица Домника, прямо названная сестрой Дмитрия. Год1783 подтверждён годовым экземпляром50/3/31 ск132. Точный месяц пока не установлен. Проверенный исторический оригинал; скан публично не размещён."
+    },
+    {
+      "id": "v325-gaio-50-2-26-paraskeva-dmitrieva1782",
+      "kind": "archive",
+      "title": "ГАИО 50/2/26, скан107, 1782 — рождение Параскевы",
+      "url": "https://ya.ru/archive/catalog/8aff1573-3cba-4cbd-b0f4-dbd72027a8c5/107",
+      "note": "Дочь Параскева у Дмитрия Копылова; восприемники Василий Копылов и девица Домника, названа сестрой. Заголовок каталога указывает иркутскую церковь, принадлежность к манзурской части книги пока не подтверждена. Сходство семейного круга с актом1783 — возможное отождествление, не установленное родство. Проверенный исторический оригинал; скан публично не размещён."
     }
   ]
 }
