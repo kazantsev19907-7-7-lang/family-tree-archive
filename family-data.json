@@ -16518,7 +16518,8 @@
       "evidence": [
         "dranishnikovo-original-1867-471",
         "dranish-irina-1861",
-        "v317-gaak-32-1-389-dranishnikova-revision1850"
+        "v317-gaak-32-1-389-dranishnikova-revision1850",
+        "v318-gaak-2-1-8277-dranish1834-f179"
       ],
       "facts": [
         {
@@ -16539,6 +16540,14 @@
           "label": "Ревизия 1850",
           "value": "Сын Михея Степанова, совпадающий возраст и семейная структура 1867.",
           "evidence": [
+            "v317-gaak-32-1-389-dranishnikova-revision1850"
+          ]
+        },
+        {
+          "label": "Ревизионные сказки",
+          "value": "Еремей Михеев4 в 1834,20 в1850,36 в1867; дед Степан Яковлев по 1834.",
+          "evidence": [
+            "v318-gaak-2-1-8277-dranish1834-f179",
             "v317-gaak-32-1-389-dranishnikova-revision1850"
           ]
         }
@@ -17955,7 +17964,9 @@
       "evidence": [
         "dranishnikovo-original-1867-472",
         "dranishnikovo-feodot-fedor-1830-original",
-        "dranish-prokopiy-birth-1834"
+        "dranish-prokopiy-birth-1834",
+        "v318-gaak-2-1-8277-dranish1834-f180-181",
+        "v317-gaak-32-1-389-dranishnikova-revision1850"
       ],
       "facts": [
         {
@@ -17977,6 +17988,14 @@
           "value": "Прокопий родился 21 февраля ст.ст. в Дранишниковой у Харитона Илларионова и Параскевы Александровой.",
           "evidence": [
             "dranish-prokopiy-birth-1834"
+          ]
+        },
+        {
+          "label": "Ревизионные сказки",
+          "value": "Отец Ларион Касьянов, Харитон32 в1834,48 в1850; в1867 отчество Илларионов и возраст расходится.",
+          "evidence": [
+            "v318-gaak-2-1-8277-dranish1834-f180-181",
+            "v317-gaak-32-1-389-dranishnikova-revision1850"
           ]
         }
       ],
@@ -25599,7 +25618,8 @@
       "evidence": [
         "bezbozhnoe-udarcev-mitrofan-forum-pedigree",
         "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
-        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850",
+        "v318-gaak-169-1-818-bezbozhnaya1795-f88-89"
       ],
       "facts": [
         {
@@ -25615,6 +25635,13 @@
           "evidence": [
             "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
             "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+          ]
+        },
+        {
+          "label": "Ревизионные сказки",
+          "value": "1795: сын Ивана Егорова,27 лет, жена Анисья Федорова29, сын Савелий½. Это подтверждает происхождение и семью 1834/1850.",
+          "evidence": [
+            "v318-gaak-169-1-818-bezbozhnaya1795-f88-89"
           ]
         }
       ],
@@ -25633,7 +25660,8 @@
       "evidence": [
         "bezbozhnoe-udarcev-mitrofan-forum-pedigree",
         "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
-        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850",
+        "v318-gaak-169-1-818-bezbozhnaya1795-f88-89"
       ],
       "facts": [
         {
@@ -25649,6 +25677,13 @@
           "evidence": [
             "v317-gaak-2-1-8277-bezbozhnaya1834-f191",
             "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+          ]
+        },
+        {
+          "label": "Ревизионные сказки",
+          "value": "1795: вторая жена Митрофана,29 лет. 1850 исправление имени Аксинья на Анисья Федорова подтверждает её.",
+          "evidence": [
+            "v318-gaak-169-1-818-bezbozhnaya1795-f88-89"
           ]
         }
       ]
@@ -61190,7 +61225,17 @@
       "researchGroup": "historical_udartsev_antoniy_natalia1855",
       "bio": "19 лет при браке09.01.1855, дочь Герасима Ударцева.",
       "evidence": [
-        "v281-udartsev-antoniy-natalia-marriage1855-transcript"
+        "v281-udartsev-antoniy-natalia-marriage1855-transcript",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "facts": [
+        {
+          "label": "Ревизионные сказки",
+          "value": "1850 дочь Наталия15, отец Герасим Самойлов умер1837. 1855 возраст19, то же место и отец; сильное сопоставление, но возраст отличается на год. Второе свидетельство — опубликованная расшифровка; пока не сливаем.",
+          "evidence": [
+            "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+          ]
+        }
       ]
     },
     {
@@ -69721,16 +69766,17 @@
     },
     {
       "id": "v313-udartsov-konstantin-evtikhiy-father1821",
-      "name": "Евтихий Ударцов",
+      "name": "Евтихий (Евтифей) Максимович Ударцов",
       "role": "Митюшева (Дранишникова) · отец в метрической записи 1821",
       "branch": "unknown",
       "status": "documented",
       "confidence": "high",
       "researchGroup": "historical_mityushova_konstantin_1821",
-      "bio": "Назван отцом ребёнка Константин Евтихеевич Ударцов в метрической записи 1821 года. Отчество и жена не указаны. Евтихий может совпадать с отцом Моисея Евтихеева Ударцова около 1820 года рождения по исповедной росписи 1867, но прямого доказательства братства Константина и Моисея нет. Родство с семьёй Кирилла не установлено.",
+      "bio": "Отец Константина по акту1821 и браку1839. В ревизии1850 назван Евтифей Максимов, отец Моисея и Константина. Разночтение имени Евтихий/Евтифей сохранено; прежнее предположение отчества Степанов по поручителю не стало доказанным.",
       "evidence": [
         "v313-udartsov-konstantin-evtikhiy-birth1821",
-        "v316-dranishnikova-konstantin-evtikhiev-marriage1839"
+        "v316-dranishnikova-konstantin-evtikhiev-marriage1839",
+        "v318-gaak-32-1-389-dranish1850-f196-197"
       ],
       "facts": [
         {
@@ -69739,7 +69785,18 @@
           "evidence": [
             "v316-dranishnikova-konstantin-evtikhiev-marriage1839"
           ]
+        },
+        {
+          "label": "Ревизионные сказки",
+          "value": "1850: сын Максима Касьянова, отец Моисея и Константина. Разночтение имени Евтихий/Евтифей сохраняется.",
+          "evidence": [
+            "v318-gaak-32-1-389-dranish1850-f196-197"
+          ]
         }
+      ],
+      "aliases": [
+        "Евтихий Ударцов",
+        "Евтифей Максимов Ударцов"
       ]
     },
     {
@@ -70635,9 +70692,22 @@
       "researchGroup": "historical_dranishnikovo_candidates",
       "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
       "evidence": [
-        "v317-gaak-32-1-389-dranishnikova-revision1850"
+        "v317-gaak-32-1-389-dranishnikova-revision1850",
+        "v318-gaak-169-1-818-dranish1795-f71-73",
+        "v318-gaak-2-1-8277-dranish1834-f179"
       ],
-      "birth": "ок. 1776"
+      "birth": "ок. 1776",
+      "facts": [
+        {
+          "label": "Ревизионные сказки",
+          "value": "1795:20; 1816:40; 1834:58; 1850:74. Отец Яков Дмитриев и мать Акулина Ефимова, брат Филимон — по оригиналу 1795.",
+          "evidence": [
+            "v318-gaak-169-1-818-dranish1795-f71-73",
+            "v318-gaak-2-1-8277-dranish1834-f179",
+            "v317-gaak-32-1-389-dranishnikova-revision1850"
+          ]
+        }
+      ]
     },
     {
       "id": "v317-dranish-taras-gordeevich1850",
@@ -70754,6 +70824,574 @@
       ],
       "birth": "20.11.1900",
       "dateNote": "07.11.1900 ст.ст. = 20.11.1900 н.ст.; крещение08.11.1900 ст.ст."
+    },
+    {
+      "id": "v318-dranish-yakov-dmitriev1795",
+      "name": "Яков Дмитриевич Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f71-73"
+      ],
+      "birth": "ок. 1738"
+    },
+    {
+      "id": "v318-dranish-akulina-efimova1795",
+      "name": "Акулина Ефимова Ударцова",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f71-73"
+      ],
+      "birth": "ок. 1743"
+    },
+    {
+      "id": "v318-dranish-filimon-yakovlev1795",
+      "name": "Филимон Яковлевич Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f71-73",
+        "v318-gaak-2-1-8277-dranish1834-f179"
+      ],
+      "birth": "ок. 1774"
+    },
+    {
+      "id": "v318-dranish-nikifor-yakovlev1795",
+      "name": "Никифор Яковлевич Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f71-73"
+      ],
+      "birth": "ок. 1780"
+    },
+    {
+      "id": "v318-dranish-anna-yakovleva1795",
+      "name": "Анна Яковлевна Ударцова",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f71-73"
+      ],
+      "birth": "ок. 1785"
+    },
+    {
+      "id": "v318-dranish-olena-sergeeva1795",
+      "name": "Олена (Елена) Сергеева Ударцова",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f71-73"
+      ],
+      "birth": "ок. 1776"
+    },
+    {
+      "id": "v318-dranish-filat-stepanov1795",
+      "name": "Филат Степанович Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f71-73",
+        "v318-gaak-2-1-8277-dranish1834-f179"
+      ],
+      "birth": "ок. 1794"
+    },
+    {
+      "id": "v318-dranish-vasily-deceased1795",
+      "name": "Василий Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f73-74"
+      ],
+      "death": "до 1795"
+    },
+    {
+      "id": "v318-dranish-petr-vasiliev1795",
+      "name": "Пётр Васильевич Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f73-74"
+      ],
+      "birth": "ок. 1735"
+    },
+    {
+      "id": "v318-dranish-kasyan-vasiliev1795",
+      "name": "Касьян Васильевич Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f73-74"
+      ],
+      "birth": "ок. 1742"
+    },
+    {
+      "id": "v318-dranish-ivan-vasiliev1795",
+      "name": "Иван Васильевич Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f73-74"
+      ],
+      "birth": "ок. 1742"
+    },
+    {
+      "id": "v318-dranish-maksim-kasyanov1795",
+      "name": "Максим Касьянович Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f73-74",
+        "v318-gaak-2-1-8277-dranish1834-f180-181",
+        "v318-gaak-32-1-389-dranish1850-f196-197"
+      ],
+      "birth": "ок. 1765",
+      "death": "1844"
+    },
+    {
+      "id": "v318-dranish-larion-kasyanov1795",
+      "name": "Ларион Касьянович Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f73-74",
+        "v318-gaak-2-1-8277-dranish1834-f180-181"
+      ],
+      "birth": "ок. 1773",
+      "death": "1821"
+    },
+    {
+      "id": "v318-dranish-danilo-petrov1795",
+      "name": "Данило Петрович Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f73-74",
+        "v318-gaak-2-1-8277-dranish1834-f180-181",
+        "v318-gaak-19-1-145-zhuravlikha1845-f146"
+      ],
+      "birth": "ок. 1774",
+      "facts": [
+        {
+          "label": "Ревизионные сказки",
+          "value": "1795 возраст21; 1816 возраст41; в 1834 указан переезд1820 из Дранишниковой в Журавлиху, с сыном Григорием. Не отождествлять потомков с поздними однофамильцами без акта.",
+          "evidence": [
+            "v318-gaak-169-1-818-dranish1795-f73-74",
+            "v318-gaak-2-1-8277-dranish1834-f180-181"
+          ]
+        },
+        {
+          "label": "Переезд и ревизия Журавлихи",
+          "value": "1845 возраст70, в предыдущей ревизии59; сын Григорий45. Это подтверждает переход из Дранишниковой, зафиксированный в 1834.",
+          "evidence": [
+            "v318-gaak-19-1-145-zhuravlikha1845-f146"
+          ]
+        },
+        {
+          "label": "Внук по ревизии1845",
+          "value": "Внук Захар Прокопьев24, личность его отца ещё не установлена. Не соединять с Прокопием Григорьевым12.",
+          "evidence": [
+            "v318-gaak-19-1-145-zhuravlikha1845-f146"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v318-zhuravlikha-grigoriy-danilov1834",
+      "name": "Григорий Данилович Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_dranishnikovo_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-2-1-8277-dranish1834-f180-181",
+        "v318-gaak-19-1-145-zhuravlikha1845-f146"
+      ],
+      "birth": "ок. 1800",
+      "facts": [
+        {
+          "label": "Ревизия Журавлихи",
+          "value": "1845 возраст45, прежде34; прямые сыновья по документу Игнатий28, Ермолай21, Николай17, Прокопий12.",
+          "evidence": [
+            "v318-gaak-19-1-145-zhuravlikha1845-f146"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v318-bez-ivan-egorov1795",
+      "name": "Иван Егорович Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-bezbozhnaya1795-f88-89"
+      ],
+      "birth": "ок. 1725"
+    },
+    {
+      "id": "v318-bez-marfa-mikhailova1795",
+      "name": "Марфа Михайлова Ударцова",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-bezbozhnaya1795-f88-89"
+      ],
+      "birth": "ок. 1728"
+    },
+    {
+      "id": "v318-bez-karp-ivanov1795",
+      "name": "Карп Иванович Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-bezbozhnaya1795-f88-89"
+      ],
+      "birth": "ок. 1757"
+    },
+    {
+      "id": "v318-bez-irina-lavrentyeva1795",
+      "name": "Ирина Лаврентьева Ударцова",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-bezbozhnaya1795-f88-89"
+      ],
+      "death": "1790"
+    },
+    {
+      "id": "v318-bez-panteley-karpov1795",
+      "name": "Пантелей Карпович Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-bezbozhnaya1795-f88-89",
+        "v318-gaak-2-1-8277-panteley-migration1824",
+        "v318-gaak-32-1-389-panteley-konon1850"
+      ],
+      "birth": "ок. 1781",
+      "death": "1841",
+      "facts": [
+        {
+          "label": "Ревизионные сказки",
+          "value": "Сын первого брака в 1795 и 14 лет; 1834 два независимых документа из покинутой и новой деревень фиксируют один переезд1824 с сыном Кононом.",
+          "evidence": [
+            "v318-gaak-169-1-818-bezbozhnaya1795-f88-89",
+            "v318-gaak-2-1-8277-panteley-migration1824",
+            "v318-gaak-32-1-389-panteley-konon1850"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v318-dranish-konon-panteleev1834",
+      "name": "Конон Пантелеевич Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-2-1-8277-panteley-migration1824",
+        "v318-gaak-32-1-389-panteley-konon1850"
+      ],
+      "birth": "ок. 1806–1809"
+    },
+    {
+      "id": "v318-bez-andrey-petrov1795",
+      "name": "Андрей Петрович Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-bezbozhnaya1795-f91"
+      ],
+      "birth": "ок. 1726"
+    },
+    {
+      "id": "v318-bez-samoylo-andreev1795",
+      "name": "Самойло Андреевич Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-bezbozhnaya1795-f91",
+        "v318-gaak-2-1-8277-bezbozhnaya1834-f195"
+      ],
+      "birth": "ок. 1758",
+      "death": "1819"
+    },
+    {
+      "id": "v318-bez-anna-gavrilova1795",
+      "name": "Анна Гаврилова Ударцова",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-bezbozhnaya1795-f91"
+      ],
+      "birth": "ок. 1760"
+    },
+    {
+      "id": "v318-bez-gerasim-samoylov1795",
+      "name": "Герасим Самойлович Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-bezbozhnaya1795-f91",
+        "v318-gaak-2-1-8277-bezbozhnaya1834-f195",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "birth": "ок. 1791–1792",
+      "death": "1837",
+      "facts": [
+        {
+          "label": "Ревизионные сказки",
+          "value": "1795:4, 1834:42, 1850 умер1837; жена Дарья, дети Ксенофонт, Афанасий, Палагея и Наталия. Сопоставление Наталии с 1855 остаётся кандидатом по совпадению имени отца, места, возраста; возраст немного расходится.",
+          "evidence": [
+            "v318-gaak-169-1-818-bezbozhnaya1795-f91",
+            "v318-gaak-2-1-8277-bezbozhnaya1834-f195",
+            "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v318-bez-darya-vasileva1834",
+      "name": "Дарья Васильева Ударцова",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-2-1-8277-bezbozhnaya1834-f195",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "birth": "ок. 1791–1792"
+    },
+    {
+      "id": "v318-bez-ksenofont-gerasimov1834",
+      "name": "Ксенофонт Герасимович Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-2-1-8277-bezbozhnaya1834-f195",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "birth": "ок. 1823"
+    },
+    {
+      "id": "v318-bez-afanasiy-gerasimov1834",
+      "name": "Афанасий Герасимович Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-2-1-8277-bezbozhnaya1834-f195",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "birth": "ок. 1831–1832"
+    },
+    {
+      "id": "v318-bez-pelageya-gerasimova1834",
+      "name": "Палагея Герасимовна Ударцова",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-2-1-8277-bezbozhnaya1834-f195",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "birth": "ок. 1825"
+    },
+    {
+      "id": "v318-bez-natalia-gerasimova1850",
+      "name": "Наталия Герасимовна Ударцова",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "birth": "ок. 1835"
+    },
+    {
+      "id": "v318-kalman-eremey-nikiforov-toskin1900",
+      "name": "Еремей Никифорович Тоскин (Таскин)",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_kalman_1917_candidates",
+      "bio": "Отец невесты Матрёны по браку 1900. Фамилия Тоскин/Таскин с вариантным чтением, не Москин. Ефимий Никифоров Тоскин из 1867 не отождествлён с ним, несмотря на сходство имени.",
+      "evidence": [
+        "v317-gaak-144-6-194-andrey-marriage1900"
+      ],
+      "death": "до 19.01.1900 ст.ст."
+    },
+    {
+      "id": "v318-zhuravlikha-ignatiy-grigoriev1845",
+      "name": "Игнатий Григорьевич Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_zhuravlikha_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-19-1-145-zhuravlikha1845-f146"
+      ],
+      "birth": "ок. 1817"
+    },
+    {
+      "id": "v318-zhuravlikha-ermolay-grigoriev1845",
+      "name": "Ермолай Григорьевич Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_zhuravlikha_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-19-1-145-zhuravlikha1845-f146"
+      ],
+      "birth": "ок. 1824"
+    },
+    {
+      "id": "v318-zhuravlikha-nikolay-grigoriev1845",
+      "name": "Николай Григорьевич Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_zhuravlikha_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-19-1-145-zhuravlikha1845-f146"
+      ],
+      "birth": "ок. 1828"
+    },
+    {
+      "id": "v318-zhuravlikha-prokopiy-grigoriev1845",
+      "name": "Прокопий Григорьевич Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_zhuravlikha_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-19-1-145-zhuravlikha1845-f146"
+      ],
+      "birth": "ок. 1833"
     }
   ],
   "relationships": [
@@ -114051,9 +114689,10 @@
       "to": "v313-udartsov-konstantin-evtikhiy-child1821",
       "type": "parent",
       "status": "confirmed",
-      "label": "Отец непосредственно указан в метрической записи 1821 года",
+      "label": "Родственная связь прямо указана в историческом документе.",
       "evidence": [
-        "v313-udartsov-konstantin-evtikhiy-birth1821"
+        "v313-udartsov-konstantin-evtikhiy-birth1821",
+        "v318-gaak-32-1-389-dranish1850-f196-197"
       ],
       "confidence": "high",
       "origin": "archive_record",
@@ -114884,6 +115523,599 @@
       "origin": "archive_record",
       "evidence": [
         "v317-gaak-144-6-194-mikhail-birth1900"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-dranish-yakov-dmitriev1795",
+      "to": "v318-dranish-akulina-efimova1795",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f71-73"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-dranish-yakov-dmitriev1795",
+      "to": "v318-dranish-filimon-yakovlev1795",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f71-73",
+        "v318-gaak-2-1-8277-dranish1834-f179"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-dranish-yakov-dmitriev1795",
+      "to": "v318-dranish-nikifor-yakovlev1795",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f71-73",
+        "v318-gaak-2-1-8277-dranish1834-f179"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-dranish-yakov-dmitriev1795",
+      "to": "v318-dranish-anna-yakovleva1795",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f71-73",
+        "v318-gaak-2-1-8277-dranish1834-f179"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-dranish-yakov-dmitriev1795",
+      "to": "v317-dranish-stepan-yakovlevich1850",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f71-73",
+        "v318-gaak-2-1-8277-dranish1834-f179"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-dranish-akulina-efimova1795",
+      "to": "v318-dranish-filimon-yakovlev1795",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f71-73"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-dranish-akulina-efimova1795",
+      "to": "v318-dranish-nikifor-yakovlev1795",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f71-73"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-dranish-akulina-efimova1795",
+      "to": "v318-dranish-anna-yakovleva1795",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f71-73"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-dranish-akulina-efimova1795",
+      "to": "v317-dranish-stepan-yakovlevich1850",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f71-73"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v317-dranish-stepan-yakovlevich1850",
+      "to": "v318-dranish-olena-sergeeva1795",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f71-73"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v317-dranish-stepan-yakovlevich1850",
+      "to": "v318-dranish-filat-stepanov1795",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f71-73",
+        "v318-gaak-2-1-8277-dranish1834-f179"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-dranish-olena-sergeeva1795",
+      "to": "v318-dranish-filat-stepanov1795",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f71-73"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-dranish-vasily-deceased1795",
+      "to": "v318-dranish-petr-vasiliev1795",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f73-74"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-dranish-vasily-deceased1795",
+      "to": "v318-dranish-kasyan-vasiliev1795",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f73-74"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-dranish-vasily-deceased1795",
+      "to": "v318-dranish-ivan-vasiliev1795",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f73-74"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-dranish-kasyan-vasiliev1795",
+      "to": "v318-dranish-ivan-vasiliev1795",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f73-74"
+      ],
+      "label": "В оригинале 1795 указаны близнецами."
+    },
+    {
+      "from": "v318-dranish-kasyan-vasiliev1795",
+      "to": "v318-dranish-maksim-kasyanov1795",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f73-74",
+        "v318-gaak-2-1-8277-dranish1834-f180-181"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-dranish-kasyan-vasiliev1795",
+      "to": "v318-dranish-larion-kasyanov1795",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f73-74",
+        "v318-gaak-2-1-8277-dranish1834-f180-181"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-dranish-maksim-kasyanov1795",
+      "to": "v313-udartsov-konstantin-evtikhiy-father1821",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-32-1-389-dranish1850-f196-197"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v313-udartsov-konstantin-evtikhiy-father1821",
+      "to": "dranish1867-472-5",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-32-1-389-dranish1850-f196-197"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-dranish-larion-kasyanov1795",
+      "to": "dranish1867-472-11",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-2-1-8277-dranish1834-f180-181"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-dranish-petr-vasiliev1795",
+      "to": "v318-dranish-danilo-petrov1795",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-dranish1795-f73-74"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-dranish-danilo-petrov1795",
+      "to": "v318-zhuravlikha-grigoriy-danilov1834",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-2-1-8277-dranish1834-f180-181",
+        "v318-gaak-19-1-145-zhuravlikha1845-f146"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-bez-ivan-egorov1795",
+      "to": "v318-bez-marfa-mikhailova1795",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-bezbozhnaya1795-f88-89"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-bez-ivan-egorov1795",
+      "to": "v318-bez-karp-ivanov1795",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-bezbozhnaya1795-f88-89"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-bez-ivan-egorov1795",
+      "to": "bez-mitrofan-ivanovich-forum",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-bezbozhnaya1795-f88-89"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-bez-karp-ivanov1795",
+      "to": "v318-bez-irina-lavrentyeva1795",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-bezbozhnaya1795-f88-89"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-bez-karp-ivanov1795",
+      "to": "v318-bez-panteley-karpov1795",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-bezbozhnaya1795-f88-89"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-bez-irina-lavrentyeva1795",
+      "to": "v318-bez-panteley-karpov1795",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-bezbozhnaya1795-f88-89"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-bez-panteley-karpov1795",
+      "to": "v318-dranish-konon-panteleev1834",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-2-1-8277-panteley-migration1824",
+        "v318-gaak-32-1-389-panteley-konon1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-bez-samoylo-andreev1795",
+      "to": "v318-bez-anna-gavrilova1795",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-bezbozhnaya1795-f91"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-bez-andrey-petrov1795",
+      "to": "v318-bez-samoylo-andreev1795",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-bezbozhnaya1795-f91"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-bez-samoylo-andreev1795",
+      "to": "v318-bez-gerasim-samoylov1795",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-bezbozhnaya1795-f91",
+        "v318-gaak-2-1-8277-bezbozhnaya1834-f195"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-bez-anna-gavrilova1795",
+      "to": "v318-bez-gerasim-samoylov1795",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-bezbozhnaya1795-f91"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-bez-gerasim-samoylov1795",
+      "to": "v318-bez-darya-vasileva1834",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-2-1-8277-bezbozhnaya1834-f195",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-bez-gerasim-samoylov1795",
+      "to": "v318-bez-ksenofont-gerasimov1834",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-2-1-8277-bezbozhnaya1834-f195",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-bez-gerasim-samoylov1795",
+      "to": "v318-bez-afanasiy-gerasimov1834",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-2-1-8277-bezbozhnaya1834-f195",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-bez-gerasim-samoylov1795",
+      "to": "v318-bez-pelageya-gerasimova1834",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-2-1-8277-bezbozhnaya1834-f195",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-bez-darya-vasileva1834",
+      "to": "v318-bez-ksenofont-gerasimov1834",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-2-1-8277-bezbozhnaya1834-f195",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-bez-darya-vasileva1834",
+      "to": "v318-bez-afanasiy-gerasimov1834",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-2-1-8277-bezbozhnaya1834-f195",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-bez-darya-vasileva1834",
+      "to": "v318-bez-pelageya-gerasimova1834",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-2-1-8277-bezbozhnaya1834-f195",
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-bez-gerasim-samoylov1795",
+      "to": "v318-bez-natalia-gerasimova1850",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-bez-darya-vasileva1834",
+      "to": "v318-bez-natalia-gerasimova1850",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-32-1-389-bezbozhnaya-revision1850"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-kalman-eremey-nikiforov-toskin1900",
+      "to": "v317-kalman-matrena-eremeevna-1900",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v317-gaak-144-6-194-andrey-marriage1900"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-zhuravlikha-grigoriy-danilov1834",
+      "to": "v318-zhuravlikha-ignatiy-grigoriev1845",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-19-1-145-zhuravlikha1845-f146"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-zhuravlikha-grigoriy-danilov1834",
+      "to": "v318-zhuravlikha-ermolay-grigoriev1845",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-19-1-145-zhuravlikha1845-f146"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-zhuravlikha-grigoriy-danilov1834",
+      "to": "v318-zhuravlikha-nikolay-grigoriev1845",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-19-1-145-zhuravlikha1845-f146"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-zhuravlikha-grigoriy-danilov1834",
+      "to": "v318-zhuravlikha-prokopiy-grigoriev1845",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-19-1-145-zhuravlikha1845-f146"
       ],
       "label": "Родственная связь прямо указана в историческом документе."
     }
@@ -131739,6 +132971,83 @@
       "title": "ГААК 144/6/194, кадр101 л.99, муж. №241, Калманка",
       "url": "https://altarchives.ru/case/527667919",
       "note": "Михаил родился07.11.1900 ст.ст. =20.11.1900 н.ст., крещён08.11.1900 ст.ст. Родители Андрей Еремеев Ударцев и законная жена Матрёна Еремеева. Это подтверждает имя и отчество невесты брака1900. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v318-gaak-169-1-818-dranish1795-f71-73",
+      "kind": "archive",
+      "title": "ГААК 169/1/818, Дранишникова, 14.03.1795 ст.ст., кадры71–73",
+      "url": "https://altarchives.ru/case/528073079",
+      "note": "Яков Дмитриев Ударцов57, жена Акулина Ефимова52, дети Филимон21, Степан20, Никифор15, дочь Анна10. Степанова жена Олена Сергеева19, их сын Филат1, родившийся после ревизии. Братья Якова: умерший Осип (56 в предыдущей ревизии, умер1783), умерший Пётр, чьи сыновья Егор52, Дмитрий42, Герасим34. Прямых оснований отождествить их отца с Дмитрием Нестеровым1719 пока нет. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v318-gaak-2-1-8277-dranish1834-f179",
+      "kind": "archive",
+      "title": "ГААК 2/1/8277, Дранишникова, 1834, кадр179",
+      "url": "https://altarchives.ru/case/526747779",
+      "note": "Степан Яковлев58, 40 в предыдущей ревизии, сыновья Филат, Прокопий (рекрут), Михей, Михаил; Михея сын Еремей4. Филимон59, 41 в предыдущей ревизии. Возрасты и имена согласуются с 1795 и 1850. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v318-gaak-169-1-818-dranish1795-f73-74",
+      "kind": "archive",
+      "title": "ГААК 169/1/818, Дранишникова, 1795, кадры73–74",
+      "url": "https://altarchives.ru/case/528073079",
+      "note": "Умерший Василий; сыновья Пётр60, Иван53 и Касьян53 (близнецы), Епифан. Пётр и Анна Лукьянова62, сын Данило21. Касьян, жена Марья (Семенова — чтение), сыновья Максим30, Ларион22, Яков/Илья18 (чтение спорное), Самсон16, Сергей8, Фёдор6, Ефим1. Не отождествлять Ефима с Ефремом без проверки. Не отождествлять Василия с записью 1719. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v318-gaak-2-1-8277-dranish1834-f180-181",
+      "kind": "archive",
+      "title": "ГААК 2/1/8277, Дранишникова, 1834, кадры180–181",
+      "url": "https://altarchives.ru/case/526747779",
+      "note": "Максим Касьянов: возраст50 в предыдущей ревизии,68 в1834, Ларион Касьянов 42 в предыдущей, умер1821, его сын Харитон32, Фома умер1819. Данило Петров41 в предыдущей ревизии, сын Григорий16, оба перечислены в Журавлиху1820. Сергей Касьянов с сыновьями Иваном и Василием перечислен в Бочкарёву1821. Фёдор Касьянов умер1832. Совпадения имён и возрастов 1795/1816/1834. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v318-gaak-32-1-389-dranish1850-f196-197",
+      "kind": "archive",
+      "title": "ГААК 32/1/389, Дранишникова, 1850, кадры196–197",
+      "url": "https://altarchives.ru/case/533937379",
+      "note": "Максим Касьянов, 68 в предыдущей ревизии, умер1844; сын Евтифей Максимов, его сыновья Моисей и Константин. Метрические записи семьи Константина 1839–1843 согласуются. Ларион Касьянов и Харитон — по 1834. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v318-gaak-169-1-818-bezbozhnaya1795-f88-89",
+      "kind": "archive",
+      "title": "ГААК 169/1/818, Безбожная, 11.03.1795 ст.ст., кадры88–89",
+      "url": "https://altarchives.ru/case/528073079",
+      "note": "Иван Егоров70, жена Марфа Михайлова67, сыновья Афанасий41, Карп38, Егор37, Василий33, Митрофан27. Карп: первая жена Ирина Лаврентьева умерла1790, сын от первого брака Пантелей14; вторая жена Агафья Евдокимова25. Митрофан: первая жена Степанида Григорьева умерла1787, вторая Анисья Федорова29, сын Савелий½. 1834/1850 подтверждают семью Митрофана без автоматического отождествления всех детей по матери. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v318-gaak-2-1-8277-panteley-migration1824",
+      "kind": "archive",
+      "title": "ГААК 2/1/8277, 1834, кадры183 и190",
+      "url": "https://altarchives.ru/case/526747779",
+      "note": "Безбожная, двор15: Пантелей Карпов (34 в предыдущей ревизии) и сын Конон10 выбыли1824 в Дранишникову той же волости; Дранишникова, двор17: Пантелей Карпов52 и Конон28, прямо сказано причислены1824 из Безбожной. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v318-gaak-32-1-389-panteley-konon1850",
+      "kind": "archive",
+      "title": "ГААК 32/1/389, Дранишникова, 1850, кадр199",
+      "url": "https://altarchives.ru/case/533937379",
+      "note": "Пантелей умер1841, его сын Конон41; совпадение имён, возраста и местности с двухсторонней записью о переселении1824. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v318-gaak-169-1-818-bezbozhnaya1795-f91",
+      "kind": "archive",
+      "title": "ГААК 169/1/818, Безбожная, 1795, кадр91",
+      "url": "https://altarchives.ru/case/528073079",
+      "note": "Андрей Петров Ударцов69 (чтение проверено), жена Варвара Иванова68, сыновья Семён46, Гаврила44, Самойло37, Фадей30. Самойло, жена Анна Гаврилова35 (22 в предыдущей ревизии), сыновья Герасим4 и Яков2. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v318-gaak-2-1-8277-bezbozhnaya1834-f195",
+      "kind": "archive",
+      "title": "ГААК 2/1/8277, Безбожная, 1834, кадр195, двор36",
+      "url": "https://altarchives.ru/case/526747779",
+      "note": "Самойло Андреев57 в предыдущей ревизии, умер1819; его сын Герасим42, жена Дарья43, сыновья Ксенофонт11 и Афанасий2½, дочери Палагея9 и Матрёна4. Подтверждает преемственность с1795 и1850. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v318-gaak-19-1-145-zhuravlikha1845-f146",
+      "kind": "archive",
+      "title": "ГААК 19/1/145, Журавлиха, 1845, кадр146, двор106",
+      "url": "https://altarchives.ru/case/532940419",
+      "note": "Данило Петров70 (59 в предыдущей ревизии), сын Григорий45 (34 в предыдущей), сыновья Григория Игнатий28, Ермолай21 (умерший), Николай17, Прокопий12. Данилы внук Захар Прокопьев24. Возрасты и имена согласуются с Дранишниковой1795 и записью1834 о переносе1820. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
     }
   ]
 }
