@@ -19723,13 +19723,24 @@
       "confidence": "high",
       "bio": "Родной брат Нестера. В переписи 1719 упомянут как оставшийся в Байкаловском погосте Красной слободы; возраст и семья не названы. Связь этой семьи с Ударцевыми из росписи 1867 и с Кириллом пока не установлена.",
       "evidence": [
-        "dranishnikovo-nester-1719"
+        "dranishnikovo-nester-1719",
+        "v311-udortsov-fedor-revision1710-transcript",
+        "v311-udortsov-fedor-revision1710-catalog"
       ],
       "facts": [
         {
           "label": "Перепись 1719",
           "value": "Указанный возраст: не указан.",
           "evidence": [
+            "dranishnikovo-nester-1719"
+          ]
+        },
+        {
+          "label": "Вероятное совпадение в переписи 1710",
+          "value": "Имя Фёдор Дмитриев сын Удорцов и местность Байкаловское совпадают по опубликованной расшифровке 1710 и сведениям о брате Нестера 1719. Возраст и состав семьи в 1710 по расшифровке; оригинал не прочитан, тождество и родство с основным деревом не доказаны. Не переносить имя матери Василисы Козминой на Нестера.",
+          "evidence": [
+            "v311-udortsov-fedor-revision1710-transcript",
+            "v311-udortsov-fedor-revision1710-catalog",
             "dranishnikovo-nester-1719"
           ]
         }
@@ -22915,21 +22926,39 @@
       "role": "Карлук · двор818, 1903",
       "status": "documented",
       "birth": "ок. 1874",
-      "bio": "Сын Георгия и Параскевы, 29 лет.",
+      "bio": "Сын Георгия Петровича и Параскевы Васильевны из двора818 Карлука, 29 лет в 1903. Установлена по совокупности метрических записей семья с Феодосией Георгиевной (Егоровной), дети Феодосия1901, Евдокия1902 и Евдокия1907, Мария1911, Антонина1912, Ульяния1914, Ксения1916. Дату брака и девичью фамилию супруги пока не нашли.",
       "evidence": [
         "karluk-geo-household818-1903",
-        "v262-belyaev-maria-birth1911"
+        "v262-belyaev-maria-birth1911",
+        "v263-belyaeva-antonina-birth1912",
+        "v270-belyaeva-ulyaniya-death1914",
+        "v311-belyaeva-evdokia-dimitrievna-birth1902",
+        "v311-belyaeva-evdokia-dimitrievna-birth1907",
+        "v311-belyaeva-ulyaniya-dimitrievna-birth1914",
+        "v271-belyaeva-kseniya-birth1916",
+        "v311-belyaeva-feodosiya-dimitrievna-birth1901"
       ],
       "archiveCandidateGroup": "karluk_belyaev",
       "displayAsMainFamily": true,
       "facts": [
         {
-          "label": "Одноимённый отец в Карлуке",
-          "value": "Димитрий Егоров из акта 1911 может совпадать, однако супруга и отцовство не установлены; отдельные карточки.",
+          "label": "Семья установлена по повторяющимся метрическим записям",
+          "value": "В 1902 у дочери Евдокии восприемники Иван и Афанасия Георгиевы Беляевы; в 1907 у другой Евдокии — Иннокентий и Иулиания Георгиевы; в 1914 у Ульянии — Параскева Георгиева. В пяти независимых совпадающих именах виден состав двора818 1903. Родители в метриках 1901–1916 повторяются как Димитрий Георгиев/Егоров и Феодосия Георгиева/Егорова. Это сильная совокупность свидетельств тождества семьи. Дата брака не установлена.",
           "evidence": [
-            "v262-belyaev-maria-birth1911"
+            "karluk-geo-household818-1903",
+            "v311-belyaeva-feodosiya-dimitrievna-birth1901",
+            "v311-belyaeva-evdokia-dimitrievna-birth1902",
+            "v311-belyaeva-evdokia-dimitrievna-birth1907",
+            "v262-belyaev-maria-birth1911",
+            "v263-belyaeva-antonina-birth1912",
+            "v311-belyaeva-ulyaniya-dimitrievna-birth1914",
+            "v271-belyaeva-kseniya-birth1916"
           ]
         }
+      ],
+      "aliases": [
+        "Димитрий Георгиевич Беляев",
+        "Димитрий Егорович Беляев"
       ]
     },
     {
@@ -22939,19 +22968,32 @@
       "role": "Карлук · двор818, 1903",
       "status": "documented",
       "birth": "ок. 1880",
-      "bio": "Сын Георгия и Параскевы, 23 года.",
+      "bio": "Сын Георгия Петровича и Параскевы Васильевны из двора818, 23 года в 1903. Запасной солдат, женился в 1908 на Екатерине Фёдоровне Перевозниковой из Урика; отец Стефаниды1910, Марии1913 и Надежды1918. Тождество установлено совокупностью независимых актов, возраста и семейного окружения.",
       "evidence": [
         "karluk-geo-household818-1903",
-        "v266-belyaev-maria-birth1913"
+        "v266-belyaev-maria-birth1913",
+        "v311-belyaev-innokentiy-perevoznikova-marriage1908",
+        "v311-belyaeva-stefanida-innokentievna-birth1910",
+        "karluk-afanasia-dyatkin-marriage-1903",
+        "v273-belyaev-nadezhda-innokenty-birth1918",
+        "karluk-dyatkin-matfiy-birth-1904",
+        "v309-belyaev-ivan-georgiev-borisova-marriage1912"
       ],
       "archiveCandidateGroup": "karluk_belyaev",
       "displayAsMainFamily": true,
       "facts": [
         {
-          "label": "Возможное совпадение в 1913",
-          "value": "В Карлуке отец Марии Иннокентий Георгиев Беляев; имя и место совпадают, но супругу из записи 1903 не установили. Карточки отдельно.",
+          "label": "Сопоставление независимых первичных источников",
+          "value": "В 1903 Иннокентию из двора818 23, в браке 1908 — 27; поручитель Тимофей Иннокентиев Дядькин — муж Афанасии из того же двора. В 1910 у дочери Стефаниды восприемники Иван и Параскева Георгиевы, в 1913 у Марии — Параскева Георгиева, в 1918 у Надежды — Матвей Тимофеев Дядькин, сын Афанасии. Имена, место, возраст, точное имя супруги и состав семьи подтверждают идентификацию по совокупности документов.",
           "evidence": [
-            "v266-belyaev-maria-birth1913"
+            "karluk-geo-household818-1903",
+            "v311-belyaev-innokentiy-perevoznikova-marriage1908",
+            "karluk-afanasia-dyatkin-marriage-1903",
+            "v311-belyaeva-stefanida-innokentievna-birth1910",
+            "v266-belyaev-maria-birth1913",
+            "v273-belyaev-nadezhda-innokenty-birth1918",
+            "karluk-dyatkin-matfiy-birth-1904",
+            "v309-belyaev-ivan-georgiev-borisova-marriage1912"
           ]
         }
       ]
@@ -25745,11 +25787,21 @@
       "status": "documented",
       "confidence": "high",
       "evidence": [
-        "kuda-parfenov-egor-ivanov-dimitry-birth-1912"
+        "kuda-parfenov-egor-ivanov-dimitry-birth-1912",
+        "v311-parfenov-dimitriy-egorovich-newspaper1941"
       ],
       "birth": "08.11.1912",
       "dateNote": "26 октября ст.ст. = 8 ноября н.ст.; крещение4 ноября ст.ст.",
-      "researchGroup": "kuda_parfenov_ivanov_family"
+      "researchGroup": "kuda_parfenov_ivanov_family",
+      "facts": [
+        {
+          "label": "Возможное газетное упоминание 1941",
+          "value": "В выпуске от 04.09.1941 назван Дмитрий Егорович Парфёнов, работник колхоза «Пятилетка в 4 года». Имя совпадает; возраст и родство неизвестны, тождество не установлено.",
+          "evidence": [
+            "v311-parfenov-dimitriy-egorovich-newspaper1941"
+          ]
+        }
+      ]
     },
     {
       "id": "kuda-parfenov-anna-1920",
@@ -37745,7 +37797,17 @@
         "v168-urik-adrian-ovechkin-death-1919",
         "v168-urik-ioann-ovechkin-birth-1920",
         "v168-urik-nikolai-adrianovich-birth-1908",
-        "v168-urik-maria-adrianovna-birth-1918"
+        "v168-urik-maria-adrianovna-birth-1918",
+        "v311-belyaeva-anna-ivanovna-newspaper1941"
+      ],
+      "facts": [
+        {
+          "label": "Возможное газетное упоминание 1941",
+          "value": "24.06.1941 в статье о садоводческой бригаде колхоза им. Чапаева Грановского сельсовета названа Анна Ивановна Беляева. Имя и местность подходят, но без возраста или иных семейных данных тождество не доказано.",
+          "evidence": [
+            "v311-belyaeva-anna-ivanovna-newspaper1941"
+          ]
+        }
       ]
     },
     {
@@ -50622,7 +50684,8 @@
         "udartsev-grigory-pamyat-user",
         "udarcev-grigory-andreevich-katun-1981",
         "v252-udartsev-grigory-bsz-2022",
-        "v252-udartsev-grigory-bsz-70years-2011"
+        "v252-udartsev-grigory-bsz-70years-2011",
+        "v311-udartsev-grigory-hero-biography1970"
       ],
       "birth": "24.04.1919",
       "death": "21.06.1984",
@@ -50633,6 +50696,13 @@
           "evidence": [
             "v252-udartsev-grigory-bsz-2022",
             "v252-udartsev-grigory-bsz-70years-2011"
+          ]
+        },
+        {
+          "label": "Биографический очерк 1970 года",
+          "value": "В очерке «Героям Родины слава!» (с.250–251) указано, что Григорий Андреевич жил в Барнауле на момент издания. Год вступления в партию 1943 расходится с 1942 в справочнике 1988; место рождения написано Колманка. Супруга и дети не названы, тождество с семейным Григорием не установлено.",
+          "evidence": [
+            "v311-udartsev-grigory-hero-biography1970"
           ]
         }
       ]
@@ -53278,74 +53348,59 @@
       ]
     },
     {
-      "id": "v262-belyaev-maria-father1911",
-      "name": "Димитрий Егорович Беляев",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
+      "id": "v262-belyaev-maria-mother1911",
+      "name": "Феодосия Георгиевна Беляева",
+      "role": "Карлук · архивная семья",
+      "branch": "paternal",
       "status": "documented",
       "confidence": "high",
-      "researchGroup": "historical_karluk_belyaev_maria1911",
-      "bio": "Отец ребёнка в метрической записи 1911, Карлук.",
+      "bio": "Законная жена Дмитрия Георгиевича Беляева из Карлука, в метриках 1901–1916 названа Феодосией Георгиевой, в записи Марии1911 — Егоровой. Установлены семь детей по метрическим записям; девичья фамилия и дата брака неизвестны.",
       "evidence": [
         "v262-belyaev-maria-birth1911",
         "v263-belyaeva-antonina-birth1912",
-        "v270-belyaeva-ulyaniya-death1914"
+        "karluk-geo-household818-1903",
+        "v311-belyaeva-evdokia-dimitrievna-birth1902",
+        "v311-belyaeva-evdokia-dimitrievna-birth1907",
+        "v311-belyaeva-feodosiya-dimitrievna-birth1901",
+        "v311-belyaeva-ulyaniya-dimitrievna-birth1914",
+        "v271-belyaeva-kseniya-birth1916"
       ],
       "facts": [
         {
-          "label": "Вариант отчества и рождение Антонины",
-          "value": "В 1912 оба родителя названы Георгиев/Георгиева, в 1911 Егоров/Егорова. Оба имени и место совпадают, имена Егор и Георгий — варианты. Не объединено с другими одноимёнными лицами.",
+          "label": "Вариант отчества и повторяющиеся документы",
+          "value": "В 1911 родители записаны Егоров/Егорова, в 1912 и других актах Георгиев/Георгиева. Совпадают муж, жена, фамилия, место и семейное окружение; имена Егор и Георгий употребляются как варианты.",
           "evidence": [
+            "v262-belyaev-maria-birth1911",
             "v263-belyaeva-antonina-birth1912",
-            "v262-belyaev-maria-birth1911"
-          ]
-        },
-        {
-          "label": "Возможная дочь Ульяния",
-          "value": "В Карлуке в 1914 умер младенец, дочь Димитрия Георгиева. Имя и место совпадают, но мать не указана; карточки сохранены отдельно.",
-          "evidence": [
-            "v270-belyaeva-ulyaniya-death1914"
+            "v311-belyaeva-feodosiya-dimitrievna-birth1901",
+            "v311-belyaeva-evdokia-dimitrievna-birth1902",
+            "v311-belyaeva-evdokia-dimitrievna-birth1907",
+            "v311-belyaeva-ulyaniya-dimitrievna-birth1914",
+            "v271-belyaeva-kseniya-birth1916"
           ]
         }
-      ]
-    },
-    {
-      "id": "v262-belyaev-maria-mother1911",
-      "name": "Феодосия Егоровна Беляева",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
-      "status": "documented",
-      "confidence": "high",
-      "researchGroup": "historical_karluk_belyaev_maria1911",
-      "bio": "Законная жена, мать ребёнка в метрической записи 1911. Девичья фамилия неизвестна.",
-      "evidence": [
-        "v262-belyaev-maria-birth1911",
-        "v263-belyaeva-antonina-birth1912"
       ],
-      "facts": [
-        {
-          "label": "Вариант отчества и рождение Антонины",
-          "value": "В 1912 оба родителя названы Георгиев/Георгиева, в 1911 Егоров/Егорова. Оба имени и место совпадают, имена Егор и Георгий — варианты. Не объединено с другими одноимёнными лицами.",
-          "evidence": [
-            "v263-belyaeva-antonina-birth1912",
-            "v262-belyaev-maria-birth1911"
-          ]
-        }
+      "archiveCandidateGroup": "karluk_belyaev",
+      "aliases": [
+        "Феодосия Егоровна Беляева"
       ]
     },
     {
       "id": "v262-belyaev-maria-child1911",
       "name": "Мария Димитриевна Беляева",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
+      "role": "Карлук · архивная семья",
+      "branch": "paternal",
       "status": "documented",
       "confidence": "high",
-      "researchGroup": "historical_karluk_belyaev_maria1911",
       "bio": "06.02.1911 ст.ст. =19.02 н.ст., крещ.18.02=03.03; Димитрий Егоров Беляев, законная жена Феодосия Егорова. Восприемники Михаил Егоров Фёдоров, Анна Васильева Беляева.",
       "evidence": [
-        "v262-belyaev-maria-birth1911"
+        "v262-belyaev-maria-birth1911",
+        "karluk-geo-household818-1903",
+        "v311-belyaeva-evdokia-dimitrievna-birth1902",
+        "v311-belyaeva-evdokia-dimitrievna-birth1907"
       ],
-      "birth": "19.02.1911"
+      "birth": "19.02.1911",
+      "archiveCandidateGroup": "karluk_belyaev"
     },
     {
       "id": "v262-belyaev-konstantin-father1911",
@@ -54096,16 +54151,18 @@
       "id": "v263-belyaeva-antonina-dimitrievna1912",
       "name": "Антонина Димитриевна Беляева",
       "birth": "25.11.1912",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
+      "role": "Карлук · архивная семья",
+      "branch": "paternal",
       "status": "documented",
       "confidence": "high",
-      "researchGroup": "historical_karluk_belyaev_maria1911",
       "bio": "Родилась 12.11.1912 ст.ст., крещ.18.11. Дочь Димитрия Георгиева Беляева и Феодосии Георгиевой. Совпадение родителей с Марией 1911 по имёнам, месту и варианту Егор/Георгий.",
       "evidence": [
         "v263-belyaeva-antonina-birth1912",
         "v262-belyaev-maria-birth1911",
-        "v269-belyaeva-antonina-death1915"
+        "v269-belyaeva-antonina-death1915",
+        "karluk-geo-household818-1903",
+        "v311-belyaeva-evdokia-dimitrievna-birth1902",
+        "v311-belyaeva-evdokia-dimitrievna-birth1907"
       ],
       "death": "24.03.1915",
       "facts": [
@@ -54117,7 +54174,8 @@
             "v263-belyaeva-antonina-birth1912"
           ]
         }
-      ]
+      ],
+      "archiveCandidateGroup": "karluk_belyaev"
     },
     {
       "id": "v264-bayanov-semen-savelievich1748",
@@ -54757,43 +54815,36 @@
       "birth": "17.11.1799"
     },
     {
-      "id": "v266-belyaev-maria-father1913",
-      "name": "Иннокентий Георгиевич Беляев",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
-      "status": "documented",
-      "confidence": "high",
-      "researchGroup": "historical_karluk_belyaev_maria1913",
-      "bio": "Отец ребёнка в метрическом акте 1913. Тождество с другими одноимёнными лицами не установлено.",
-      "evidence": [
-        "v266-belyaev-maria-birth1913"
-      ]
-    },
-    {
       "id": "v266-belyaev-maria-mother1913",
-      "name": "Екатерина Фёдоровна Беляева",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
+      "name": "Екатерина Фёдоровна Беляева (Перевозникова)",
+      "role": "Карлук · архивная семья",
+      "branch": "paternal",
       "status": "documented",
       "confidence": "high",
-      "researchGroup": "historical_karluk_belyaev_maria1913",
-      "bio": "Законная жена, мать ребёнка по акту 1913. Девичья фамилия неизвестна.",
+      "bio": "Екатерина Фёдорова Перевозникова из Урика, 23 года, первым браком вышла за Иннокентия Георгиева Беляева 03.02.1908 ст.ст. Мать Стефаниды1910, Марии1913 и Надежды1918.",
       "evidence": [
-        "v266-belyaev-maria-birth1913"
-      ]
+        "v266-belyaev-maria-birth1913",
+        "v311-belyaev-innokentiy-perevoznikova-marriage1908",
+        "v311-belyaeva-stefanida-innokentievna-birth1910",
+        "karluk-geo-household818-1903"
+      ],
+      "archiveCandidateGroup": "karluk_belyaev",
+      "birth": "ок. 1885"
     },
     {
       "id": "v266-belyaev-maria-child1913",
       "name": "Мария Иннокентиевна Беляева",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
+      "role": "Карлук · архивная семья",
+      "branch": "paternal",
       "status": "documented",
       "confidence": "high",
-      "researchGroup": "historical_karluk_belyaev_maria1913",
       "bio": "18.07.1913 ст.ст. =31.07 н.ст., крещ.21.07=03.08. Иннокентий Георгиев Беляев и жена Екатерина Федорова, Карлук. Восприемники Григорий Васильев Беляев, Параскева Георгиева Беляева.",
       "evidence": [
         "v266-belyaev-maria-birth1913",
-        "v272-belyaeva-maria-death1916"
+        "v272-belyaeva-maria-death1916",
+        "v311-belyaev-innokentiy-perevoznikova-marriage1908",
+        "v311-belyaeva-stefanida-innokentievna-birth1910",
+        "karluk-geo-household818-1903"
       ],
       "birth": "31.07.1913",
       "facts": [
@@ -54804,7 +54855,8 @@
             "v272-belyaeva-maria-death1916"
           ]
         }
-      ]
+      ],
+      "archiveCandidateGroup": "karluk_belyaev"
     },
     {
       "id": "v266-belyaev-vasiliy-father1913",
@@ -56714,31 +56766,24 @@
       ]
     },
     {
-      "id": "v270-belyaev-dimitriy-father-ulyaniya1914",
-      "name": "Димитрий Георгиевич Беляев",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
-      "status": "documented",
-      "confidence": "high",
-      "researchGroup": "historical_karluk_belyaeva_ulyaniya1914",
-      "bio": "Отец Ульянии по записи о смерти 1914, Карлук. Возможное совпадение с супругом Феодосии Георгиевой не установлено напрямую.",
-      "evidence": [
-        "v270-belyaeva-ulyaniya-death1914"
-      ]
-    },
-    {
       "id": "v270-belyaeva-ulyaniya-dimitrievna1914",
       "name": "Ульяния Димитриевна Беляева",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
+      "role": "Карлук · архивная семья",
+      "branch": "paternal",
       "status": "documented",
       "confidence": "high",
-      "researchGroup": "historical_karluk_belyaeva_ulyaniya1914",
-      "bio": "Умерла младенцем 28.08.1914 ст.ст.; возраст повреждён, мать неизвестна. Отдельная карточка.",
+      "bio": "Карлук, родилась 13.02.1914 ст.ст., крещена 17.02, дочь Димитрия Георгиева Беляева и Феодосии Георгиевой. Восприемница Параскева Георгиева Беляева. Умерла младенцем 28.08.1914 ст.ст.; в смерти возраст повреждён, совпадают имя, отец, место и год.",
       "evidence": [
-        "v270-belyaeva-ulyaniya-death1914"
+        "v270-belyaeva-ulyaniya-death1914",
+        "karluk-geo-household818-1903",
+        "v311-belyaeva-evdokia-dimitrievna-birth1902",
+        "v311-belyaeva-evdokia-dimitrievna-birth1907",
+        "v311-belyaeva-ulyaniya-dimitrievna-birth1914"
       ],
-      "death": "10.09.1914"
+      "death": "10.09.1914",
+      "archiveCandidateGroup": "karluk_belyaev",
+      "birth": "26.02.1914",
+      "dateNote": "Рождение 13 февраля ст.ст. = 26 февраля н.ст.; смерть 28 августа ст.ст. = 10 сентября н.ст."
     },
     {
       "id": "v271-belyaeva-evdokia-ivanovna1916",
@@ -56837,11 +56882,10 @@
     {
       "id": "v271-belyaeva-kseniya-dimitrievna1916",
       "name": "Ксения Димитриевна Беляева",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
+      "role": "Карлук · архивная семья",
+      "branch": "paternal",
       "status": "documented",
       "confidence": "high",
-      "researchGroup": "historical_karluk_belyaev_maria1911",
       "bio": "Родилась 17.01.1916 ст.ст., крещена21.01, умерла младенцем 24.01.1916 ст.ст. Дочь Димитрия Георгиева и Феодосии Георгиевой; родительская пара совпадает с Марией1911 и Антониной1912.",
       "birth": "30.01.1916",
       "death": "06.02.1916",
@@ -56849,8 +56893,12 @@
         "v271-belyaeva-kseniya-birth1916",
         "v271-belyaeva-kseniya-death1916",
         "v263-belyaeva-antonina-birth1912",
-        "v262-belyaev-maria-birth1911"
-      ]
+        "v262-belyaev-maria-birth1911",
+        "karluk-geo-household818-1903",
+        "v311-belyaeva-evdokia-dimitrievna-birth1902",
+        "v311-belyaeva-evdokia-dimitrievna-birth1907"
+      ],
+      "archiveCandidateGroup": "karluk_belyaev"
     },
     {
       "id": "v271-latyshev-marina-timofeevna-wife-aleksey1762",
@@ -57578,17 +57626,20 @@
     {
       "id": "v273-belyaev-nadezhda-innokenty-child1918",
       "name": "Надежда Иннокентиевна Беляева",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
+      "role": "Карлук · архивная семья",
+      "branch": "paternal",
       "status": "documented",
       "confidence": "high",
-      "researchGroup": "historical_karluk_belyaev_maria1913",
       "bio": "Карлук, родилась04.09.1918, крещена09.09; Иннокентий Георгиев Беляев и Екатерина Феодорова. Восприемники Матвей Тимофеев Дядкин и Екатерина Иннокентиева Дубова. Свидетельство31.05.1968; стиль календаря не установлен.",
       "evidence": [
-        "v273-belyaev-nadezhda-innokenty-birth1918"
+        "v273-belyaev-nadezhda-innokenty-birth1918",
+        "v311-belyaev-innokentiy-perevoznikova-marriage1908",
+        "v311-belyaeva-stefanida-innokentievna-birth1910",
+        "karluk-geo-household818-1903"
       ],
       "birth": "04.09.1918",
-      "dateNote": "Дата как в источнике; календарный стиль не установлен."
+      "dateNote": "Дата как в источнике; календарный стиль не установлен.",
+      "archiveCandidateGroup": "karluk_belyaev"
     },
     {
       "id": "v273-aleksey-latyshev-father1918",
@@ -69192,6 +69243,71 @@
       "aliases": [
         "Яков Еремеевич Ударцев (вариант поиска)"
       ]
+    },
+    {
+      "id": "v311-belyaeva-stefanida-innokentievna1910",
+      "name": "Стефанида Иннокентиевна Беляева",
+      "role": "Карлук · архивная запись",
+      "branch": "paternal",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Карлук, родилась 07.11.1910 ст.ст., крещена 14.11; дочь Иннокентия Георгиева Беляева и Екатерины Фёдоровой. Восприемники Иван и Параскева Георгиевы Беляевы.",
+      "evidence": [
+        "v311-belyaeva-stefanida-innokentievna-birth1910",
+        "v311-belyaev-innokentiy-perevoznikova-marriage1908",
+        "karluk-geo-household818-1903"
+      ],
+      "birth": "20.11.1910",
+      "archiveCandidateGroup": "karluk_belyaev",
+      "dateNote": "7 ноября ст.ст. = 20 ноября н.ст."
+    },
+    {
+      "id": "v311-belyaeva-feodosiya-dimitrievna1901",
+      "name": "Феодосия Димитриевна Беляева",
+      "role": "Карлук · архивная запись",
+      "branch": "paternal",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Карлук, дочь Димитрия Георгиева и Феодосии Георгиевой. Родилась 25.05.1901 ст.ст., крещена27.05.",
+      "evidence": [
+        "v311-belyaeva-feodosiya-dimitrievna-birth1901",
+        "karluk-geo-household818-1903"
+      ],
+      "birth": "07.06.1901",
+      "archiveCandidateGroup": "karluk_belyaev",
+      "dateNote": "25 мая ст.ст. = 7 июня н.ст."
+    },
+    {
+      "id": "v311-belyaeva-evdokia-dimitrievna1902",
+      "name": "Евдокия Димитриевна Беляева",
+      "role": "Карлук · архивная запись",
+      "branch": "paternal",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Карлук, дочь Димитрия Георгиева и Феодосии Георгиевой, родилась04.08.1902 ст.ст., крещена15.08. Не объединять с тёзкой1907.",
+      "evidence": [
+        "v311-belyaeva-evdokia-dimitrievna-birth1902",
+        "karluk-geo-household818-1903"
+      ],
+      "birth": "17.08.1902",
+      "archiveCandidateGroup": "karluk_belyaev",
+      "dateNote": "4 августа ст.ст. = 17 августа н.ст."
+    },
+    {
+      "id": "v311-belyaeva-evdokia-dimitrievna1907",
+      "name": "Евдокия Димитриевна Беляева",
+      "role": "Карлук · архивная запись",
+      "branch": "paternal",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Карлук, дочь Димитрия Георгиева и Феодосии Георгиевой, родилась26.07.1907 ст.ст., крещена01.08. Отдельная от Евдокии1902; судьба старшей не установлена.",
+      "evidence": [
+        "v311-belyaeva-evdokia-dimitrievna-birth1907",
+        "karluk-geo-household818-1903"
+      ],
+      "birth": "08.08.1907",
+      "archiveCandidateGroup": "karluk_belyaev",
+      "dateNote": "26 июля ст.ст. = 8 августа н.ст."
     }
   ],
   "relationships": [
@@ -98659,27 +98775,39 @@
       "visualDash": false
     },
     {
-      "from": "v262-belyaev-maria-father1911",
+      "from": "karluk-geo-dmitriy",
       "to": "v262-belyaev-maria-mother1911",
       "type": "spouse",
       "status": "confirmed",
       "confidence": "high",
       "origin": "archive",
       "evidence": [
-        "v262-belyaev-maria-birth1911"
+        "v262-belyaev-maria-birth1911",
+        "karluk-geo-household818-1903",
+        "v311-belyaeva-evdokia-dimitrievna-birth1902",
+        "v311-belyaeva-evdokia-dimitrievna-birth1907",
+        "v311-belyaeva-ulyaniya-dimitrievna-birth1914",
+        "v263-belyaeva-antonina-birth1912",
+        "v271-belyaeva-kseniya-birth1916"
       ],
       "label": "По первичной метрической записи.",
       "visualDash": false
     },
     {
-      "from": "v262-belyaev-maria-father1911",
+      "from": "karluk-geo-dmitriy",
       "to": "v262-belyaev-maria-child1911",
       "type": "parent",
       "status": "confirmed",
       "confidence": "high",
       "origin": "archive",
       "evidence": [
-        "v262-belyaev-maria-birth1911"
+        "v262-belyaev-maria-birth1911",
+        "karluk-geo-household818-1903",
+        "v311-belyaeva-evdokia-dimitrievna-birth1902",
+        "v311-belyaeva-evdokia-dimitrievna-birth1907",
+        "v311-belyaeva-ulyaniya-dimitrievna-birth1914",
+        "v263-belyaeva-antonina-birth1912",
+        "v271-belyaeva-kseniya-birth1916"
       ],
       "label": "По первичной метрической записи.",
       "visualDash": false
@@ -99184,7 +99312,7 @@
       "visualDash": false
     },
     {
-      "from": "v262-belyaev-maria-father1911",
+      "from": "karluk-geo-dmitriy",
       "to": "v263-belyaeva-antonina-dimitrievna1912",
       "type": "parent",
       "status": "confirmed",
@@ -99192,7 +99320,12 @@
       "origin": "archive",
       "evidence": [
         "v263-belyaeva-antonina-birth1912",
-        "v262-belyaev-maria-birth1911"
+        "v262-belyaev-maria-birth1911",
+        "karluk-geo-household818-1903",
+        "v311-belyaeva-evdokia-dimitrievna-birth1902",
+        "v311-belyaeva-evdokia-dimitrievna-birth1907",
+        "v311-belyaeva-ulyaniya-dimitrievna-birth1914",
+        "v271-belyaeva-kseniya-birth1916"
       ],
       "label": "По первичной метрической записи; совпадение обоих родителей в двух актах.",
       "visualDash": false
@@ -99692,27 +99825,33 @@
       "visualDash": false
     },
     {
-      "from": "v266-belyaev-maria-father1913",
+      "from": "karluk-geo-innokenty",
       "to": "v266-belyaev-maria-mother1913",
       "type": "spouse",
       "status": "confirmed",
       "confidence": "high",
       "origin": "archive",
       "evidence": [
-        "v266-belyaev-maria-birth1913"
+        "v266-belyaev-maria-birth1913",
+        "v311-belyaev-innokentiy-perevoznikova-marriage1908",
+        "karluk-geo-household818-1903",
+        "v311-belyaeva-stefanida-innokentievna-birth1910"
       ],
       "label": "По первичной метрической записи.",
       "visualDash": false
     },
     {
-      "from": "v266-belyaev-maria-father1913",
+      "from": "karluk-geo-innokenty",
       "to": "v266-belyaev-maria-child1913",
       "type": "parent",
       "status": "confirmed",
       "confidence": "high",
       "origin": "archive",
       "evidence": [
-        "v266-belyaev-maria-birth1913"
+        "v266-belyaev-maria-birth1913",
+        "v311-belyaev-innokentiy-perevoznikova-marriage1908",
+        "karluk-geo-household818-1903",
+        "v311-belyaeva-stefanida-innokentievna-birth1910"
       ],
       "label": "По первичной метрической записи.",
       "visualDash": false
@@ -101409,14 +101548,17 @@
       "visualDash": false
     },
     {
-      "from": "v270-belyaev-dimitriy-father-ulyaniya1914",
+      "from": "karluk-geo-dmitriy",
       "to": "v270-belyaeva-ulyaniya-dimitrievna1914",
       "type": "parent",
       "status": "confirmed",
       "confidence": "high",
       "origin": "archive",
       "evidence": [
-        "v270-belyaeva-ulyaniya-death1914"
+        "v270-belyaeva-ulyaniya-death1914",
+        "v311-belyaeva-ulyaniya-dimitrievna-birth1914",
+        "v311-belyaeva-evdokia-dimitrievna-birth1902",
+        "v311-belyaeva-evdokia-dimitrievna-birth1907"
       ],
       "label": "По первичной метрической записи.",
       "visualDash": false
@@ -101500,14 +101642,20 @@
       "visualDash": false
     },
     {
-      "from": "v262-belyaev-maria-father1911",
+      "from": "karluk-geo-dmitriy",
       "to": "v271-belyaeva-kseniya-dimitrievna1916",
       "type": "parent",
       "status": "confirmed",
       "confidence": "high",
       "origin": "archive",
       "evidence": [
-        "v271-belyaeva-kseniya-birth1916"
+        "v271-belyaeva-kseniya-birth1916",
+        "karluk-geo-household818-1903",
+        "v311-belyaeva-evdokia-dimitrievna-birth1902",
+        "v311-belyaeva-evdokia-dimitrievna-birth1907",
+        "v311-belyaeva-ulyaniya-dimitrievna-birth1914",
+        "v262-belyaev-maria-birth1911",
+        "v263-belyaeva-antonina-birth1912"
       ],
       "label": "По первичной метрической записи.",
       "visualDash": false
@@ -102156,14 +102304,17 @@
       "visualDash": false
     },
     {
-      "from": "v266-belyaev-maria-father1913",
+      "from": "karluk-geo-innokenty",
       "to": "v273-belyaev-nadezhda-innokenty-child1918",
       "type": "parent",
       "status": "confirmed",
       "confidence": "high",
       "origin": "archive",
       "evidence": [
-        "v273-belyaev-nadezhda-innokenty-birth1918"
+        "v273-belyaev-nadezhda-innokenty-birth1918",
+        "v311-belyaev-innokentiy-perevoznikova-marriage1908",
+        "karluk-geo-household818-1903",
+        "v311-belyaeva-stefanida-innokentievna-birth1910"
       ],
       "label": "По первичной метрической записи.",
       "visualDash": false
@@ -112279,6 +112430,143 @@
         "v219-zuev-ioann-death1877"
       ],
       "label": "Родитель в метрической записи; вариант отчества отца подтверждён двумя парами актов.",
+      "visualDash": false
+    },
+    {
+      "from": "karluk-geo-innokenty",
+      "to": "v311-belyaeva-stefanida-innokentievna1910",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v311-belyaeva-stefanida-innokentievna-birth1910",
+        "v311-belyaev-innokentiy-perevoznikova-marriage1908"
+      ],
+      "label": "Родитель в метрической записи рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "v266-belyaev-maria-mother1913",
+      "to": "v311-belyaeva-stefanida-innokentievna1910",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v311-belyaeva-stefanida-innokentievna-birth1910",
+        "v311-belyaev-innokentiy-perevoznikova-marriage1908"
+      ],
+      "label": "Родитель в метрической записи рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "v262-belyaev-maria-mother1911",
+      "to": "v270-belyaeva-ulyaniya-dimitrievna1914",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v311-belyaeva-ulyaniya-dimitrievna-birth1914"
+      ],
+      "label": "Мать в метрическом акте рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "karluk-geo-dmitriy",
+      "to": "v311-belyaeva-feodosiya-dimitrievna1901",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v311-belyaeva-feodosiya-dimitrievna-birth1901",
+        "karluk-geo-household818-1903",
+        "v311-belyaeva-evdokia-dimitrievna-birth1902",
+        "v311-belyaeva-evdokia-dimitrievna-birth1907"
+      ],
+      "label": "Родитель в метрическом акте рождения; семейное сопоставление по документам.",
+      "visualDash": false
+    },
+    {
+      "from": "v262-belyaev-maria-mother1911",
+      "to": "v311-belyaeva-feodosiya-dimitrievna1901",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v311-belyaeva-feodosiya-dimitrievna-birth1901",
+        "karluk-geo-household818-1903",
+        "v311-belyaeva-evdokia-dimitrievna-birth1902",
+        "v311-belyaeva-evdokia-dimitrievna-birth1907"
+      ],
+      "label": "Родитель в метрическом акте рождения; семейное сопоставление по документам.",
+      "visualDash": false
+    },
+    {
+      "from": "karluk-geo-dmitriy",
+      "to": "v311-belyaeva-evdokia-dimitrievna1902",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v311-belyaeva-evdokia-dimitrievna-birth1902",
+        "karluk-geo-household818-1903",
+        "v311-belyaeva-evdokia-dimitrievna-birth1902",
+        "v311-belyaeva-evdokia-dimitrievna-birth1907"
+      ],
+      "label": "Родитель в метрическом акте рождения; семейное сопоставление по документам.",
+      "visualDash": false
+    },
+    {
+      "from": "v262-belyaev-maria-mother1911",
+      "to": "v311-belyaeva-evdokia-dimitrievna1902",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v311-belyaeva-evdokia-dimitrievna-birth1902",
+        "karluk-geo-household818-1903",
+        "v311-belyaeva-evdokia-dimitrievna-birth1902",
+        "v311-belyaeva-evdokia-dimitrievna-birth1907"
+      ],
+      "label": "Родитель в метрическом акте рождения; семейное сопоставление по документам.",
+      "visualDash": false
+    },
+    {
+      "from": "karluk-geo-dmitriy",
+      "to": "v311-belyaeva-evdokia-dimitrievna1907",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v311-belyaeva-evdokia-dimitrievna-birth1907",
+        "karluk-geo-household818-1903",
+        "v311-belyaeva-evdokia-dimitrievna-birth1902",
+        "v311-belyaeva-evdokia-dimitrievna-birth1907"
+      ],
+      "label": "Родитель в метрическом акте рождения; семейное сопоставление по документам.",
+      "visualDash": false
+    },
+    {
+      "from": "v262-belyaev-maria-mother1911",
+      "to": "v311-belyaeva-evdokia-dimitrievna1907",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v311-belyaeva-evdokia-dimitrievna-birth1907",
+        "karluk-geo-household818-1903",
+        "v311-belyaeva-evdokia-dimitrievna-birth1902",
+        "v311-belyaeva-evdokia-dimitrievna-birth1907"
+      ],
+      "label": "Родитель в метрическом акте рождения; семейное сопоставление по документам.",
       "visualDash": false
     }
   ],
@@ -128758,6 +129046,83 @@
       "title": "ГАИО 50/9/1818, ск.61, жен. №112 — рождение Иулиании Беляевой",
       "url": "https://ya.ru/archive/catalog/4f67c360-37e4-430a-a8bd-d96b167e36fe/61",
       "note": "Карлук, родилась 18.12.1887 ст.ст. (30.12 н.ст.), крещена 21.12 ст.ст. (02.01.1888 н.ст.). Родители Егор Петров Беляев и Параскева Васильева. Совпадает с Иулианией 15 лет из двора818 в 1903."
+    },
+    {
+      "id": "v311-belyaev-innokentiy-perevoznikova-marriage1908",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1903, ск.282, №23 — брак Иннокентия Беляева",
+      "url": "https://ya.ru/archive/catalog/2def957f-d74b-4d49-8932-73c3a298ccdb/282",
+      "note": "03.02.1908 ст.ст. (16.02 н.ст.). Карлук, запасной солдат Иннокентий Георгиев Беляев 27 лет, из Урика Екатерина Фёдорова Перевозникова 23 года, оба впервые вступили в брак. Поручитель жениха Тимофей Иннокентиев Дядькин, документированный супруг Афанасии, сестры Иннокентия из двора818. Возраст 1903/1908 и последующие метрики детей согласуются."
+    },
+    {
+      "id": "v311-belyaeva-stefanida-innokentievna-birth1910",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1905, ск.303, жен. №136 — рождение Стефаниды Беляевой",
+      "url": "https://ya.ru/archive/catalog/d697890e-5429-4d95-adad-d3d54a58d1e3/303",
+      "note": "Карлук, родилась 07.11.1910 ст.ст. (20.11 н.ст.), крещена 14.11 (27.11 н.ст.). Родители Иннокентий Георгиев Беляев и Екатерина Фёдорова; восприемники Иван Георгиев Беляев и девица Параскева Георгиева Беляева, соответствуют брату и сестре из двора818."
+    },
+    {
+      "id": "v311-belyaeva-ulyaniya-dimitrievna-birth1914",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1804, ск.357, жен. №14 — рождение Ульянии Беляевой",
+      "url": "https://ya.ru/archive/catalog/298a11ec-ff9e-4207-a4df-ff126e3238da/357",
+      "note": "Карлук, 13.02.1914 ст.ст. (26.02 н.ст.), крещена17.02 (02.03 н.ст.). Родители Димитрий Георгиев Беляев и Феодосия Георгиева, оба православные; восприемники Георгий Матвеев Фёдоров и девица Параскева Георгиева Беляева. Имя ребёнка, отец и селение согласуются с записью смерти 28.08.1914 ст.ст.; в смерти возраст повреждён."
+    },
+    {
+      "id": "v311-belyaeva-feodosiya-dimitrievna-birth1901",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1898, ск.194, жен. №51 — рождение Феодосии Беляевой",
+      "url": "https://ya.ru/archive/catalog/21a41429-bc49-4296-8527-64fb9a858cb9/194",
+      "note": "Карлук, 25.05.1901 ст.ст. (07.06 н.ст.), крещена 27.05 (09.06). Родители Димитрий Георгиев Беляев и законная жена Феодосия Георгиева, подтверждено первичной записью."
+    },
+    {
+      "id": "v311-belyaeva-evdokia-dimitrievna-birth1902",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1899, ск.120, жен. №90 — рождение Евдокии Беляевой",
+      "url": "https://ya.ru/archive/catalog/93847989-dd7d-499b-b10e-94355897b448/120",
+      "note": "Карлук, 04.08.1902 ст.ст. (17.08 н.ст.), крещена 15.08 (28.08). Родители Димитрий Георгиев Беляев и Феодосия Георгиева; восприемники Иван Георгиев Беляев и девица Афанасия Георгиева Беляева, соответствуют брату и сестре из двора818."
+    },
+    {
+      "id": "v311-belyaeva-evdokia-dimitrievna-birth1907",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1902, ск.61, жен. №89 — рождение Евдокии Беляевой",
+      "url": "https://ya.ru/archive/catalog/42a40c7b-84ab-45a0-a226-aaa565199c62/61",
+      "note": "Карлук, 26.07.1907 ст.ст. (08.08 н.ст.), крещена 01.08 (14.08). Родители Димитрий Георгиев Беляев и Феодосия Георгиева; восприемники запасной солдат Иннокентий Георгиев Беляев и девица Иулиания Георгиева Беляева. Отдельная запись от рождения Евдокии1902; судьба старшей не установлена."
+    },
+    {
+      "id": "v311-parfenov-dimitriy-egorovich-newspaper1941",
+      "kind": "archive",
+      "title": "Сталинский путь, 04.09.1941, №72, с.2 — Дмитрий Егорович Парфёнов",
+      "url": "https://ya.ru/archive/catalog/514106ca-5e25-4fc2-a734-dc456b16e40f/2",
+      "note": "Полное имя Дмитрия Егоровича Парфёнова, работника колхоза «Пятилетка в 4 года», в районной газете. Возможное совпадение с Дмитрием Егоровичем1912; возраст и родство не названы, тождество не устанавливается."
+    },
+    {
+      "id": "v311-udortsov-fedor-revision1710-transcript",
+      "kind": "archive",
+      "title": "РГАДА 214/1/1528, л.132об, 1710 — опубликованная расшифровка",
+      "url": "https://census1710.narod.ru/perepis/214_1_1528.htm",
+      "note": "Байкаловское, Нижняя Ницинская слобода. По опубликованной расшифровке Фёдор Дмитриев сын Удорцов, 50 лет; мать Василиса Козмина70, жена Настасия Павлова30, дети Леонтий15, Афанасий10, Дмитрий2, Матфей7, Дарья полгода. В 1719 у Нестера прямо назван брат Фёдор, оставшийся в Байкаловском погосте; возможное совпадение имени и места, оригинал 1710 не прочитан, родство с основным древом и материнство Василисы к Нестеру не установлены."
+    },
+    {
+      "id": "v311-udortsov-fedor-revision1710-catalog",
+      "kind": "archive",
+      "title": "РГАДА 214/1/1528 — официальный каталог дела переписи 1710",
+      "url": "https://online.archives.ru/guide/10000000001014/10000000161014/10000005295014/10000479230014/",
+      "note": "Официальная карточка архивного дела; оригинал листа не просмотрен. Независимая OCR-расшифровка https://github.com/dtretyakov/perepisi-catalog/blob/main/text/rgada-214-1-1528.md#л-132об содержит возможное чтение с ошибкой фамилии. Сопоставление используется как исследовательская зацепка, а не доказанная связь."
+    },
+    {
+      "id": "v311-belyaeva-anna-ivanovna-newspaper1941",
+      "kind": "archive",
+      "title": "Сталинский путь, 24.06.1941, №51, с.2 — Анна Ивановна Беляева",
+      "url": "https://ya.ru/archive/catalog/78d98b05-0e74-4b87-9c83-ba2e2ce61601/2",
+      "note": "В статье о садоводческой бригаде колхоза им. Чапаева Грановского сельсовета отмечена Анна Ивановна Беляева. Возможное совпадение с Анной Ивановной Овечкиной (Беляевой) 1899 года рождения; возраст и семейные связи в газете не указаны."
+    },
+    {
+      "id": "v311-udartsev-grigory-hero-biography1970",
+      "kind": "archive",
+      "title": "Героям Родины слава! (1970), с.250–251 — Григорий Андреевич Ударцев",
+      "url": "https://karelmedia.ru/literatura/geroyam_rodini_slava/",
+      "note": "Биографический очерк 1970, с.250–251. На момент издания жил в Барнауле; год вступления в партию указан 1943 (в биографическом справочнике 1988 — 1942, расхождение сохраняется). Место рождения написано Колманка; ранее Калманка. Жену и детей очерк не называет. Родство с основным деревом не установлено."
     }
   ]
 }
