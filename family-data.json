@@ -72031,6 +72031,220 @@
           ]
         }
       ]
+    },
+    {
+      "id": "v323-bez-afanasiy-ivanov1795",
+      "name": "Афанасий Иванович Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-bezbozhnaya1795-f88-89",
+        "v323-gaak-2-1-8277-bezbozhnaya-vavila1834"
+      ],
+      "birth": "ок. 1754",
+      "death": "1825",
+      "facts": [
+        {
+          "label": "Ревизии1795 и1834",
+          "value": "В1795 41 год, сын Ивана Егорова; в1834 предыдущий возраст61, умер в1825. Возраст смерти не следует из предыдущей ревизии.",
+          "evidence": [
+            "v318-gaak-169-1-818-bezbozhnaya1795-f88-89",
+            "v323-gaak-2-1-8277-bezbozhnaya-vavila1834"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v323-bez-yakov-afanasev1834",
+      "name": "Яков Афанасьевич Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v318-gaak-169-1-818-bezbozhnaya1795-f88-89",
+        "v323-gaak-2-1-8277-bezbozhnaya-vavila1834"
+      ],
+      "birth": "ок. 1789–1790",
+      "facts": [
+        {
+          "label": "Ревизии1795 и1834",
+          "value": "В1795 6 лет в семье Афанасия; в1834 44, предыдущий возраст26. Роман назван его сыном.",
+          "evidence": [
+            "v318-gaak-169-1-818-bezbozhnaya1795-f88-89",
+            "v323-gaak-2-1-8277-bezbozhnaya-vavila1834"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v323-bez-roman-yakovlev1834",
+      "name": "Роман Яковлевич Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v323-gaak-2-1-8277-bezbozhnaya-vavila1834"
+      ],
+      "birth": "ок. 1810"
+    },
+    {
+      "id": "v323-bez-vavila-romanov1834",
+      "name": "Вавила Романович Ударцов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v323-gaak-2-1-8277-bezbozhnaya-vavila1834"
+      ],
+      "birth": "ок. 1832–1833",
+      "facts": [
+        {
+          "label": "Первичная запись и разночтения",
+          "value": "В1834 буквально «Вавила» (1½ года); вторичные деревья дают 1832, в одной форумной реконструкции Василий. Подлинник подтверждает именно Вавилу, не точный год и не супругу.",
+          "evidence": [
+            "v323-gaak-2-1-8277-bezbozhnaya-vavila1834"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v323-bez-stepanida-wife-yakov1834",
+      "name": "Степанида (жена Якова Ударцова)",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v323-gaak-2-1-8277-bezbozhnaya-vavila1834"
+      ],
+      "birth": "ок. 1793"
+    },
+    {
+      "id": "v323-bez-avdotya-yakovleva1834",
+      "name": "Авдотья Яковлевна Ударцова",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v323-gaak-2-1-8277-bezbozhnaya-vavila1834"
+      ],
+      "birth": "ок. 1827–1828"
+    },
+    {
+      "id": "v323-bez-fedosiya-wife-roman1834",
+      "name": "Федосия (жена Романа Ударцова)",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v323-gaak-2-1-8277-bezbozhnaya-vavila1834"
+      ],
+      "birth": "ок. 1808"
+    },
+    {
+      "id": "v323-bez-aksinya-romanovna1834",
+      "name": "Аксинья Романовна Ударцова",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v323-gaak-2-1-8277-bezbozhnaya-vavila1834"
+      ],
+      "facts": [
+        {
+          "label": "Возраст в ревизии1834",
+          "value": "Имя Аксинья; возраст читается предположительно7½, требуется дальнейшая сверка. Не заменяем вторичной Ксенией.",
+          "evidence": [
+            "v323-gaak-2-1-8277-bezbozhnaya-vavila1834"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v323-bez-paraskoveya-romanovna1834",
+      "name": "Парасковея Романовна Ударцова",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_bezbozhnoe_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v323-gaak-2-1-8277-bezbozhnaya-vavila1834"
+      ],
+      "birth": "ок. 1833–1834"
+    },
+    {
+      "id": "v323-manzurka-dmitry-kopylov1791",
+      "name": "Дмитрий Копылов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka_kopylov_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v323-gaio-50-7-36-manzurka-irina-marriage1791"
+      ]
+    },
+    {
+      "id": "v323-manzurka-irina-dmitrievna1791",
+      "name": "Ирина Дмитриевна Шеметова (Копылова)",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka_kopylov_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v323-gaio-50-7-36-manzurka-irina-marriage1791"
+      ],
+      "facts": [
+        {
+          "label": "Брак",
+          "value": "19.01.1791 ст.ст. (30.01 н.ст.), первый; дочь крестьянина Дмитрия Копылова.",
+          "evidence": [
+            "v323-gaio-50-7-36-manzurka-irina-marriage1791"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v323-manzurka-ivan-shemetov1791",
+      "name": "Иван Шеметов",
+      "role": "Отдельная историческая семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_manzurka_kopylov_candidates",
+      "bio": "Историческая запись; родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v323-gaio-50-7-36-manzurka-irina-marriage1791"
+      ]
     }
   ],
   "relationships": [
@@ -117184,6 +117398,139 @@
         "v319-gaak-144-6-732-kalman-alexander1905"
       ],
       "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v318-bez-ivan-egorov1795",
+      "to": "v323-bez-afanasiy-ivanov1795",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-bezbozhnaya1795-f88-89"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v323-bez-afanasiy-ivanov1795",
+      "to": "v323-bez-yakov-afanasev1834",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v318-gaak-169-1-818-bezbozhnaya1795-f88-89",
+        "v323-gaak-2-1-8277-bezbozhnaya-vavila1834"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v323-bez-yakov-afanasev1834",
+      "to": "v323-bez-roman-yakovlev1834",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v323-gaak-2-1-8277-bezbozhnaya-vavila1834"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v323-bez-roman-yakovlev1834",
+      "to": "v323-bez-vavila-romanov1834",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v323-gaak-2-1-8277-bezbozhnaya-vavila1834"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v323-bez-yakov-afanasev1834",
+      "to": "v323-bez-avdotya-yakovleva1834",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v323-gaak-2-1-8277-bezbozhnaya-vavila1834"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v323-bez-roman-yakovlev1834",
+      "to": "v323-bez-aksinya-romanovna1834",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v323-gaak-2-1-8277-bezbozhnaya-vavila1834"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v323-bez-roman-yakovlev1834",
+      "to": "v323-bez-paraskoveya-romanovna1834",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v323-gaak-2-1-8277-bezbozhnaya-vavila1834"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v323-bez-yakov-afanasev1834",
+      "to": "v323-bez-stepanida-wife-yakov1834",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v323-gaak-2-1-8277-bezbozhnaya-vavila1834"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v323-bez-roman-yakovlev1834",
+      "to": "v323-bez-fedosiya-wife-roman1834",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v323-gaak-2-1-8277-bezbozhnaya-vavila1834"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v323-manzurka-dmitry-kopylov1791",
+      "to": "v323-manzurka-irina-dmitrievna1791",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v323-gaio-50-7-36-manzurka-irina-marriage1791"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
+    },
+    {
+      "from": "v323-manzurka-irina-dmitrievna1791",
+      "to": "v323-manzurka-ivan-shemetov1791",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v323-gaio-50-7-36-manzurka-irina-marriage1791"
+      ],
+      "label": "Родственная связь прямо указана в историческом документе."
     }
   ],
   "evidence": [
@@ -134240,6 +134587,20 @@
       "title": "ГААК 144/6/732, Калманское, кадр13 л.11, муж. №22",
       "url": "https://altarchives.ru/case/527700659",
       "note": "Феодор Кротов родился17.02.1905 ст.ст. (02.03 н.ст.), крещён21.02 (06.03 н.ст.). Восприемник того же села Ефим Терентьев Кондаков — тот же набор имени, отчества и места, что в браке1904. Запись не называет его жену или детей. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v323-gaak-2-1-8277-bezbozhnaya-vavila1834",
+      "kind": "archive",
+      "title": "ГААК 2/1/8277, Безбожная, 1834, кадр189, л.176, муж. двор13, жен. двор4",
+      "url": "https://altarchives.ru/case/526747779",
+      "note": "Два независимых прочтения: Афонасей Иванов Ударцов 61 в предыдущей ревизии, умер в1825; сын Яков26→44; сын Якова Роман6→24; буквально «Романа сын Вавила», вновь рождённый, 1½ года. Жена Якова Степанида41, дочь Авдотья6½; жена Романа Федосия26, дочери Аксинья (возраст читается предположительно7½), Парасковея½. Отчества женщин не названы. Вавила, не Василий; точный год рождения не записан. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
+    },
+    {
+      "id": "v323-gaio-50-7-36-manzurka-irina-marriage1791",
+      "kind": "archive",
+      "title": "ГАИО 50/7/36, скан130, брак №2, 19.01.1791 ст.ст.",
+      "url": "https://ya.ru/archive/catalog/26a50d5a-6f8a-4fc7-9164-f636a037933e/130",
+      "note": "19.01.1791 ст.ст.=30.01 н.ст. Верхоленский крестьянин Иван Шеметов и манзурский крестьянина Дмитрия Копылова дочь девица Ирина первым браком. Отчество жениха и возраст не указаны. Другой Иван Шеметов на той же странице не отождествлён. Проверенный исторический оригинал; частная копия сохранена, скан публично не размещён."
     }
   ]
 }
