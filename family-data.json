@@ -6420,7 +6420,8 @@
         "v270-belyaeva-tatyana-death1915",
         "v271-belyaeva-evdokia-birth1916",
         "v274-borisov-usova-marriage1920",
-        "v280-belyaev-vasiliy-birth1900"
+        "v280-belyaev-vasiliy-birth1900",
+        "v308-belyaeva-tatyana-birth1915"
       ],
       "facts": [
         {
@@ -6432,7 +6433,7 @@
         },
         {
           "label": "Дети по метрическим книгам",
-          "value": "Установлены одиннадцать детей 1902–1920: Любовь, Иустина, Антонида, Иннокентий, Павел, Александра, Пётр, Евдокия, Серафима, Екатерина, Матрона.",
+          "value": "Установлены тринадцать детей 1902–1920: Любовь, Иустина, Антонида, Иннокентий, Павел, Александра, Пётр, Евдокия (две одноимённые дочери), Серафима, Екатерина, Татьяна, Матрона.",
           "evidence": [
             "karluk-innokenty-1906",
             "karluk-ivan-child-iustina-birth",
@@ -6444,15 +6445,19 @@
             "karluk-ivan-child-matrona-birth",
             "v170-karluk-antonida-ivanovna-birth-1904",
             "v170-karluk-pavel-ivanovich-birth-1907",
-            "karluk-natalia-godmother-1902-love"
+            "karluk-natalia-godmother-1902-love",
+            "v271-belyaeva-evdokia-birth1916",
+            "v308-belyaeva-tatyana-birth1915"
           ]
         },
         {
           "label": "Семья в гражданской записи 1920",
-          "value": "В акте о Матрёне названы родители Иван Ильич (45) и Евдокия Устинова (40); она шестнадцатый ребёнок по записи. Это подтверждает, что старший Иван жил после 1908. Одиннадцать детей идентифицированы поимённо; остальные не установлены.",
+          "value": "В акте о Матрёне названы родители Иван Ильич (45) и Евдокия Устинова (40); она шестнадцатый ребёнок по записи. Это подтверждает, что старший Иван жил после 1908. Тринадцать детей идентифицированы поимённо; остальные три не установлены.",
           "evidence": [
             "karluk-matrona-civil-1920-86",
-            "karluk-ivan-child-matrona-birth"
+            "karluk-ivan-child-matrona-birth",
+            "v271-belyaeva-evdokia-birth1916",
+            "v308-belyaeva-tatyana-birth1915"
           ]
         },
         {
@@ -6463,10 +6468,11 @@
           ]
         },
         {
-          "label": "Возможное совпадение в 1915",
-          "value": "В акте смерти указан отец Иван Ильин Беляев, Карлук, но два одноимённых отца и не указана мать. Карточка отдельная.",
+          "label": "Подтверждённая дочь Татьяна (1915)",
+          "value": "Запись рождения прямо называет Ивана Ильина Беляева и Евдокию Иустинову родителями. Дата, возраст и место согласуются с записью смерти.",
           "evidence": [
-            "v270-belyaeva-tatyana-death1915"
+            "v270-belyaeva-tatyana-death1915",
+            "v308-belyaeva-tatyana-birth1915"
           ]
         },
         {
@@ -6518,7 +6524,9 @@
         "v286-evfimov-innokenty-household796-1903",
         "v296-bakhmatova-agrippina-birth1900",
         "v299-karluk-dyadkin-pelagia-1899-candidate",
-        "v302-dyadkin-georgiy-birth1900"
+        "v302-dyadkin-georgiy-birth1900",
+        "v308-belyaeva-tatyana-birth1915",
+        "v270-belyaeva-tatyana-death1915"
       ],
       "facts": [
         {
@@ -6530,7 +6538,7 @@
         },
         {
           "label": "Дети по метрическим книгам",
-          "value": "Установлены одиннадцать детей 1902–1920: Любовь, Иустина, Антонида, Иннокентий, Павел, Александра, Пётр, Евдокия, Серафима, Екатерина, Матрона.",
+          "value": "Установлены тринадцать детей 1902–1920: Любовь, Иустина, Антонида, Иннокентий, Павел, Александра, Пётр, Евдокия (две одноимённые дочери), Серафима, Екатерина, Татьяна, Матрона.",
           "evidence": [
             "karluk-innokenty-1906",
             "karluk-ivan-child-iustina-birth",
@@ -6542,15 +6550,19 @@
             "karluk-ivan-child-matrona-birth",
             "v170-karluk-antonida-ivanovna-birth-1904",
             "v170-karluk-pavel-ivanovich-birth-1907",
-            "karluk-natalia-godmother-1902-love"
+            "karluk-natalia-godmother-1902-love",
+            "v271-belyaeva-evdokia-birth1916",
+            "v308-belyaeva-tatyana-birth1915"
           ]
         },
         {
           "label": "Семья в гражданской записи 1920",
-          "value": "В акте о Матрёне названы родители Иван Ильич (45) и Евдокия Устинова (40); она шестнадцатый ребёнок по записи. Это подтверждает, что старший Иван жил после 1908. Одиннадцать детей идентифицированы поимённо; остальные не установлены.",
+          "value": "В акте о Матрёне названы родители Иван Ильич (45) и Евдокия Устинова (40); она шестнадцатый ребёнок по записи. Это подтверждает, что старший Иван жил после 1908. Тринадцать детей идентифицированы поимённо; остальные три не установлены.",
           "evidence": [
             "karluk-matrona-civil-1920-86",
-            "karluk-ivan-child-matrona-birth"
+            "karluk-ivan-child-matrona-birth",
+            "v271-belyaeva-evdokia-birth1916",
+            "v308-belyaeva-tatyana-birth1915"
           ]
         },
         {
@@ -21194,15 +21206,17 @@
         "koz-kirill-ulyanov-marriage-1820",
         "koz-petr-ulyanov-marriage-1828",
         "koz-elizaveta-other-death-1832",
-        "koz-ulyan-1762-transcript"
+        "koz-ulyan-1762-transcript",
+        "v308-kozongov-grigory-death1800"
       ],
       "facts": [
         {
-          "label": "Возможное рождение 9 февраля 1800",
-          "value": "29 января 1800 ст. ст. (9 февраля н. ст.) у Михаила Козонкова родился Григорий. Восприемница — сестра Михаила Варвара Леонтьева. Совпадают редкая фамилия, имя, отчество, приход и поколение, но личность отца Елизаветы ещё нужно подтвердить. Ищем семью в исповедных росписях 1831 (ГАИО 50/ОЦ/915, старый шифр 50/1/3518) и 1843 (50/ОЦ/1141).",
+          "label": "Одноимённый младенец 1800 исключён",
+          "value": "Григорий, родившийся 29.01.1800 ст.ст. у Михаила Козонкова, умер 09.12.1800 ст.ст. в возрасте 10 месяцев 10 дней; это не отец Елизаветы в браке 1849. Даты рождения и смерти её отца неизвестны.",
           "evidence": [
             "kozongov-grigory-birth-1800",
-            "koz-grigory-birth-1800-candidate"
+            "koz-grigory-birth-1800-candidate",
+            "v308-kozongov-grigory-death1800"
           ]
         },
         {
@@ -21234,15 +21248,17 @@
       "id": "kozongov-mikhail-1800",
       "name": "Михаил Козонков",
       "aliases": [],
-      "branch": "maternal",
-      "role": "Возможный отец Григория",
+      "branch": "unknown",
+      "role": "Отец младенца Григория",
       "status": "documented",
-      "bio": "Крестьянин Кудинского прихода, в метрике 1800 назван отцом Григория. Сестра Варвара Леонтьева указана восприемницей. Личность Григория, отца Елизаветы, пока не отождествлена с младенцем 1800 года.",
+      "bio": "Крестьянин Кудинского прихода, отец Григория, родившегося и умершего в 1800 году. Восприемница — сестра Михаила Варвара Леонтьева. Михаил Леонтьев из записи 1782 — возможное совпадение; связь с отцом Елизаветы 1849 не установлена.",
       "evidence": [
         "kozongov-grigory-birth-1800",
         "koz-revision-1762",
         "koz-varvara-birth-1775",
-        "koz-varvara-1789"
+        "koz-varvara-1789",
+        "v308-kozongov-grigory-death1800",
+        "v308-kozongov-mikhail-leontiev1782"
       ],
       "birth": "ок. 1762",
       "facts": [
@@ -21256,7 +21272,8 @@
             "kozongov-grigory-birth-1800"
           ]
         }
-      ]
+      ],
+      "researchGroup": "historical_kozongov_1762_1800"
     },
     {
       "id": "boyanov-mikhail-feodorov-1903",
@@ -23510,7 +23527,7 @@
       "aliases": [
         "Леонтий Фёдоров Козонков"
       ],
-      "branch": "maternal",
+      "branch": "unknown",
       "status": "documented",
       "birth": "ок. 1728",
       "death": "1782–1789",
@@ -23540,7 +23557,8 @@
             "koz-revision-1762"
           ]
         }
-      ]
+      ],
+      "researchGroup": "historical_kozongov_1762_1800"
     },
     {
       "id": "koz-fedora-1762",
@@ -23548,7 +23566,7 @@
       "aliases": [
         "Федора Силина"
       ],
-      "branch": "maternal",
+      "branch": "unknown",
       "status": "documented",
       "birth": "ок. 1741",
       "role": "Супруга Леонтия",
@@ -23556,7 +23574,8 @@
       "evidence": [
         "koz-revision-1762",
         "koz-fedora-1782"
-      ]
+      ],
+      "researchGroup": "historical_kozongov_1762_1800"
     },
     {
       "id": "koz-varvara-1775",
@@ -23564,7 +23583,7 @@
       "aliases": [
         "Варвара Леонтьева"
       ],
-      "branch": "maternal",
+      "branch": "unknown",
       "status": "documented",
       "birth": "26.12.1775",
       "role": "Дочь Леонтия",
@@ -23573,7 +23592,8 @@
         "koz-varvara-birth-1775",
         "koz-varvara-1789",
         "kozongov-grigory-birth-1800"
-      ]
+      ],
+      "researchGroup": "historical_kozongov_1762_1800"
     },
     {
       "id": "bez1867-luka",
@@ -25344,14 +25364,17 @@
       "id": "karluk-dyatkin-timofey-innokentiev-1903",
       "name": "Тимофей Иннокентиевич Дядькин",
       "role": "Карлук · архивная семья",
-      "bio": "Супруг Афанасии Георгиевны Беляевой по браку1903; отец Матфия1904 и Ивана1922. Другие дети не установлены.",
+      "bio": "Супруг Афанасии Георгиевны Беляевой по браку1903; отец Матфия1904 и Ивана1922. Другие дети не установлены. Роспись 1899 прямо называет Иоанна братом Стефана и Василия; двор825 в 1903 называет Стефана и Василия детьми тех же родителей, что Тимофей. Брак Тимофея 1903 подтверждает возраст, службу и Ивана в качестве поручителя. Братство Ивана и Тимофея установлено сопоставлением документов; общая мать Ивана не доказана.",
       "branch": "paternal",
       "status": "documented",
       "confidence": "high",
       "evidence": [
         "karluk-afanasia-dyatkin-marriage-1903",
         "karluk-dyatkin-matfiy-birth-1904",
-        "karluk-dyatkin-ivan-birth-1922"
+        "karluk-dyatkin-ivan-birth-1922",
+        "v308-dyadkin-house825-confession1903",
+        "v299-karluk-dyadkin-pelagia-1899-candidate",
+        "v303-dyadkin-house826-confession1903"
       ],
       "archiveCandidateGroup": "karluk_belyaev",
       "aliases": [
@@ -56344,31 +56367,21 @@
       ]
     },
     {
-      "id": "v270-belyaev-tatyana-father1915",
-      "name": "Иван Ильич Беляев",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
-      "status": "documented",
-      "confidence": "high",
-      "researchGroup": "historical_karluk_belyaeva_tatyana1915",
-      "bio": "Отец умершего ребёнка в акте1915. Два одноимённых Ивана, тождество не доказано.",
-      "evidence": [
-        "v270-belyaeva-tatyana-death1915"
-      ]
-    },
-    {
       "id": "v270-belyaeva-tatyana-child1915",
       "name": "Татьяна Ивановна Беляева",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
+      "role": "Дочь Ивана и Евдокии",
+      "branch": "paternal",
       "status": "documented",
       "confidence": "high",
-      "researchGroup": "historical_karluk_belyaeva_tatyana1915",
-      "bio": "Карлук, 25.01.1915 ст.ст. =07.02, погребена26.01=08.02, 2 недели, слабость. Дочь Ивана Ильина Беляева, мать не указана.",
+      "bio": "Родилась в Карлуке 12.01.1915 ст.ст., крещена 18.01.1915; дочь Ивана Ильина Беляева и Евдокии Иустиновой. Умерла 25.01.1915 ст.ст. в возрасте около двух недель; совпадают отец, место и возраст.",
       "evidence": [
-        "v270-belyaeva-tatyana-death1915"
+        "v270-belyaeva-tatyana-death1915",
+        "v308-belyaeva-tatyana-birth1915"
       ],
-      "death": "07.02.1915"
+      "death": "07.02.1915",
+      "birth": "25.01.1915",
+      "dateNote": "Рождение 12 января ст.ст. = 25 января н.ст.; смерть 25 января ст.ст. = 7 февраля н.ст.",
+      "archiveCandidateGroup": "karluk_belyaev"
     },
     {
       "id": "v270-belyaev-ekaterina-father1915",
@@ -68185,12 +68198,11 @@
     {
       "id": "v302-dyadkin-ivan-innokentievich1900",
       "name": "Иван Иннокентиевич Дядькин",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
+      "role": "Карлук · архивная семья",
+      "branch": "paternal",
       "status": "documented",
       "confidence": "high",
-      "researchGroup": "historical_dyadkin_1900_1903",
-      "bio": "Карлук, супруг Пелагии, отец Георгия1900 и Василия1903. В росписи1903 двор826,34 года.",
+      "bio": "Карлук, супруг Пелагии, отец Георгия1900 и Василия1903. В росписи1903 двор826,34 года. Роспись 1899 прямо называет Иоанна братом Стефана и Василия; двор825 в 1903 называет Стефана и Василия детьми тех же родителей, что Тимофей. Брак Тимофея 1903 подтверждает возраст, службу и Ивана в качестве поручителя. Братство Ивана и Тимофея установлено сопоставлением документов; общая мать Ивана не доказана.",
       "evidence": [
         "v302-dyadkin-georgiy-birth1900",
         "v302-dyadkin-vasiliy-birth1903",
@@ -68199,17 +68211,20 @@
         "v303-dyadkin-grigoriy-birth1907",
         "v303-dyadkin-maria-birth1909",
         "v303-dyadkin-pavel-death1908",
-        "v303-dyadkin-house826-confession1903"
-      ]
+        "v303-dyadkin-house826-confession1903",
+        "v308-dyadkin-house825-confession1903",
+        "v299-karluk-dyadkin-pelagia-1899-candidate",
+        "karluk-afanasia-dyatkin-marriage-1903"
+      ],
+      "archiveCandidateGroup": "karluk_belyaev"
     },
     {
       "id": "v302-dyadkina-pelagia-iustinovna1900",
       "name": "Пелагия Иустиновна Дядькина",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
+      "role": "Карлук · архивная семья",
+      "branch": "paternal",
       "status": "documented",
       "confidence": "high",
-      "researchGroup": "historical_dyadkin_1900_1903",
       "bio": "Мать Георгия и Василия, девичья фамилия неизвестна. Возможное совпадение с Пелагией Иустиновой из списка1899; степень родства с Евдокией не доказана. В росписи1903 двор826,32 года. В1888 в Карлуке записана девица Пелагия Иустинова Евфимова как восприемница, сильный кандидат на девичью фамилию будущей жены Ивана; брак пока не найден. В1888 в Карлуке записана девица Пелагия Иустинова Евфимова как восприемница, сильный кандидат на девичью фамилию будущей жены Ивана; брак пока не найден.",
       "evidence": [
         "v302-dyadkin-georgiy-birth1900",
@@ -68222,161 +68237,162 @@
         "v303-dyadkin-house826-confession1903",
         "v305-dyadkin-evdokia-birth1888",
         "v305-dyadkin-varvara-birth1888"
-      ]
+      ],
+      "archiveCandidateGroup": "karluk_belyaev"
     },
     {
       "id": "v302-dyadkin-georgiy-ivanovich1900",
       "name": "Георгий Иванович Дядькин",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
+      "role": "Карлук · архивная семья",
+      "branch": "paternal",
       "status": "documented",
       "confidence": "high",
-      "researchGroup": "historical_dyadkin_1900_1903",
       "bio": "Родился24.03.1900 ст.ст., сын Ивана и Пелагии, Карлук. В исповедной росписи1903 указан ребёнком того же дома, возраст 2 года.",
       "evidence": [
         "v302-dyadkin-georgiy-birth1900",
         "v303-dyadkin-house826-confession1903"
       ],
-      "birth": "06.04.1900"
+      "birth": "06.04.1900",
+      "archiveCandidateGroup": "karluk_belyaev"
     },
     {
       "id": "v302-dyadkin-vasiliy-ivanovich1903",
       "name": "Василий Иванович Дядькин",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
+      "role": "Карлук · архивная семья",
+      "branch": "paternal",
       "status": "documented",
       "confidence": "high",
-      "researchGroup": "historical_dyadkin_1900_1903",
       "bio": "Родился25.02.1903 ст.ст., сын Ивана и Пелагии, Карлук. В исповедной росписи1903 указан ребёнком того же дома, возраст 5 недель.",
       "evidence": [
         "v302-dyadkin-vasiliy-birth1903",
         "v303-dyadkin-house826-confession1903"
       ],
-      "birth": "10.03.1903"
+      "birth": "10.03.1903",
+      "archiveCandidateGroup": "karluk_belyaev"
     },
     {
       "id": "v303-dyadkin-afanasiya-ivan1902",
       "name": "Афанасия Ивановна Дядькина",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
+      "role": "Карлук · архивная семья",
+      "branch": "paternal",
       "status": "documented",
       "confidence": "high",
-      "researchGroup": "historical_dyadkin_1900_1903",
       "bio": "Родился(лась) 12.02.1902 ст.ст., ребёнок Ивана и Пелагии.",
       "evidence": [
         "v303-dyadkin-afanasiya-birth1902"
       ],
-      "birth": "25.02.1902"
+      "birth": "25.02.1902",
+      "archiveCandidateGroup": "karluk_belyaev"
     },
     {
       "id": "v303-dyadkin-anna-ivan1906",
       "name": "Анна Ивановна Дядькина",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
+      "role": "Карлук · архивная семья",
+      "branch": "paternal",
       "status": "documented",
       "confidence": "high",
-      "researchGroup": "historical_dyadkin_1900_1903",
       "bio": "Родился(лась) 28.01.1906 ст.ст., ребёнок Ивана и Пелагии. Умерла01.07.1906 ст.ст., возраст5 месяцев.",
       "evidence": [
         "v303-dyadkin-anna-birth1906",
         "v303-dyadkina-anna-death1906"
       ],
       "birth": "10.02.1906",
-      "death": "14.07.1906"
+      "death": "14.07.1906",
+      "archiveCandidateGroup": "karluk_belyaev"
     },
     {
       "id": "v303-dyadkin-grigoriy-ivan1907",
       "name": "Григорий Иванович Дядькин",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
+      "role": "Карлук · архивная семья",
+      "branch": "paternal",
       "status": "documented",
       "confidence": "high",
-      "researchGroup": "historical_dyadkin_1900_1903",
       "bio": "Родился(лась) 17.01.1907 ст.ст., ребёнок Ивана и Пелагии.",
       "evidence": [
         "v303-dyadkin-grigoriy-birth1907"
       ],
-      "birth": "30.01.1907"
+      "birth": "30.01.1907",
+      "archiveCandidateGroup": "karluk_belyaev"
     },
     {
       "id": "v303-dyadkin-maria-ivan1909",
       "name": "Мария Ивановна Дядькина",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
+      "role": "Карлук · архивная семья",
+      "branch": "paternal",
       "status": "documented",
       "confidence": "high",
-      "researchGroup": "historical_dyadkin_1900_1903",
       "bio": "Родился(лась) 12.07.1909 ст.ст., ребёнок Ивана и Пелагии.",
       "evidence": [
         "v303-dyadkin-maria-birth1909"
       ],
-      "birth": "25.07.1909"
+      "birth": "25.07.1909",
+      "archiveCandidateGroup": "karluk_belyaev"
     },
     {
       "id": "v303-dyadkin-pavel-ivanovich1908",
       "name": "Павел Иванович Дядькин",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
+      "role": "Карлук · архивная семья",
+      "branch": "paternal",
       "status": "documented",
       "confidence": "high",
-      "researchGroup": "historical_dyadkin_1900_1903",
       "bio": "Умер11.06.1908 ст.ст. в 4 месяца, сын Ивана Иннокентиева; мать не указана.",
       "evidence": [
         "v303-dyadkin-pavel-death1908"
       ],
-      "death": "24.06.1908"
+      "death": "24.06.1908",
+      "archiveCandidateGroup": "karluk_belyaev"
     },
     {
       "id": "v303-dyadkin-petr-ivan1903",
       "name": "Пётр Иванович Дядькин",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
+      "role": "Карлук · архивная семья",
+      "branch": "paternal",
       "status": "documented",
       "confidence": "high",
-      "researchGroup": "historical_dyadkin_1900_1903",
       "bio": "8 лет в исповедной росписи1903, ребёнок Иоанна и Пелагии. ",
       "evidence": [
         "v303-dyadkin-house826-confession1903"
-      ]
+      ],
+      "archiveCandidateGroup": "karluk_belyaev"
     },
     {
       "id": "v303-dyadkin-vasiliy-elder-ivan1903",
       "name": "Василий Иванович Дядькин",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
+      "role": "Карлук · архивная семья",
+      "branch": "paternal",
       "status": "documented",
       "confidence": "high",
-      "researchGroup": "historical_dyadkin_1900_1903",
       "bio": "7 лет в исповедной росписи1903, ребёнок Иоанна и Пелагии. Отдельно от второго Василия1903.",
       "evidence": [
         "v303-dyadkin-house826-confession1903"
-      ]
+      ],
+      "archiveCandidateGroup": "karluk_belyaev"
     },
     {
       "id": "v303-dyadkin-aleksey-ivan1903",
       "name": "Алексей Иванович Дядькин",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
+      "role": "Карлук · архивная семья",
+      "branch": "paternal",
       "status": "documented",
       "confidence": "high",
-      "researchGroup": "historical_dyadkin_1900_1903",
       "bio": "5 лет в исповедной росписи1903, ребёнок Иоанна и Пелагии. ",
       "evidence": [
         "v303-dyadkin-house826-confession1903"
-      ]
+      ],
+      "archiveCandidateGroup": "karluk_belyaev"
     },
     {
       "id": "v303-dyadkin-ksenia-ivan1903",
       "name": "Ксения Ивановна Дядькина",
-      "role": "Участник архивной семьи",
-      "branch": "unknown",
+      "role": "Карлук · архивная семья",
+      "branch": "paternal",
       "status": "documented",
       "confidence": "high",
-      "researchGroup": "historical_dyadkin_1900_1903",
       "bio": "9 лет в исповедной росписи1903, ребёнок Иоанна и Пелагии. Возможная восприемница Анны1906, не доказано.",
       "evidence": [
         "v303-dyadkin-house826-confession1903"
-      ]
+      ],
+      "archiveCandidateGroup": "karluk_belyaev"
     },
     {
       "id": "v304-litvinov-semen-egorovich1917",
@@ -68837,6 +68853,81 @@
         "v307-udartsev-buranovo-surname-index1916",
         "v307-udartsev-buranovo-surname-index1917"
       ]
+    },
+    {
+      "id": "v308-dyadkin-innokentiy-evdokimovich1903",
+      "name": "Иннокентий Евдокимович Дядькин",
+      "role": "Карлук · архивная запись",
+      "branch": "paternal",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Карлук, глава двора825 в 1903, 60 лет; супруга Анна Терентьева, их дети Тимофей, Стефан и Василий. Родство с Иоанном в этой записи прямо не обозначено.",
+      "evidence": [
+        "v308-dyadkin-house825-confession1903"
+      ],
+      "birth": "ок. 1843",
+      "archiveCandidateGroup": "karluk_belyaev"
+    },
+    {
+      "id": "v308-dyadkina-anna-terentievna1903",
+      "name": "Анна Терентьевна Дядькина",
+      "role": "Карлук · архивная запись",
+      "branch": "paternal",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Карлук, двор825 в 1903, 54 года, супруга Иннокентия Евдокимова; мать Тимофея, Стефана и Василия. Девичья фамилия неизвестна.",
+      "evidence": [
+        "v308-dyadkin-house825-confession1903"
+      ],
+      "birth": "ок. 1849",
+      "archiveCandidateGroup": "karluk_belyaev"
+    },
+    {
+      "id": "v308-dyadkin-stefan-innokentievich1903",
+      "name": "Стефан Иннокентиевич Дядькин",
+      "role": "Карлук · архивная запись",
+      "branch": "paternal",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Карлук, двор825, 21 год в 1903; в росписи 1899 — 17 лет, брат Василия и Иоанна.",
+      "evidence": [
+        "v299-karluk-dyadkin-pelagia-1899-candidate",
+        "v308-dyadkin-house825-confession1903"
+      ],
+      "birth": "ок. 1882",
+      "archiveCandidateGroup": "karluk_belyaev"
+    },
+    {
+      "id": "v308-dyadkin-vasiliy-innokentievich1903",
+      "name": "Василий Иннокентиевич Дядькин",
+      "role": "Карлук · архивная запись",
+      "branch": "paternal",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Карлук, двор825, 18 лет в 1903; в 1899 — 14 лет, брат Стефана и Иоанна.",
+      "evidence": [
+        "v299-karluk-dyadkin-pelagia-1899-candidate",
+        "v308-dyadkin-house825-confession1903"
+      ],
+      "birth": "ок. 1885",
+      "archiveCandidateGroup": "karluk_belyaev"
+    },
+    {
+      "id": "v308-kozongov-grigory-mikhailovich1800",
+      "name": "Григорий Михайлович Козонков",
+      "role": "Участник архивной семьи",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "bio": "Родился 29.01.1800 ст.ст., сын Михаила Козонкова. Умер 09.12.1800 ст.ст., возраст 10 месяцев 10 дней. Это отдельный исторический человек, не отец Елизаветы 1849.",
+      "evidence": [
+        "kozongov-grigory-birth-1800",
+        "v308-kozongov-grigory-death1800"
+      ],
+      "birth": "09.02.1800",
+      "death": "21.12.1800",
+      "dateNote": "29 января и 9 декабря 1800 по старому стилю.",
+      "researchGroup": "historical_kozongov_1762_1800"
     }
   ],
   "relationships": [
@@ -76095,19 +76186,6 @@
       "status": "confirmed",
       "confidence": "high",
       "evidence": [
-        "latyshev-sergey-marriage-1849"
-      ]
-    },
-    {
-      "from": "kozongov-mikhail-1800",
-      "to": "kozongov-grigory-mikhailov-1849",
-      "type": "parent",
-      "status": "hypothesis",
-      "confidence": "medium",
-      "visualDash": true,
-      "label": "Возможное совпадение Григория из 1800 с отцом Елизаветы.",
-      "evidence": [
-        "kozongov-grigory-birth-1800",
         "latyshev-sergey-marriage-1849"
       ]
     },
@@ -100966,16 +101044,17 @@
       "visualDash": false
     },
     {
-      "from": "v270-belyaev-tatyana-father1915",
+      "from": "karluk-ivan-belyaev",
       "to": "v270-belyaeva-tatyana-child1915",
       "type": "parent",
       "status": "confirmed",
       "confidence": "high",
       "origin": "archive",
       "evidence": [
-        "v270-belyaeva-tatyana-death1915"
+        "v270-belyaeva-tatyana-death1915",
+        "v308-belyaeva-tatyana-birth1915"
       ],
-      "label": "По первичной метрической записи.",
+      "label": "Родитель в метрических записях рождения и смерти.",
       "visualDash": false
     },
     {
@@ -111657,6 +111736,140 @@
       "label": "По первичной метрической записи.",
       "visualDash": false,
       "displayInArchive": true
+    },
+    {
+      "from": "karluk-evdokia-iustinova",
+      "to": "v270-belyaeva-tatyana-child1915",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v308-belyaeva-tatyana-birth1915"
+      ],
+      "label": "Мать в оригинале метрической записи рождения.",
+      "visualDash": false
+    },
+    {
+      "from": "karluk-dyatkin-timofey-innokentiev-1903",
+      "to": "v302-dyadkin-ivan-innokentievich1900",
+      "type": "sibling",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v299-karluk-dyadkin-pelagia-1899-candidate",
+        "v308-dyadkin-house825-confession1903",
+        "v303-dyadkin-house826-confession1903",
+        "karluk-afanasia-dyatkin-marriage-1903"
+      ],
+      "label": "Братство установлено по росписям 1899 и 1903 и браку Тимофея 1903; полнородность не установлена.",
+      "visualDash": false
+    },
+    {
+      "from": "v308-dyadkin-innokentiy-evdokimovich1903",
+      "to": "v308-dyadkina-anna-terentievna1903",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v308-dyadkin-house825-confession1903"
+      ],
+      "label": "Супруги в исповедной росписи 1903.",
+      "visualDash": false
+    },
+    {
+      "from": "v308-dyadkin-innokentiy-evdokimovich1903",
+      "to": "karluk-dyatkin-timofey-innokentiev-1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v308-dyadkin-house825-confession1903"
+      ],
+      "label": "Дети их в исповедной росписи 1903.",
+      "visualDash": false
+    },
+    {
+      "from": "v308-dyadkina-anna-terentievna1903",
+      "to": "karluk-dyatkin-timofey-innokentiev-1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v308-dyadkin-house825-confession1903"
+      ],
+      "label": "Дети их в исповедной росписи 1903.",
+      "visualDash": false
+    },
+    {
+      "from": "v308-dyadkin-innokentiy-evdokimovich1903",
+      "to": "v308-dyadkin-stefan-innokentievich1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v308-dyadkin-house825-confession1903"
+      ],
+      "label": "Дети их в исповедной росписи 1903.",
+      "visualDash": false
+    },
+    {
+      "from": "v308-dyadkina-anna-terentievna1903",
+      "to": "v308-dyadkin-stefan-innokentievich1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v308-dyadkin-house825-confession1903"
+      ],
+      "label": "Дети их в исповедной росписи 1903.",
+      "visualDash": false
+    },
+    {
+      "from": "v308-dyadkin-innokentiy-evdokimovich1903",
+      "to": "v308-dyadkin-vasiliy-innokentievich1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v308-dyadkin-house825-confession1903"
+      ],
+      "label": "Дети их в исповедной росписи 1903.",
+      "visualDash": false
+    },
+    {
+      "from": "v308-dyadkina-anna-terentievna1903",
+      "to": "v308-dyadkin-vasiliy-innokentievich1903",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v308-dyadkin-house825-confession1903"
+      ],
+      "label": "Дети их в исповедной росписи 1903.",
+      "visualDash": false
+    },
+    {
+      "from": "kozongov-mikhail-1800",
+      "to": "v308-kozongov-grigory-mikhailovich1800",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "kozongov-grigory-birth-1800",
+        "v308-kozongov-grigory-death1800"
+      ],
+      "label": "Отец в записях рождения и смерти младенца.",
+      "visualDash": false
     }
   ],
   "evidence": [
@@ -113230,7 +113443,7 @@
       "kind": "archive",
       "title": "ГАИО 50/3/226, скан124, л.123, 1800",
       "url": "https://ya.ru/archive/catalog/9384175c-77be-494b-a3e1-2b83ee956ae5/124",
-      "note": "29 января 1800 ст.ст. у крестьянина Михаила Козонкова родился сын Григорий. Восприемница — сестра Михаила Варвара Леонтьева дочь. Метрическая книга Кудинской Троицкой церкви; деревня в записи не названа. Имя, фамилия, отчество и район совпадают с возможным отцом Елизаветы, но точное отождествление ещё проверяется."
+      "note": "29 января 1800 ст.ст. у крестьянина Михаила Козонкова родился сын Григорий. Восприемница — сестра Михаила Варвара Леонтьева дочь. Метрическая книга Кудинской Троицкой церкви; деревня в записи не названа. Отдельная запись смерти доказывает, что младенец умер в 1800; не может быть отцом Елизаветы 1849."
     },
     {
       "id": "boyanov-household-1903-379",
@@ -113748,7 +113961,7 @@
       "kind": "archive",
       "title": "ГАИО 50/3/226, скан124, №5: рождение Григория Козонкова",
       "url": "https://ya.ru/archive/catalog/9384175c-77be-494b-a3e1-2b83ee956ae5/124",
-      "note": "29 января 1800 ст. ст., сын Михаила Козонкова. Восприемница — сестра Михаила Варвара Леонтьева дочь. Возможное рождение Григория Михайловича из брака 1849, не подтверждено тождество."
+      "note": "29 января 1800 ст.ст., сын Михаила Козонкова. Восприемница — сестра Михаила Варвара Леонтьева дочь. Запись смерти 9 декабря 1800 доказывает, что это не отец Елизаветы 1849."
     },
     {
       "id": "koz-anna-demidovna-1815-candidate",
@@ -115879,7 +116092,7 @@
       "kind": "archive",
       "title": "ГАИО 50/9/1900, скан233, №38 — брак Афанасии Беляевой",
       "url": "https://ya.ru/archive/catalog/506fab05-c81a-4945-a9b4-5964d8c0fa13/233",
-      "note": "2 ноября 1903 ст.ст. = 15 ноября н.ст., Тимофей Иннокентиев Дядькин и Афанасия Георгиева Беляева. Фамилии, отчество и география согласуются с исповедной росписью Карлука1903 двор818. Связь с Евдокией1933 не доказана."
+      "note": "2 ноября 1903 ст.ст. = 15 ноября н.ст., Тимофей Иннокентиев Дядькин и Афанасия Георгиева Беляева. Фамилии, отчество и география согласуются с исповедной росписью Карлука1903 двор818. Связь с Евдокией1933 не доказана. В оригинале: жених Тимофей 28½ лет, военная служба; поручитель Иван Иннокентиев Дядькин. Согласуется с дворами825–826 и записью братьев 1899."
     },
     {
       "id": "karluk-dyatkin-matfiy-birth-1904",
@@ -125257,7 +125470,7 @@
       "kind": "archive",
       "title": "ГАИО 50/9/1896, ск.185 — №12, Татьяна",
       "url": "https://ya.ru/archive/catalog/f054ef48-70f5-4547-aa7b-1bee339d0d30/185",
-      "note": "Карлук, 25.01.1915 ст.ст. =07.02, погребена26.01=08.02, 2 недели, слабость. Дочь Ивана Ильина Беляева, мать не указана."
+      "note": "Карлук, смерть 25.01.1915 ст.ст. (07.02 н.ст.), погребение 26.01 (08.02), возраст 2 недели. Отец Иван Ильин Беляев, мать в акте не указана; рождение подтверждено отдельной метрикой."
     },
     {
       "id": "v270-belyaeva-ekaterina-death1915",
@@ -127609,7 +127822,7 @@
       "kind": "archive",
       "title": "ГАИО 50/2/84 ск.207, л.205, №949 — Пелагия Иустинова в Карлуке",
       "url": "https://ya.ru/archive/catalog/7a250917-a937-401d-addc-bc64ce3a72b0/207",
-      "note": "В правой колонке, под Стефаном Иннокентиевым Дядькиным17 и братом Василием14, №949, личный2432: «брата его Іоанна жена Пелагія Іустин.»28. Возможно жена Иоанна Дядькина, девичья фамилия неизвестна. Не отождествлять с Пелагией Иустиновной Беляевой1912; возможная родственница Евдокии Иустиновны, прямой связи нет."
+      "note": "В правой колонке, под Стефаном Иннокентиевым Дядькиным17 и братом Василием14, №949, личный2432: «брата его Іоанна жена Пелагія Іустин.»28. Возможно жена Иоанна Дядькина, девичья фамилия неизвестна. Не отождествлять с Пелагией Иустиновной Беляевой1912; возможная родственница Евдокии Иустиновны, прямой связи нет. Запись прямо называет Василия братом Стефана, Иоанна — их братом; Пелагия жена Иоанна, возраст28 согласуется с соседним двором826 в 1903."
     },
     {
       "id": "v299-evfimov-stefan-house835-1903",
@@ -128037,6 +128250,34 @@
       "title": "ГАИО 50/9/1902 ск.57 №83 — Иустина Парфёнова восприемница1907",
       "url": "https://ya.ru/archive/catalog/42a40c7b-84ab-45a0-a226-aaa565199c62/57",
       "note": "Ольга Ильина Калинина, родилась09.07.1907 ст.ст., крещена20.07, родители Илья Мелетиев Калинин и Анна Иванова. Восприемники Алексей Стефанов Хлызов и крестьянская жена Иустина Афонасьева Парфёнова. Сильное совпадение с супругой Георгия Иванова после брака1906; кровное родство с участниками обряда не доказано."
+    },
+    {
+      "id": "v308-belyaeva-tatyana-birth1915",
+      "kind": "archive",
+      "title": "ГАИО 50/9/1925, ск.206, жен. №10 — рождение Татьяны Беляевой",
+      "url": "https://ya.ru/archive/catalog/823d3f48-5198-42fe-bf4a-27804c025f7c/206",
+      "note": "Карлук: 12.01.1915 ст.ст. (25.01 н.ст.), крещение 18.01 ст.ст. (31.01 н.ст.). Родители: крестьянин Иван Ильин Беляев и законная жена Евдокия Иустинова; восприемники Георгий Иванов Дядькин и девица Анна Васильева Беляева. Возраст и отец согласуются с записью смерти 25.01.1915 ст.ст."
+    },
+    {
+      "id": "v308-dyadkin-house825-confession1903",
+      "kind": "archive",
+      "title": "ГАИО 50/1/7954, ск.119, л.117, двор825 — семья Дядькиных",
+      "url": "https://ya.ru/archive/catalog/56e853c8-148d-4743-b8a5-2f8f44698874/119",
+      "note": "Карлук, исповедная роспись 1903: Иннокентий Евдокимов60, жена Анна Терентьева54, дети их Тимофей28 (военная служба), Стефан21, Василий18. Соседний двор826 — Иоанн Иннокентиев34 и Пелагия Иустинова32. Отцовство Иннокентия к Иоанну прямо не указано."
+    },
+    {
+      "id": "v308-kozongov-grigory-death1800",
+      "kind": "archive",
+      "title": "ГАИО 50/3/226, ск.135 — смерть Григория Козонкова",
+      "url": "https://ya.ru/archive/catalog/9384175c-77be-494b-a3e1-2b83ee956ae5/135",
+      "note": "09.12.1800 ст.ст. (21.12 н.ст.), Григорий, сын Михаила Козонкова, возраст 10 месяцев 10 дней. Возраст точно соответствует рождению 29.01.1800 ст.ст.; не отец невесты 1849."
+    },
+    {
+      "id": "v308-kozongov-mikhail-leontiev1782",
+      "kind": "archive",
+      "title": "ГАИО 50/2/26, ск.65 — Михаил Леонтьев Козонков, 1782",
+      "url": "https://ya.ru/archive/catalog/8aff1573-3cba-4cbd-b0f4-dbd72027a8c5/65",
+      "note": "Кудинский Троицкий приход (заголовок ск.63), 1782: Михаил Леонтьев Козонков. Возможное совпадение с Михаилом, отцом младенца Григория 1800; пока не отождествлён. Не является доказательством связи с семьёй Елизаветы 1849."
     }
   ]
 }
