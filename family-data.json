@@ -34503,12 +34503,22 @@
         "bayanday-1916-4-arseny-martinenok",
         "bayanday-1916-23-arseny-martinenko",
         "bayanday-1918-67-arseny",
-        "bayanday-1914-44-paraskeva"
+        "bayanday-1914-44-paraskeva",
+        "v314-arseniy-martinenok-marriage-witness1915"
       ],
       "aliases": [
         "Арсений Иоаннов Мартиненок",
         "Арсений Иванов Мартиненко",
         "Арсений Иванович Мартиненко"
+      ],
+      "facts": [
+        {
+          "label": "Упоминание 1915",
+          "value": "Поручитель по невесте, Васильевский участок, 23.01.1915 ст.ст.",
+          "evidence": [
+            "v314-arseniy-martinenok-marriage-witness1915"
+          ]
+        }
       ]
     },
     {
@@ -69438,6 +69448,15 @@
       "bio": "В метрической записи 1821 года прямо назван ребёнком Захар Ударцов. Мать не указана.  Родство с семьёй Кирилла не установлено.",
       "evidence": [
         "v313-udartsov-akilina-zakhar-birth1821"
+      ],
+      "facts": [
+        {
+          "label": "Восприемница",
+          "value": "Евдокия Карпова Ударцова; родственная связь не установлена.",
+          "evidence": [
+            "v313-udartsov-akilina-zakhar-birth1821"
+          ]
+        }
       ]
     },
     {
@@ -69466,6 +69485,298 @@
       "bio": "В метрической записи 1821 года прямо назван ребёнком Василий Ударцов. Мать не указана.  Родство с семьёй Кирилла не установлено.",
       "evidence": [
         "v313-udartsov-timofey-vasiliy-birth1821"
+      ]
+    },
+    {
+      "id": "v314-udartsov-akilina-karp-father1820",
+      "name": "Карп Ударцов",
+      "role": "Отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_udartsov_akilina-karp_1820",
+      "bio": "Отец ребёнка в акте. Другой Карп назван отцом Стефана в 1822 году, тождество не установлено. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v314-udartsov-akilina-karp-birth1820"
+      ]
+    },
+    {
+      "id": "v314-udartsov-akilina-karp-child1820",
+      "name": "Акилина Карповна Ударцова",
+      "role": "Отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_udartsov_akilina-karp_1820",
+      "bio": "Имя и отец непосредственно указаны в акте. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v314-udartsov-akilina-karp-birth1820"
+      ],
+      "birth": "15.07.1820",
+      "dateNote": "03.07.1820 ст.ст. = 15.07.1820 н.ст.; крещение 04.07.1820 (повторительным знаком) ст.ст."
+    },
+    {
+      "id": "v314-udartsov-elizar-efrem-father1820",
+      "name": "Ефрем (Ефрим) Ударцов",
+      "role": "Отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_udartsov_elizar-efrem_1820",
+      "bio": "Отец ребёнка в акте. Имя отца читается вероятнее Ефрим, оставлено вариантное написание. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v314-udartsov-elizar-efrem-birth1820"
+      ]
+    },
+    {
+      "id": "v314-udartsov-elizar-efrem-child1820",
+      "name": "Елизар Ефремович Ударцов",
+      "role": "Отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "medium",
+      "researchGroup": "historical_udartsov_elizar-efrem_1820",
+      "bio": "Имя и отец непосредственно указаны в акте. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v314-udartsov-elizar-efrem-birth1820"
+      ],
+      "birth": "10.08.1820",
+      "dateNote": "29.07.1820 ст.ст. = 10.08.1820 н.ст.; крещение 10.08.1820 ст.ст."
+    },
+    {
+      "id": "v314-udartsov-evdokim-ivan-father1821",
+      "name": "Иван Ударцов",
+      "role": "Отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_udartsov_evdokim-ivan_1821",
+      "bio": "Отец ребёнка в акте.  Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v314-udartsov-evdokim-ivan-birth1821"
+      ]
+    },
+    {
+      "id": "v314-udartsov-evdokim-ivan-child1821",
+      "name": "Евдоким Иванович Ударцов",
+      "role": "Отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_udartsov_evdokim-ivan_1821",
+      "bio": "Имя и отец непосредственно указаны в акте. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v314-udartsov-evdokim-ivan-birth1821"
+      ],
+      "birth": "05.08.1821",
+      "dateNote": "24.07.1821 ст.ст. = 05.08.1821 н.ст."
+    },
+    {
+      "id": "v314-udartsov-evdokia-alexei-father1821",
+      "name": "Алексей Ударцов",
+      "role": "Отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_udartsov_evdokia-alexei_1821",
+      "bio": "Отец ребёнка в акте.  Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v314-udartsov-evdokia-alexei-birth1821"
+      ]
+    },
+    {
+      "id": "v314-udartsov-evdokia-alexei-child1821",
+      "name": "Евдокия Алексеевна Ударцова",
+      "role": "Отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_udartsov_evdokia-alexei_1821",
+      "bio": "Имя и отец непосредственно указаны в акте. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v314-udartsov-evdokia-alexei-birth1821"
+      ],
+      "birth": "22.08.1821",
+      "dateNote": "10.08.1821 ст.ст. = 22.08.1821 н.ст."
+    },
+    {
+      "id": "v314-udartsov-stefan-karp-father1822",
+      "name": "Карп Ударцов",
+      "role": "Отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_udartsov_stefan-karp_1822",
+      "bio": "Отец ребёнка в акте. Восприемник Никита Ударцов. Тождество отца с Карпом из акта 1820 не установлено. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v314-udartsov-stefan-karp-birth1822"
+      ]
+    },
+    {
+      "id": "v314-udartsov-stefan-karp-child1822",
+      "name": "Стефан Карпович Ударцов",
+      "role": "Отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_udartsov_stefan-karp_1822",
+      "bio": "Имя и отец непосредственно указаны в акте. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v314-udartsov-stefan-karp-birth1822"
+      ],
+      "birth": "22.07.1822",
+      "dateNote": "10.07.1822 ст.ст. = 22.07.1822 н.ст.; крещение 23.07.1822 ст.ст."
+    },
+    {
+      "id": "v314-udartsov-dmitriy-filipp-father1822",
+      "name": "Филипп Ударцов",
+      "role": "Отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_udartsov_dmitriy-filipp_1822",
+      "bio": "Отец ребёнка в акте.  Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v314-udartsov-dmitriy-filipp-birth1822"
+      ]
+    },
+    {
+      "id": "v314-udartsov-dmitriy-filipp-child1822",
+      "name": "Дмитрий Филиппович Ударцов",
+      "role": "Отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_udartsov_dmitriy-filipp_1822",
+      "bio": "Имя и отец непосредственно указаны в акте. Родство с семьёй Кирилла не установлено.",
+      "evidence": [
+        "v314-udartsov-dmitriy-filipp-birth1822"
+      ],
+      "birth": "26.10.1822",
+      "dateNote": "14.10.1822 ст.ст. = 26.10.1822 н.ст.; крещение 21.11.1822 ст.ст."
+    },
+    {
+      "id": "v314-troitskaya-martynenko-child1904",
+      "name": "Пелагия Ивановна Мартыненко",
+      "role": "Отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_troitskaya_martynenko_1904_1907",
+      "bio": "Дочь Ивана Ивановича Мартыненко и Анны Ивановны; отдельный архивный ребёнок.",
+      "evidence": [
+        "v314-troitskaya-martynenko-birth1904"
+      ],
+      "birth": "06.10.1904",
+      "dateNote": "23.09.1904 ст.ст. = 06.10.1904 н.ст.; крещение 26.09.1904 ст.ст."
+    },
+    {
+      "id": "v314-troitskaya-martynenko-child1907",
+      "name": "Агапия Ивановна Мартыненко",
+      "role": "Отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_troitskaya_martynenko_1904_1907",
+      "bio": "Дочь Ивана Ивановича Мартыненко и Анны Ивановны; отдельный архивный ребёнок.",
+      "evidence": [
+        "v314-troitskaya-martynenko-birth1907"
+      ],
+      "birth": "03.05.1907",
+      "dateNote": "20.04.1907 ст.ст. = 03.05.1907 н.ст.; крещение 23.04.1907 ст.ст."
+    },
+    {
+      "id": "v314-troitskaya-ivan-ivanovich-martynenko",
+      "name": "Иван Иванович Мартыненко",
+      "role": "Отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_troitskaya_martynenko_1904_1907",
+      "bio": "Крестьянин деревни Троицкой, отец Пелагии и Агапии. Тождество с женихом 1913 года из Троицкой не установлено.",
+      "evidence": [
+        "v314-troitskaya-martynenko-birth1904",
+        "v314-troitskaya-martynenko-birth1907"
+      ]
+    },
+    {
+      "id": "v314-troitskaya-anna-ivanovna-martynenko",
+      "name": "Анна Ивановна Мартыненко",
+      "role": "Отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_troitskaya_martynenko_1904_1907",
+      "bio": "Законная жена Ивана Иванова, мать Пелагии и Агапии; девичья фамилия неизвестна.",
+      "evidence": [
+        "v314-troitskaya-martynenko-birth1904",
+        "v314-troitskaya-martynenko-birth1907"
+      ]
+    },
+    {
+      "id": "v314-udortsev-matvey-selivanovich-1917",
+      "name": "Матвей Селиванович Удорцев",
+      "role": "Отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_matvey-selivanovich_1917",
+      "bio": "В именном указателе переписи 1917: Троицкое, Боровлянская волость, старожил. Степень родства не установлена.",
+      "evidence": [
+        "v314-census1917-679087275"
+      ]
+    },
+    {
+      "id": "v314-udortsev-nestor-matveevich-1917",
+      "name": "Нестор Матвеевич Удорцев",
+      "role": "Отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_nestor-matveevich_1917",
+      "bio": "В именном указателе переписи 1917: Троицкое, Боровлянская волость, старожил. Степень родства не установлена.",
+      "evidence": [
+        "v314-census1917-679087455"
+      ]
+    },
+    {
+      "id": "v314-udortsev-nikolay-sidorovich-1917",
+      "name": "Николай Сидорович Удорцев",
+      "role": "Отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_nikolay-sidorovich_1917",
+      "bio": "В именном указателе переписи 1917: Троицкое, Боровлянская волость, старожил. Степень родства не установлена.",
+      "evidence": [
+        "v314-census1917-679088295",
+        "v314-census1917-679088355"
+      ]
+    },
+    {
+      "id": "v314-udortsev-efim-mikhailovich-1917",
+      "name": "Ефим Михайлович Удорцев",
+      "role": "Отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_efim-mikhailovich_1917",
+      "bio": "В именном указателе переписи 1917: Дранишникова, Боровлянская волость, старожил. Степень родства не установлена.",
+      "evidence": [
+        "v314-census1917-678967335"
+      ]
+    },
+    {
+      "id": "v314-udortsev-efim-nikiforovich-1917",
+      "name": "Ефим Никифорович Удорцев",
+      "role": "Отдельная архивная семья",
+      "branch": "unknown",
+      "status": "documented",
+      "confidence": "high",
+      "researchGroup": "historical_efim-nikiforovich_1917",
+      "bio": "В именном указателе переписи 1917: Разсказиха, Шадринская волость, старожил. Степень родства не установлена.",
+      "evidence": [
+        "v314-census1917-679974075"
       ]
     }
   ],
@@ -112775,6 +113086,139 @@
       "confidence": "high",
       "origin": "archive_record",
       "from": "v313-udartsov-timofey-vasiliy-father1821"
+    },
+    {
+      "from": "v314-udartsov-akilina-karp-father1820",
+      "to": "v314-udartsov-akilina-karp-child1820",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v314-udartsov-akilina-karp-birth1820"
+      ],
+      "label": "Отец непосредственно указан в метрическом акте; отчество отца не названо"
+    },
+    {
+      "from": "v314-udartsov-elizar-efrem-father1820",
+      "to": "v314-udartsov-elizar-efrem-child1820",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v314-udartsov-elizar-efrem-birth1820"
+      ],
+      "label": "Отец непосредственно указан в метрическом акте; отчество отца не названо"
+    },
+    {
+      "from": "v314-udartsov-evdokim-ivan-father1821",
+      "to": "v314-udartsov-evdokim-ivan-child1821",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v314-udartsov-evdokim-ivan-birth1821"
+      ],
+      "label": "Отец непосредственно указан в метрическом акте; отчество отца не названо"
+    },
+    {
+      "from": "v314-udartsov-evdokia-alexei-father1821",
+      "to": "v314-udartsov-evdokia-alexei-child1821",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v314-udartsov-evdokia-alexei-birth1821"
+      ],
+      "label": "Отец непосредственно указан в метрическом акте; отчество отца не названо"
+    },
+    {
+      "from": "v314-udartsov-stefan-karp-father1822",
+      "to": "v314-udartsov-stefan-karp-child1822",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v314-udartsov-stefan-karp-birth1822"
+      ],
+      "label": "Отец непосредственно указан в метрическом акте; отчество отца не названо"
+    },
+    {
+      "from": "v314-udartsov-dmitriy-filipp-father1822",
+      "to": "v314-udartsov-dmitriy-filipp-child1822",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v314-udartsov-dmitriy-filipp-birth1822"
+      ],
+      "label": "Отец непосредственно указан в метрическом акте; отчество отца не названо"
+    },
+    {
+      "from": "v314-troitskaya-ivan-ivanovich-martynenko",
+      "to": "v314-troitskaya-martynenko-child1904",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v314-troitskaya-martynenko-birth1904"
+      ],
+      "label": "Отец непосредственно указан в метрическом акте"
+    },
+    {
+      "from": "v314-troitskaya-anna-ivanovna-martynenko",
+      "to": "v314-troitskaya-martynenko-child1904",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v314-troitskaya-martynenko-birth1904"
+      ],
+      "label": "Мать непосредственно указана в метрическом акте"
+    },
+    {
+      "from": "v314-troitskaya-ivan-ivanovich-martynenko",
+      "to": "v314-troitskaya-martynenko-child1907",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v314-troitskaya-martynenko-birth1907"
+      ],
+      "label": "Отец непосредственно указан в метрическом акте"
+    },
+    {
+      "from": "v314-troitskaya-anna-ivanovna-martynenko",
+      "to": "v314-troitskaya-martynenko-child1907",
+      "type": "parent",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v314-troitskaya-martynenko-birth1907"
+      ],
+      "label": "Мать непосредственно указана в метрическом акте"
+    },
+    {
+      "from": "v314-troitskaya-ivan-ivanovich-martynenko",
+      "to": "v314-troitskaya-anna-ivanovna-martynenko",
+      "type": "spouse",
+      "status": "confirmed",
+      "confidence": "high",
+      "origin": "archive_record",
+      "evidence": [
+        "v314-troitskaya-martynenko-birth1904",
+        "v314-troitskaya-martynenko-birth1907"
+      ],
+      "label": "Законная жена указана в двух метрических записях 1904 и 1907"
     }
   ],
   "evidence": [
@@ -129368,13 +129812,110 @@
       "id": "v313-udartsov-akilina-zakhar-birth1821",
       "kind": "archive",
       "title": "ГАТО 170/9/51 · Тальменская Архангельская церковь, кадр 172, л.70, жен. №82 — Акилина Захаровна Ударцова1821",
-      "note": "Безбожная: 11.06.1821 ст.ст. родился ребёнок Акилина Захаровна Ударцова, отец — Захар Ударцов. Крещение 12.06.1821 (повторительным знаком) ст.ст. Мать и отчество отца не указаны. Имя восприемницы не включено ввиду неуверенного чтения. Оригинал просмотрен; локальный архивный скан сохранён, публичная копия не размещена. Родство с семьёй Кирилла не установлено."
+      "note": "Безбожная: 11.06.1821 ст.ст. родился ребёнок Акилина Захаровна Ударцова, отец — Захар Ударцов. Крещение 12.06.1821 (повторительным знаком) ст.ст. Мать и отчество отца не указаны. При повторной сверке восприемница прочитана как Евдокия Карпова Ударцова. Оригинал просмотрен; локальный архивный скан сохранён, публичная копия не размещена. Родство с семьёй Кирилла не установлено."
     },
     {
       "id": "v313-udartsov-timofey-vasiliy-birth1821",
       "kind": "archive",
       "title": "ГАТО 170/9/51 · Тальменская Архангельская церковь, кадр 172, л.70, муж. №93 — Тимофей Васильевич Ударцов1821",
       "note": "Безбожная: 07.06.1821 ст.ст. родился ребёнок Тимофей Васильевич Ударцов, отец — Василий Ударцов. Крещение 12.06.1821 (повторительным знаком) ст.ст. Мать и отчество отца не указаны. Имя восприемника не включено ввиду неуверенного чтения. Оригинал просмотрен; локальный архивный скан сохранён, публичная копия не размещена. Родство с семьёй Кирилла не установлено."
+    },
+    {
+      "id": "v314-udartsov-akilina-karp-birth1820",
+      "kind": "archive",
+      "title": "ГАТО 170/9/49 · Тальменская Архангельская церковь, кадр 555, л.68, жен. №101 — Акилина Карповна Ударцова",
+      "note": "Безбожная: 03.07.1820 ст.ст. родился ребёнок Акилина Карповна Ударцова, отец — Карп Ударцов. Крещение 04.07.1820 (повторительным знаком) ст.ст. Мать и отчество отца не указаны. Другой Карп назван отцом Стефана в 1822 году, тождество не установлено. Оригинал просмотрен; локальный архивный скан сохранён, публичная копия не размещена. Родство с семьёй Кирилла не установлено."
+    },
+    {
+      "id": "v314-udartsov-elizar-efrem-birth1820",
+      "kind": "archive",
+      "title": "ГАТО 170/9/49 · Тальменская Архангельская церковь, кадр 556, л.68 об., муж. №140 — Елизар Ефремович Ударцов",
+      "note": "Митюшева (Дранишникова): 29.07.1820 ст.ст. родился ребёнок Елизар Ефремович Ударцов, отец — Ефрем (Ефрим) Ударцов. Крещение 10.08.1820 ст.ст. Мать и отчество отца не указаны. Имя отца читается вероятнее Ефрим, оставлено вариантное написание. Оригинал просмотрен; локальный архивный скан сохранён, публичная копия не размещена. Родство с семьёй Кирилла не установлено."
+    },
+    {
+      "id": "v314-udartsov-evdokim-ivan-birth1821",
+      "kind": "archive",
+      "title": "ГАТО 170/9/51 · Тальменская Архангельская церковь, кадр 174, л.71 об., муж. №128 — Евдоким Иванович Ударцов",
+      "note": "Безбожная: 24.07.1821 ст.ст. родился ребёнок Евдоким Иванович Ударцов, отец — Иван Ударцов. Мать и отчество отца не указаны.  Оригинал просмотрен; локальный архивный скан сохранён, публичная копия не размещена. Родство с семьёй Кирилла не установлено."
+    },
+    {
+      "id": "v314-udartsov-evdokia-alexei-birth1821",
+      "kind": "archive",
+      "title": "ГАТО 170/9/51 · Тальменская Архангельская церковь, кадр 174, л.71 об., жен. №124 — Евдокия Алексеевна Ударцова",
+      "note": "Безбожная: 10.08.1821 ст.ст. родился ребёнок Евдокия Алексеевна Ударцова, отец — Алексей Ударцов. Мать и отчество отца не указаны.  Оригинал просмотрен; локальный архивный скан сохранён, публичная копия не размещена. Родство с семьёй Кирилла не установлено."
+    },
+    {
+      "id": "v314-udartsov-stefan-karp-birth1822",
+      "kind": "archive",
+      "title": "ГАТО 170/9/53 · Тальменская Архангельская церковь, кадр 985, л.100, муж. №104 — Стефан Карпович Ударцов",
+      "note": "Безбожная: 10.07.1822 ст.ст. родился ребёнок Стефан Карпович Ударцов, отец — Карп Ударцов. Крещение 23.07.1822 ст.ст. Мать и отчество отца не указаны. Восприемник Никита Ударцов. Тождество отца с Карпом из акта 1820 не установлено. Оригинал просмотрен; локальный архивный скан сохранён, публичная копия не размещена. Родство с семьёй Кирилла не установлено."
+    },
+    {
+      "id": "v314-udartsov-dmitriy-filipp-birth1822",
+      "kind": "archive",
+      "title": "ГАТО 170/9/53 · Тальменская Архангельская церковь, кадр 989, л.103 об., муж. №163 — Дмитрий Филиппович Ударцов",
+      "note": "Безбожная: 14.10.1822 ст.ст. родился ребёнок Дмитрий Филиппович Ударцов, отец — Филипп Ударцов. Крещение 21.11.1822 ст.ст. Мать и отчество отца не указаны.  Оригинал просмотрен; локальный архивный скан сохранён, публичная копия не размещена. Родство с семьёй Кирилла не установлено."
+    },
+    {
+      "id": "v314-arseniy-martinenok-marriage-witness1915",
+      "kind": "archive",
+      "title": "ГАИО 50/8/1272, ск50, л57, брак №7 — 23.01.1915 ст.ст.",
+      "url": "https://ya.ru/archive/catalog/d663b5ab-3b95-439b-a647-5882ea98fae3/50",
+      "note": "Арсений Иванов Мартиненок Васильевского участка — поручитель по невесте в браке Николая Емелианова Картичика (18, Тургеневский) и Иулиании Феодотовой Кодатенковой (16, Васильевский), 23.01.1915 ст.ст. = 05.02.1915 н.ст. Другой поручитель Михаил Ефимов Карпов, Покровский. Родство не доказано."
+    },
+    {
+      "id": "v314-troitskaya-martynenko-birth1904",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4567, ск58, л.57 об.–58, жен. №113 — Пелагия",
+      "note": "Деревня Троицкая, 23.09.1904 ст.ст. рождение, 26.09.1904 ст.ст. крещение. Родители: крестьянин Иоанн Иоаннов Мартыненко, законная жена Анна Иоаннова. Восприемники: Стефан Митрофанов Семиренко и Елизавета Иоаннова Семиренкова (та же деревня). Оригинал просмотрен; локальная копия сохранена, публичная копия не размещена. Родство с семьёй Кирилла не доказано."
+    },
+    {
+      "id": "v314-troitskaya-martynenko-birth1907",
+      "kind": "archive",
+      "title": "ГАНО Д156/1/4568, ск28, л.26 об.–27, жен. №54 — Агапия",
+      "note": "Деревня Троицкая, 20.04.1907 ст.ст. рождение, 23.04.1907 ст.ст. крещение. Родители: крестьянин Иоанн Иоаннов Мартыненко, законная жена Анна Иоаннова. Восприемники: Стефан Митрофанов Семиренко и Елизавета Иоаннова Семиренкова (та же деревня). Оригинал просмотрен; локальная копия сохранена, публичная копия не размещена. Родство с семьёй Кирилла не доказано."
+    },
+    {
+      "id": "v314-census1917-679087275",
+      "kind": "archive",
+      "title": "Государственный архив Алтайского края · Именной указатель сельскохозяйственной переписи 1917 — Матвей Селиванович Удорцев",
+      "url": "https://altarchives.ru/census1917/679087275",
+      "note": "Матвей Селиванович Удорцев, Троицкое, Боровлянская волость, Алтайская губерния, старожил. Именной указатель, подлинная подворная карточка не прочитана. Родство не доказано."
+    },
+    {
+      "id": "v314-census1917-679087455",
+      "kind": "archive",
+      "title": "Государственный архив Алтайского края · Именной указатель сельскохозяйственной переписи 1917 — Нестор Матвеевич Удорцев",
+      "url": "https://altarchives.ru/census1917/679087455",
+      "note": "Нестор Матвеевич Удорцев, Троицкое, Боровлянская волость, Алтайская губерния, старожил. Именной указатель, подлинная подворная карточка не прочитана. Родство не доказано."
+    },
+    {
+      "id": "v314-census1917-679088295",
+      "kind": "archive",
+      "title": "Государственный архив Алтайского края · Именной указатель сельскохозяйственной переписи 1917 — Николай Сидорович Удорцев",
+      "url": "https://altarchives.ru/census1917/679088295",
+      "note": "Николай Сидорович Удорцев, Троицкое, Боровлянская волость, Алтайская губерния, старожил. Именной указатель, подлинная подворная карточка не прочитана. Родство не доказано. Повторная строка того же имени и селения; без оригинала отдельное лицо не выделено."
+    },
+    {
+      "id": "v314-census1917-679088355",
+      "kind": "archive",
+      "title": "Государственный архив Алтайского края · Именной указатель сельскохозяйственной переписи 1917 — Николай Сидорович Удорцев",
+      "url": "https://altarchives.ru/census1917/679088355",
+      "note": "Николай Сидорович Удорцев, Троицкое, Боровлянская волость, Алтайская губерния, старожил. Именной указатель, подлинная подворная карточка не прочитана. Родство не доказано. Повторная строка того же имени и селения; без оригинала отдельное лицо не выделено."
+    },
+    {
+      "id": "v314-census1917-678967335",
+      "kind": "archive",
+      "title": "Государственный архив Алтайского края · Именной указатель сельскохозяйственной переписи 1917 — Ефим Михайлович Удорцев",
+      "url": "https://altarchives.ru/census1917/678967335",
+      "note": "Ефим Михайлович Удорцев, Дранишникова, Боровлянская волость, Алтайская губерния, старожил. Именной указатель, подлинная подворная карточка не прочитана. Родство не доказано."
+    },
+    {
+      "id": "v314-census1917-679974075",
+      "kind": "archive",
+      "title": "Государственный архив Алтайского края · Именной указатель сельскохозяйственной переписи 1917 — Ефим Никифорович Удорцев",
+      "url": "https://altarchives.ru/census1917/679974075",
+      "note": "Ефим Никифорович Удорцев, Разсказиха, Шадринская волость, Алтайская губерния, старожил. Именной указатель, подлинная подворная карточка не прочитана. Родство не доказано."
     }
   ]
 }
